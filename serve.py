@@ -55,6 +55,10 @@ class ViewerHandler(SimpleHTTPRequestHandler):
 
         return super().send_head()
 
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-cache")
+        super().end_headers()
+
     def list_directory(self, path):
         self.send_error(404, "File not found")
         return None

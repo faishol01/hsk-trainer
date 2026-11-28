@@ -250,3 +250,66 @@ test("recordSessionProgress saves translation results to word progress, flashcar
   assert.equal(schoolStats.flashcards.again, 1);
   assert.equal(schoolStats.flashcards.streak, 0);
 });
+
+test("gradeHanziDirect compares Hanzi directly ignoring punctuation and whitespace", async () => {
+  const { gradeHanziDirect, normalizeHanziForCompare } = await import("../assets/js/translation-quiz.mjs");
+  assert.equal(normalizeHanziForCompare("  我 喜欢，苹果！ "), "我喜欢苹果");
+
+  const exact = gradeHanziDirect("我喜欢吃苹果。", "我喜欢吃苹果");
+  assert.equal(exact.verdict, "correct");
+  assert.equal(exact.score, 100);
+  assert.equal(exact.correction, "");
+
+  const near = gradeHanziDirect("我喜欢吃苹果。", "我喜欢吃平果");
+  assert.equal(near.verdict, "partial");
+  assert.ok(near.score >= 50 && near.score <= 84);
+  assert.equal(near.correction, "我喜欢吃苹果。");
+
+  const blank = gradeHanziDirect("我喜欢吃苹果。", "   ");
+  assert.equal(blank.verdict, "incorrect");
+  assert.equal(blank.score, 0);
+  assert.equal(blank.blank, true);
+});
+
+test("speak-hanzi grades directly with 0 AI calls while speak-translate uses 1 batched AI call", async () => {
+  let aiCalls = 0;
+  const requestJson = async ({ prompt }) => {
+    aiCalls++;
+    const n = (prompt.match(/Learner answer:/g) || []).length;
+    return {
+      results: Array.from({ length: n }, () => ({
+        score: 92,
+        verdict: "correct",
+        feedback: "Accurate translation.",
+        correction: "I eat apples.",
+        detectedLanguage: "English",
+      })),
+    };
+  };
+
+  const baseItems = [
+    { hanzi: "我吃苹果。", pinyin: "Wǒ chī píngguǒ.", english: "I eat apples.", grammar: grammar[0], words: [words[0]] },
+    { hanzi: "他去学校。", pinyin: "Tā qù xuéxiào.", english: "He goes to school.", grammar: grammar[0], words: [words[1]] },
+  ];
+
+  // Speak to hanzi: direct comparison, 0 AI calls
+  const hanziGraded = await gradeTranslationSession({
+    session: { direction: "speak-hanzi", items: baseItems, wordLevels: ["hsk-1"] },
+    answers: ["我吃苹果", "他去学"],
+    requestJson,
+  });
+  assert.equal(aiCalls, 0);
+  assert.equal(hanziGraded.results[0].verdict, "correct");
+  assert.equal(hanziGraded.results[0].score, 100);
+  assert.equal(hanziGraded.results[1].verdict, "partial");
+  assert.equal(hanziGraded.summary.correct, 1);
+
+  // Speak to translate: 1 batched AI call
+  const translateGraded = await gradeTranslationSession({
+    session: { direction: "speak-translate", items: baseItems, wordLevels: ["hsk-1"] },
+    answers: ["I eat apples.", "He goes to school."],
+    requestJson,
+  });
+  assert.equal(aiCalls, 1);
+  assert.equal(translateGraded.summary.correct, 2);
+});

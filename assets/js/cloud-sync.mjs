@@ -9,9 +9,11 @@ export const MODES = [
   "sentence",
   "zh-any",
   "en-zh",
+  "speak-translate",
+  "speak-hanzi",
 ];
-const LEGACY_QUIZ_LEN = 12;
 const QUIZ_PACKED_LEN = 4 + MODES.length * 2;
+const VALID_QUIZ_LENS = new Set([12, 16, QUIZ_PACKED_LEN]);
 const QUIZ_COUNTERS = [
   0,
   1,
@@ -35,9 +37,7 @@ const count = (value) =>
 export function validPacked(kind, row) {
   return (
     Array.isArray(row) &&
-    (kind === "q"
-      ? row.length === LEGACY_QUIZ_LEN || row.length === QUIZ_PACKED_LEN
-      : row.length === 7) &&
+    (kind === "q" ? VALID_QUIZ_LENS.has(row.length) : row.length === 7) &&
     row.every((value) => Number.isSafeInteger(value) && value >= 0) &&
     (kind === "q" ? row[3] <= 1 : row[6] <= 1)
   );

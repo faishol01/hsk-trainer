@@ -8,6 +8,8 @@ export const QUIZ_MODES = [
   ["sentence", "Fill in the sentence"],
   ["zh-any", "Chinese → any language"],
   ["en-zh", "English → Chinese"],
+  ["speak-translate", "Speak to translate"],
+  ["speak-hanzi", "Speak to hanzi"],
 ];
 
 const count = (value) =>

@@ -1,6 +1,7 @@
 import { esc } from "./utils.mjs";
 import { createWordProgressStore, createFlashcardStore } from "./progress.mjs";
 import { quizToQ } from "./flashcard-model.mjs";
+import { speakWithWebSpeech } from "./audio.mjs";
 
 export function makeQuizEngine(data, neighborSets) {
   const readings = new Map();
@@ -445,6 +446,7 @@ export function initQuiz({
     if (e.detail?.accountChanged && !quizOverlay.hidden) showQuizSetup();
   });
   function showQuizSetup() {
+    cleanupTranslateAudio();
     quizSetup.hidden = false;
     quizTest.hidden = true;
     if (quizTranslate) quizTranslate.hidden = true;
@@ -470,7 +472,124 @@ export function initQuiz({
     translateIndex = 0,
     translateRun = 0,
     translateRetry = null,
-    lastTranslateSettings = null;
+    lastTranslateSettings = null,
+    translateAudio = null,
+    translateAudioRun = 0,
+    translatePlaybackRate = 1;
+
+  const PLAYBACK_RATES = [1, 0.75, 0.5];
+  const playbackRateLabel = (rate) =>
+    rate === 1 ? "1× speed" : rate === 0.75 ? "0.75× slow" : "0.5× very slow";
+
+  const DIRECTION_LABELS = {
+    "zh-any": "Chinese → any language",
+    "en-zh": "English → Chinese",
+    "speak-translate": "Speak to translate",
+    "speak-hanzi": "Speak to hanzi",
+  };
+
+  function stopTranslateAudio() {
+    translateAudioRun++;
+    if (translateAudio) {
+      translateAudio.pause();
+      translateAudio.removeAttribute?.("src");
+      translateAudio = null;
+    }
+    if (typeof window !== "undefined") {
+      window.speechSynthesis?.cancel?.();
+    }
+  }
+
+  function cleanupTranslateAudio(session = translateSession) {
+    stopTranslateAudio();
+    if (session?.items && typeof URL?.revokeObjectURL === "function") {
+      for (const item of session.items) {
+        if (item._audioUrl) {
+          URL.revokeObjectURL(item._audioUrl);
+          item._audioUrl = null;
+        }
+      }
+    }
+  }
+
+  async function playTranslateAudio(index, { force = false, statusEl = null } = {}) {
+    if (!translateSession?.items?.[index]) return;
+    stopTranslateAudio();
+    const audioRun = translateAudioRun;
+    const item = translateSession.items[index];
+    const status =
+      statusEl || translateBody.querySelector("#translate-audio-status");
+    const playBtn = translateBody.querySelector("[data-translate='play']");
+    const setAudioStatus = (msg, isError = false) => {
+      if (status) {
+        status.textContent = msg;
+        status.dataset.error = String(isError);
+      }
+    };
+
+    const playFallbackOgg = async () => {
+      if (audioRun !== translateAudioRun) return;
+      try {
+        if (!item._audioUrl || force) {
+          if (item._audioUrl && typeof URL?.revokeObjectURL === "function") {
+            URL.revokeObjectURL(item._audioUrl);
+            item._audioUrl = null;
+          }
+          if (playBtn) playBtn.disabled = true;
+          setAudioStatus("Loading fallback OGG audio…");
+          translationModule ||= await import("./translation-quiz.mjs");
+          const { bytes, mimeType } = await translationModule.synthesizeSpeech(
+            item.hanzi,
+            { aiOptions: { speed: translatePlaybackRate } },
+          );
+          if (audioRun !== translateAudioRun) return;
+          const blob = new Blob([bytes], { type: mimeType || "audio/ogg" });
+          item._audioUrl = URL.createObjectURL(blob);
+        }
+        if (playBtn) playBtn.disabled = false;
+        const audio = new Audio(item._audioUrl);
+        audio.playbackRate = translatePlaybackRate;
+        translateAudio = audio;
+        audio.onplaying = () => {
+          if (audioRun === translateAudioRun) setAudioStatus("Playing…");
+        };
+        audio.onended = () => {
+          if (audioRun === translateAudioRun) setAudioStatus("");
+        };
+        audio.onerror = () => {
+          if (audioRun === translateAudioRun)
+            setAudioStatus("Could not play audio. Click Play audio to try again.", true);
+        };
+        await audio.play();
+      } catch (e) {
+        if (playBtn) playBtn.disabled = false;
+        if (audioRun !== translateAudioRun) return;
+        if (e?.name === "NotAllowedError") {
+          setAudioStatus("Click Play audio to listen.", false);
+          return;
+        }
+        console.warn("Piper OGG fallback TTS failed in quiz:", e);
+        setAudioStatus("Speech unavailable. Click Play audio to try again.", true);
+      }
+    };
+
+    // Primary: browser Web Speech API directly
+    const started = speakWithWebSpeech(item.hanzi, {
+      playbackRate: translatePlaybackRate,
+      onStart: () => {
+        if (audioRun === translateAudioRun) setAudioStatus("Playing…");
+      },
+      onEnd: () => {
+        if (audioRun === translateAudioRun) setAudioStatus("");
+      },
+      onError: () => {
+        if (audioRun === translateAudioRun) playFallbackOgg();
+      },
+    });
+    if (!started) {
+      await playFallbackOgg();
+    }
+  }
 
   function flushTranslateTime() {
     if (
@@ -529,11 +648,10 @@ export function initQuiz({
     const grammarLevels = [
       ...document.querySelectorAll(".translate-grammar-level:checked"),
     ].map((el) => el.value);
-    const direction =
-      document.querySelector('input[name="translate-direction"]:checked')?.value ===
-      "en-zh"
-        ? "en-zh"
-        : "zh-any";
+    const rawDir = document.querySelector(
+      'input[name="translate-direction"]:checked',
+    )?.value;
+    const direction = DIRECTION_LABELS[rawDir] ? rawDir : "zh-any";
     const count =
       parseInt(document.querySelector("#translate-count")?.value, 10) || 5;
     return { direction, wordLevels, grammarLevels, count };
@@ -556,6 +674,7 @@ export function initQuiz({
   }
 
   async function runTranslationSession(settings) {
+    cleanupTranslateAudio();
     const run = ++translateRun;
     quizSetup.hidden = true;
     quizTest.hidden = true;
@@ -563,7 +682,7 @@ export function initQuiz({
     setTranslateNotice("");
     translateSession = null;
     translateProgress.textContent =
-      settings.direction === "en-zh" ? "English → Chinese" : "Chinese → any language";
+      DIRECTION_LABELS[settings.direction] || "AI translation";
     renderTranslateLoading(`Generating ${settings.count} sentences with AI…`);
     try {
       translationModule ||= await import("./translation-quiz.mjs");
@@ -592,11 +711,23 @@ export function initQuiz({
     const session = translateSession,
       item = session.items[translateIndex],
       total = session.items.length,
-      isZh = session.direction === "zh-any",
+      dir = session.direction,
+      isSpoken = dir === "speak-translate" || dir === "speak-hanzi",
+      isHanziAnswer = dir === "en-zh" || dir === "speak-hanzi",
+      isSpeakHanzi = dir === "speak-hanzi",
       last = translateIndex === total - 1,
       blanks = translateAnswers.filter((a) => !a.trim()).length;
     const g = item.grammar;
-    translateProgress.textContent = `${isZh ? "Chinese → any language" : "English → Chinese"} · Question ${translateIndex + 1} of ${total}`;
+    const dirLabel = DIRECTION_LABELS[dir] || "AI translation";
+    translateProgress.textContent = `${dirLabel} · Question ${translateIndex + 1} of ${total}`;
+    const instruction =
+      dir === "en-zh"
+        ? "Translate this sentence into Chinese (Hanzi)"
+        : dir === "speak-translate"
+          ? "Listen to the Chinese sentence and translate it into any language you know"
+          : dir === "speak-hanzi"
+            ? "Listen to the Chinese sentence and write the Chinese characters (Hanzi)"
+            : "Translate this sentence into any language you know";
     const words = item.words
       .map(
         (w) =>
@@ -609,32 +740,55 @@ export function initQuiz({
           `<button type="button" class="translate-dot${i === translateIndex ? " current" : ""}${translateAnswers[i].trim() ? " answered" : ""}" data-translate-go="${i}" aria-label="Question ${i + 1}${translateAnswers[i].trim() ? ", answered" : ""}">${i + 1}</button>`,
       )
       .join("");
+    const promptBlock = isSpoken
+      ? `<div class="translate-audio-box">
+          <div class="translate-audio-controls">
+            <button type="button" class="translate-audio-btn" data-translate="play">🔊 Play audio</button>
+            <button type="button" class="translate-speed-btn" data-translate="speed" aria-label="Toggle playback speed">${playbackRateLabel(translatePlaybackRate)}</button>
+          </div>
+          <p id="translate-audio-status" class="quiz-meta" role="status"></p>
+        </div>`
+      : `<div class="quiz-prompt translate-prompt" lang="${dir === "en-zh" ? "en" : "zh-Hans"}">${esc(dir === "en-zh" ? item.english : item.hanzi)}</div>`;
+    const hintsHtml = isSpoken
+      ? `<div class="quiz-hints">
+          ${dir === "speak-translate" ? `<button type="button" data-translate-hint="hanzi">Show Hanzi</button>` : ""}
+          ${item.pinyin ? `<button type="button" data-translate-hint="pinyin">Show pinyin</button>` : ""}
+          <button type="button" data-translate-hint="grammar">Show grammar</button>
+          ${isSpeakHanzi && item.english ? `<button type="button" data-translate-hint="english">Show translation</button>` : ""}
+        </div>
+        ${dir === "speak-translate" ? `<p id="translate-hint-hanzi" class="quiz-meta" lang="zh-Hans" hidden>${esc(item.hanzi)}</p>` : ""}
+        ${item.pinyin ? `<p id="translate-hint-pinyin" class="quiz-meta" hidden>${esc(item.pinyin)}</p>` : ""}
+        <p id="translate-hint-grammar" class="quiz-meta" hidden><span lang="zh-Hans">${esc(g.structure)}</span>${g.meaning ? ` — ${esc(g.meaning)}` : ""} (HSK ${esc(g.level)})</p>
+        ${isSpeakHanzi && item.english ? `<p id="translate-hint-english" class="quiz-meta" hidden>${esc(item.english)}</p>` : ""}`
+      : `<div class="quiz-hints">
+          ${dir === "zh-any" && item.pinyin ? `<button type="button" data-translate-hint="pinyin">Show pinyin</button>` : ""}
+          <button type="button" data-translate-hint="grammar">Show grammar</button>
+          ${dir === "en-zh" ? `<button type="button" data-translate-hint="words">Show suggested words</button>` : ""}
+        </div>
+        ${dir === "zh-any" && item.pinyin ? `<p id="translate-hint-pinyin" class="quiz-meta" hidden>${esc(item.pinyin)}</p>` : ""}
+        <p id="translate-hint-grammar" class="quiz-meta" hidden><span lang="zh-Hans">${esc(g.structure)}</span>${g.meaning ? ` — ${esc(g.meaning)}` : ""} (HSK ${esc(g.level)})</p>
+        ${dir === "en-zh" ? `<p id="translate-hint-words" class="translate-words" hidden>${words}</p>` : ""}`;
     translateBody.innerHTML = `
-      <p class="quiz-prompt-label">${esc(isZh ? "Translate this sentence into any language you know" : "Translate this sentence into Chinese (Hanzi)")}</p>
-      <div class="quiz-prompt translate-prompt" lang="${isZh ? "zh-Hans" : "en"}">${esc(isZh ? item.hanzi : item.english)}</div>
-      <div class="quiz-hints">
-        ${isZh && item.pinyin ? `<button type="button" data-translate-hint="pinyin">Show pinyin</button>` : ""}
-        <button type="button" data-translate-hint="grammar">Show grammar</button>
-        ${!isZh ? `<button type="button" data-translate-hint="words">Show suggested words</button>` : ""}
-      </div>
-      ${isZh && item.pinyin ? `<p id="translate-hint-pinyin" class="quiz-meta" hidden>${esc(item.pinyin)}</p>` : ""}
-      <p id="translate-hint-grammar" class="quiz-meta" hidden><span lang="zh-Hans">${esc(g.structure)}</span>${g.meaning ? ` — ${esc(g.meaning)}` : ""} (HSK ${esc(g.level)})</p>
-      ${!isZh ? `<p id="translate-hint-words" class="translate-words" hidden>${words}</p>` : ""}
-      <label class="translate-answer-label" for="translate-answer">Your translation</label>
-      <textarea id="translate-answer" class="translate-answer" rows="3" ${isZh ? "" : 'lang="zh-Hans"'} placeholder="${isZh ? "Type your translation in any language…" : "用中文写…"}">${esc(translateAnswers[translateIndex])}</textarea>
+      <p class="quiz-prompt-label">${esc(instruction)}</p>
+      ${promptBlock}
+      ${hintsHtml}
+      <label class="translate-answer-label" for="translate-answer">${isSpeakHanzi ? "Your Chinese (Hanzi)" : "Your translation"}</label>
+      <textarea id="translate-answer" class="translate-answer" rows="3" ${isHanziAnswer ? 'lang="zh-Hans"' : ""} placeholder="${isSpeakHanzi ? "听一听，用中文写…" : isHanziAnswer ? "用中文写…" : "Type your translation in any language…"}">${esc(translateAnswers[translateIndex])}</textarea>
       <div class="translate-dots" role="navigation" aria-label="Questions">${dots}</div>
       <div class="translate-nav">
         <button type="button" data-translate="prev" ${translateIndex === 0 ? "disabled" : ""}>← Previous</button>
         ${last ? "" : `<button type="button" data-translate="next">Next →</button>`}
         <button type="button" class="${last ? "translate-primary" : "translate-secondary"}" data-translate="check">Check answers${blanks ? ` (${blanks} blank)` : ""}</button>
       </div>
-      <p class="quiz-meta">Answers are marked together by AI when you finish. Ctrl+Enter goes to the next question.</p>`;
+      <p class="quiz-meta">${isSpeakHanzi ? "Answers are checked directly against the Chinese sentence when you finish." : "Answers are marked together by AI when you finish."} Ctrl+Enter goes to the next question.</p>`;
     translateEnteredAt = Date.now();
     translateBody.querySelector("#translate-answer")?.focus();
+    if (isSpoken) playTranslateAudio(translateIndex);
   }
 
   function goToTranslateQuestion(index) {
     if (!translateSession) return;
+    stopTranslateAudio();
     flushTranslateTime();
     translateIndex = Math.max(0, Math.min(translateSession.items.length - 1, index));
     renderTranslateQuestion();
@@ -642,9 +796,12 @@ export function initQuiz({
 
   async function checkTranslationAnswers() {
     if (!translateSession) return;
+    stopTranslateAudio();
     flushTranslateTime();
     const run = ++translateRun;
-    renderTranslateLoading("Checking your answers with AI…");
+    if (translateSession.direction !== "speak-hanzi") {
+      renderTranslateLoading("Checking your answers with AI…");
+    }
     try {
       const graded = await translationModule.gradeTranslationSession({
         session: translateSession,
@@ -722,7 +879,10 @@ export function initQuiz({
 
   function renderTranslateResults({ results, summary }, updates = []) {
     const session = translateSession,
-      isZh = session.direction === "zh-any";
+      dir = session.direction,
+      isEnZh = dir === "en-zh",
+      isSpoken = dir === "speak-translate" || dir === "speak-hanzi",
+      isHanziAnswer = dir === "en-zh" || dir === "speak-hanzi";
     translateProgress.textContent = "Session complete";
     const verdictLabel = { correct: "Correct", partial: "Partly correct", incorrect: "Incorrect", ungraded: "Not marked" };
     const cards = session.items
@@ -731,18 +891,21 @@ export function initQuiz({
           answer = translateAnswers[i].trim(),
           g = item.grammar,
           u = updates[i];
-        const reference = isZh
+        const reference = !isEnZh
           ? `${item.pinyin ? `<span lang="zh-Latn">${esc(item.pinyin)}</span> · ` : ""}${esc(item.english)}`
           : `<span lang="zh-Hans">${esc(item.hanzi)}</span>${item.pinyin ? ` · <span lang="zh-Latn">${esc(item.pinyin)}</span>` : ""}`;
+        const replayBtn = isSpoken
+          ? `<button type="button" class="translate-replay-btn" data-translate-replay="${i}">🔊 Replay</button>`
+          : "";
         const wordLine = u?.entries?.length
           ? `<p class="quiz-meta" data-translate-word-progress="${i}"><strong>Word progress (q=${esc(u.scored.qScore)}/5):</strong> ${u.entries.map((e) => `<span lang="zh-Hans">${esc(e[0])}</span>`).join(" · ")}</p>`
           : "";
         return `<article class="translate-result verdict-${esc(r.verdict)}">
-          <header><span class="translate-result-num">${i + 1}.</span><span class="translate-result-badge">${r.score ?? "–"}/100 · ${esc(verdictLabel[r.verdict] || r.verdict)}</span></header>
-          <p class="translate-result-source" lang="${isZh ? "zh-Hans" : "en"}">${esc(isZh ? item.hanzi : item.english)}</p>
-          <p><strong>Your answer:</strong> ${answer ? `<span ${isZh ? "" : 'lang="zh-Hans"'}>${esc(answer)}</span>` : "<em>(blank)</em>"}${r.detectedLanguage && isZh ? ` <span class="quiz-meta">(${esc(r.detectedLanguage)})</span>` : ""}</p>
+          <header><span class="translate-result-num">${i + 1}.</span><span class="translate-result-actions">${replayBtn}<span class="translate-result-badge">${r.score ?? "–"}/100 · ${esc(verdictLabel[r.verdict] || r.verdict)}</span></span></header>
+          <p class="translate-result-source" lang="${isEnZh ? "en" : "zh-Hans"}">${esc(isEnZh ? item.english : item.hanzi)}</p>
+          <p><strong>Your answer:</strong> ${answer ? `<span ${isHanziAnswer ? 'lang="zh-Hans"' : ""}>${esc(answer)}</span>` : "<em>(blank)</em>"}${r.detectedLanguage && !isHanziAnswer ? ` <span class="quiz-meta">(${esc(r.detectedLanguage)})</span>` : ""}</p>
           ${r.feedback ? `<p class="translate-result-feedback">${esc(r.feedback)}</p>` : ""}
-          ${r.correction ? `<p><strong>${r.verdict === "correct" ? "Also good" : "Suggested"}:</strong> <span ${isZh ? "" : 'lang="zh-Hans"'}>${esc(r.correction)}</span>${r.correctionPinyin ? ` <span class="quiz-meta" lang="zh-Latn">${esc(r.correctionPinyin)}</span>` : ""}</p>` : ""}
+          ${r.correction ? `<p><strong>${dir === "speak-hanzi" ? "Expected" : r.verdict === "correct" ? "Also good" : "Suggested"}:</strong> <span ${isHanziAnswer ? 'lang="zh-Hans"' : ""}>${esc(r.correction)}</span>${r.correctionPinyin ? ` <span class="quiz-meta" lang="zh-Latn">${esc(r.correctionPinyin)}</span>` : ""}</p>` : ""}
           <p class="quiz-meta"><strong>Reference:</strong> ${reference}</p>
           <p class="quiz-meta"><strong>Grammar:</strong> <span lang="zh-Hans">${esc(g.structure)}</span>${g.meaning ? ` — ${esc(g.meaning)}` : ""} (HSK ${esc(g.level)})${item.grammarNote ? `. ${esc(item.grammarNote)}` : ""}</p>
           ${wordLine}
@@ -797,10 +960,19 @@ export function initQuiz({
       }
       return;
     }
+    const replay = e.target.closest?.("[data-translate-replay]");
+    if (replay) return playTranslateAudio(+replay.dataset.translateReplay);
     const go = e.target.closest?.("[data-translate-go]");
     if (go) return goToTranslateQuestion(+go.dataset.translateGo);
     const action = e.target.closest?.("[data-translate]")?.dataset.translate;
-    if (action === "prev") goToTranslateQuestion(translateIndex - 1);
+    if (action === "play") playTranslateAudio(translateIndex);
+    else if (action === "speed") {
+      const idx = PLAYBACK_RATES.indexOf(translatePlaybackRate);
+      translatePlaybackRate = PLAYBACK_RATES[(idx + 1) % PLAYBACK_RATES.length];
+      if (translateAudio) translateAudio.playbackRate = translatePlaybackRate;
+      const btn = translateBody.querySelector("[data-translate='speed']");
+      if (btn) btn.textContent = playbackRateLabel(translatePlaybackRate);
+    } else if (action === "prev") goToTranslateQuestion(translateIndex - 1);
     else if (action === "next") goToTranslateQuestion(translateIndex + 1);
     else if (action === "check") checkTranslationAnswers();
     else if (action === "back") renderTranslateQuestion();
@@ -829,6 +1001,7 @@ export function initQuiz({
       });
   }
   function closeQuiz({ notify = true } = {}) {
+    cleanupTranslateAudio();
     quizOverlay.hidden = true;
     document.body.classList.remove("quiz-active");
     network?.redraw();

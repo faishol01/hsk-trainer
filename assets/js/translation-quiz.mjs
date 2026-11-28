@@ -1,18 +1,42 @@
-// AI translation practice: "Chinese → any language" and "English → Chinese".
-// One AI call generates every sentence of a session; one AI call grades every answer.
-import { loadGrammarData, requestAIJson, isUnauthorizedError } from "./story-ai.mjs";
+// AI translation & listening practice: "Chinese → any language", "English → Chinese",
+// "Speak to translate", and "Speak to hanzi".
+import {
+  loadGrammarData,
+  requestAIJson,
+  isUnauthorizedError,
+} from "./story-ai.mjs";
+import { fetchPiperOgg } from "./audio.mjs";
 import { flashcardKey, quizToQ } from "./flashcard-model.mjs";
 
 export const TRANSLATION_DIRECTIONS = {
   "zh-any": {
     label: "Chinese → any language",
     instruction: "Translate this sentence into any language you know",
+    spoken: false,
+    answerLang: "any",
   },
   "en-zh": {
     label: "English → Chinese",
     instruction: "Translate this sentence into Chinese (Hanzi)",
+    spoken: false,
+    answerLang: "zh",
+  },
+  "speak-translate": {
+    label: "Speak to translate",
+    instruction: "Listen to the Chinese sentence and translate it into any language you know",
+    spoken: true,
+    answerLang: "any",
+  },
+  "speak-hanzi": {
+    label: "Speak to hanzi",
+    instruction: "Listen to the Chinese sentence and write the Chinese characters (Hanzi)",
+    spoken: true,
+    answerLang: "zh",
   },
 };
+
+export const isSpokenDirection = (direction) =>
+  Boolean(TRANSLATION_DIRECTIONS[direction]?.spoken);
 
 const WORDS_PER_QUESTION = 5;
 
@@ -268,7 +292,92 @@ export async function generateTranslationSession({
   return { direction, items, notice, wordLevels, grammarLevels };
 }
 
-/** Grades all answers of a session with a single AI call. Blank answers are not sent. */
+/** Normalizes Hanzi for direct dictation comparison (strips whitespace & punctuation). */
+export function normalizeHanziForCompare(text) {
+  return String(text || "")
+    .normalize("NFKC")
+    .replace(/[\s\p{P}\p{S}]+/gu, "");
+}
+
+function levenshtein(a, b) {
+  const m = a.length,
+    n = b.length;
+  if (!m) return n;
+  if (!n) return m;
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  let curr = new Array(n + 1);
+  for (let i = 1; i <= m; i++) {
+    curr[0] = i;
+    for (let j = 1; j <= n; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      curr[j] = Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost);
+    }
+    [prev, curr] = [curr, prev];
+  }
+  return prev[n];
+}
+
+/** Directly compares learner Hanzi against the expected Chinese sentence (no AI call). */
+export function gradeHanziDirect(expectedHanzi, learnerAnswer, expectedPinyin = "") {
+  const rawAns = String(learnerAnswer || "").trim();
+  const normExp = normalizeHanziForCompare(expectedHanzi);
+  const normAns = normalizeHanziForCompare(rawAns);
+  if (!normAns) {
+    return {
+      graded: true,
+      score: 0,
+      verdict: "incorrect",
+      feedback: "No answer given.",
+      correction: expectedHanzi,
+      correctionPinyin: expectedPinyin,
+      detectedLanguage: "Chinese",
+      blank: true,
+    };
+  }
+  if (normAns === normExp) {
+    return {
+      graded: true,
+      score: 100,
+      verdict: "correct",
+      feedback: "Exact match!",
+      correction: "",
+      correctionPinyin: "",
+      detectedLanguage: "Chinese",
+    };
+  }
+  const expChars = [...normExp];
+  const ansChars = [...normAns];
+  const dist = levenshtein(expChars, ansChars);
+  const maxLen = Math.max(expChars.length, ansChars.length, 1);
+  const score = Math.min(84, Math.max(0, Math.round((1 - dist / maxLen) * 100)));
+  const verdict = score >= 50 ? "partial" : "incorrect";
+  return {
+    graded: true,
+    score,
+    verdict,
+    feedback:
+      dist === 1
+        ? "Almost! 1 character differs from the sentence."
+        : `${dist} character differences from the sentence.`,
+    correction: expectedHanzi,
+    correctionPinyin: expectedPinyin,
+    detectedLanguage: "Chinese",
+  };
+}
+
+/** Fallback TTS: generates OGG speech via https://tts.ai/text-to-speech/?model=piper. */
+export async function synthesizeSpeech(
+  text,
+  { requestTTS = fetchPiperOgg, aiOptions = {} } = {},
+) {
+  return requestTTS({ text, ...aiOptions });
+}
+
+/**
+ * Grades all answers of a session.
+ * - "speak-hanzi": direct character comparison (0 AI calls).
+ * - "zh-any", "en-zh", "speak-translate": single batched AI call (blank answers skipped).
+ */
 export async function gradeTranslationSession({
   session,
   answers,
@@ -277,6 +386,12 @@ export async function gradeTranslationSession({
   aiOptions = {},
 } = {}) {
   const { direction, items } = session;
+  if (direction === "speak-hanzi") {
+    const results = items.map((item, i) =>
+      gradeHanziDirect(item.hanzi, answers[i], item.pinyin),
+    );
+    return { results, summary: summarizeResults(results) };
+  }
   const results = items.map(() => null);
   const toGrade = [];
   items.forEach((item, i) => {

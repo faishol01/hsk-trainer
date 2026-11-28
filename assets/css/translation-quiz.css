@@ -88,6 +88,65 @@
 .translate-prompt {
   line-height: 1.5;
 }
+.translate-audio-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 16px;
+  margin: 8px 0 12px;
+  border: 1.5px solid #cfe2d2;
+  border-radius: 12px;
+  background: #f4faf5;
+}
+.translate-audio-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.translate-audio-btn {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 9px;
+  background: #287f50;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.translate-audio-btn:hover:not(:disabled) {
+  background: #216b43;
+}
+.translate-audio-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.translate-speed-btn,
+.translate-replay-btn {
+  padding: 6px 12px;
+  border: 1px solid #c8ddcc;
+  border-radius: 8px;
+  background: #fff;
+  color: #286d47;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.translate-speed-btn:hover,
+.translate-replay-btn:hover {
+  background: #eaf4ec;
+}
+#translate-audio-status[data-error="true"] {
+  color: #a12c22;
+}
+.translate-result-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
 .translate-answer-label {
   display: block;
   margin-top: 14px;
