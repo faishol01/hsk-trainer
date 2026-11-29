@@ -1,7 +1,7 @@
 import { esc } from "./utils.mjs";
 import { createWordProgressStore, createFlashcardStore } from "./progress.mjs";
 import { quizToQ } from "./flashcard-model.mjs";
-import { speakWithWebSpeech } from "./audio.mjs";
+import { createSpeechPlayer, speakWithWebSpeech } from "./audio.mjs";
 
 export function makeQuizEngine(data, neighborSets) {
   const readings = new Map();
@@ -447,20 +447,276 @@ export function initQuiz({
   });
   function showQuizSetup() {
     cleanupTranslateAudio();
+    grammarSpeech.stopSpeech();
     quizSetup.hidden = false;
     quizTest.hidden = true;
+    if (quizGrammar) quizGrammar.hidden = true;
     if (quizTranslate) quizTranslate.hidden = true;
     translateRun++; // cancel any pending AI translation request
     quizCurrent = null;
     quizLast = -1;
     quizCorrect = quizTotal = 0;
     quizScore.textContent = "Score: 0 / 0";
+    grammarCurrent = null;
+    grammarLastId = -1;
+    grammarCorrect = grammarTotal = 0;
+    if (grammarScoreEl) grammarScoreEl.textContent = "Score: 0 / 0";
     document.querySelector("#quiz-setup-error").textContent = "";
     updateModeSelection();
     updateLevelSelection();
     updateQuizType();
     document.querySelector(".quiz-mode-option")?.focus();
   }
+
+  // ---------- Grammar quiz (offline HSK 1–6) ----------
+  const quizGrammar = document.querySelector("#quiz-grammar"),
+    grammarBodyEl = document.querySelector("#grammar-quiz-body"),
+    grammarScoreEl = document.querySelector("#grammar-quiz-score"),
+    grammarProgressEl = document.querySelector("#grammar-quiz-progress"),
+    grammarSpeechEl = document.querySelector("#grammar-quiz-speech"),
+    grammarNextBtn = document.querySelector("#grammar-quiz-next");
+  const grammarSpeech = createSpeechPlayer();
+  let grammarResources = null,
+    grammarEngine = null,
+    grammarStore = null,
+    grammarProgressMap = new Map(),
+    grammarCurrent = null,
+    grammarLastId = -1,
+    grammarCorrect = 0,
+    grammarTotal = 0;
+
+  async function ensureGrammarQuiz() {
+    if (grammarEngine) return grammarResources;
+    if (!grammarResources) {
+      grammarResources = Promise.all([
+        import("./grammar-quiz.mjs"),
+        import("./grammar-model.mjs"),
+        fetch(new URL("../../data/hsk-1-6-grammar.tsv", import.meta.url)).then(
+          (res) => {
+            if (!res.ok) throw new Error("Could not load grammar data.");
+            return res.text();
+          },
+        ),
+      ])
+        .then(async ([quizMod, modelMod, tsvText]) => {
+          const entries = modelMod.parseGrammarTSV(tsvText);
+          grammarEngine = quizMod.makeGrammarQuizEngine(entries);
+          grammarStore = quizMod.createGrammarProgressStore(window.indexedDB);
+          try {
+            grammarProgressMap = await grammarStore.readAll();
+          } catch {
+            grammarProgressMap = new Map();
+          }
+          return { quizMod, entries };
+        })
+        .catch((err) => {
+          grammarResources = null;
+          throw err;
+        });
+    }
+    return grammarResources;
+  }
+
+  function getSelectedGrammarModes() {
+    return [
+      ...document.querySelectorAll(".grammar-mode-option:checked"),
+    ].map((el) => el.value);
+  }
+
+  function getSelectedGrammarLevels() {
+    return [
+      ...document.querySelectorAll(".grammar-quiz-level:checked"),
+    ].map((el) => Number(el.value));
+  }
+
+  function grammarNextQuestion(quizMod) {
+    grammarSpeech.stopSpeech();
+    if (grammarSpeechEl) grammarSpeechEl.textContent = "";
+    const modes = getSelectedGrammarModes();
+    const levels = getSelectedGrammarLevels();
+    if (!modes.length || !levels.length || !grammarEngine) return false;
+    const mode = modes[Math.floor(Math.random() * modes.length)];
+    const q = grammarEngine.question(mode, levels, {
+      previousId: grammarLastId,
+      progressMap: grammarProgressMap,
+    });
+    if (!q) {
+      document.querySelector("#quiz-setup-error").textContent =
+        "Not enough grammar entries match these levels. Select more levels to continue.";
+      return false;
+    }
+    grammarCurrent = q;
+    grammarLastId = q.id;
+    if (grammarNextBtn) grammarNextBtn.hidden = true;
+    if (grammarProgressEl) grammarProgressEl.textContent = "";
+    const label =
+      q.mode === "grammar-blank"
+        ? "Choose the grammar pattern that completes the sentence"
+        : q.mode === "grammar-meaning"
+          ? "Choose the English equivalent for this grammar pattern"
+          : q.mode === "grammar-pattern"
+            ? "Choose the Chinese grammar pattern for this meaning"
+            : "Which grammar pattern is used in this sentence?";
+    const e = q.entry;
+    const hints = [];
+    if (q.mode === "grammar-blank" || q.mode === "grammar-example") {
+      if (e.examplePinyin) hints.push(`<button type="button" data-g-hint="pinyin">Show pinyin</button>`);
+      if (e.translation) hints.push(`<button type="button" data-g-hint="translation">Show translation</button>`);
+      if (q.mode === "grammar-example") {
+        hints.push(`<button type="button" data-g-speak="example">🔊 Listen</button>`);
+      }
+    } else if (q.mode === "grammar-meaning") {
+      if (e.pinyin) hints.push(`<button type="button" data-g-hint="pinyin">Show pinyin</button>`);
+      if (e.example) hints.push(`<button type="button" data-g-hint="example">Show example</button>`);
+    } else if (q.mode === "grammar-pattern") {
+      if (e.translation) hints.push(`<button type="button" data-g-hint="translation">Show example translation</button>`);
+    }
+    const hintPanels = `
+      ${e.examplePinyin || e.pinyin ? `<p id="g-hint-pinyin" class="quiz-meta" hidden>${esc(q.mode === "grammar-meaning" ? e.pinyin : e.examplePinyin)}</p>` : ""}
+      ${e.translation ? `<p id="g-hint-translation" class="quiz-meta" hidden>${esc(e.translation)}</p>` : ""}
+      ${q.mode === "grammar-meaning" && e.example ? `<p id="g-hint-example" class="quiz-meta" lang="zh-Hans" hidden>${esc(e.example)}</p>` : ""}`;
+
+    grammarBodyEl.innerHTML = `
+      <p class="quiz-prompt-label">${label} <span class="grammar-quiz-card-meta">· HSK ${esc(e.level)}</span></p>
+      <div class="quiz-prompt" lang="${esc(q.promptLang)}">${esc(q.prompt)}</div>
+      ${hints.length ? `<div class="quiz-hints">${hints.join("")}</div>${hintPanels}` : ""}
+      <div class="quiz-options">${q.options
+        .map((o, i) => {
+          const detail = quizMod.grammarOptionDetailHTML(o, q.mode);
+          return `<button type="button" class="quiz-option" data-g-option="${i}"><span class="quiz-option-text" lang="${esc(o.textLang)}">${esc(o.text)}</span>${detail ? `<span class="quiz-option-detail" hidden style="display: none;">${detail}</span>` : ""}</button>`;
+        })
+        .join("")}</div>
+      <p class="quiz-feedback" aria-live="polite"></p>
+      <div id="grammar-quiz-explain" class="grammar-quiz-card" hidden></div>`;
+    return true;
+  }
+
+  async function startGrammarQuiz() {
+    const err = document.querySelector("#quiz-setup-error");
+    const startButton = document.querySelector("#quiz-start");
+    if (!getSelectedGrammarModes().length) {
+      err.textContent = "Choose at least one grammar quiz mode to begin.";
+      return;
+    }
+    if (!getSelectedGrammarLevels().length) {
+      err.textContent = "Choose at least one grammar level to begin.";
+      return;
+    }
+    startButton.disabled = true;
+    err.textContent = "Loading grammar patterns…";
+    try {
+      const { quizMod } = await ensureGrammarQuiz();
+      err.textContent = "";
+      grammarCorrect = grammarTotal = 0;
+      if (grammarScoreEl) grammarScoreEl.textContent = "Score: 0 / 0";
+      if (grammarNextQuestion(quizMod)) {
+        quizSetup.hidden = true;
+        quizTest.hidden = true;
+        if (quizTranslate) quizTranslate.hidden = true;
+        if (quizGrammar) quizGrammar.hidden = false;
+        grammarBodyEl?.querySelector("[data-g-option]")?.focus();
+      }
+    } catch (e) {
+      err.textContent = String(e?.message || "Could not load grammar patterns.");
+    } finally {
+      startButton.disabled = false;
+    }
+  }
+
+  grammarNextBtn?.addEventListener("click", async () => {
+    const res = await ensureGrammarQuiz();
+    if (grammarNextQuestion(res.quizMod)) {
+      grammarBodyEl?.querySelector("[data-g-option]")?.focus();
+    }
+  });
+  document
+    .querySelector("#grammar-quiz-settings")
+    ?.addEventListener("click", showQuizSetup);
+  document.querySelector("#grammar-mode-all")?.addEventListener("click", () => {
+    document.querySelectorAll(".grammar-mode-option").forEach((i) => {
+      i.checked = true;
+    });
+  });
+  document.querySelector("#grammar-mode-clear")?.addEventListener("click", () => {
+    document.querySelectorAll(".grammar-mode-option").forEach((i) => {
+      i.checked = false;
+    });
+  });
+  grammarBodyEl?.addEventListener("click", async (e) => {
+    const speakBtn = e.target.closest?.("[data-g-speak]");
+    if (speakBtn && grammarCurrent?.entry?.example) {
+      grammarSpeech.playSpeech(grammarCurrent.entry.example, grammarSpeechEl);
+      return;
+    }
+    const hint = e.target.closest?.("[data-g-hint]");
+    if (hint) {
+      const panel = grammarBodyEl.querySelector("#g-hint-" + hint.dataset.gHint);
+      if (panel) {
+        panel.hidden = !panel.hidden;
+        hint.textContent = hint.textContent.replace(
+          /^(Show|Hide)/,
+          panel.hidden ? "Show" : "Hide",
+        );
+      }
+      return;
+    }
+    const button = e.target.closest?.("[data-g-option]");
+    if (!button || !grammarCurrent || button.disabled) return;
+    const q = grammarCurrent;
+    const chosen = q.options[+button.dataset.gOption];
+    grammarTotal++;
+    if (chosen.correct) grammarCorrect++;
+    if (grammarScoreEl) {
+      grammarScoreEl.textContent = `Score: ${grammarCorrect} / ${grammarTotal}`;
+    }
+    grammarBodyEl.querySelectorAll("[data-g-option]").forEach((el) => {
+      const item = q.options[+el.dataset.gOption];
+      el.disabled = true;
+      if (item.correct) el.classList.add("correct");
+      el.classList?.add?.("revealed");
+      const detailEl = el.querySelector?.(".quiz-option-detail");
+      if (detailEl) {
+        detailEl.removeAttribute?.("hidden");
+        if (detailEl.style) detailEl.style.display = "";
+      }
+    });
+    if (!chosen.correct) button.classList.add("wrong");
+    const fb = grammarBodyEl.querySelector(".quiz-feedback");
+    if (fb) fb.textContent = chosen.correct ? "Correct!" : "Not quite.";
+
+    const { quizMod } = await ensureGrammarQuiz();
+    const entry = q.entry;
+    const explainEl = grammarBodyEl.querySelector("#grammar-quiz-explain");
+    if (explainEl) {
+      explainEl.hidden = false;
+      explainEl.innerHTML = `
+        <div class="grammar-quiz-card-head">
+          <span class="grammar-quiz-card-title" lang="zh-Hans">${esc(entry.structure)}</span>
+          <span class="grammar-quiz-card-meta">HSK ${esc(entry.level)} · ${esc(entry.code)}</span>
+        </div>
+        ${entry.pinyin ? `<p class="quiz-meta" lang="zh-Latn">${esc(entry.pinyin)}</p>` : ""}
+        <p><strong>Meaning:</strong> ${esc(entry.meaning)}</p>
+        <p class="grammar-quiz-example" lang="zh-Hans">${quizMod.highlightGrammarInExample(entry)}</p>
+        ${entry.examplePinyin ? `<p class="quiz-meta" lang="zh-Latn">${esc(entry.examplePinyin)}</p>` : ""}
+        ${entry.translation ? `<p class="quiz-meta">${esc(entry.translation)}</p>` : ""}
+        <button type="button" class="grammar-speak-btn" data-g-speak="card">🔊 Listen to example</button>`;
+    }
+    if (grammarNextBtn) {
+      grammarNextBtn.hidden = false;
+      grammarNextBtn.focus();
+    }
+    if (grammarStore) {
+      grammarStore
+        .record(entry, q.mode, chosen.correct)
+        .then((saved) => {
+          grammarProgressMap.set(saved.key, saved);
+          if (grammarCurrent === q && grammarProgressEl) {
+            grammarProgressEl.textContent = `${entry.structure}: ${saved.correct} correct · ${saved.incorrect} incorrect`;
+          }
+        })
+        .catch(() => {});
+    }
+  });
 
   // ---------- AI translation sessions ----------
   let translationModule = null,
@@ -606,22 +862,32 @@ export function initQuiz({
   }
 
   function getQuizType() {
-    return document.querySelector('input[name="quiz-type"]:checked')?.value ===
-      "translate"
-      ? "translate"
-      : "choice";
+    const val = document.querySelector('input[name="quiz-type"]:checked')?.value;
+    if (val === "translate" || val === "grammar") return val;
+    return "choice";
   }
 
   function updateQuizType() {
-    const isTranslate = getQuizType() === "translate";
+    const type = getQuizType();
     const choice = document.querySelector("#quiz-choice-settings");
+    const grammar = document.querySelector("#quiz-grammar-settings");
     const translate = document.querySelector("#quiz-translate-settings");
+    const wordLevels = document.querySelector("#quiz-word-levels");
     const sentenceRow = document.querySelector("#quiz-sentence-row");
-    if (choice) choice.hidden = isTranslate;
-    if (translate) translate.hidden = !isTranslate;
-    if (sentenceRow) sentenceRow.hidden = isTranslate;
+    if (choice) choice.hidden = type !== "choice";
+    if (grammar) grammar.hidden = type !== "grammar";
+    if (translate) translate.hidden = type !== "translate";
+    if (wordLevels) wordLevels.hidden = type === "grammar";
+    if (sentenceRow) sentenceRow.hidden = type !== "choice";
     const start = document.querySelector("#quiz-start");
-    if (start) start.textContent = isTranslate ? "Start AI session" : "Start quiz";
+    if (start) {
+      start.textContent =
+        type === "grammar"
+          ? "Start grammar quiz"
+          : type === "translate"
+            ? "Start AI session"
+            : "Start quiz";
+    }
     const err = document.querySelector("#quiz-setup-error");
     if (err) err.textContent = "";
   }
@@ -648,18 +914,29 @@ export function initQuiz({
     const grammarLevels = [
       ...document.querySelectorAll(".translate-grammar-level:checked"),
     ].map((el) => el.value);
-    const rawDir = document.querySelector(
-      'input[name="translate-direction"]:checked',
-    )?.value;
-    const direction = DIRECTION_LABELS[rawDir] ? rawDir : "zh-any";
+    const directions = [
+      ...document.querySelectorAll('input[name="translate-direction"]:checked'),
+    ]
+      .map((el) => el.value)
+      .filter((v) => DIRECTION_LABELS[v]);
     const count =
       parseInt(document.querySelector("#translate-count")?.value, 10) || 5;
-    return { direction, wordLevels, grammarLevels, count };
+    return {
+      directions,
+      direction: directions[0] || "zh-any",
+      wordLevels,
+      grammarLevels,
+      count,
+    };
   }
 
   function startTranslationSession() {
     const err = document.querySelector("#quiz-setup-error");
     const settings = readTranslateSettings();
+    if (!settings.directions.length) {
+      err.textContent = "Choose at least one translation mode to begin.";
+      return;
+    }
     if (!settings.grammarLevels.length) {
       err.textContent = "Choose at least one grammar level to begin.";
       return;
@@ -682,7 +959,9 @@ export function initQuiz({
     setTranslateNotice("");
     translateSession = null;
     translateProgress.textContent =
-      DIRECTION_LABELS[settings.direction] || "AI translation";
+      settings.directions?.length > 1
+        ? `Mixed modes (${settings.directions.length})`
+        : DIRECTION_LABELS[settings.direction] || "AI translation";
     renderTranslateLoading(`Generating ${settings.count} sentences with AI…`);
     try {
       translationModule ||= await import("./translation-quiz.mjs");
@@ -711,7 +990,7 @@ export function initQuiz({
     const session = translateSession,
       item = session.items[translateIndex],
       total = session.items.length,
-      dir = session.direction,
+      dir = item.direction || session.direction,
       isSpoken = dir === "speak-translate" || dir === "speak-hanzi",
       isHanziAnswer = dir === "en-zh" || dir === "speak-hanzi",
       isSpeakHanzi = dir === "speak-hanzi",
@@ -728,7 +1007,13 @@ export function initQuiz({
           : dir === "speak-hanzi"
             ? "Listen to the Chinese sentence and write the Chinese characters (Hanzi)"
             : "Translate this sentence into any language you know";
-    const words = item.words
+    const hintWords = (() => {
+      const usedInSentence = (item.words || []).filter((w) =>
+        item.hanzi?.includes(String(w[0] || "").replace(/\d+$/, "")),
+      );
+      return usedInSentence.length ? usedInSentence : (item.words || []).slice(0, 5);
+    })();
+    const words = hintWords
       .map(
         (w) =>
           `<span class="translate-word"><span lang="zh-Hans">${esc(w[0])}</span> ${esc(w[1])} · ${esc(w[3])}</span>`,
@@ -799,7 +1084,12 @@ export function initQuiz({
     stopTranslateAudio();
     flushTranslateTime();
     const run = ++translateRun;
-    if (translateSession.direction !== "speak-hanzi") {
+    const needsAI = translateSession.items.some(
+      (it, i) =>
+        (it.direction || translateSession.direction) !== "speak-hanzi" &&
+        translateAnswers[i].trim(),
+    );
+    if (needsAI) {
       renderTranslateLoading("Checking your answers with AI…");
     }
     try {
@@ -809,6 +1099,7 @@ export function initQuiz({
       });
       if (run !== translateRun) return;
       const session = translateSession;
+      session.lastResults = graded.results;
       const updates = translationModule.buildSessionProgressUpdates({
         session,
         answers: translateAnswers,
@@ -820,21 +1111,42 @@ export function initQuiz({
       renderTranslateResults(graded, updates);
       if (!session.progressRecorded) {
         session.progressRecorded = true;
+        const activeGrammarStore = grammarStore
+          ? grammarStore
+          : await import("./grammar-quiz.mjs")
+              .then((m) => {
+                grammarStore = m.createGrammarProgressStore(window.indexedDB);
+                return grammarStore;
+              })
+              .catch(() => null);
         translationModule
           .recordSessionProgress({
             updates,
             progressStore,
             flashcardStore,
+            grammarStore: activeGrammarStore,
           })
-          .then(({ byQuestion, totalWords }) => {
+          .then(({ byQuestion, grammarByQuestion, totalWords, totalGrammar }) => {
+            grammarByQuestion?.forEach((saved) => {
+              if (saved) grammarProgressMap.set(saved.key, saved);
+            });
             if (translateSession === session) {
               const statusEl = translateBody.querySelector(
                 "#translate-progress-status",
               );
               if (statusEl) {
-                statusEl.textContent = totalWords
-                  ? `Word progress saved for ${totalWords} ${totalWords === 1 ? "word" : "words"}.`
-                  : "No matching HSK vocabulary words to record for this session.";
+                const parts = [];
+                if (totalWords) {
+                  parts.push(`${totalWords} ${totalWords === 1 ? "word" : "words"}`);
+                }
+                if (totalGrammar) {
+                  parts.push(
+                    `${totalGrammar} ${totalGrammar === 1 ? "grammar pattern" : "grammar patterns"}`,
+                  );
+                }
+                statusEl.textContent = parts.length
+                  ? `Progress saved for ${parts.join(" and ")}.`
+                  : "No matching HSK vocabulary or grammar to record for this session.";
               }
               byQuestion.forEach((saved, i) => {
                 if (!saved.length) return;
@@ -851,6 +1163,15 @@ export function initQuiz({
                     .join(" · ")}`;
                 }
               });
+              grammarByQuestion?.forEach((saved, i) => {
+                if (!saved) return;
+                const el = translateBody.querySelector(
+                  `[data-translate-grammar-progress="${i}"]`,
+                );
+                if (el) {
+                  el.innerHTML = `<strong>Grammar progress:</strong> <span lang="zh-Hans">${esc(saved.structure)}</span> (${saved.correct}✓ ${saved.incorrect}✗)`;
+                }
+              });
             }
             quizDbNote.textContent =
               "Progress is saved on this device. Check Cloud sync for upload status.";
@@ -862,7 +1183,7 @@ export function initQuiz({
               );
               if (statusEl) {
                 statusEl.textContent =
-                  "Could not save word progress for this session.";
+                  "Could not save progress for this session.";
               }
             }
             quizDbNote.textContent =
@@ -878,16 +1199,16 @@ export function initQuiz({
   }
 
   function renderTranslateResults({ results, summary }, updates = []) {
-    const session = translateSession,
-      dir = session.direction,
-      isEnZh = dir === "en-zh",
-      isSpoken = dir === "speak-translate" || dir === "speak-hanzi",
-      isHanziAnswer = dir === "en-zh" || dir === "speak-hanzi";
+    const session = translateSession;
     translateProgress.textContent = "Session complete";
     const verdictLabel = { correct: "Correct", partial: "Partly correct", incorrect: "Incorrect", ungraded: "Not marked" };
     const cards = session.items
       .map((item, i) => {
-        const r = results[i],
+        const dir = item.direction || session.direction,
+          isEnZh = dir === "en-zh",
+          isSpoken = dir === "speak-translate" || dir === "speak-hanzi",
+          isHanziAnswer = dir === "en-zh" || dir === "speak-hanzi",
+          r = results[i],
           answer = translateAnswers[i].trim(),
           g = item.grammar,
           u = updates[i];
@@ -897,17 +1218,22 @@ export function initQuiz({
         const replayBtn = isSpoken
           ? `<button type="button" class="translate-replay-btn" data-translate-replay="${i}">🔊 Replay</button>`
           : "";
+        const modeLabel = DIRECTION_LABELS[dir] || "";
         const wordLine = u?.entries?.length
           ? `<p class="quiz-meta" data-translate-word-progress="${i}"><strong>Word progress (q=${esc(u.scored.qScore)}/5):</strong> ${u.entries.map((e) => `<span lang="zh-Hans">${esc(e[0])}</span>`).join(" · ")}</p>`
           : "";
+        const grammarLine = u?.scored && g
+          ? `<p class="quiz-meta" data-translate-grammar-progress="${i}"><strong>Grammar progress:</strong> <span lang="zh-Hans">${esc(g.structure)}</span></p>`
+          : "";
         return `<article class="translate-result verdict-${esc(r.verdict)}">
-          <header><span class="translate-result-num">${i + 1}.</span><span class="translate-result-actions">${replayBtn}<span class="translate-result-badge">${r.score ?? "–"}/100 · ${esc(verdictLabel[r.verdict] || r.verdict)}</span></span></header>
+          <header><span class="translate-result-num">${i + 1}.${modeLabel ? ` <span class="quiz-meta">${esc(modeLabel)}</span>` : ""}</span><span class="translate-result-actions">${replayBtn}<span class="translate-result-badge">${r.score ?? "–"}/100 · ${esc(verdictLabel[r.verdict] || r.verdict)}</span></span></header>
           <p class="translate-result-source" lang="${isEnZh ? "en" : "zh-Hans"}">${esc(isEnZh ? item.english : item.hanzi)}</p>
           <p><strong>Your answer:</strong> ${answer ? `<span ${isHanziAnswer ? 'lang="zh-Hans"' : ""}>${esc(answer)}</span>` : "<em>(blank)</em>"}${r.detectedLanguage && !isHanziAnswer ? ` <span class="quiz-meta">(${esc(r.detectedLanguage)})</span>` : ""}</p>
           ${r.feedback ? `<p class="translate-result-feedback">${esc(r.feedback)}</p>` : ""}
           ${r.correction ? `<p><strong>${dir === "speak-hanzi" ? "Expected" : r.verdict === "correct" ? "Also good" : "Suggested"}:</strong> <span ${isHanziAnswer ? 'lang="zh-Hans"' : ""}>${esc(r.correction)}</span>${r.correctionPinyin ? ` <span class="quiz-meta" lang="zh-Latn">${esc(r.correctionPinyin)}</span>` : ""}</p>` : ""}
           <p class="quiz-meta"><strong>Reference:</strong> ${reference}</p>
           <p class="quiz-meta"><strong>Grammar:</strong> <span lang="zh-Hans">${esc(g.structure)}</span>${g.meaning ? ` — ${esc(g.meaning)}` : ""} (HSK ${esc(g.level)})${item.grammarNote ? `. ${esc(item.grammarNote)}` : ""}</p>
+          ${grammarLine}
           ${wordLine}
         </article>`;
       })
@@ -917,14 +1243,30 @@ export function initQuiz({
       <div class="translate-summary">
         <div class="translate-summary-score">${avg}<span>/100</span></div>
         <p>${summary.correct} of ${summary.count} correct${summary.graded < summary.count ? ` · ${summary.count - summary.graded} not marked` : ""}</p>
-        <p id="translate-progress-status" class="quiz-meta" role="status">Saving word progress…</p>
+        <p id="translate-progress-status" class="quiz-meta" role="status">Saving progress…</p>
       </div>
       <div class="translate-results">${cards}</div>
       <div class="translate-nav">
         <button type="button" data-translate="settings">Change settings</button>
+        <button type="button" data-translate="retest">🔀 Retest (reshuffled)</button>
         <button type="button" class="translate-primary" data-translate="again">New session</button>
       </div>`;
     translateBody.querySelector("[data-translate='again']")?.focus();
+  }
+
+  function retestTranslationSession() {
+    if (!translateSession || !translationModule) return;
+    stopTranslateAudio();
+    translateSession = translationModule.reshuffleTranslationSession(
+      translateSession,
+      { results: translateSession.lastResults },
+    );
+    translateAnswers = translateSession.items.map(() => "");
+    translateTimes = translateSession.items.map(() => 0);
+    translateHintsUsed = translateSession.items.map(() => false);
+    translateEnteredAt = 0;
+    translateIndex = 0;
+    renderTranslateQuestion();
   }
 
   translateBody?.addEventListener("input", (e) => {
@@ -977,12 +1319,29 @@ export function initQuiz({
     else if (action === "check") checkTranslationAnswers();
     else if (action === "back") renderTranslateQuestion();
     else if (action === "retry") translateRetry?.();
+    else if (action === "retest") retestTranslationSession();
     else if (action === "again" && lastTranslateSettings) runTranslationSession(lastTranslateSettings);
     else if (action === "settings") showQuizSetup();
   });
   document
     .querySelector("#translate-settings")
     ?.addEventListener("click", showQuizSetup);
+  document.querySelector("#translate-mode-all")?.addEventListener("click", () => {
+    document
+      .querySelectorAll('input[name="translate-direction"]')
+      .forEach((i) => {
+        i.checked = true;
+      });
+  });
+  document
+    .querySelector("#translate-mode-clear")
+    ?.addEventListener("click", () => {
+      document
+        .querySelectorAll('input[name="translate-direction"]')
+        .forEach((i) => {
+          i.checked = false;
+        });
+    });
   document.querySelectorAll('input[name="quiz-type"]').forEach((input) => {
     input.addEventListener("change", updateQuizType);
   });
@@ -1002,6 +1361,7 @@ export function initQuiz({
   }
   function closeQuiz({ notify = true } = {}) {
     cleanupTranslateAudio();
+    grammarSpeech.stopSpeech();
     quizOverlay.hidden = true;
     document.body.classList.remove("quiz-active");
     network?.redraw();
@@ -1044,7 +1404,12 @@ export function initQuiz({
   });
   document.querySelector("#quiz-start").addEventListener("click", async () => {
     let startButton = document.querySelector("#quiz-start");
-    if (getQuizType() === "translate") {
+    const quizType = getQuizType();
+    if (quizType === "grammar") {
+      startGrammarQuiz();
+      return;
+    }
+    if (quizType === "translate") {
       startTranslationSession();
       return;
     }

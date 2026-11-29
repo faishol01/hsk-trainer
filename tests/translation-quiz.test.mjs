@@ -313,3 +313,210 @@ test("speak-hanzi grades directly with 0 AI calls while speak-translate uses 1 b
   assert.equal(aiCalls, 1);
   assert.equal(translateGraded.summary.correct, 2);
 });
+
+test("recordSessionProgress records grammar progress alongside word progress and reshuffleTranslationSession reorders items", async () => {
+  const { IDBFactory, IDBKeyRange } = await import("fake-indexeddb");
+  globalThis.IDBKeyRange = IDBKeyRange;
+  const { createWordProgressStore, createFlashcardStore } = await import("../assets/js/progress.mjs");
+  const { createGrammarProgressStore, grammarKey } = await import("../assets/js/grammar-quiz.mjs");
+  const {
+    buildSessionProgressUpdates,
+    recordSessionProgress,
+    reshuffleTranslationSession,
+  } = await import("../assets/js/translation-quiz.mjs");
+
+  const api = new IDBFactory();
+  const progressStore = createWordProgressStore(api, Promise.resolve(null));
+  const flashcardStore = createFlashcardStore(api, Promise.resolve(null));
+  const grammarStore = createGrammarProgressStore(api);
+
+  const g1 = { ...grammar[0], code: "1.01" };
+  const g2 = { ...grammar[1], code: "2.01" };
+  const session = {
+    direction: "en-zh",
+    wordLevels: ["hsk-1"],
+    progressRecorded: true,
+    items: [
+      { hanzi: "我是学生。", pinyin: "Wǒ shì xuésheng.", english: "I am a student.", words: [words[0]], grammar: g1 },
+      { hanzi: "他比我高。", pinyin: "Tā bǐ wǒ gāo.", english: "He is taller than me.", words: [words[1]], grammar: g2 },
+    ],
+  };
+
+  const updates = buildSessionProgressUpdates({
+    session,
+    answers: ["我是学生。", "他高。"],
+    results: [
+      { graded: true, score: 95, verdict: "correct" },
+      { graded: true, score: 40, verdict: "incorrect" },
+    ],
+    words,
+    timesSeconds: [10, 15],
+    hintsUsed: [false, false],
+  });
+
+  const saved = await recordSessionProgress({
+    updates,
+    progressStore,
+    flashcardStore,
+    grammarStore,
+  });
+  assert.equal(saved.totalGrammar, 2);
+  assert.equal(saved.grammarByQuestion[0].correct, 1);
+  assert.equal(saved.grammarByQuestion[1].incorrect, 1);
+
+  const allGrammar = await grammarStore.readAll();
+  assert.equal(allGrammar.get(grammarKey(g1)).byMode["en-zh"].correct, 1);
+  assert.equal(allGrammar.get(grammarKey(g2)).byMode["en-zh"].incorrect, 1);
+
+  // Reshuffle changes order and resets progressRecorded without mutating original items
+  const reshuffled = reshuffleTranslationSession(session, () => 0.99);
+  assert.equal(reshuffled.progressRecorded, false);
+  assert.equal(reshuffled.items.length, 2);
+  assert.notEqual(reshuffled.items[0], session.items[0]);
+  assert.equal(reshuffled.items[0], session.items[1]);
+  assert.equal(reshuffled.items[1], session.items[0]);
+});
+
+test("multi-select AI translation assigns balanced modes, grades mixed sessions in 1 AI call, and switches modes on retest", async () => {
+  const {
+    assignDirections,
+    generateTranslationSession,
+    gradeTranslationSession,
+    buildSessionProgressUpdates,
+    reshuffleTranslationSession,
+  } = await import("../assets/js/translation-quiz.mjs");
+
+  const dist = assignDirections(4, ["zh-any", "en-zh", "speak-translate", "speak-hanzi"]);
+  assert.equal(dist.length, 4);
+  assert.equal(new Set(dist).size, 4, "all 4 selected modes appear once in a 4-question session");
+
+  const calls = [];
+  let gradingPrompt = "";
+  const requestJson = async ({ prompt, action }) => {
+    calls.push(action);
+    if (action === "GENERATE_TRANSLATION") {
+      return {
+        items: [
+          { hanzi: "我吃苹果。", pinyin: "Wǒ chī píngguǒ.", english: "I eat apples." },
+          { hanzi: "他去学校。", pinyin: "Tā qù xuéxiào.", english: "He goes to school." },
+          { hanzi: "朋友来了。", pinyin: "Péngyou lái le.", english: "Friend came." },
+        ],
+      };
+    }
+    gradingPrompt = prompt;
+    const n = (prompt.match(/Learner answer:/g) || []).length;
+    return {
+      results: Array.from({ length: n }, () => ({
+        score: 95,
+        verdict: "correct",
+        feedback: "Great!",
+        correction: "",
+      })),
+    };
+  };
+
+  const session = await generateTranslationSession({
+    directions: ["zh-any", "en-zh", "speak-hanzi"],
+    words,
+    wordLevels: ["hsk-1"],
+    grammarLevels: ["1"],
+    count: 3,
+    fetcher: fileFetcher,
+    requestJson,
+  });
+  assert.deepEqual(session.directions, ["zh-any", "en-zh", "speak-hanzi"]);
+  assert.equal(new Set(session.items.map((it) => it.direction)).size, 3);
+
+  // Answers tailored to each item's assigned direction
+  const answers = session.items.map((it) =>
+    it.direction === "speak-hanzi" ? it.hanzi : it.direction === "en-zh" ? it.hanzi : it.english,
+  );
+  const graded = await gradeTranslationSession({ session, answers, requestJson });
+  assert.deepEqual(calls, ["GENERATE_TRANSLATION", "GRADE_TRANSLATION"]);
+  // Only the 2 non-speak-hanzi items were sent to AI in 1 batched call
+  assert.equal((gradingPrompt.match(/Learner answer:/g) || []).length, 2);
+  assert.match(gradingPrompt, /\[English → Chinese\]/);
+  assert.match(gradingPrompt, /\[Chinese → any language\]/);
+  assert.equal(graded.summary.correct, 3);
+
+  // Each update uses its own item's direction as the mode
+  const updates = buildSessionProgressUpdates({
+    session,
+    answers,
+    results: graded.results,
+    words,
+  });
+  assert.deepEqual(
+    updates.map((u) => u.mode),
+    session.items.map((it) => it.direction),
+  );
+
+  // Retest switches each item to a different selected mode
+  const beforeByHanzi = new Map(session.items.map((it) => [it.hanzi, it.direction]));
+  const retested = reshuffleTranslationSession(session);
+  for (const item of retested.items) {
+    assert.notEqual(
+      item.direction,
+      beforeByHanzi.get(item.hanzi),
+      "retest switches question to a different selected mode",
+    );
+    assert.ok(session.directions.includes(item.direction));
+  }
+});
+
+test("generation prompt enforces native Mandarin naturalness, real-world sense, and optional suggested words", async () => {
+  const { buildGenerationPrompt, pickSessionSpecs } = await import("../assets/js/translation-quiz.mjs");
+  const { buildStoryPrompt } = await import("../assets/js/story-ai.mjs");
+
+  const specs = pickSessionSpecs({
+    grammarEntries: grammar,
+    grammarLevels: ["1"],
+    words,
+    wordLevels: ["hsk-1"],
+    count: 1,
+  });
+  const genPrompt = buildGenerationPrompt({ specs, wordLevels: ["hsk-1"], grammarLevels: ["1"] });
+  assert.match(genPrompt, /native Chinese speaker/i);
+  assert.match(genPrompt, /real-world logical sense/i);
+  assert.match(genPrompt, /Suggested words are OPTIONAL/);
+  assert.match(genPrompt, /do NOT copy the "Pattern example" verbatim/i);
+  assert.doesNotMatch(genPrompt, /Use at least 2 of the item's suggested words/);
+
+  const storyPrompt = buildStoryPrompt({ level: "HSK 2", theme: "Tea house" });
+  assert.match(storyPrompt, /Native Mandarin Naturalness/i);
+  assert.match(storyPrompt, /real-world logical sense/i);
+});
+
+test("reshuffleTranslationSession keeps original mode for questions below baseline (85) and switches mode for passed questions", async () => {
+  const { reshuffleTranslationSession, RETEST_PASS_BASELINE } = await import(
+    "../assets/js/translation-quiz.mjs"
+  );
+  assert.equal(RETEST_PASS_BASELINE, 85);
+
+  const session = {
+    direction: "zh-any",
+    directions: ["zh-any", "en-zh", "speak-hanzi"],
+    items: [
+      { hanzi: "句子一。", english: "Sentence 1.", direction: "zh-any" },
+      { hanzi: "句子二。", english: "Sentence 2.", direction: "en-zh" },
+      { hanzi: "句子三。", english: "Sentence 3.", direction: "speak-hanzi" },
+      { hanzi: "句子四。", english: "Sentence 4.", direction: "zh-any" },
+    ],
+    lastResults: [
+      { graded: true, score: 90, verdict: "correct" }, // >= 85 -> switch
+      { graded: true, score: 75, verdict: "partial" }, // < 85 -> keep
+      { graded: true, score: 0, verdict: "incorrect", blank: true }, // < 85 -> keep
+      { graded: false, score: null, verdict: "ungraded" }, // ungraded -> keep
+    ],
+  };
+
+  const retested = reshuffleTranslationSession(session);
+  assert.equal(retested.lastResults, null);
+  assert.equal(retested.progressRecorded, false);
+
+  const byHanzi = new Map(retested.items.map((it) => [it.hanzi, it.direction]));
+  assert.notEqual(byHanzi.get("句子一。"), "zh-any", "passed item switches mode");
+  assert.equal(byHanzi.get("句子二。"), "en-zh", "partial item below baseline keeps mode");
+  assert.equal(byHanzi.get("句子三。"), "speak-hanzi", "blank/incorrect item keeps mode");
+  assert.equal(byHanzi.get("句子四。"), "zh-any", "ungraded item keeps mode");
+});

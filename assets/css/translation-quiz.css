@@ -37,15 +37,117 @@
   outline-offset: 2px;
 }
 #quiz-choice-settings[hidden],
+.quiz-grammar-settings[hidden],
+.quiz-grammar[hidden],
+#quiz-word-levels[hidden],
 .quiz-translate-settings[hidden],
 .quiz-translate[hidden],
 .sentence-file-row[hidden] {
   display: none !important;
 }
+.quiz-grammar-settings,
 .quiz-translate-settings {
   display: flex;
   flex-direction: column;
   gap: 14px;
+}
+
+/* Grammar explorer shortcut & Grammar quiz */
+.grammar-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.grammar-practice-btn {
+  padding: 8px 14px;
+  border: 1px solid #c8ddcc;
+  border-radius: 9px;
+  background: #f0f8f2;
+  color: #234b34;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.grammar-practice-btn:hover {
+  background: #e2f2e6;
+  border-color: #287f50;
+}
+#grammar-quiz-settings {
+  font-size: 13px;
+  color: #286d47;
+  background: #f7fbf7;
+  border: 1px solid #c8ddcc;
+  border-radius: 9px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+#grammar-quiz-next {
+  background: #287f50;
+  color: #fff;
+  border: 0;
+  border-radius: 9px;
+  padding: 10px 14px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.grammar-quiz-card {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border: 1px solid #cfe2d2;
+  border-left: 4px solid #287f50;
+  border-radius: 10px;
+  background: #f7fbf8;
+  font-size: 14px;
+}
+.grammar-quiz-card p {
+  margin: 6px 0 0;
+}
+.grammar-quiz-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.grammar-quiz-card-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1f3a29;
+}
+.grammar-quiz-card-meta {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4e8863;
+}
+.grammar-quiz-example {
+  font-size: 16px;
+  color: #1f3a29;
+}
+.grammar-highlight {
+  background: #d8f3df;
+  color: #14532d;
+  padding: 0 3px;
+  border-radius: 4px;
+  font-weight: 650;
+}
+.grammar-speak-btn {
+  margin-top: 8px;
+  padding: 6px 12px;
+  border: 1px solid #c8ddcc;
+  border-radius: 8px;
+  background: #fff;
+  color: #286d47;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.grammar-speak-btn:hover {
+  background: #eaf4ec;
 }
 .quiz-levels.quiz-grammar-levels {
   grid-template-columns: repeat(6, minmax(0, 1fr));

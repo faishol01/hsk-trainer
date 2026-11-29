@@ -38,7 +38,7 @@ export const TRANSLATION_DIRECTIONS = {
 export const isSpokenDirection = (direction) =>
   Boolean(TRANSLATION_DIRECTIONS[direction]?.spoken);
 
-const WORDS_PER_QUESTION = 5;
+const WORDS_PER_QUESTION = 10;
 
 function shuffled(arr, rng = Math.random) {
   const a = arr.slice();
@@ -100,15 +100,23 @@ export function buildGenerationPrompt({ specs, wordLevels = [], grammarLevels = 
     })
     .join("\n");
 
-  return `You are an expert Chinese teacher writing translation exercises for HSK learners.
+  return `You are a native Mandarin Chinese speaker and experienced HSK teacher writing realistic translation exercises.
 
 Write exactly ${specs.length} independent Chinese sentences, one per item below.
-Rules:
-- Each sentence MUST clearly use its item's grammar pattern (grammar levels: ${describeLevels(grammarLevels)}).
-- Vocabulary MUST stay within ${wordLevelName} words (plus the grammar pattern itself, numbers and simple names).
-- Use at least 2 of the item's suggested words where it sounds natural.
-- Sentences must be natural, self-contained, 6–25 characters, and on varied everyday topics.
-- Provide accurate pinyin with tone marks and a natural English translation.
+Rules (in priority order):
+1. Native Naturalness & Real-World Sense (HIGHEST PRIORITY):
+   - Every sentence MUST make complete real-world logical sense and sound like something a native Chinese speaker in Mainland China would genuinely say or text in everyday life (e.g. talking with friends, family, coworkers, or at a shop/restaurant).
+   - Use idiomatic Mandarin collocations, accurate measure words, and natural aspect/modal particles (了, 过, 着, 吧, 呢).
+   - Avoid stiff "textbookese" or English-style translationese (翻译腔), and NEVER combine unrelated objects or actions into absurd/forced sentences.
+   - Match the register to the grammar level (natural spoken Mandarin for HSK 1–3; natural spoken or written register where native speakers actually use the pattern for HSK 4–6).
+2. Grammar & Vocabulary:
+   - Each sentence MUST clearly and naturally use its item's grammar pattern (grammar levels: ${describeLevels(grammarLevels)}). Write an original sentence — do NOT copy the "Pattern example" verbatim.
+   - Vocabulary MUST stay within ${wordLevelName} words (plus the grammar pattern itself, numbers and simple names).
+   - Suggested words are OPTIONAL: pick 1 (or 2 ONLY if they genuinely belong to the same real-life situation). If none of the suggested words fit naturally with the grammar pattern, skip them and use other everyday ${wordLevelName} words instead.
+3. Quality & Format:
+   - Keep each sentence self-contained, 6–25 characters, across varied everyday situations.
+   - Before outputting JSON, silently check every sentence: "Would a native Mandarin speaker actually say this in real life? Does it make complete sense?" If anything feels awkward or forced, rewrite it.
+   - Provide accurate pinyin with tone marks and a natural English translation.
 
 Items:
 ${items}
@@ -168,28 +176,48 @@ export function promptText(item, direction) {
   return direction === "en-zh" ? item.english : item.hanzi;
 }
 
-export function buildGradingPrompt({ direction, items, answers }) {
-  const list = items
-    .map((item, i) => {
-      const answer = (answers[i] || "").trim();
-      return direction === "en-zh"
-        ? `${i + 1}. English source: ${item.english}\n   Reference Chinese: ${item.hanzi}\n   Target grammar: "${item.grammar.structure}" (${item.grammar.meaning || ""})\n   Learner answer: ${answer || "(blank)"}`
-        : `${i + 1}. Chinese source: ${item.hanzi}\n   Reference English: ${item.english}\n   Target grammar: "${item.grammar.structure}" (${item.grammar.meaning || ""})\n   Learner answer: ${answer || "(blank)"}`;
-    })
-    .join("\n");
+/** Distributes selected directions evenly across `count` items in shuffled order. */
+export function assignDirections(count, directions = ["zh-any"], rng = Math.random) {
+  const valid = [...new Set((directions || []).filter((d) => TRANSLATION_DIRECTIONS[d]))];
+  const pool = valid.length ? valid : ["zh-any"];
+  const assigned = [];
+  while (assigned.length < count) {
+    assigned.push(...shuffled(pool, rng));
+  }
+  return shuffled(assigned.slice(0, count), rng);
+}
 
-  const rules =
-    direction === "en-zh"
-      ? `The learner translated English sentences into Chinese.
+const EN_ZH_RULES = `For English → Chinese items:
 - Judge whether the Chinese is grammatical, natural and faithful to the English meaning.
 - Accept any correct alternative wording; using the target grammar is encouraged but not mandatory if the answer is otherwise correct.
 - Penalise wrong characters, wrong word order, missing information and wrong meaning.
-- "correction" = the learner's answer with minimal edits to make it correct (or the best natural translation if the answer is unusable). Give its pinyin in "correctionPinyin".`
-      : `The learner translated Chinese sentences into ANY language of their choice.
-- Detect the language of each answer and report it in "detectedLanguage".
+- "correction" = the learner's answer with minimal edits to make it correct (or the best natural translation if the answer is unusable). Give its pinyin in "correctionPinyin".`;
+
+const ZH_ANY_RULES = `For Chinese → any language items:
+- The learner translated Chinese sentences into ANY language of their choice. Detect the language of each answer and report it in "detectedLanguage".
 - Judge only whether the meaning faithfully conveys the Chinese sentence (all key information, who/what/when, negation, aspect, and the meaning of the target grammar).
 - Ignore minor spelling, punctuation and capitalisation slips in the learner's language.
 - "correction" = a natural, accurate translation written in the SAME language the learner used.`;
+
+export function buildGradingPrompt({ direction = "zh-any", items, answers }) {
+  let hasEnZh = false;
+  let hasZhAny = false;
+  const list = items
+    .map((item, i) => {
+      const dir = item.direction || direction;
+      const answer = (answers[i] || "").trim();
+      if (dir === "en-zh") {
+        hasEnZh = true;
+        return `${i + 1}. [English → Chinese]\n   English source: ${item.english}\n   Reference Chinese: ${item.hanzi}\n   Target grammar: "${item.grammar.structure}" (${item.grammar.meaning || ""})\n   Learner answer: ${answer || "(blank)"}`;
+      }
+      hasZhAny = true;
+      return `${i + 1}. [Chinese → any language]\n   Chinese source: ${item.hanzi}\n   Reference English: ${item.english}\n   Target grammar: "${item.grammar.structure}" (${item.grammar.meaning || ""})\n   Learner answer: ${answer || "(blank)"}`;
+    })
+    .join("\n");
+
+  const rules = [hasEnZh ? EN_ZH_RULES : "", hasZhAny ? ZH_ANY_RULES : ""]
+    .filter(Boolean)
+    .join("\n\n");
 
   return `You are a fair, encouraging Chinese teacher marking a translation exercise.
 ${rules}
@@ -263,6 +291,7 @@ export function describeAIError(err) {
  */
 export async function generateTranslationSession({
   direction = "zh-any",
+  directions = null,
   words,
   wordLevels,
   grammarLevels,
@@ -272,6 +301,13 @@ export async function generateTranslationSession({
   aiOptions = {},
   rng = Math.random,
 } = {}) {
+  const selectedDirs =
+    Array.isArray(directions) && directions.length ? directions : [direction];
+  const resolvedDirs = [
+    ...new Set(selectedDirs.filter((d) => TRANSLATION_DIRECTIONS[d])),
+  ];
+  const activeDirs = resolvedDirs.length ? resolvedDirs : ["zh-any"];
+
   const grammarEntries = await loadGrammarData(fetcher);
   const specs = pickSessionSpecs({ grammarEntries, grammarLevels, words, wordLevels, count, rng });
   let items,
@@ -289,7 +325,16 @@ export async function generateTranslationSession({
     items = specs.map(exampleItem);
     notice = `${describeAIError(err)} Using curriculum example sentences instead.`;
   }
-  return { direction, items, notice, wordLevels, grammarLevels };
+  const assigned = assignDirections(items.length, activeDirs, rng);
+  items = items.map((item, i) => ({ ...item, direction: assigned[i] }));
+  return {
+    direction: activeDirs[0],
+    directions: activeDirs,
+    items,
+    notice,
+    wordLevels,
+    grammarLevels,
+  };
 }
 
 /** Normalizes Hanzi for direct dictation comparison (strips whitespace & punctuation). */
@@ -374,9 +419,10 @@ export async function synthesizeSpeech(
 }
 
 /**
- * Grades all answers of a session.
- * - "speak-hanzi": direct character comparison (0 AI calls).
- * - "zh-any", "en-zh", "speak-translate": single batched AI call (blank answers skipped).
+ * Grades all answers of a session (supports mixed modes in one session):
+ * - "speak-hanzi" items: direct character comparison (0 AI calls).
+ * - Blank answers: scored 0 locally (0 AI calls).
+ * - All remaining "zh-any", "en-zh", "speak-translate" items: 1 batched AI call.
  */
 export async function gradeTranslationSession({
   session,
@@ -386,17 +432,26 @@ export async function gradeTranslationSession({
   aiOptions = {},
 } = {}) {
   const { direction, items } = session;
-  if (direction === "speak-hanzi") {
-    const results = items.map((item, i) =>
-      gradeHanziDirect(item.hanzi, answers[i], item.pinyin),
-    );
-    return { results, summary: summarizeResults(results) };
-  }
   const results = items.map(() => null);
   const toGrade = [];
   items.forEach((item, i) => {
-    if ((answers[i] || "").trim()) toGrade.push(i);
-    else results[i] = { graded: true, score: 0, verdict: "incorrect", feedback: "No answer given.", correction: "", correctionPinyin: "", detectedLanguage: "", blank: true };
+    const itemDir = item.direction || direction;
+    if (itemDir === "speak-hanzi") {
+      results[i] = gradeHanziDirect(item.hanzi, answers[i], item.pinyin);
+    } else if ((answers[i] || "").trim()) {
+      toGrade.push(i);
+    } else {
+      results[i] = {
+        graded: true,
+        score: 0,
+        verdict: "incorrect",
+        feedback: "No answer given.",
+        correction: "",
+        correctionPinyin: "",
+        detectedLanguage: "",
+        blank: true,
+      };
+    }
   });
   if (toGrade.length) {
     const json = await requestJson({
@@ -593,34 +648,101 @@ export function buildSessionProgressUpdates({
       timeSeconds: timesSeconds[index],
       usedHint: hintsUsed[index],
     });
-    if (!scored) return { index, mode: session.direction, scored: null, entries: [] };
+    const mode = item.direction || session.direction;
+    if (!scored) {
+      return { index, mode, scored: null, entries: [], grammar: item.grammar || null };
+    }
     const entries = extractPracticedWords({
       item,
-      direction: session.direction,
+      direction: mode,
       answer: answers[index] || "",
       correct: scored.correct,
       pinyinHint: result?.correctionPinyin || "",
       words,
       wordLevels: session.wordLevels,
     });
-    return { index, mode: session.direction, scored, entries };
+    return { index, mode, scored, entries, grammar: item.grammar || null };
   });
 }
 
+export const RETEST_PASS_BASELINE = 85;
+
 /**
- * Persists session word progress and SM-2 flashcard scheduling sequentially
- * so repeated words across questions update deterministically.
+ * Returns a new session object with the same generated items reshuffled into a
+ * new random order (guaranteed different when items.length > 1). When multiple
+ * modes are active, items that scored >= `baseline` switch to a different mode,
+ * while items below `baseline` keep their original mode so the learner retries it.
+ */
+export function reshuffleTranslationSession(session, optionsOrRng = Math.random) {
+  if (!session?.items?.length) return session;
+  const opts =
+    typeof optionsOrRng === "function" ? { rng: optionsOrRng } : optionsOrRng || {};
+  const rng = typeof opts.rng === "function" ? opts.rng : Math.random;
+  const baseline =
+    typeof opts.baseline === "number" ? opts.baseline : RETEST_PASS_BASELINE;
+  const results = Array.isArray(opts.results)
+    ? opts.results
+    : Array.isArray(session.lastResults)
+      ? session.lastResults
+      : null;
+
+  const paired = session.items.map((item, idx) => ({
+    item,
+    result: results ? results[idx] : null,
+  }));
+  let shuffledPairs = shuffled(paired, rng);
+  if (
+    paired.length > 1 &&
+    shuffledPairs.every((p, idx) => p.item === paired[idx].item)
+  ) {
+    shuffledPairs = [...shuffledPairs.slice(1), shuffledPairs[0]];
+  }
+
+  const activeDirs =
+    Array.isArray(session.directions) && session.directions.length
+      ? session.directions.filter((d) => TRANSLATION_DIRECTIONS[d])
+      : [session.direction || "zh-any"];
+
+  const items = shuffledPairs.map(({ item, result }) => {
+    if (activeDirs.length <= 1) return item;
+    if (results) {
+      const passed =
+        Boolean(result?.graded) &&
+        typeof result.score === "number" &&
+        result.score >= baseline;
+      if (!passed) return item;
+    }
+    const prevDir = item.direction || session.direction;
+    const alternatives = activeDirs.filter((d) => d !== prevDir);
+    const nextDir = alternatives[Math.floor(rng() * alternatives.length)];
+    return { ...item, direction: nextDir };
+  });
+
+  return {
+    ...session,
+    items,
+    lastResults: null,
+    progressRecorded: false,
+  };
+}
+
+/**
+ * Persists session word progress, SM-2 flashcard scheduling, and grammar progress
+ * sequentially so repeated words/grammar across questions update deterministically.
  */
 export async function recordSessionProgress({
   updates = [],
   progressStore,
   flashcardStore,
+  grammarStore = null,
 } = {}) {
   const byQuestion = updates.map(() => []);
+  const grammarByQuestion = updates.map(() => null);
   const uniqueKeys = new Set();
+  const uniqueGrammarKeys = new Set();
   for (const u of updates) {
-    if (!u?.scored || !u.entries?.length) continue;
-    for (const entry of u.entries) {
+    if (!u?.scored) continue;
+    for (const entry of u.entries || []) {
       const quiz = await progressStore.record(entry, u.mode, u.scored.correct, {
         qScore: u.scored.qScore,
         time: u.scored.time,
@@ -638,6 +760,22 @@ export async function recordSessionProgress({
         correct: u.scored.correct,
       });
     }
+    if (grammarStore && u.grammar) {
+      const savedGrammar = await grammarStore.record(
+        u.grammar,
+        u.mode,
+        u.scored.correct,
+      );
+      if (savedGrammar) {
+        uniqueGrammarKeys.add(savedGrammar.key);
+        grammarByQuestion[u.index] = savedGrammar;
+      }
+    }
   }
-  return { byQuestion, totalWords: uniqueKeys.size };
+  return {
+    byQuestion,
+    grammarByQuestion,
+    totalWords: uniqueKeys.size,
+    totalGrammar: uniqueGrammarKeys.size,
+  };
 }

@@ -138,5 +138,19 @@ export function initGrammarExplorer() {
   el("speak").addEventListener("click", () => {
     if (selected?.example) speech.playSpeech(selected.example, el("speech"));
   });
+  el("practice-quiz")?.addEventListener("click", () => {
+    const grammarTab = document.querySelector('input[name="quiz-type"][value="grammar"]');
+    if (grammarTab) {
+      grammarTab.checked = true;
+      grammarTab.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+    const chosenLevel = el("level")?.value;
+    if (chosenLevel && chosenLevel !== "all") {
+      document.querySelectorAll(".grammar-quiz-level").forEach((cb) => {
+        cb.checked = cb.value === chosenLevel;
+      });
+    }
+    window.location.hash = "#quiz";
+  });
   return { activate, deactivate: () => speech.stopSpeech() };
 }

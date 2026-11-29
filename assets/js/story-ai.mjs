@@ -251,11 +251,15 @@ Your task is to write a natural, level-locked Chinese short story that reinforce
 1. Strict Level Lock:
    - 100% of words and grammar in the story must strictly belong to ${norm.name} or lower.
    - Do NOT use higher-level idioms, advanced vocabulary, or complex conjunctions.
-2. Grammar Selection:
-   - Select 3 to 5 core grammar structures characteristic of ${norm.name}.
+2. Native Mandarin Naturalness & Real-World Sense:
+   - Every sentence MUST make complete real-world logical sense and sound like authentic, idiomatic Mandarin that native speakers in Mainland China actually say or write.
+   - Use natural Chinese collocations, accurate measure words, and organic dialogue/narration; avoid stiff "textbookese", English-style translationese (翻译腔), or forced/nonsensical combinations just to fit a grammar pattern.
+   - Before outputting JSON, verify that every sentence flows naturally and would sound completely normal to a native Mandarin speaker.
+3. Grammar Selection:
+   - Select 3 to 5 core grammar structures characteristic of ${norm.name} that fit the story naturally.
    - Bold (**pattern**) each grammar structure in the Chinese paragraphs.
 ${grammarReferenceText}
-3. Reading Comprehension Questions:
+4. Reading Comprehension Questions:
    - Generate between 2 to 5 reading comprehension questions based on the generated story.
    - CRITICAL REQUIREMENT: Each question MUST be in English.
    - CRITICAL REQUIREMENT: Each question MUST have 3 or 4 answer options written in Hanzi (Chinese characters).
