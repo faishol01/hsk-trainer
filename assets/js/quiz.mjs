@@ -1,12 +1,18 @@
 import { esc } from "./utils.mjs";
-import { createWordProgressStore, createFlashcardStore } from "./progress.mjs";
+import {
+  createWordProgressStore,
+  createFlashcardStore,
+  readProgressSnapshot,
+} from "./progress.mjs";
 import { quizToQ } from "./flashcard-model.mjs";
 import { createSpeechPlayer, speakWithWebSpeech } from "./audio.mjs";
 import {
-  generateTonalDistractors,
+  buildPinyinDistractors,
   normalizePinyinInput,
+  parseCharacterRelationshipsTSV,
   splitPinyinSyllables,
 } from "./pinyin-utils.mjs";
+import { classifyWordPriority, orderByPriority } from "./quiz-priority.mjs";
 
 const normalizeHanziAnswer = (s) =>
   String(s || "")
@@ -14,7 +20,11 @@ const normalizeHanziAnswer = (s) =>
     .replace(/\d+$/, "")
     .replace(/[\s\p{P}\p{S}]+/gu, "");
 
-export function makeQuizEngine(data, neighborSets) {
+export function makeQuizEngine(
+  data,
+  neighborSets,
+  { getCharShapeMap = () => null } = {},
+) {
   const readings = new Map();
   data.forEach((d) => {
     if (!readings.has(d[0])) readings.set(d[0], new Set());
@@ -81,7 +91,18 @@ export function makeQuizEngine(data, neighborSets) {
     const key = normalizePinyinInput(d[1]);
     if (key && !pinyinLookup.has(key)) pinyinLookup.set(key, { idx, entry: d });
   });
-  function question(mode, eligible, previous = -1) {
+  function question(
+    mode,
+    eligible,
+    previous = -1,
+    {
+      flashcardMap = null,
+      wordProgressMap = null,
+      charShapeMap = null,
+      now = Date.now(),
+      rng = Math.random,
+    } = {},
+  ) {
     if (mode === "mix") mode = choose(["translation", "character", "pinyin"]);
     const pool = eligible.filter(
       (i) =>
@@ -91,27 +112,41 @@ export function makeQuizEngine(data, neighborSets) {
         (mode === "character" || readings.get(data[i][0]).size === 1),
     );
     if (pool.length < 4) return null;
-    const candidates = shuffle(pool.filter((i) => i !== previous));
+    const baseCandidates = pool.filter((i) => i !== previous);
+    const candidates =
+      flashcardMap || wordProgressMap
+        ? orderByPriority(
+            baseCandidates,
+            (i) =>
+              classifyWordPriority(data[i], {
+                flashcardMap,
+                wordProgressMap,
+                now,
+              }),
+            rng,
+          )
+        : shuffle(baseCandidates);
     for (const id of candidates) {
       let correct = answer(data[id], mode),
         seen = new Set([correct.toLocaleLowerCase()]);
       let options = [{ id, text: correct, correct: true, entry: data[id] }];
 
       if (mode === "pinyin") {
-        // Hard tonal minimal-pair distractors matching exact syllable length (even if non-real words)
+        // Mix-and-match distractors across: different tone (even non-real word),
+        // same/shared syllables from another word, and visually similar character shapes
         const targetSylCount = splitPinyinSyllables(correct).length;
-        const tonalDistractors = generateTonalDistractors(correct, 3);
-        for (const value of tonalDistractors) {
-          const key = value.toLocaleLowerCase();
+        const mixed = buildPinyinDistractors(data[id], {
+          poolEntries: pool.map((idx) => ({ idx, entry: data[idx] })),
+          pinyinLookup,
+          charShapeMap: charShapeMap || getCharShapeMap?.() || null,
+          count: 3,
+          rng,
+        });
+        for (const opt of mixed) {
+          const key = opt.text.toLocaleLowerCase();
           if (seen.has(key)) continue;
           seen.add(key);
-          const matched = pinyinLookup.get(normalizePinyinInput(value));
-          options.push({
-            id: matched ? matched.idx : -1,
-            text: value,
-            correct: false,
-            entry: matched ? matched.entry : null,
-          });
+          options.push(opt);
           if (options.length === 4) break;
         }
         // Fallback: same-syllable-count real words if needed
@@ -238,7 +273,11 @@ export function makeSentenceQuiz(data, neighborSets, sentenceData) {
     });
     return out;
   }
-  function question(eligible, previous = -1) {
+  function question(
+    eligible,
+    previous = -1,
+    { flashcardMap = null, wordProgressMap = null, now = Date.now(), rng = Math.random } = {},
+  ) {
     const pool = eligible.filter(
       (i) =>
         data[i][0] &&
@@ -248,7 +287,15 @@ export function makeSentenceQuiz(data, neighborSets, sentenceData) {
         sentenceData.byWord[data[i][0]]?.length,
     );
     if (pool.length < 4) return null;
-    const all = shuffle(pool.filter((i) => i !== previous));
+    const base = pool.filter((i) => i !== previous);
+    const all =
+      flashcardMap || wordProgressMap
+        ? orderByPriority(
+            base,
+            (i) => classifyWordPriority(data[i], { flashcardMap, wordProgressMap, now }),
+            rng,
+          )
+        : shuffle(base);
     for (const id of all) {
       let target = data[id],
         sentences = shuffle([...sentenceData.byWord[target[0]]]);
@@ -419,8 +466,63 @@ export function initQuiz({
   bindLaunch = true,
   onClose,
 }) {
+  let charShapeMap = null,
+    charShapePromise = null,
+    wordProgressMap = new Map(),
+    flashcardMap = new Map();
+
+  function ensureCharShapeMap() {
+    if (charShapeMap) return Promise.resolve(charShapeMap);
+    if (!charShapePromise) {
+      charShapePromise = fetch(
+        new URL("../../data/character-relationships.tsv", import.meta.url),
+      )
+        .then((res) => (res.ok ? res.text() : ""))
+        .then((text) => {
+          charShapeMap = text ? parseCharacterRelationshipsTSV(text) : new Map();
+          return charShapeMap;
+        })
+        .catch(() => {
+          charShapePromise = null;
+          return null;
+        });
+    }
+    return charShapePromise;
+  }
+
+  async function refreshPriorityMaps() {
+    try {
+      const snap = await readProgressSnapshot(window.indexedDB, cloudReady);
+      wordProgressMap = new Map((snap?.quiz || []).map((r) => [r.key, r]));
+      flashcardMap = new Map((snap?.flashcards || []).map((r) => [r.key, r]));
+    } catch {
+      // keep existing cache if storage is unavailable
+    }
+    if (grammarStore) {
+      try {
+        grammarProgressMap = await grammarStore.readAll();
+      } catch {
+        // keep existing cache
+      }
+    }
+  }
+
+  function updateCachedWordProgress(saved, entryCount) {
+    const quizEntries = saved.slice(0, entryCount);
+    const fcEntries = saved.slice(entryCount);
+    for (const v of quizEntries) {
+      if (v?.key) wordProgressMap.set(v.key, v);
+    }
+    for (const f of fcEntries) {
+      if (f?.key) flashcardMap.set(f.key, f);
+    }
+    return quizEntries;
+  }
+
   const sentenceQuiz = makeSentenceQuiz(data, neighborSets, localSentenceData);
-  const quizEngine = makeQuizEngine(data, neighborSets),
+  const quizEngine = makeQuizEngine(data, neighborSets, {
+      getCharShapeMap: () => charShapeMap,
+    }),
     quizOverlay = document.querySelector("#quiz-overlay"),
     quizMode = document.querySelector("#quiz-mode"),
     quizBody = document.querySelector("#quiz-body"),
@@ -510,10 +612,19 @@ export function initQuiz({
           quizNext.disabled = false;
         }
       }
-      question = sentenceAIQueue.shift() || sentenceQuiz.question(eligible, quizLast);
+      question =
+        sentenceAIQueue.shift() ||
+        sentenceQuiz.question(eligible, quizLast, {
+          flashcardMap,
+          wordProgressMap,
+        });
       if (sentenceAILevels.length) maybePrefetchSentences();
     } else {
-      question = quizEngine.question(mode, eligible, quizLast);
+      question = quizEngine.question(mode, eligible, quizLast, {
+        flashcardMap,
+        wordProgressMap,
+        charShapeMap,
+      });
     }
     quizNext.hidden = true;
     if (!question) {
@@ -600,7 +711,7 @@ export function initQuiz({
               return `<button type="button" class="quiz-option" data-option="${i}"><span class="quiz-option-text">${esc(o.text)}</span>${detail ? `<span class="quiz-option-detail" hidden style="display: none;">${detail}</span>` : ""}</button>`;
             })
             .join("")}</div>`;
-    quizBody.innerHTML = `<p class="quiz-prompt-label">${label}</p><div class="quiz-prompt">${esc(question.prompt)}</div>${hints}${answerArea}<p class="quiz-feedback" aria-live="polite"></p><div id="quiz-sentence-explain" class="grammar-quiz-card" hidden></div>`;
+    quizBody.innerHTML = `<p class="quiz-prompt-label">${label}</p><div class="quiz-prompt">${esc(question.prompt)}</div>${hints}${answerArea}<p class="quiz-feedback" aria-live="polite"></p><div id="quiz-pinyin-audio" hidden><button type="button" class="grammar-speak-btn" data-vocab-speak="1">🔊 Play</button></div><div id="quiz-sentence-explain" class="grammar-quiz-card" hidden></div>`;
     if (isTextMode) {
       (quizBody.querySelector("[data-vocab-blank='0']") ||
         quizBody.querySelector("#quiz-text-answer"))?.focus();
@@ -949,6 +1060,9 @@ export function initQuiz({
       wordLevels,
       grammarLevels: grammarLevels.length ? grammarLevels : ["1"],
       count: SENTENCE_BATCH_SIZE,
+      flashcardMap,
+      wordProgressMap,
+      grammarProgressMap,
     });
     if (gen !== sentenceAIGen) return [];
     const built = session.items
@@ -983,6 +1097,11 @@ export function initQuiz({
   }
 
   function renderSentenceExplainCard(question) {
+    if (question.mode === "pinyin" && question.entry?.[0]) {
+      const audioWrap = quizBody.querySelector("#quiz-pinyin-audio");
+      if (audioWrap) audioWrap.hidden = false;
+      return;
+    }
     const explain = quizBody.querySelector("#quiz-sentence-explain");
     if (!explain || question.mode !== "sentence" || !question.sentence) return;
     explain.hidden = false;
@@ -1257,9 +1376,22 @@ export function initQuiz({
     renderTranslateLoading(`Generating ${settings.count} sentences with AI…`);
     try {
       translationModule ||= await import("./translation-quiz.mjs");
+      await refreshPriorityMaps();
+      if (!grammarStore && typeof window !== "undefined" && window.indexedDB) {
+        try {
+          const gm = await import("./grammar-quiz.mjs");
+          grammarStore = gm.createGrammarProgressStore(window.indexedDB);
+          grammarProgressMap = await grammarStore.readAll();
+        } catch {
+          // ignore if grammar store unavailable
+        }
+      }
       const session = await translationModule.generateTranslationSession({
         ...settings,
         words: data,
+        flashcardMap,
+        wordProgressMap,
+        grammarProgressMap,
       });
       if (run !== translateRun) return;
       translateSession = session;
@@ -1722,6 +1854,10 @@ export function initQuiz({
         "Choose at least one word level to begin.";
       return;
     }
+    await refreshPriorityMaps();
+    if (modes.includes("pinyin") && !charShapeMap) {
+      await ensureCharShapeMap();
+    }
     if (modes.includes("sentence")) {
       startButton.disabled = true;
       sentenceAIGen++;
@@ -1829,8 +1965,8 @@ export function initQuiz({
       ),
     ])
       .then((saved) => {
+        const quizEntries = updateCachedWordProgress(saved, entries.length);
         if (quizCurrent === question) {
-          const quizEntries = saved.slice(0, entries.length);
           quizWordProgress.textContent = quizEntries
             .map(
               (v) =>
@@ -1849,9 +1985,14 @@ export function initQuiz({
   });
   quizBody.addEventListener("click", (e) => {
     if (e.target.closest?.("[data-vocab-speak]")) {
-      if (quizCurrent?.sentence?.[0]) {
+      const speakText =
+        quizCurrent?.sentence?.[0] ||
+        (quizCurrent?.entry?.[0]
+          ? String(quizCurrent.entry[0]).replace(/\d+$/, "")
+          : "");
+      if (speakText) {
         sentenceAISpeech.playSpeech(
-          quizCurrent.sentence[0],
+          speakText,
           document.querySelector("#quiz-storage-status"),
         );
       }
@@ -1932,8 +2073,8 @@ export function initQuiz({
           ),
         ])
           .then((saved) => {
+            const quizEntries = updateCachedWordProgress(saved, entries.length);
             if (quizCurrent === question) {
-              const quizEntries = saved.slice(0, entries.length);
               quizWordProgress.textContent = quizEntries
                 .map(
                   (v) =>
@@ -2006,8 +2147,8 @@ export function initQuiz({
       ),
     ])
       .then((saved) => {
+        const quizEntries = updateCachedWordProgress(saved, entries.length);
         if (quizCurrent === question) {
-          const quizEntries = saved.slice(0, entries.length);
           quizWordProgress.textContent = quizEntries
             .map(
               (v) =>

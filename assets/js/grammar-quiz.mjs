@@ -1,5 +1,6 @@
 // Offline HSK 1–6 Grammar Quiz engine and local IndexedDB progress store.
 import { esc } from "./utils.mjs";
+import { classifyGrammarPriority, orderByPriority } from "./quiz-priority.mjs";
 
 export const GRAMMAR_QUIZ_MODES = [
   ["grammar-blank", "Fill in the grammar blank"],
@@ -100,27 +101,13 @@ function shuffleArray(arr, rng = Math.random) {
   return out;
 }
 
-function adaptiveWeight(entry, progressMap) {
-  if (!progressMap) return 1;
-  const rec = progressMap.get(grammarKey(entry));
-  if (!rec) return 4;
-  const total = (rec.correct || 0) + (rec.incorrect || 0);
-  if (!total) return 4;
-  const acc = rec.correct / total;
-  if (rec.lastResult === "incorrect" || acc < 0.6) return 5;
-  if (acc < 0.85) return 2.5;
-  return 1;
-}
-
-function pickWeighted(candidates, progressMap, rng) {
-  const weights = candidates.map((e) => adaptiveWeight(e, progressMap));
-  const total = weights.reduce((sum, w) => sum + w, 0);
-  let r = rng() * total;
-  for (let i = 0; i < candidates.length; i++) {
-    r -= weights[i];
-    if (r <= 0) return candidates[i];
-  }
-  return candidates[candidates.length - 1];
+function pickPrioritized(candidates, progressMap, now, rng) {
+  const ordered = orderByPriority(
+    candidates,
+    (e) => classifyGrammarPriority(e, { grammarProgressMap: progressMap, now }),
+    rng,
+  );
+  return ordered[0] || candidates[0];
 }
 
 /**
@@ -155,7 +142,7 @@ export function makeGrammarQuizEngine(entries = []) {
   function question(
     mode,
     levels,
-    { previousId = -1, progressMap = null, rng = Math.random } = {},
+    { previousId = -1, progressMap = null, now = Date.now(), rng = Math.random } = {},
   ) {
     const levelSet = new Set(
       (Array.isArray(levels) ? levels : [...levels]).map((l) => Number(l)),
@@ -170,7 +157,7 @@ export function makeGrammarQuizEngine(entries = []) {
 
     const pool =
       eligible.length > 1 ? eligible.filter((e) => e.id !== previousId) : eligible;
-    const target = pickWeighted(pool, progressMap, rng);
+    const target = pickPrioritized(pool, progressMap, now, rng);
 
     const correctText = optionTextFor(target, mode);
     const seenTexts = new Set([normKey(correctText)]);
@@ -338,7 +325,23 @@ export function createGrammarProgressStore(indexedDBApi) {
         by.incorrect += correct ? 0 : 1;
         old.byMode[mode] = by;
         old.lastResult = correct ? "correct" : "incorrect";
-        old.lastAnswered = new Date().toISOString();
+        const now = Date.now();
+        old.lastAnswered = new Date(now).toISOString();
+        const prevStreak = typeof old.streak === "number" ? old.streak : 0;
+        if (correct) {
+          const nextStreak = prevStreak + 1;
+          const intervalDays =
+            nextStreak === 1
+              ? 1
+              : nextStreak === 2
+                ? 6
+                : Math.min(90, 6 * 2 ** (nextStreak - 2));
+          old.streak = nextStreak;
+          old.dueAt = now + intervalDays * 86400000;
+        } else {
+          old.streak = 0;
+          old.dueAt = now + 300000;
+        }
         updated = old;
         store.put(old);
       };

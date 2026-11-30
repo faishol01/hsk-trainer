@@ -7,6 +7,11 @@ import {
 } from "./story-ai.mjs";
 import { fetchPiperOgg } from "./audio.mjs";
 import { flashcardKey, quizToQ } from "./flashcard-model.mjs";
+import {
+  classifyGrammarPriority,
+  classifyWordPriority,
+  orderByPriority,
+} from "./quiz-priority.mjs";
 
 export const TRANSLATION_DIRECTIONS = {
   "zh-any": {
@@ -73,6 +78,10 @@ export function pickSessionSpecs({
   words = [],
   wordLevels = [],
   count = 5,
+  flashcardMap = null,
+  wordProgressMap = null,
+  grammarProgressMap = null,
+  now = Date.now(),
   rng = Math.random,
 } = {}) {
   const gLevels = new Set(grammarLevels.map(levelNumber));
@@ -83,11 +92,31 @@ export function pickSessionSpecs({
   if (!wordPool.length) throw new Error("No words found for the selected word levels.");
 
   const grammarOrder = [];
-  while (grammarOrder.length < count) grammarOrder.push(...shuffled(grammarPool, rng));
-  return grammarOrder.slice(0, count).map((grammar) => ({
-    grammar,
-    words: shuffled(wordPool, rng).slice(0, WORDS_PER_QUESTION),
-  }));
+  while (grammarOrder.length < count) {
+    grammarOrder.push(
+      ...orderByPriority(
+        grammarPool,
+        (g) => classifyGrammarPriority(g, { grammarProgressMap, now }),
+        rng,
+      ),
+    );
+  }
+  const prioritizedWords = orderByPriority(
+    wordPool,
+    (w) => classifyWordPriority(w, { flashcardMap, wordProgressMap, now }),
+    rng,
+  );
+  return grammarOrder.slice(0, count).map((grammar, idx) => {
+    const start = (idx * WORDS_PER_QUESTION) % prioritizedWords.length;
+    const picked = [];
+    for (let k = 0; k < Math.min(WORDS_PER_QUESTION, prioritizedWords.length); k++) {
+      picked.push(prioritizedWords[(start + k) % prioritizedWords.length]);
+    }
+    return {
+      grammar,
+      words: picked,
+    };
+  });
 }
 
 export function buildGenerationPrompt({ specs, wordLevels = [], grammarLevels = [] }) {
@@ -296,6 +325,10 @@ export async function generateTranslationSession({
   wordLevels,
   grammarLevels,
   count = 5,
+  flashcardMap = null,
+  wordProgressMap = null,
+  grammarProgressMap = null,
+  now = Date.now(),
   fetcher = fetch,
   requestJson = requestAIJson,
   aiOptions = {},
@@ -309,7 +342,18 @@ export async function generateTranslationSession({
   const activeDirs = resolvedDirs.length ? resolvedDirs : ["zh-any"];
 
   const grammarEntries = await loadGrammarData(fetcher);
-  const specs = pickSessionSpecs({ grammarEntries, grammarLevels, words, wordLevels, count, rng });
+  const specs = pickSessionSpecs({
+    grammarEntries,
+    grammarLevels,
+    words,
+    wordLevels,
+    count,
+    flashcardMap,
+    wordProgressMap,
+    grammarProgressMap,
+    now,
+    rng,
+  });
   let items,
     notice = "";
   try {

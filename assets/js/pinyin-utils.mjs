@@ -193,6 +193,13 @@ export function generateTonalDistractors(
   const seen = new Set([canonicalCorrect]);
   const tonesList = [1, 2, 3, 4];
 
+  // Confusing Mandarin tone pairs: 2<->3 and 1<->4 are hardest to distinguish
+  const isHardToneSwap = (a, b) =>
+    (a === 2 && b === 3) ||
+    (a === 3 && b === 2) ||
+    (a === 1 && b === 4) ||
+    (a === 4 && b === 1);
+
   // 1. Single-syllable tone mutations (hardest minimal pairs!)
   for (let i = 0; i < syls.length; i++) {
     for (const t of tonesList) {
@@ -201,7 +208,11 @@ export function generateTonalDistractors(
       const key = syls.map((s, idx) => applyTone(s.plain, nextTones[idx])).join("");
       if (!seen.has(key)) {
         seen.add(key);
-        candidates.push({ text: format(nextTones), key, priority: 1 });
+        candidates.push({
+          text: format(nextTones),
+          key,
+          priority: isHardToneSwap(syls[i].tone, t) ? 0 : 1,
+        });
       }
     }
   }
@@ -230,7 +241,7 @@ export function generateTonalDistractors(
     }
   }
 
-  // Shuffle within priority tiers: mostly single-syllable minimal pairs + 1 multi-syllable
+  // Shuffle within priority tiers: prioritize hard single-syllable swaps (2<->3, 1<->4)
   const shuffle = (arr) => {
     const a = arr.slice();
     for (let i = a.length - 1; i > 0; i--) {
@@ -239,18 +250,363 @@ export function generateTonalDistractors(
     }
     return a;
   };
+  const tier0 = shuffle(candidates.filter((c) => c.priority === 0));
   const tier1 = shuffle(candidates.filter((c) => c.priority === 1));
   const tier2 = shuffle(candidates.filter((c) => c.priority === 2));
+  const singleTier = [...tier0, ...tier1];
 
   const picked = [];
-  if (tier1.length >= 2 && tier2.length >= 1 && count >= 3) {
-    picked.push(tier1[0], tier1[1], tier2[0]);
-    for (const c of [...tier1.slice(2), ...tier2.slice(1)]) {
+  if (singleTier.length >= 2 && tier2.length >= 1 && count >= 3) {
+    picked.push(singleTier[0], singleTier[1], tier2[0]);
+    for (const c of [...singleTier.slice(2), ...tier2.slice(1)]) {
       if (picked.length >= count) break;
       picked.push(c);
     }
   } else {
-    picked.push(...tier1, ...tier2);
+    picked.push(...singleTier, ...tier2);
   }
   return picked.slice(0, count).map((c) => c.text);
+}
+
+/**
+ * Parses `data/character-relationships.tsv` (`source\ttarget\ttypes\tshared_components\tvisual_notes`)
+ * into an undirected `Map<char, Map<otherChar, weight>>` of visual shape similarity weights.
+ */
+export function parseCharacterRelationshipsTSV(tsvText) {
+  const map = new Map();
+  const addEdge = (a, b, weight) => {
+    if (!a || !b || a === b) return;
+    let inner = map.get(a);
+    if (!inner) {
+      inner = new Map();
+      map.set(a, inner);
+    }
+    if ((inner.get(b) || 0) < weight) inner.set(b, weight);
+  };
+  const lines = String(tsvText || "").split(/\r?\n/);
+  for (let i = 1; i < lines.length; i++) {
+    const line = lines[i];
+    if (!line) continue;
+    const parts = line.split("\t");
+    if (parts.length < 3) continue;
+    const src = parts[0].trim();
+    const tgt = parts[1].trim();
+    const types = parts[2].split(",").map((t) => t.trim());
+    const sharedCount = (parts[3] || "")
+      .split(/[,，\s]+/)
+      .filter(Boolean).length;
+    let weight = 0;
+    if (types.includes("visual_similarity")) weight = Math.max(weight, 10);
+    if (types.includes("component_containment")) weight = Math.max(weight, 6);
+    if (types.includes("shared_component")) {
+      weight = Math.max(weight, 3 + Math.min(sharedCount, 3));
+    }
+    if (weight > 0) {
+      addEdge(src, tgt, weight);
+      addEdge(tgt, src, weight);
+    }
+  }
+  return map;
+}
+
+export const PINYIN_DISTRACTOR_SETS = [
+  "all-tone",
+  "tone-and-confusable-pair",
+  "confusable-with-tones",
+];
+
+const CONFUSABLE_INITIAL_GROUPS = [
+  ["zh", "z"],
+  ["ch", "c"],
+  ["sh", "s"],
+  ["n", "l"],
+  ["j", "q", "x"],
+  ["b", "p"],
+  ["d", "t"],
+  ["g", "k"],
+];
+
+const CONFUSABLE_FINAL_GROUPS = [
+  ["in", "ing"],
+  ["en", "eng"],
+  ["an", "ang"],
+  ["ian", "iang"],
+  ["uan", "uang"],
+];
+
+function splitInitialFinal(plainSyl) {
+  const m = String(plainSyl || "").match(
+    /^(zh|ch|sh|b|p|m|f|d|t|n|l|g|k|h|j|q|x|r|z|c|s|y|w)?(.+)$/,
+  );
+  return m ? [m[1] || "", m[2] || ""] : ["", plainSyl];
+}
+
+function phoneticConfusabilityScore(sylsA, sylsB) {
+  let score = 0;
+  const len = Math.min(sylsA.length, sylsB.length);
+  for (let i = 0; i < len; i++) {
+    const a = sylsA[i].plain;
+    const b = sylsB[i].plain;
+    if (a === b) continue;
+    const [ia, fa] = splitInitialFinal(a);
+    const [ib, fb] = splitInitialFinal(b);
+    if (
+      fa === fb &&
+      CONFUSABLE_INITIAL_GROUPS.some((g) => g.includes(ia) && g.includes(ib))
+    ) {
+      score += 4;
+    } else if (
+      ia === ib &&
+      CONFUSABLE_FINAL_GROUPS.some((g) => g.includes(fa) && g.includes(fb))
+    ) {
+      score += 4;
+    } else if (ia && ia === ib) {
+      score += 1;
+    } else if (fa && fa === fb) {
+      score += 1;
+    }
+  }
+  return score;
+}
+
+/**
+ * Finds real HSK words that are hard to distinguish from `targetEntry`:
+ * strictly same syllable count, distinct toneless base pinyin, ranked by
+ * visual character shape similarity, shared syllable(s), and phonetic confusability.
+ */
+export function findConfusablePinyinWords(
+  targetEntry,
+  { poolEntries = [], charShapeMap = null, rng = Math.random } = {},
+) {
+  if (!targetEntry?.[0] || !targetEntry?.[1]) return [];
+  const targetHanzi = String(targetEntry[0]).trim();
+  const targetPinyin = String(targetEntry[1]).trim();
+  const targetSyls = splitPinyinSyllables(targetPinyin);
+  if (!targetSyls.length) return [];
+  const targetPlainList = targetSyls.map((s) => s.plain);
+  const targetPlainSet = new Set(targetPlainList);
+  const targetPlainJoined = targetPlainList.join("");
+  const targetChars = [...targetHanzi];
+  const targetCharSet = new Set(targetChars);
+
+  const byBasePlain = new Map();
+
+  for (const item of poolEntries) {
+    const entry = Array.isArray(item) ? item : item?.entry;
+    const idx = Array.isArray(item) ? -1 : item?.idx ?? -1;
+    if (!entry?.[0] || !entry?.[1]) continue;
+    const h = String(entry[0]).trim();
+    const p = String(entry[1]).trim();
+    if (h === targetHanzi) continue;
+
+    const syls = splitPinyinSyllables(p);
+    if (syls.length !== targetSyls.length) continue;
+
+    const plainList = syls.map((s) => s.plain);
+    const plainJoined = plainList.join("");
+    if (!plainJoined || plainJoined === targetPlainJoined) continue;
+
+    // 1. Shared syllable(s) score
+    let sharedSyls = 0;
+    for (const pl of plainList) {
+      if (targetPlainSet.has(pl)) sharedSyls++;
+    }
+
+    // 2. Visual character shape similarity score
+    let shapeWeight = 0;
+    let sharedExactChars = 0;
+    const candChars = [...h];
+    if (charShapeMap && charShapeMap.size > 0) {
+      for (const tc of targetChars) {
+        const neighbors = charShapeMap.get(tc);
+        for (const cc of candChars) {
+          if (tc === cc) sharedExactChars++;
+          else if (neighbors?.has(cc)) shapeWeight += neighbors.get(cc);
+        }
+      }
+    } else if (targetChars.length >= 2) {
+      for (const cc of candChars) {
+        if (targetCharSet.has(cc)) sharedExactChars++;
+      }
+    }
+
+    // 3. Phonetic confusability bonus
+    const phonScore = phoneticConfusabilityScore(targetSyls, syls);
+
+    const hasSignal =
+      sharedSyls > 0 || shapeWeight > 0 || sharedExactChars > 0 || phonScore >= 4;
+    if (!hasSignal) continue;
+
+    const criterion =
+      shapeWeight >= sharedSyls * 4 && shapeWeight > 0
+        ? "shape"
+        : sharedSyls > 0
+          ? "syllable"
+          : "shape";
+
+    const totalScore =
+      shapeWeight +
+      sharedSyls * 6 +
+      Math.min(sharedExactChars, 1) * 3 +
+      phonScore +
+      (entry[4] === targetEntry[4] ? 1.5 : 0) +
+      rng() * 3;
+
+    const prev = byBasePlain.get(plainJoined);
+    if (!prev || totalScore > prev.score) {
+      byBasePlain.set(plainJoined, {
+        id: idx,
+        text: p,
+        normKey: normalizePinyinInput(p),
+        plainJoined,
+        entry,
+        criterion,
+        score: totalScore,
+      });
+    }
+  }
+
+  return [...byBasePlain.values()].sort((a, b) => b.score - a.score);
+}
+
+/**
+ * Builds `count` hard-to-distinguish distractors for `Character → pinyin` using
+ * one of three anti-elimination distractor set templates:
+ * - `"all-tone"` (35%): 3 tone mutations of the target syllables
+ * - `"tone-and-confusable-pair"` (40%): 1 target tone mutation + confusable word normal & tone-mutated pair (2 vs 2)
+ * - `"confusable-with-tones"` (25%): confusable word(s) in normal + tone-mutated forms
+ */
+export function buildPinyinDistractors(
+  targetEntry,
+  {
+    poolEntries = [],
+    pinyinLookup = null,
+    charShapeMap = null,
+    count = 3,
+    template = null,
+    rng = Math.random,
+  } = {},
+) {
+  if (!targetEntry?.[0] || !targetEntry?.[1]) return [];
+  const targetPinyin = String(targetEntry[1]).trim();
+  const targetNorm = normalizePinyinInput(targetPinyin);
+
+  const makeToneOption = (text, criterion = "tone") => {
+    const normKey = normalizePinyinInput(text);
+    const matched = pinyinLookup?.get(normKey) || null;
+    return {
+      id: matched ? matched.idx : -1,
+      text,
+      normKey,
+      correct: false,
+      entry: matched ? matched.entry : null,
+      criterion,
+    };
+  };
+
+  const makeRealOption = (cand) => ({
+    id: cand.id,
+    text: cand.text,
+    normKey: cand.normKey,
+    correct: false,
+    entry: cand.entry,
+    criterion: cand.criterion,
+  });
+
+  const confusables = findConfusablePinyinWords(targetEntry, {
+    poolEntries,
+    charShapeMap,
+    rng,
+  });
+
+  // Choose template (35% all-tone, 40% tone-and-confusable-pair, 25% confusable-with-tones)
+  let chosenTemplate = template;
+  if (!PINYIN_DISTRACTOR_SETS.includes(chosenTemplate)) {
+    if (!confusables.length) {
+      chosenTemplate = "all-tone";
+    } else {
+      const r = rng();
+      chosenTemplate =
+        r < 0.35
+          ? "all-tone"
+          : r < 0.75
+            ? "tone-and-confusable-pair"
+            : "confusable-with-tones";
+    }
+  } else if (chosenTemplate !== "all-tone" && !confusables.length) {
+    chosenTemplate = "all-tone";
+  }
+
+  const seen = new Set([targetNorm]);
+  const picked = [];
+  const addOpt = (opt) => {
+    if (!opt?.normKey || seen.has(opt.normKey) || picked.length >= count) {
+      return false;
+    }
+    seen.add(opt.normKey);
+    picked.push({
+      id: opt.id,
+      text: opt.text,
+      correct: false,
+      entry: opt.entry,
+      criterion: opt.criterion,
+      template: chosenTemplate,
+    });
+    return true;
+  };
+
+  const targetTones = generateTonalDistractors(targetPinyin, Math.max(count * 2, 6), rng);
+
+  if (chosenTemplate === "tone-and-confusable-pair" && confusables.length >= 1) {
+    // Pair 1: 1 tone mutation of target (pairs with the correct answer -> 2x target base)
+    for (const t of targetTones) {
+      if (addOpt(makeToneOption(t, "tone"))) break;
+    }
+    // Pair 2: confusable word in normal form + 1 tone mutation of that same confusable
+    const c1 = confusables[0];
+    addOpt(makeRealOption(c1));
+    const c1Tones = generateTonalDistractors(c1.text, 4, rng);
+    for (const t of c1Tones) {
+      if (addOpt(makeToneOption(t, `${c1.criterion}-tone`))) break;
+    }
+  } else if (chosenTemplate === "confusable-with-tones" && confusables.length >= 1) {
+    // Confusable word 1 in normal form + tone mutation
+    const c1 = confusables[0];
+    addOpt(makeRealOption(c1));
+    const c1Tones = generateTonalDistractors(c1.text, 4, rng);
+    for (const t of c1Tones) {
+      if (addOpt(makeToneOption(t, `${c1.criterion}-tone`))) break;
+    }
+    // 3rd distractor: second confusable word (normal or tone-mutated), or 2nd tone mutation of c1
+    if (picked.length < count && confusables.length >= 2) {
+      const c2 = confusables[1];
+      if (rng() < 0.5) {
+        addOpt(makeRealOption(c2));
+      } else {
+        const c2Tones = generateTonalDistractors(c2.text, 3, rng);
+        const added = c2Tones.some((t) =>
+          addOpt(makeToneOption(t, `${c2.criterion}-tone`)),
+        );
+        if (!added) addOpt(makeRealOption(c2));
+      }
+    }
+    for (const t of c1Tones) {
+      if (picked.length >= count) break;
+      addOpt(makeToneOption(t, `${c1.criterion}-tone`));
+    }
+  } else {
+    // "all-tone": 3 different-tone mutations of the target
+    for (const t of targetTones) {
+      if (picked.length >= count) break;
+      addOpt(makeToneOption(t, "tone"));
+    }
+  }
+
+  // Backfill any remaining slot from target tone mutations so we always return `count` options
+  for (const t of targetTones) {
+    if (picked.length >= count) break;
+    addOpt(makeToneOption(t, "tone"));
+  }
+
+  return picked;
 }
