@@ -520,3 +520,73 @@ test("reshuffleTranslationSession keeps original mode for questions below baseli
   assert.equal(byHanzi.get("句子三。"), "speak-hanzi", "blank/incorrect item keeps mode");
   assert.equal(byHanzi.get("句子四。"), "zh-any", "ungraded item keeps mode");
 });
+
+test("buildAISentenceBlankQuestion builds separate options per blank and supports reusing a sentence with different blanks", async () => {
+  const {
+    buildAISentenceBlankQuestion,
+    SENTENCE_REUSE_PROB_CORRECT,
+    SENTENCE_REUSE_PROB_INCORRECT,
+    shouldReuseSentence,
+  } = await import("../assets/js/translation-quiz.mjs");
+
+  assert.equal(SENTENCE_REUSE_PROB_CORRECT, 0.25);
+  assert.equal(SENTENCE_REUSE_PROB_INCORRECT, 0.4);
+  assert.equal(shouldReuseSentence(true, () => 0.24), true);
+  assert.equal(shouldReuseSentence(true, () => 0.25), false);
+  assert.equal(shouldReuseSentence(false, () => 0.39), true);
+  assert.equal(shouldReuseSentence(false, () => 0.4), false);
+
+  const vocab = [
+    ["苹果", "píngguǒ", "noun", "apple", "hsk-1"],
+    ["学校", "xuéxiào", "noun", "school", "hsk-1"],
+    ["朋友", "péngyou", "noun", "friend", "hsk-1"],
+    ["牛奶", "niúnǎi", "noun", "milk", "hsk-1"],
+    ["西瓜", "xīguā", "noun", "watermelon", "hsk-1"],
+    ["电脑", "diànnǎo", "noun", "computer", "hsk-1"],
+  ];
+  const item = {
+    hanzi: "我和我的朋友在学校一起吃苹果。",
+    pinyin: "Wǒ hé wǒ de péngyou zài xuéxiào yìqǐ chī píngguǒ.",
+    english: "My friend and I eat apples together at school.",
+    words: [vocab[0], vocab[1], vocab[2]],
+    wordsUsed: ["朋友", "学校", "苹果"],
+    grammar: grammar[0],
+  };
+
+  // rng() = 0.1 triggers 2 blanks (wantTwo = zh.length >= 10 && rng() < 0.65)
+  const q1 = buildAISentenceBlankQuestion(item, {
+    words: vocab,
+    wordLevels: ["hsk-1"],
+    rng: () => 0.1,
+  });
+
+  assert.ok(q1);
+  assert.equal(q1.blanks.length, 2);
+  assert.match(q1.prompt, /____\(1\)/);
+  assert.match(q1.prompt, /____\(2\)/);
+  assert.match(q1.pinyinHint, /____/);
+  assert.equal(q1.blankOptions.length, 2);
+  for (let bi = 0; bi < q1.blankOptions.length; bi++) {
+    const opts = q1.blankOptions[bi];
+    assert.equal(opts.length, 4);
+    const correctOpts = opts.filter((o) => o.correct);
+    assert.equal(correctOpts.length, 1);
+    assert.equal(correctOpts[0].text, q1.blanks[bi]);
+    assert.equal(new Set(opts.map((o) => o.text)).size, 4);
+  }
+
+  // Reusing the sentence picks a different blank position
+  const q2 = buildAISentenceBlankQuestion(item, {
+    words: vocab,
+    wordLevels: ["hsk-1"],
+    excludeBlankKeys: [q1.blankKey],
+    excludePositions: q1.blankPositions,
+    rng: () => 0.1,
+  });
+  assert.ok(q2);
+  assert.notEqual(q2.blankKey, q1.blankKey);
+  assert.ok(
+    q2.blankPositions.some((p) => !q1.blankPositions.includes(p)),
+    "reused sentence uses a previously unblanked word position",
+  );
+});

@@ -779,3 +779,256 @@ export async function recordSessionProgress({
     totalGrammar: uniqueGrammarKeys.size,
   };
 }
+
+export const SENTENCE_REUSE_PROB_CORRECT = 0.25;
+export const SENTENCE_REUSE_PROB_INCORRECT = 0.4;
+
+export function shouldReuseSentence(isCorrect, rng = Math.random) {
+  const prob = isCorrect
+    ? SENTENCE_REUSE_PROB_CORRECT
+    : SENTENCE_REUSE_PROB_INCORRECT;
+  return rng() < prob;
+}
+
+/**
+ * Builds a Fill-in-the-Sentence question from an AI-generated sentence item by
+ * removing 1–2 HSK vocabulary words from `item.hanzi` and generating separate
+ * 4-option choice sets per blank (`blankOptions`).
+ * Pass `excludeBlankKeys` / `excludePositions` when reusing a sentence so a
+ * different blank position is chosen.
+ */
+export function buildAISentenceBlankQuestion(
+  item,
+  {
+    words = [],
+    wordLevels = [],
+    neighborSets = null,
+    excludeBlankKeys = null,
+    excludePositions = null,
+    rng = Math.random,
+  } = {},
+) {
+  if (!item?.hanzi || !words.length) return null;
+  const zh = String(item.hanzi).trim();
+  const wLevels = new Set(
+    (wordLevels || []).map((l) => `hsk-${levelNumber(l)}`).filter((l) => !l.endsWith("null")),
+  );
+  const wordPool = words.filter((w) => w?.[0] && w?.[1] && w?.[3] && (!wLevels.size || wLevels.has(w[4])));
+  if (wordPool.length < 4) return null;
+
+  const indexByKey = new Map();
+  words.forEach((w, idx) => indexByKey.set(flashcardKey(w), idx));
+
+  const practiced = extractPracticedWords({
+    item,
+    direction: "zh-any",
+    correct: true,
+    words,
+    wordLevels,
+    maxWords: 8,
+  });
+
+  // Locate non-overlapping occurrences of candidate words inside `zh`
+  const located = [];
+  for (const entry of practiced) {
+    const term = cleanHanzi(entry[0]);
+    if (!term) continue;
+    const at = zh.indexOf(term);
+    if (at < 0 || zh.indexOf(term, at + term.length) !== -1) continue;
+    located.push({ entry, term, at, end: at + term.length, pos: `${at}-${at + term.length}` });
+  }
+  if (!located.length) return null;
+
+  const excludedKeys = new Set(excludeBlankKeys || []);
+  const excludedPos = new Set(excludePositions || []);
+
+  // Prefer multi-character words, shuffled within each tier for variety
+  const multi = shuffled(located.filter((x) => x.term.length >= 2), rng);
+  const single = shuffled(located.filter((x) => x.term.length < 2), rng);
+  const ranked = [...multi, ...single];
+
+  const keyOf = (list) =>
+    list
+      .slice()
+      .sort((a, b) => a.at - b.at)
+      .map((b) => b.pos)
+      .join(",");
+
+  const overlapsAny = (list, cand) =>
+    list.some((b) => !(cand.end <= b.at || cand.at >= b.end) || cand.term === b.term);
+
+  const wantTwo = zh.length >= 10 && rng() < 0.65;
+
+  function pickBlanks(candidates, requireUnusedPos) {
+    const pool = requireUnusedPos
+      ? candidates.filter((c) => !excludedPos.has(c.pos))
+      : candidates;
+    if (!pool.length) return null;
+
+    if (wantTwo && pool.length >= 2) {
+      for (let i = 0; i < pool.length; i++) {
+        for (let j = i + 1; j < pool.length; j++) {
+          if (overlapsAny([pool[i]], pool[j])) continue;
+          const pair = [pool[i], pool[j]];
+          if (!excludedKeys.has(keyOf(pair))) return pair;
+        }
+      }
+    }
+    for (const c of pool) {
+      if (!excludedKeys.has(keyOf([c]))) return [c];
+    }
+    if (!wantTwo && pool.length >= 2) {
+      for (let i = 0; i < pool.length; i++) {
+        for (let j = i + 1; j < pool.length; j++) {
+          if (overlapsAny([pool[i]], pool[j])) continue;
+          const pair = [pool[i], pool[j]];
+          if (!excludedKeys.has(keyOf(pair))) return pair;
+        }
+      }
+    }
+    return null;
+  }
+
+  // First try completely fresh blank positions; fall back to any unseen blank combination
+  const blanks =
+    (excludedPos.size ? pickBlanks(ranked, true) : null) ||
+    pickBlanks(ranked, false);
+  if (!blanks) return null;
+
+  blanks.sort((a, b) => a.at - b.at);
+  const blankKey = blanks.map((b) => b.pos).join(",");
+  const blankPositions = blanks.map((b) => b.pos);
+
+  const entries = blanks.map((b) => b.entry);
+  const correctTerms = blanks.map((b) => b.term);
+  const correctSet = new Set(correctTerms);
+
+  // Build masked sentence prompt (numbered when there are 2 blanks)
+  let prompt = "";
+  let cursor = 0;
+  blanks.forEach((b, bi) => {
+    const marker = blanks.length > 1 ? ` ____(${bi + 1}) ` : " ____ ";
+    prompt += zh.slice(cursor, b.at) + marker;
+    cursor = b.end;
+  });
+  prompt += zh.slice(cursor);
+  prompt = prompt.replace(/\s{2,}/g, " ").trim();
+
+  // Build masked pinyin hint (replace blanked words' pinyin syllables with ____)
+  const normPlain = (s) =>
+    String(s || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z]/g, "");
+  let pinyinHint = item.pinyin || "";
+  if (pinyinHint) {
+    const chars = [...pinyinHint];
+    const map = [];
+    const flat = [];
+    chars.forEach((c, i) => {
+      for (const a of normPlain(c)) {
+        flat.push(a);
+        map.push(i);
+      }
+    });
+    const text = flat.join("");
+    const hidden = new Set();
+    for (const entry of entries) {
+      const term = normPlain(entry[1]);
+      if (!term) continue;
+      const pos = text.indexOf(term);
+      if (pos >= 0) {
+        for (let i = map[pos]; i <= map[pos + term.length - 1]; i++) {
+          hidden.add(i);
+        }
+      }
+    }
+    if (hidden.size) {
+      let out = "";
+      let was = false;
+      chars.forEach((c, i) => {
+        if (hidden.has(i)) {
+          if (!was) out += "____";
+          was = true;
+        } else {
+          out += c;
+          was = false;
+        }
+      });
+      pinyinHint = out;
+    }
+  }
+
+  // Pick 3 plausible distractors per blank from wordPool
+  const byTerm = new Map();
+  wordPool.forEach((w) => {
+    const t = cleanHanzi(w[0]);
+    if (t && !byTerm.has(t)) byTerm.set(t, w);
+  });
+
+  const blankOptions = blanks.map((b, bi) => {
+    const bIdx = indexByKey.get(flashcardKey(b.entry));
+    const bPlain = normPlain(b.entry[1]);
+    const seenTerms = new Set([b.term]);
+    const distractors = shuffled(
+      wordPool.filter((w) => !correctSet.has(cleanHanzi(w[0]))),
+      rng,
+    )
+      .map((w) => {
+        const wIdx = indexByKey.get(flashcardKey(w));
+        const lenMatch = cleanHanzi(w[0]).length === b.term.length ? 4 : 0;
+        const neighbor =
+          neighborSets && bIdx != null && wIdx != null && neighborSets[bIdx]?.has(wIdx)
+            ? 6
+            : 0;
+        const levelMatch = w[4] === b.entry[4] ? 2 : 0;
+        const phon =
+          bPlain.slice(0, 2) && normPlain(w[1]).slice(0, 2) === bPlain.slice(0, 2)
+            ? 2
+            : 0;
+        return { term: cleanHanzi(w[0]), entry: w, s: lenMatch + neighbor + levelMatch + phon + rng() };
+      })
+      .sort((a, b2) => b2.s - a.s);
+
+    const picked = [
+      {
+        text: b.term,
+        correct: true,
+        entry: entries[bi],
+        entries: [entries[bi]],
+      },
+    ];
+    for (const d of distractors) {
+      if (picked.length >= 4) break;
+      if (!d.term || seenTerms.has(d.term)) continue;
+      seenTerms.add(d.term);
+      const e = byTerm.get(d.term) || d.entry;
+      picked.push({
+        text: d.term,
+        correct: false,
+        entry: e,
+        entries: e ? [e] : [],
+      });
+    }
+    return picked.length === 4 ? shuffled(picked, rng) : null;
+  });
+
+  if (blankOptions.some((opts) => !opts)) return null;
+
+  return {
+    mode: "sentence",
+    prompt,
+    blanks: correctTerms,
+    blankKey,
+    blankPositions,
+    entries,
+    blankOptions,
+    options: blankOptions[0],
+    pinyinHint,
+    sentence: [zh, item.pinyin || "", item.english || ""],
+    grammar: item.grammar || null,
+    grammarNote: item.grammarNote || "",
+    sourceItem: item,
+  };
+}

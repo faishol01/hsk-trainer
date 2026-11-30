@@ -675,11 +675,11 @@
           <div class="quiz-type-toggle" role="radiogroup" aria-label="Quiz type">
             <label class="quiz-type-option">
               <input type="radio" name="quiz-type" value="choice" checked />
-              <span>Multiple choice</span>
+              <span>Vocabulary</span>
             </label>
             <label class="quiz-type-option">
               <input type="radio" name="quiz-type" value="grammar" />
-              <span>📘 Grammar quiz</span>
+              <span>📘 Grammar</span>
             </label>
             <label class="quiz-type-option">
               <input type="radio" name="quiz-type" value="translate" />
@@ -689,7 +689,7 @@
           <div id="quiz-choice-settings">
           <fieldset class="quiz-modes">
             <div class="quiz-section-header">
-              <legend>Quiz modes</legend>
+              <legend>Vocabulary modes</legend>
               <div class="quiz-mode-actions">
                 <button type="button" id="quiz-mode-all" class="quiz-mode-btn">
                   Select all
@@ -726,7 +726,7 @@
                 <span class="quiz-mode-info">
                   <span class="quiz-mode-title">Translation → character</span>
                   <span class="quiz-mode-desc"
-                    >See English, pick Hanzi characters</span
+                    >See English, pick or type Hanzi</span
                   >
                 </span>
               </label>
@@ -741,7 +741,7 @@
                 <span class="quiz-mode-info">
                   <span class="quiz-mode-title">Character → pinyin</span>
                   <span class="quiz-mode-desc"
-                    >See Hanzi, pick pinyin with tones</span
+                    >See Hanzi, pick or type pinyin with tones</span
                   >
                 </span>
               </label>
@@ -756,12 +756,23 @@
                 <span class="quiz-mode-info">
                   <span class="quiz-mode-title">Fill in the sentence</span>
                   <span class="quiz-mode-desc"
-                    >Complete context sentence blanks</span
+                    >AI sentences matching word HSK level (pick or type)</span
                   >
                 </span>
               </label>
             </div>
           </fieldset>
+          <div class="quiz-answer-format" role="radiogroup" aria-label="Vocabulary answer format">
+            <span class="quiz-answer-format-label">Answer format (EN → 汉, 汉 → PĪN, Fill in the sentence):</span>
+            <label class="quiz-format-pill">
+              <input type="radio" name="vocab-answer-format" value="choice" checked />
+              <span>Multiple choice</span>
+            </label>
+            <label class="quiz-format-pill">
+              <input type="radio" name="vocab-answer-format" value="text" />
+              <span>✏️ Text input</span>
+            </label>
+          </div>
           <select id="quiz-mode" hidden aria-hidden="true" tabindex="-1">
             <option value="translation">Character → translation</option>
             <option value="character">Translation → character</option>
@@ -793,27 +804,11 @@
                   </span>
                 </label>
                 <label class="quiz-mode-card">
-                  <input type="checkbox" class="grammar-mode-option" value="grammar-meaning" checked />
-                  <span class="quiz-mode-badge" aria-hidden="true">法 → EN</span>
-                  <span class="quiz-mode-info">
-                    <span class="quiz-mode-title">Grammar → meaning</span>
-                    <span class="quiz-mode-desc">See a grammar structure, pick its meaning</span>
-                  </span>
-                </label>
-                <label class="quiz-mode-card">
                   <input type="checkbox" class="grammar-mode-option" value="grammar-pattern" checked />
                   <span class="quiz-mode-badge" aria-hidden="true">EN → 法</span>
                   <span class="quiz-mode-info">
                     <span class="quiz-mode-title">Meaning → grammar</span>
                     <span class="quiz-mode-desc">See English meaning, pick the Chinese pattern</span>
-                  </span>
-                </label>
-                <label class="quiz-mode-card">
-                  <input type="checkbox" class="grammar-mode-option" value="grammar-example" checked />
-                  <span class="quiz-mode-badge" aria-hidden="true">例 → 法</span>
-                  <span class="quiz-mode-info">
-                    <span class="quiz-mode-title">Sentence → grammar</span>
-                    <span class="quiz-mode-desc">Read/listen to a sentence, spot the pattern</span>
                   </span>
                 </label>
               </div>
@@ -828,7 +823,7 @@
               <label><input type="checkbox" class="grammar-quiz-level" value="6" /> HSK 6</label>
             </fieldset>
             <p class="quiz-meta">
-              Practices all 692 HSK 1–6 grammar patterns offline. Unseen and missed patterns appear more often.
+              Practices HSK 1–6 grammar patterns offline. Unseen and missed patterns appear more often.
             </p>
           </div>
           <div id="quiz-translate-settings" class="quiz-translate-settings" hidden>
@@ -940,7 +935,7 @@
             >
           </fieldset>
           <p class="quiz-meta">Choose one or more levels to practice.</p>
-          <div id="quiz-sentence-row" class="sentence-file-row">
+          <div id="quiz-sentence-row" class="sentence-file-row" hidden>
             <button id="choose-sentence-file" type="button" hidden>
               Upload sentence TSV
             </button>

@@ -1,6 +1,7 @@
-/* Quiz type toggle (Multiple choice / AI translation) */
+/* Quiz type toggle (Vocabulary / Grammar / Fill in the sentence / AI translation) */
 .quiz-type-toggle {
   display: inline-flex;
+  flex-wrap: wrap;
   align-self: flex-start;
   padding: 4px;
   gap: 4px;
@@ -44,6 +45,109 @@
 .quiz-translate[hidden],
 .sentence-file-row[hidden] {
   display: none !important;
+}
+
+/* Answer format toggle (Multiple choice / Text input) */
+.quiz-answer-format {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+.quiz-answer-format-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #4e8863;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.quiz-format-pill {
+  position: relative;
+  cursor: pointer;
+}
+.quiz-format-pill input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.quiz-format-pill span {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid #c8ddcc;
+  border-radius: 999px;
+  background: #fbfdfb;
+  color: #286d47;
+  font-size: 12px;
+  font-weight: 650;
+  transition: all 0.15s ease;
+}
+.quiz-format-pill input:checked + span {
+  background: #287f50;
+  border-color: #287f50;
+  color: #fff;
+}
+.quiz-format-pill input:focus-visible + span {
+  outline: 2px solid #287f50;
+  outline-offset: 2px;
+}
+
+/* Text answer inputs for Vocabulary & Fill-in-the-Sentence */
+.quiz-text-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  align-items: flex-end;
+}
+.quiz-text-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1 1 180px;
+}
+.quiz-text-field label {
+  font-size: 12px;
+  font-weight: 650;
+  color: #4e8863;
+}
+.quiz-text-input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #cfded2;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 16px;
+}
+.quiz-text-input:focus {
+  outline: none;
+  border-color: #287f50;
+  box-shadow: 0 0 0 3px #287f5022;
+}
+.quiz-text-input.correct {
+  border-color: #2b7a48;
+  background: #e6f6eb;
+}
+.quiz-text-input.wrong {
+  border-color: #c9463a;
+  background: #fdeeee;
+}
+.quiz-text-submit {
+  background: #287f50;
+  color: #fff;
+  border: 0;
+  border-radius: 9px;
+  padding: 11px 16px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.quiz-text-submit:disabled {
+  opacity: 0.55;
+  cursor: default;
 }
 .quiz-grammar-settings,
 .quiz-translate-settings {
@@ -443,6 +547,31 @@
 .translate-result.verdict-incorrect .translate-result-badge {
   background: #fdeeee;
   color: #8c2419;
+}
+
+.quiz-blank-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 8px;
+}
+.quiz-blank-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.quiz-blank-group-label {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #2f5a40;
+}
+.quiz-option.selected {
+  border-color: #286d47;
+  background: #e6f4ea;
+  box-shadow: 0 0 0 2px rgba(40, 109, 71, 0.2);
 }
 
 @media (max-width: 700px) {

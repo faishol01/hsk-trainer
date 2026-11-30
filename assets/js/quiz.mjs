@@ -2,6 +2,17 @@ import { esc } from "./utils.mjs";
 import { createWordProgressStore, createFlashcardStore } from "./progress.mjs";
 import { quizToQ } from "./flashcard-model.mjs";
 import { createSpeechPlayer, speakWithWebSpeech } from "./audio.mjs";
+import {
+  generateTonalDistractors,
+  normalizePinyinInput,
+  splitPinyinSyllables,
+} from "./pinyin-utils.mjs";
+
+const normalizeHanziAnswer = (s) =>
+  String(s || "")
+    .normalize("NFKC")
+    .replace(/\d+$/, "")
+    .replace(/[\s\p{P}\p{S}]+/gu, "");
 
 export function makeQuizEngine(data, neighborSets) {
   const readings = new Map();
@@ -65,6 +76,11 @@ export function makeQuizEngine(data, neighborSets) {
     score += Math.min(overlap, 3) * 3;
     return score + Math.random() * 1.8;
   }
+  const pinyinLookup = new Map();
+  data.forEach((d, idx) => {
+    const key = normalizePinyinInput(d[1]);
+    if (key && !pinyinLookup.has(key)) pinyinLookup.set(key, { idx, entry: d });
+  });
   function question(mode, eligible, previous = -1) {
     if (mode === "mix") mode = choose(["translation", "character", "pinyin"]);
     const pool = eligible.filter(
@@ -79,32 +95,75 @@ export function makeQuizEngine(data, neighborSets) {
     for (const id of candidates) {
       let correct = answer(data[id], mode),
         seen = new Set([correct.toLocaleLowerCase()]);
-      let distractors = pool
-        .filter(
-          (j) =>
-            j !== id &&
-            data[j][0] !== data[id][0] &&
-            (mode !== "character" ||
-              data[j][3].trim().toLowerCase() !==
-                data[id][3].trim().toLowerCase()) &&
-            answer(data[j], mode).toLocaleLowerCase() !==
-              correct.toLocaleLowerCase(),
-        )
-        .map((j) => ({ j, s: score(id, j, mode) }))
-        .sort((a, b) => b.s - a.s);
       let options = [{ id, text: correct, correct: true, entry: data[id] }];
-      for (const item of distractors) {
-        let value = answer(data[item.j], mode),
-          key = value.toLocaleLowerCase();
-        if (!seen.has(key)) {
+
+      if (mode === "pinyin") {
+        // Hard tonal minimal-pair distractors matching exact syllable length (even if non-real words)
+        const targetSylCount = splitPinyinSyllables(correct).length;
+        const tonalDistractors = generateTonalDistractors(correct, 3);
+        for (const value of tonalDistractors) {
+          const key = value.toLocaleLowerCase();
+          if (seen.has(key)) continue;
           seen.add(key);
+          const matched = pinyinLookup.get(normalizePinyinInput(value));
           options.push({
-            id: item.j,
+            id: matched ? matched.idx : -1,
             text: value,
             correct: false,
-            entry: data[item.j],
+            entry: matched ? matched.entry : null,
           });
           if (options.length === 4) break;
+        }
+        // Fallback: same-syllable-count real words if needed
+        if (options.length < 4) {
+          const sameLen = pool
+            .filter(
+              (j) =>
+                j !== id &&
+                data[j][0] !== data[id][0] &&
+                splitPinyinSyllables(data[j][1]).length === targetSylCount,
+            )
+            .map((j) => ({ j, s: score(id, j, mode) }))
+            .sort((a, b) => b.s - a.s);
+          for (const item of sameLen) {
+            const value = answer(data[item.j], mode),
+              key = value.toLocaleLowerCase();
+            if (!seen.has(key)) {
+              seen.add(key);
+              options.push({ id: item.j, text: value, correct: false, entry: data[item.j] });
+              if (options.length === 4) break;
+            }
+          }
+        }
+      }
+
+      if (options.length < 4) {
+        let distractors = pool
+          .filter(
+            (j) =>
+              j !== id &&
+              data[j][0] !== data[id][0] &&
+              (mode !== "character" ||
+                data[j][3].trim().toLowerCase() !==
+                  data[id][3].trim().toLowerCase()) &&
+              answer(data[j], mode).toLocaleLowerCase() !==
+                correct.toLocaleLowerCase(),
+          )
+          .map((j) => ({ j, s: score(id, j, mode) }))
+          .sort((a, b) => b.s - a.s);
+        for (const item of distractors) {
+          let value = answer(data[item.j], mode),
+            key = value.toLocaleLowerCase();
+          if (!seen.has(key)) {
+            seen.add(key);
+            options.push({
+              id: item.j,
+              text: value,
+              correct: false,
+              entry: data[item.j],
+            });
+            if (options.length === 4) break;
+          }
         }
       }
       if (options.length === 4)
@@ -260,19 +319,47 @@ export function makeSentenceQuiz(data, neighborSets, sentenceData) {
         if (variants.length < 4) continue;
         let prompt = "",
           cursor = 0;
-        for (const b of blanks) {
-          prompt += zh.slice(cursor, b.at) + " ____ ";
+        blanks.forEach((b, bi) => {
+          const marker = blanks.length > 1 ? ` ____(${bi + 1}) ` : " ____ ";
+          prompt += zh.slice(cursor, b.at) + marker;
           cursor = b.end;
-        }
+        });
         prompt += zh.slice(cursor);
+        prompt = prompt.replace(/\s{2,}/g, " ").trim();
+        const blankOptions = blanks.map((b, bi) => {
+          const seen = new Set([correct[bi]]);
+          const picked = [
+            {
+              text: correct[bi],
+              correct: true,
+              entry: entries[bi],
+              entries: [entries[bi]],
+            },
+          ];
+          for (const alt of alternatives[bi]) {
+            if (picked.length >= 4) break;
+            if (!alt || seen.has(alt)) continue;
+            seen.add(alt);
+            const e = wordsByChar.get(alt) || null;
+            picked.push({
+              text: alt,
+              correct: false,
+              entry: e,
+              entries: e ? [e] : [],
+            });
+          }
+          return shuffle(picked);
+        });
         return {
           id,
           mode: "sentence",
           prompt,
+          blanks: correct,
           entry: target,
           entries,
           sentence: row,
           pinyinHint: pinyinHint(row[1], entries),
+          blankOptions,
           options: shuffle(
             variants.map((v, i) => {
               const matched = v
@@ -392,7 +479,8 @@ export function initQuiz({
     });
   }
 
-  function quizNextQuestion() {
+  async function quizNextQuestion() {
+    sentenceAISpeech.stopSpeech();
     let levels = new Set(
       [...document.querySelectorAll(".quiz-level:checked")].map(
         (el) => el.value,
@@ -406,10 +494,27 @@ export function initQuiz({
       return false;
     }
     const mode = modes[Math.floor(Math.random() * modes.length)];
-    let question =
-      mode === "sentence"
-        ? sentenceQuiz.question(eligible, quizLast)
-        : quizEngine.question(mode, eligible, quizLast);
+    let question = null;
+    if (mode === "sentence") {
+      if (!sentenceAIQueue.length) {
+        quizNext.disabled = true;
+        quizWordProgress.textContent = "Generating sentences with AI…";
+        try {
+          if (sentenceAIPrefetch) await sentenceAIPrefetch;
+          if (!sentenceAIQueue.length && sentenceAILevels.length) {
+            await fetchSentenceAIBatch(sentenceAILevels, sentenceAIGen);
+          }
+        } catch {
+          // fall through to local fallback
+        } finally {
+          quizNext.disabled = false;
+        }
+      }
+      question = sentenceAIQueue.shift() || sentenceQuiz.question(eligible, quizLast);
+      if (sentenceAILevels.length) maybePrefetchSentences();
+    } else {
+      question = quizEngine.question(mode, eligible, quizLast);
+    }
     quizNext.hidden = true;
     if (!question) {
       document.querySelector("#quiz-setup-error").textContent =
@@ -418,28 +523,88 @@ export function initQuiz({
     }
     document.querySelector("#quiz-setup-error").textContent = "";
     quizCurrent = question;
-    quizLast = question.id;
+    quizLast = question.id ?? -1;
     quizWordProgress.textContent = "";
     questionStartTime = Date.now();
     hintUsed = false;
+    const isTextMode =
+      (question.mode === "character" ||
+        question.mode === "pinyin" ||
+        (question.mode === "sentence" && Array.isArray(question.blanks))) &&
+      document.querySelector('input[name="vocab-answer-format"]:checked')?.value === "text";
+    question.isTextMode = isTextMode;
     let label =
       question.mode === "sentence"
-        ? "Choose the missing word or words"
+        ? isTextMode
+          ? question.blanks.length > 1
+            ? "Type the missing words for each blank"
+            : "Type the missing word (Hanzi)"
+          : "Choose the missing word or words"
         : question.mode === "translation"
           ? "Choose the English translation"
           : question.mode === "character"
-            ? "Choose the Chinese characters"
-            : "Choose the pinyin with the correct tones";
+            ? isTextMode
+              ? "Type the Chinese characters (Hanzi)"
+              : "Choose the Chinese characters"
+            : isTextMode
+              ? "Type the pinyin with tones (e.g. xue2xi2 or xuéxí)"
+              : "Choose the pinyin with the correct tones";
     let hints =
       question.mode === "sentence"
-        ? `<div class="quiz-hints"><button type="button" data-hint="pinyin">Show pinyin</button><button type="button" data-hint="translation">Show translation</button></div><p id="quiz-hint-pinyin" class="quiz-meta" hidden>${esc(question.pinyinHint)}</p><p id="quiz-hint-translation" class="quiz-meta" hidden>${esc(question.sentence[2])}</p>`
+        ? `<div class="quiz-hints">${question.pinyinHint ? `<button type="button" data-hint="pinyin">Show pinyin</button>` : ""}${question.sentence?.[2] ? `<button type="button" data-hint="translation">Show translation</button>` : ""}</div>${question.pinyinHint ? `<p id="quiz-hint-pinyin" class="quiz-meta" hidden>${esc(question.pinyinHint)}</p>` : ""}${question.sentence?.[2] ? `<p id="quiz-hint-translation" class="quiz-meta" hidden>${esc(question.sentence[2])}</p>` : ""}`
         : "";
-    quizBody.innerHTML = `<p class="quiz-prompt-label">${label}</p><div class="quiz-prompt">${esc(question.prompt)}</div>${hints}<div class="quiz-options">${question.options
-      .map((o, i) => {
-        const detail = optionDetailHTML(o, question.mode);
-        return `<button type="button" class="quiz-option" data-option="${i}"><span class="quiz-option-text">${esc(o.text)}</span>${detail ? `<span class="quiz-option-detail" hidden style="display: none;">${detail}</span>` : ""}</button>`;
-      })
-      .join("")}</div><p class="quiz-feedback" aria-live="polite"></p>`;
+    const isMultiBlankChoice =
+      !isTextMode &&
+      question.mode === "sentence" &&
+      Array.isArray(question.blankOptions) &&
+      question.blankOptions.length > 1;
+    if (isMultiBlankChoice) {
+      question.blankSelections = new Array(question.blankOptions.length).fill(null);
+    }
+    const answerArea = isTextMode
+      ? question.mode === "sentence"
+        ? `<form class="quiz-text-form" data-vocab-text-form>
+            ${question.blanks
+              .map(
+                (_, bi) =>
+                  `<div class="quiz-text-field"><label for="quiz-blank-${bi}">${question.blanks.length > 1 ? `Blank ${bi + 1}` : "Missing word"}</label><input id="quiz-blank-${bi}" class="quiz-text-input" data-vocab-blank="${bi}" type="text" lang="zh-Hans" autocomplete="off" placeholder="输入中文…" /></div>`,
+              )
+              .join("")}
+            <button type="submit" class="quiz-text-submit">Check answer</button>
+          </form>`
+        : `<form class="quiz-text-form" data-vocab-text-form>
+            <div class="quiz-text-field">
+              <label for="quiz-text-answer">${question.mode === "character" ? "Chinese characters" : "Pinyin with tones"}</label>
+              <input id="quiz-text-answer" class="quiz-text-input" type="text" autocomplete="off" ${question.mode === "character" ? 'lang="zh-Hans" placeholder="输入中文…"' : 'placeholder="e.g. xue2xi2 or xuéxí"'} />
+            </div>
+            <button type="submit" class="quiz-text-submit">Check answer</button>
+          </form>`
+      : isMultiBlankChoice
+        ? `<div class="quiz-blank-groups">${question.blankOptions
+            .map(
+              (opts, bi) =>
+                `<div class="quiz-blank-group" data-blank-group="${bi}">
+                  <p class="quiz-blank-group-label">Blank ${bi + 1}</p>
+                  <div class="quiz-options">${opts
+                    .map((o, oi) => {
+                      const detail = optionDetailHTML(o, question.mode);
+                      return `<button type="button" class="quiz-option" data-blank-idx="${bi}" data-blank-opt="${oi}"><span class="quiz-option-text" lang="zh-Hans">${esc(o.text)}</span>${detail ? `<span class="quiz-option-detail" hidden style="display: none;">${detail}</span>` : ""}</button>`;
+                    })
+                    .join("")}</div>
+                </div>`,
+            )
+            .join("")}</div>`
+        : `<div class="quiz-options">${question.options
+            .map((o, i) => {
+              const detail = optionDetailHTML(o, question.mode);
+              return `<button type="button" class="quiz-option" data-option="${i}"><span class="quiz-option-text">${esc(o.text)}</span>${detail ? `<span class="quiz-option-detail" hidden style="display: none;">${detail}</span>` : ""}</button>`;
+            })
+            .join("")}</div>`;
+    quizBody.innerHTML = `<p class="quiz-prompt-label">${label}</p><div class="quiz-prompt">${esc(question.prompt)}</div>${hints}${answerArea}<p class="quiz-feedback" aria-live="polite"></p><div id="quiz-sentence-explain" class="grammar-quiz-card" hidden></div>`;
+    if (isTextMode) {
+      (quizBody.querySelector("[data-vocab-blank='0']") ||
+        quizBody.querySelector("#quiz-text-answer"))?.focus();
+    }
     return true;
   }
   window.addEventListener("hsk-progress-changed", (e) => {
@@ -448,11 +613,17 @@ export function initQuiz({
   function showQuizSetup() {
     cleanupTranslateAudio();
     grammarSpeech.stopSpeech();
+    sentenceAISpeech.stopSpeech();
     quizSetup.hidden = false;
     quizTest.hidden = true;
     if (quizGrammar) quizGrammar.hidden = true;
     if (quizTranslate) quizTranslate.hidden = true;
     translateRun++; // cancel any pending AI translation request
+    sentenceAIGen++; // cancel any pending AI sentence prefetch
+    sentenceAIQueue = [];
+    sentenceAIPrefetch = null;
+    sentenceAILevels = [];
+    sentenceUsedBlanks = new Map();
     quizCurrent = null;
     quizLast = -1;
     quizCorrect = quizTotal = 0;
@@ -718,6 +889,127 @@ export function initQuiz({
     }
   });
 
+  // ---------- Batched AI Fill-in-the-Sentence Queue (inside Vocabulary) ----------
+  const SENTENCE_BATCH_SIZE = 10;
+  const SENTENCE_PREFETCH_THRESHOLD = 5;
+  const sentenceAISpeech = createSpeechPlayer();
+  let sentenceAIQueue = [],
+    sentenceAIGen = 0,
+    sentenceAIPrefetch = null,
+    sentenceAILevels = [],
+    sentenceUsedBlanks = new Map();
+
+  function maybeReuseSentenceQuestion(question, isCorrect) {
+    if (
+      !question ||
+      question.mode !== "sentence" ||
+      !question.sourceItem ||
+      !translationModule
+    ) {
+      return;
+    }
+    const zh = String(question.sourceItem.hanzi || "").trim();
+    if (!zh) return;
+    let used = sentenceUsedBlanks.get(zh);
+    if (!used) {
+      used = { keys: new Set(), positions: new Set() };
+      sentenceUsedBlanks.set(zh, used);
+    }
+    if (question.blankKey) used.keys.add(question.blankKey);
+    for (const p of question.blankPositions || []) used.positions.add(p);
+
+    if (!translationModule.shouldReuseSentence(isCorrect)) return;
+    const reused = translationModule.buildAISentenceBlankQuestion(
+      question.sourceItem,
+      {
+        words: data,
+        wordLevels: sentenceAILevels,
+        neighborSets,
+        excludeBlankKeys: used.keys,
+        excludePositions: used.positions,
+      },
+    );
+    if (!reused) return;
+    // Insert spaced a few questions ahead so the same sentence isn't immediately repeated
+    const minIdx = Math.min(2, sentenceAIQueue.length);
+    const maxIdx = Math.min(5, sentenceAIQueue.length);
+    const insertAt =
+      minIdx + Math.floor(Math.random() * (maxIdx - minIdx + 1));
+    sentenceAIQueue.splice(insertAt, 0, reused);
+  }
+
+  async function fetchSentenceAIBatch(wordLevels, gen) {
+    translationModule ||= await import("./translation-quiz.mjs");
+    const grammarLevels = wordLevels
+      .map((l) => String(l).match(/([1-6])/)?.[1])
+      .filter(Boolean);
+    const session = await translationModule.generateTranslationSession({
+      direction: "zh-any",
+      words: data,
+      wordLevels,
+      grammarLevels: grammarLevels.length ? grammarLevels : ["1"],
+      count: SENTENCE_BATCH_SIZE,
+    });
+    if (gen !== sentenceAIGen) return [];
+    const built = session.items
+      .map((item) =>
+        translationModule.buildAISentenceBlankQuestion(item, {
+          words: data,
+          wordLevels,
+          neighborSets,
+        }),
+      )
+      .filter(Boolean);
+    if (gen === sentenceAIGen && built.length) {
+      sentenceAIQueue.push(...built);
+    }
+    return built;
+  }
+
+  function maybePrefetchSentences() {
+    if (
+      sentenceAIQueue.length < SENTENCE_PREFETCH_THRESHOLD &&
+      !sentenceAIPrefetch &&
+      sentenceAILevels.length
+    ) {
+      const gen = sentenceAIGen;
+      const levelsCopy = sentenceAILevels.slice();
+      sentenceAIPrefetch = fetchSentenceAIBatch(levelsCopy, gen)
+        .catch(() => [])
+        .finally(() => {
+          if (gen === sentenceAIGen) sentenceAIPrefetch = null;
+        });
+    }
+  }
+
+  function renderSentenceExplainCard(question) {
+    const explain = quizBody.querySelector("#quiz-sentence-explain");
+    if (!explain || question.mode !== "sentence" || !question.sentence) return;
+    explain.hidden = false;
+    explain.innerHTML = `
+      <p class="grammar-quiz-example" lang="zh-Hans">${esc(question.sentence[0])}</p>
+      ${question.sentence[1] ? `<p class="quiz-meta" lang="zh-Latn">${esc(question.sentence[1])}</p>` : ""}
+      ${question.sentence[2] ? `<p class="quiz-meta">${esc(question.sentence[2])}</p>` : ""}
+      ${question.grammar ? `<p class="quiz-meta"><strong>Grammar:</strong> <span lang="zh-Hans">${esc(question.grammar.structure)}</span>${question.grammar.meaning ? ` — ${esc(question.grammar.meaning)}` : ""} (HSK ${esc(question.grammar.level)})${question.grammarNote ? `. ${esc(question.grammarNote)}` : ""}</p>` : ""}
+      <button type="button" class="grammar-speak-btn" data-vocab-speak="1">🔊 Listen</button>`;
+  }
+
+  function recordSentenceGrammarIfPresent(question, isCorrect) {
+    if (question.mode !== "sentence" || !question.grammar) return;
+    (grammarStore
+      ? Promise.resolve(grammarStore)
+      : import("./grammar-quiz.mjs").then((m) => {
+          grammarStore = m.createGrammarProgressStore(window.indexedDB);
+          return grammarStore;
+        })
+    )
+      .then((store) => store.record(question.grammar, "sentence", isCorrect))
+      .then((saved) => {
+        if (saved) grammarProgressMap.set(saved.key, saved);
+      })
+      .catch(() => {});
+  }
+
   // ---------- AI translation sessions ----------
   let translationModule = null,
     translateSession = null,
@@ -878,7 +1170,7 @@ export function initQuiz({
     if (grammar) grammar.hidden = type !== "grammar";
     if (translate) translate.hidden = type !== "translate";
     if (wordLevels) wordLevels.hidden = type === "grammar";
-    if (sentenceRow) sentenceRow.hidden = type !== "choice";
+    if (sentenceRow) sentenceRow.hidden = true;
     const start = document.querySelector("#quiz-start");
     if (start) {
       start.textContent =
@@ -1362,6 +1654,7 @@ export function initQuiz({
   function closeQuiz({ notify = true } = {}) {
     cleanupTranslateAudio();
     grammarSpeech.stopSpeech();
+    sentenceAISpeech.stopSpeech();
     quizOverlay.hidden = true;
     document.body.classList.remove("quiz-active");
     network?.redraw();
@@ -1431,33 +1724,232 @@ export function initQuiz({
     }
     if (modes.includes("sentence")) {
       startButton.disabled = true;
+      sentenceAIGen++;
+      sentenceAIQueue = [];
+      sentenceAIPrefetch = null;
+      sentenceAILevels = [...levels];
+      sentenceUsedBlanks = new Map();
       document.querySelector("#quiz-setup-error").textContent =
-        "Loading sentences…";
+        `Generating ${SENTENCE_BATCH_SIZE} sentences with AI…`;
       try {
-        await getSentenceCorpus();
-      } catch (e) {
-        document.querySelector("#quiz-setup-error").textContent =
-          "Local and GitHub sources unavailable. Upload the sentence TSV.";
-        startButton.disabled = false;
-        return;
+        await fetchSentenceAIBatch(sentenceAILevels, sentenceAIGen);
+      } catch {
+        // Fallback to local sentence corpus if AI + curriculum blanks failed
+        try {
+          await getSentenceCorpus();
+        } catch {
+          document.querySelector("#quiz-setup-error").textContent =
+            "Could not generate sentences. Please try again.";
+          startButton.disabled = false;
+          return;
+        }
       }
       startButton.disabled = false;
     }
-    if (quizNextQuestion()) {
+    if (await quizNextQuestion()) {
       quizSetup.hidden = true;
       quizTest.hidden = false;
-      quizBody.querySelector("[data-option]")?.focus();
+      (quizBody.querySelector("[data-vocab-blank='0']") ||
+        quizBody.querySelector("#quiz-text-answer") ||
+        quizBody.querySelector("[data-blank-idx]") ||
+        quizBody.querySelector("[data-option]"))?.focus();
     }
   });
-  quizNext.addEventListener("click", quizNextQuestion);
+  quizNext.addEventListener("click", async () => {
+    await quizNextQuestion();
+  });
+  quizBody.addEventListener("submit", (e) => {
+    const form = e.target.closest?.("[data-vocab-text-form]");
+    if (!form || !quizCurrent || !quizCurrent.isTextMode || quizCurrent.answered) return;
+    e.preventDefault();
+    const question = quizCurrent;
+    question.answered = true;
+    const submitBtn = form.querySelector(".quiz-text-submit");
+    if (submitBtn) submitBtn.disabled = true;
+
+    let isCorrect = false;
+    if (question.mode === "sentence") {
+      const inputs = [...form.querySelectorAll("[data-vocab-blank]")];
+      isCorrect = true;
+      inputs.forEach((input, idx) => {
+        const ok =
+          normalizeHanziAnswer(input.value) ===
+          normalizeHanziAnswer(question.blanks[idx]);
+        if (!ok) isCorrect = false;
+        input.disabled = true;
+        input.classList.add(ok ? "correct" : "wrong");
+      });
+    } else {
+      const input = form.querySelector("#quiz-text-answer");
+      if (!input || input.disabled) return;
+      const d = question.entry;
+      isCorrect =
+        question.mode === "character"
+          ? normalizeHanziAnswer(input.value) === normalizeHanziAnswer(d[0])
+          : normalizePinyinInput(input.value) === normalizePinyinInput(d[1]);
+      input.disabled = true;
+      input.classList.add(isCorrect ? "correct" : "wrong");
+    }
+
+    quizTotal++;
+    if (isCorrect) quizCorrect++;
+    quizScore.textContent = `Score: ${quizCorrect} / ${quizTotal}`;
+    const responseTime = Math.max(0, (Date.now() - questionStartTime) / 1000);
+    const qQuiz = quizToQ({
+      correct: isCorrect,
+      time: responseTime,
+      usedHint: hintUsed,
+      type: "typed",
+    });
+    const d = question.entry;
+    const timeFormatted = `${responseTime.toFixed(1)}s`;
+    quizBody.querySelector(".quiz-feedback").textContent =
+      (isCorrect ? "Correct. " : "Not quite. ") +
+      (question.mode === "sentence"
+        ? `Answer: ${question.blanks.join(" / ")}`
+        : `${d[0]} · ${d[1]} · ${d[3]}`) +
+      ` (Score: ${qQuiz}/5 · ${timeFormatted}${hintUsed ? " · hint used" : ""})`;
+    renderSentenceExplainCard(question);
+    recordSentenceGrammarIfPresent(question, isCorrect);
+    maybeReuseSentenceQuestion(question, isCorrect);
+    quizNext.hidden = false;
+    quizNext.focus();
+    quizWordProgress.textContent = "Saving word progress…";
+    const entries = question.entries || (d ? [d] : []);
+    Promise.all([
+      ...entries.map((entry) =>
+        progressStore.record(entry, question.mode, isCorrect, {
+          qScore: qQuiz,
+          time: responseTime,
+          usedHint: hintUsed,
+        }),
+      ),
+      ...entries.map((entry) =>
+        flashcardStore.record(entry, qQuiz, { isQuiz: true }),
+      ),
+    ])
+      .then((saved) => {
+        if (quizCurrent === question) {
+          const quizEntries = saved.slice(0, entries.length);
+          quizWordProgress.textContent = quizEntries
+            .map(
+              (v) =>
+                `${v.word}: ${v.correct} correct · ${v.incorrect} incorrect`,
+            )
+            .join(" | ");
+        }
+        quizDbNote.textContent =
+          "Progress is saved on this device. Check Cloud sync for upload status.";
+      })
+      .catch(() => {
+        if (quizCurrent === question)
+          quizWordProgress.textContent = "Could not save this answer.";
+        quizDbNote.textContent = "Progress could not be saved in this browser.";
+      });
+  });
   quizBody.addEventListener("click", (e) => {
+    if (e.target.closest?.("[data-vocab-speak]")) {
+      if (quizCurrent?.sentence?.[0]) {
+        sentenceAISpeech.playSpeech(
+          quizCurrent.sentence[0],
+          document.querySelector("#quiz-storage-status"),
+        );
+      }
+      return;
+    }
     let hint = e.target.closest("[data-hint]");
     if (hint) {
       let el = quizBody.querySelector("#quiz-hint-" + hint.dataset.hint);
       el.hidden = !el.hidden;
+      if (!el.hidden) hintUsed = true;
       hint.textContent =
         (el.hidden ? "Show " : "Hide ") +
         (hint.dataset.hint === "pinyin" ? "pinyin" : "translation");
+      return;
+    }
+    let blankBtn = e.target.closest?.("[data-blank-idx]");
+    if (blankBtn && quizCurrent && !quizCurrent.answered && !blankBtn.disabled) {
+      const question = quizCurrent;
+      const bi = +blankBtn.dataset.blankIdx;
+      const oi = +blankBtn.dataset.blankOpt;
+      question.blankSelections[bi] = oi;
+      const group = quizBody.querySelector(`[data-blank-group="${bi}"]`);
+      group?.querySelectorAll("[data-blank-idx]").forEach((el) => {
+        el.classList.toggle("selected", el === blankBtn);
+      });
+      if (question.blankSelections.every((sel) => sel !== null)) {
+        question.answered = true;
+        const isCorrect = question.blankSelections.every(
+          (sel, idx) => question.blankOptions[idx]?.[sel]?.correct,
+        );
+        quizTotal++;
+        if (isCorrect) quizCorrect++;
+        quizScore.textContent = `Score: ${quizCorrect} / ${quizTotal}`;
+        quizBody.querySelectorAll("[data-blank-idx]").forEach((el) => {
+          const bIdx = +el.dataset.blankIdx;
+          const oIdx = +el.dataset.blankOpt;
+          const opt = question.blankOptions[bIdx]?.[oIdx];
+          el.disabled = true;
+          el.classList.remove("selected");
+          if (opt?.correct) el.classList.add("correct");
+          else if (question.blankSelections[bIdx] === oIdx) el.classList.add("wrong");
+          el.classList?.add?.("revealed");
+          const detailEl = el.querySelector?.(".quiz-option-detail");
+          if (detailEl) {
+            detailEl.removeAttribute?.("hidden");
+            if (detailEl.style) detailEl.style.display = "";
+          }
+        });
+        const responseTime = Math.max(0, (Date.now() - questionStartTime) / 1000);
+        const qQuiz = quizToQ({
+          correct: isCorrect,
+          time: responseTime,
+          usedHint: hintUsed,
+          type: "multipleChoice",
+        });
+        const timeFormatted = `${responseTime.toFixed(1)}s`;
+        quizBody.querySelector(".quiz-feedback").textContent =
+          (isCorrect ? "Correct. " : "Not quite. ") +
+          question.sentence[0] +
+          ` (Score: ${qQuiz}/4 · ${timeFormatted}${hintUsed ? " · hint used" : ""})`;
+        renderSentenceExplainCard(question);
+        recordSentenceGrammarIfPresent(question, isCorrect);
+        maybeReuseSentenceQuestion(question, isCorrect);
+        quizNext.hidden = false;
+        quizNext.focus();
+        quizWordProgress.textContent = "Saving word progress…";
+        const entries = question.entries || [];
+        Promise.all([
+          ...entries.map((entry) =>
+            progressStore.record(entry, question.mode, isCorrect, {
+              qScore: qQuiz,
+              time: responseTime,
+              usedHint: hintUsed,
+            }),
+          ),
+          ...entries.map((entry) =>
+            flashcardStore.record(entry, qQuiz, { isQuiz: true }),
+          ),
+        ])
+          .then((saved) => {
+            if (quizCurrent === question) {
+              const quizEntries = saved.slice(0, entries.length);
+              quizWordProgress.textContent = quizEntries
+                .map(
+                  (v) =>
+                    `${v.word}: ${v.correct} correct · ${v.incorrect} incorrect`,
+                )
+                .join(" | ");
+            }
+            quizDbNote.textContent =
+              "Progress is saved on this device. Check Cloud sync for upload status.";
+          })
+          .catch(() => {
+            if (quizCurrent === question)
+              quizWordProgress.textContent = "Could not save this answer.";
+            quizDbNote.textContent = "Progress could not be saved in this browser.";
+          });
+      }
       return;
     }
     let button = e.target.closest("[data-option]");
@@ -1494,10 +1986,13 @@ export function initQuiz({
         ? question.sentence[0]
         : d[0] + " · " + d[1] + " · " + d[3]) +
       ` (Score: ${qQuiz}/4 · ${timeFormatted}${hintUsed ? " · hint used" : ""})`;
+    renderSentenceExplainCard(question);
+    recordSentenceGrammarIfPresent(question, chosen.correct);
+    maybeReuseSentenceQuestion(question, chosen.correct);
     quizNext.hidden = false;
     quizNext.focus();
     quizWordProgress.textContent = "Saving word progress…";
-    const entries = question.entries || [d];
+    const entries = question.entries || (d ? [d] : []);
     Promise.all([
       ...entries.map((entry) =>
         progressStore.record(entry, question.mode, chosen.correct, {

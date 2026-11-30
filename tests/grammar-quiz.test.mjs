@@ -124,12 +124,18 @@ test("createGrammarProgressStore persists per-pattern and per-mode accuracy in I
   assert.equal(all.get(grammarKey(entry)).correct, 1);
 });
 
-test("HTML exposes Grammar quiz tab, 4 grammar modes, and Grammar Explorer shortcut", () => {
+test("HTML exposes Grammar quiz tab with only grammar-blank and grammar-pattern modes", () => {
   const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  assert.deepEqual(
+    GRAMMAR_QUIZ_MODES.map(([m]) => m),
+    ["grammar-blank", "grammar-pattern"],
+  );
   assert.match(html, /name="quiz-type"\s+value="grammar"/);
   assert.match(html, /id="quiz-grammar-settings"/);
   assert.match(html, /id="quiz-grammar"/);
   assert.match(html, /id="grammar-practice-quiz"/);
+  assert.doesNotMatch(html, /class="grammar-mode-option"\s+value="grammar-meaning"/);
+  assert.doesNotMatch(html, /class="grammar-mode-option"\s+value="grammar-example"/);
   for (const [mode] of GRAMMAR_QUIZ_MODES) {
     assert.match(html, new RegExp(`class="grammar-mode-option"\\s+value="${mode}"`));
   }

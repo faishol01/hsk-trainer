@@ -3,9 +3,7 @@ import { esc } from "./utils.mjs";
 
 export const GRAMMAR_QUIZ_MODES = [
   ["grammar-blank", "Fill in the grammar blank"],
-  ["grammar-meaning", "Grammar → meaning"],
   ["grammar-pattern", "Meaning → grammar"],
-  ["grammar-example", "Sentence → grammar"],
 ];
 
 export const grammarKey = (entry) => `${entry.code}|${entry.structure}`;

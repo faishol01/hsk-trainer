@@ -136,13 +136,15 @@ test('prioritizeFlashcards puts due cards first ordered by overdueness before ne
   assert.deepEqual(candidates, [e1, e2, e3]);
 });
 
-test('quiz setup provides checkbox options for all quiz modes with select all and clear all', () => {
+test('quiz setup provides 3-tab menu, vocabulary modes including AI sentence blanks, and text answer toggle', () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
   assert.match(html, /class="quiz-modes"/);
   assert.match(html, /class="quiz-mode-option"\s+value="translation"/);
   assert.match(html, /class="quiz-mode-option"\s+value="character"/);
   assert.match(html, /class="quiz-mode-option"\s+value="pinyin"/);
   assert.match(html, /class="quiz-mode-option"\s+value="sentence"/);
+  assert.match(html, /name="vocab-answer-format"\s+value="text"/);
+  assert.doesNotMatch(html, /name="quiz-type"\s+value="sentence-ai"/);
   assert.match(html, /id="quiz-mode-all"/);
   assert.match(html, /id="quiz-mode-clear"/);
 });
@@ -157,12 +159,17 @@ test('all vocabulary quiz modes still generate one correct answer from selected 
     assert.equal(question.options.length, 4);
     assert.equal(question.options.filter(option => option.correct).length, 1);
     for (const option of question.options) {
-      assert.ok(option.entry);
-      const detail = optionDetailHTML(option, mode);
-      assert.ok(detail.length > 0);
-      if (mode === 'translation') {
-        assert.match(detail, /quiz-option-hanzi/);
-        assert.match(detail, /quiz-option-pinyin/);
+      if (mode !== 'pinyin') {
+        assert.ok(option.entry);
+        const detail = optionDetailHTML(option, mode);
+        assert.ok(detail.length > 0);
+        if (mode === 'translation') {
+          assert.match(detail, /quiz-option-hanzi/);
+          assert.match(detail, /quiz-option-pinyin/);
+        }
+      } else if (option.correct) {
+        assert.ok(option.entry);
+        assert.ok(optionDetailHTML(option, mode).length > 0);
       }
     }
   }
