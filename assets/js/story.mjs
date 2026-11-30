@@ -1,5 +1,6 @@
 // Story Generator UI controller and interactive comprehension quiz
 import { generateStoryWithAI } from "./story-ai.mjs";
+import { createSpeechPlayer } from "./audio.mjs";
 import { storyThemes, pickRandomThemes } from "../../data/story-themes.mjs";
 
 const PRESET_THEME_COUNT = 5;
@@ -97,6 +98,12 @@ export function initStoryView() {
   const activeHanziEl = document.getElementById("sentence-active-hanzi");
   const activePinyinEl = document.getElementById("sentence-active-pinyin");
   const activeEnglishEl = document.getElementById("sentence-active-english");
+  const sentencePlayBtn = document.getElementById("sentence-play-btn");
+  const speechStatusEl = document.getElementById("story-speech-status");
+
+  const storySpeech = createSpeechPlayer();
+  const cleanSpeechText = (text) => String(text || "").replace(/\*\*/g, "").trim();
+  let currentParagraphs = [];
 
   // Toggles
   const togglePinyinBtn = document.getElementById("story-toggle-pinyin");
@@ -120,6 +127,8 @@ export function initStoryView() {
   let userAnswers = {};
 
   function updateViewMode(paragraphMode) {
+    storySpeech.stopSpeech();
+    if (speechStatusEl) speechStatusEl.textContent = "";
     isParagraphMode = Boolean(paragraphMode);
     if (toggleViewModeBtn) {
       toggleViewModeBtn.textContent = isParagraphMode
@@ -167,6 +176,8 @@ export function initStoryView() {
 
   function nextSentence() {
     if (currentSentenceIndex < allSentences.length - 1) {
+      storySpeech.stopSpeech();
+      if (speechStatusEl) speechStatusEl.textContent = "";
       currentSentenceIndex++;
       renderActiveSentence();
     }
@@ -174,6 +185,8 @@ export function initStoryView() {
 
   function prevSentence() {
     if (currentSentenceIndex > 0) {
+      storySpeech.stopSpeech();
+      if (speechStatusEl) speechStatusEl.textContent = "";
       currentSentenceIndex--;
       renderActiveSentence();
     }
@@ -217,6 +230,8 @@ export function initStoryView() {
 
   function showSetupScreen() {
     stopLoadingTimer();
+    storySpeech.stopSpeech();
+    if (speechStatusEl) speechStatusEl.textContent = "";
     if (setupPage) setupPage.hidden = false;
     if (loadingPage) loadingPage.hidden = true;
     if (readerPage) readerPage.hidden = true;
@@ -255,16 +270,36 @@ export function initStoryView() {
   }
 
   function renderParagraphs(paragraphs) {
+    currentParagraphs = Array.isArray(paragraphs) ? paragraphs.slice() : [];
     if (!paragraphsContainer) return;
     paragraphsContainer.innerHTML = "";
-    for (const pText of paragraphs) {
+    if (currentParagraphs.length > 0) {
+      const bar = document.createElement("div");
+      bar.className = "story-audio-bar";
+      bar.innerHTML = `
+        <button type="button" class="story-audio-btn" data-story-play="all">🔊 Play full story</button>
+        <button type="button" class="story-audio-btn story-audio-stop" data-story-stop="1">⏹ Stop</button>
+      `;
+      paragraphsContainer.appendChild(bar);
+    }
+    currentParagraphs.forEach((pText, idx) => {
+      const row = document.createElement("div");
+      row.className = "story-paragraph-row";
+      const playBtn = document.createElement("button");
+      playBtn.type = "button";
+      playBtn.className = "story-para-play-btn";
+      playBtn.dataset.storyPlayPara = String(idx);
+      playBtn.setAttribute("aria-label", `Play paragraph ${idx + 1}`);
+      playBtn.textContent = "🔊";
       const p = document.createElement("p");
       p.className = "story-paragraph";
       p.setAttribute("lang", "zh-Hans");
       const html = pText.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
       p.innerHTML = html;
-      paragraphsContainer.appendChild(p);
-    }
+      row.appendChild(playBtn);
+      row.appendChild(p);
+      paragraphsContainer.appendChild(row);
+    });
   }
 
   function renderGrammar(grammarPoints) {
@@ -582,6 +617,37 @@ export function initStoryView() {
 
   if (nextSentenceBtn) {
     nextSentenceBtn.addEventListener("click", nextSentence);
+  }
+
+  if (sentencePlayBtn) {
+    sentencePlayBtn.addEventListener("click", () => {
+      const sent = allSentences[currentSentenceIndex];
+      const text = cleanSpeechText(sent?.hanzi);
+      if (text) storySpeech.playSpeech(text, speechStatusEl);
+    });
+  }
+
+  if (paragraphsContainer) {
+    paragraphsContainer.addEventListener("click", (e) => {
+      const stopBtn = e.target.closest?.("[data-story-stop]");
+      if (stopBtn) {
+        storySpeech.stopSpeech();
+        if (speechStatusEl) speechStatusEl.textContent = "";
+        return;
+      }
+      const playAllBtn = e.target.closest?.("[data-story-play='all']");
+      if (playAllBtn) {
+        const fullText = currentParagraphs.map(cleanSpeechText).filter(Boolean).join(" ");
+        if (fullText) storySpeech.playSpeech(fullText, speechStatusEl);
+        return;
+      }
+      const playParaBtn = e.target.closest?.("[data-story-play-para]");
+      if (playParaBtn) {
+        const idx = Number(playParaBtn.dataset.storyPlayPara);
+        const text = cleanSpeechText(currentParagraphs[idx]);
+        if (text) storySpeech.playSpeech(text, speechStatusEl);
+      }
+    });
   }
 
   if (togglePinyinBtn) {

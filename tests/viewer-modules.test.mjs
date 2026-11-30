@@ -147,6 +147,8 @@ test('quiz setup provides 3-tab menu, vocabulary modes including AI sentence bla
   assert.doesNotMatch(html, /name="quiz-type"\s+value="sentence-ai"/);
   assert.match(html, /id="quiz-mode-all"/);
   assert.match(html, /id="quiz-mode-clear"/);
+  assert.match(html, /id="sentence-play-btn"/);
+  assert.match(html, /id="story-speech-status"/);
 });
 
 test('all vocabulary quiz modes still generate one correct answer from selected words', () => {

@@ -711,7 +711,7 @@ export function initQuiz({
               return `<button type="button" class="quiz-option" data-option="${i}"><span class="quiz-option-text">${esc(o.text)}</span>${detail ? `<span class="quiz-option-detail" hidden style="display: none;">${detail}</span>` : ""}</button>`;
             })
             .join("")}</div>`;
-    quizBody.innerHTML = `<p class="quiz-prompt-label">${label}</p><div class="quiz-prompt">${esc(question.prompt)}</div>${hints}${answerArea}<p class="quiz-feedback" aria-live="polite"></p><div id="quiz-pinyin-audio" hidden><button type="button" class="grammar-speak-btn" data-vocab-speak="1">🔊 Play</button></div><div id="quiz-sentence-explain" class="grammar-quiz-card" hidden></div>`;
+    quizBody.innerHTML = `<p class="quiz-prompt-label">${label}</p><div class="quiz-prompt">${esc(question.prompt)}</div>${hints}${answerArea}<p class="quiz-feedback" aria-live="polite"></p><div id="quiz-vocab-audio" hidden><button type="button" class="grammar-speak-btn" data-vocab-speak="1">🔊 Play</button></div><div id="quiz-sentence-explain" class="grammar-quiz-card" hidden></div>`;
     if (isTextMode) {
       (quizBody.querySelector("[data-vocab-blank='0']") ||
         quizBody.querySelector("#quiz-text-answer"))?.focus();
@@ -1097,8 +1097,8 @@ export function initQuiz({
   }
 
   function renderSentenceExplainCard(question) {
-    if (question.mode === "pinyin" && question.entry?.[0]) {
-      const audioWrap = quizBody.querySelector("#quiz-pinyin-audio");
+    if (question.mode !== "sentence" && question.entry?.[0]) {
+      const audioWrap = quizBody.querySelector("#quiz-vocab-audio");
       if (audioWrap) audioWrap.hidden = false;
       return;
     }
@@ -1639,8 +1639,8 @@ export function initQuiz({
         const reference = !isEnZh
           ? `${item.pinyin ? `<span lang="zh-Latn">${esc(item.pinyin)}</span> · ` : ""}${esc(item.english)}`
           : `<span lang="zh-Hans">${esc(item.hanzi)}</span>${item.pinyin ? ` · <span lang="zh-Latn">${esc(item.pinyin)}</span>` : ""}`;
-        const replayBtn = isSpoken
-          ? `<button type="button" class="translate-replay-btn" data-translate-replay="${i}">🔊 Replay</button>`
+        const replayBtn = item.hanzi
+          ? `<button type="button" class="translate-replay-btn" data-translate-replay="${i}">🔊 ${isSpoken ? "Replay" : "Play"}</button>`
           : "";
         const modeLabel = DIRECTION_LABELS[dir] || "";
         const wordLine = u?.entries?.length
