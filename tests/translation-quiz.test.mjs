@@ -590,3 +590,109 @@ test("buildAISentenceBlankQuestion builds separate options per blank and support
     "reused sentence uses a previously unblanked word position",
   );
 });
+
+test("buildAISentenceBlankQuestion enforces word boundaries, priority-first blanking, direct-neighbor exclusion, and safe pinyin hints", async () => {
+  const { buildAISentenceBlankQuestion } = await import(
+    "../assets/js/translation-quiz.mjs"
+  );
+  const { flashcardKey } = await import("../assets/js/flashcard-model.mjs");
+  const NOW = 1_700_000_000_000;
+
+  const vocab = [
+    ["商", "shāng", "noun", "commerce", "hsk-2"],
+    ["店", "diàn", "noun", "shop", "hsk-1"],
+    ["商店", "shāngdiàn", "noun", "shop, store", "hsk-1"],
+    ["大", "dà", "adjective", "big", "hsk-1"],
+    ["大学", "dàxué", "noun", "university", "hsk-1"],
+    ["大学生", "dàxuéshēng", "noun", "university student", "hsk-1"],
+    ["书", "shū", "noun", "book", "hsk-1"],
+    ["医院", "yīyuàn", "noun", "hospital", "hsk-1"],
+    ["学校", "xuéxiào", "noun", "school", "hsk-1"],
+    ["饭馆", "fànguǎn", "noun", "restaurant", "hsk-2"],
+  ];
+
+  // 1. Word boundary: suggested "大学" must NOT bisect "大学生" into "____ 生",
+  // and 1-char DUE_HARD word "书" is prioritized over 2-char EASY word "商店".
+  const flashcardMap = new Map([
+    [
+      flashcardKey(vocab[2]), // 商店 -> EASY (future due)
+      {
+        key: flashcardKey(vocab[2]),
+        reviews: 4,
+        dueAt: NOW + 7 * 86_400_000,
+        easeFactor: 2.6,
+        lastResult: "remembered",
+      },
+    ],
+    [
+      flashcardKey(vocab[6]), // 书 -> DUE_HARD (overdue)
+      {
+        key: flashcardKey(vocab[6]),
+        reviews: 2,
+        dueAt: NOW - 1000,
+        easeFactor: 2.3,
+        lastResult: "remembered",
+      },
+    ],
+  ]);
+
+  // Single-blank pick (rng = 0.99 => wantTwo is false)
+  const qPriority = buildAISentenceBlankQuestion(
+    {
+      hanzi: "这个大学生去商店买书。",
+      pinyin: "Zhège dàxuéshēng qù shāngdiàn mǎi shū.",
+      english: "This university student goes to the store to buy books.",
+      words: [vocab[4], vocab[2], vocab[6]], // 大学 (should NOT match inside 大学生), 商店, 书
+      wordsUsed: [],
+    },
+    {
+      words: vocab,
+      wordLevels: ["hsk-1", "hsk-2"],
+      flashcardMap,
+      now: NOW,
+      rng: () => 0.99,
+    },
+  );
+  assert.ok(qPriority);
+  assert.deepEqual(qPriority.blanks, ["书"], "DUE_HARD 1-char word beats EASY 2-char word");
+  assert.doesNotMatch(qPriority.prompt, /____\s*生/, "never bisects 大学生");
+
+  // 2. Direct-neighbor exclusion: when "商店" is blanked, neither "商" nor "店" appears as a distractor
+  const qStore = buildAISentenceBlankQuestion(
+    {
+      hanzi: "我今天去商店。",
+      pinyin: "Wǒ jīntiān qù shāngdiàn.",
+      english: "I go to the store today.",
+      words: [vocab[2]],
+      wordsUsed: ["商店"],
+    },
+    {
+      words: vocab,
+      wordLevels: ["hsk-1", "hsk-2"],
+      rng: () => 0.5,
+    },
+  );
+  assert.ok(qStore);
+  assert.deepEqual(qStore.blanks, ["商店"]);
+  const optionTexts = qStore.blankOptions[0].map((o) => o.text);
+  assert.ok(!optionTexts.includes("商"), "direct neighbor 商 excluded");
+  assert.ok(!optionTexts.includes("店"), "direct neighbor 店 excluded");
+
+  // 3. Unaligned pinyin hides pinyinHint ("") instead of leaking unmasked pinyin
+  const qBadPinyin = buildAISentenceBlankQuestion(
+    {
+      hanzi: "我今天去商店。",
+      pinyin: "invalid pinyin string",
+      english: "I go to the store today.",
+      words: [vocab[2]],
+      wordsUsed: ["商店"],
+    },
+    {
+      words: vocab,
+      wordLevels: ["hsk-1", "hsk-2"],
+      rng: () => 0.5,
+    },
+  );
+  assert.ok(qBadPinyin);
+  assert.equal(qBadPinyin.pinyinHint, "");
+});

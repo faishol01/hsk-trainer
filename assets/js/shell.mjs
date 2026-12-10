@@ -46,13 +46,16 @@ export function initFeatureShell() {
     quiz,
     grammar,
     storyController,
-    pendingStatsEntry = null;
+    pendingStatsEntry = null,
+    pendingExplorerWordId = null;
   let explorerStarted = false,
     explorerController,
     vendorPromise;
   const cloudReady = ensureCloudSync();
   function navigate(feature = "home", entry = null) {
     pendingStatsEntry = feature === "statistics" ? entry : null;
+    pendingExplorerWordId =
+      feature === "explorer" && typeof entry === "number" ? entry : null;
     const hash = feature === "home" ? "#home" : "#" + feature;
     if (location.hash === hash) render();
     else location.hash = hash;
@@ -64,6 +67,7 @@ export function initFeatureShell() {
           common = module.ensureFeatures({
             onHome: () => navigate(),
             onStatistics: (entry) => navigate("statistics", entry),
+            onExploreWord: (wordId) => navigate("explorer", wordId),
           });
           return common;
         })
@@ -160,10 +164,10 @@ export function initFeatureShell() {
         if (token !== generation) return;
         if (feature === "explorer") {
           if (!explorerStarted) {
-            const [module, mobile, relations, source] = await Promise.all([
+            const [module, mobile, explorerIndex, source] = await Promise.all([
               import("./app.mjs"),
               import("./mobile.mjs"),
-              shared.ensureRelationships(),
+              shared.ensureExplorerConnections(),
               shared.ensureSentences(),
               loadVendor(),
             ]);
@@ -172,12 +176,21 @@ export function initFeatureShell() {
             explorerStarted = true;
             module.startApp({
               features: shared,
-              relations,
+              relations: explorerIndex.wordRelations,
+              explorerIndex,
               source,
               onReady(controller) {
                 explorerController = controller;
-                if (active === "explorer")
-                  requestAnimationFrame(() => controller.redraw());
+                if (active === "explorer") {
+                  const targetWordId = pendingExplorerWordId;
+                  pendingExplorerWordId = null;
+                  requestAnimationFrame(() => {
+                    controller.redraw();
+                    if (typeof targetWordId === "number") {
+                      controller.selectWord?.(targetWordId);
+                    }
+                  });
+                }
               },
               onError(error) {
                 if (active === "explorer")
@@ -188,7 +201,14 @@ export function initFeatureShell() {
             });
           } else {
             if (!ready()) return;
-            requestAnimationFrame(() => explorerController?.redraw());
+            const targetWordId = pendingExplorerWordId;
+            pendingExplorerWordId = null;
+            requestAnimationFrame(() => {
+              explorerController?.redraw();
+              if (typeof targetWordId === "number") {
+                explorerController?.selectWord?.(targetWordId);
+              }
+            });
           }
         } else if (feature === "statistics") {
           if (!ready()) return;

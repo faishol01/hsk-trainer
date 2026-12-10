@@ -7,7 +7,11 @@ import {
   normalizePinyinInput,
   generateTonalDistractors,
   parseCharacterRelationshipsTSV,
+  parseCharacterShapeWeights,
   buildPinyinDistractors,
+  matchesPinyinTextAnswer,
+  segmentHanziSpans,
+  maskSentencePinyin,
 } from "../assets/js/pinyin-utils.mjs";
 
 test("applyTone places tone marks following standard Hanyu Pinyin rules", () => {
@@ -69,6 +73,26 @@ test("parseCharacterRelationshipsTSV parses real character-relationships.tsv wit
   assert.ok(map.get("七")?.get("切") >= 6);
   // Undirected lookup works in reverse too
   assert.ok(map.get("切")?.get("七") >= 6);
+
+  // Compact character-shape-weights.json produces identical undirected weights at <20% file size
+  const weightsRaw = fs.readFileSync(
+    new URL("../data/character-shape-weights.json", import.meta.url),
+    "utf8",
+  );
+  assert.ok(
+    Buffer.byteLength(weightsRaw) < Buffer.byteLength(tsv) * 0.25,
+    "compact shape weights JSON is >75% smaller than character-relationships.tsv",
+  );
+  const compactMap = parseCharacterShapeWeights(JSON.parse(weightsRaw));
+  assert.equal(compactMap.size, map.size);
+  for (const [ch, neighbors] of map.entries()) {
+    const compactNeighbors = compactMap.get(ch);
+    assert.ok(compactNeighbors, `missing char ${ch}`);
+    assert.equal(compactNeighbors.size, neighbors.size);
+    for (const [other, w] of neighbors.entries()) {
+      assert.equal(compactNeighbors.get(other), w);
+    }
+  }
 });
 
 test("buildPinyinDistractors builds all 3 hard-to-distinguish distractor set templates", () => {
@@ -173,4 +197,59 @@ test("buildPinyinDistractors builds all 3 hard-to-distinguish distractor set tem
   assert.ok(seenTemplates.has("all-tone"), "rotates through all-tone");
   assert.ok(seenTemplates.has("tone-and-confusable-pair"), "rotates through tone-and-confusable-pair");
   assert.ok(seenTemplates.has("confusable-with-tones"), "rotates through confusable-with-tones");
+});
+
+test("matchesPinyinTextAnswer accepts bu4 and yi1 citation tones alongside sandhi forms without false positives", () => {
+  const buKeQi = ["不客气", "bú kèqi", "", "you're welcome", "hsk-1"];
+  const buYao = ["不要", "búyào", "adverb", "don't", "hsk-1"];
+  const buHao = ["不好", "bùhǎo", "adj", "not good", "hsk-1"];
+  const yiQi = ["一起", "yìqǐ", "adverb", "together", "hsk-2"];
+  const yiDing = ["一定", "yídìng", "adverb", "definitely", "hsk-3"];
+  const yiXiaCitation = ["一下", "yīxià", "classifier", "a bit", "hsk-2"];
+  const yiYuan = ["医院", "yīyuàn", "noun", "hospital", "hsk-1"];
+
+  assert.equal(matchesPinyinTextAnswer("bú kèqi", buKeQi), true);
+  assert.equal(matchesPinyinTextAnswer("bu4 ke4qi", buKeQi), true);
+  assert.equal(matchesPinyinTextAnswer("bùkèqi", buKeQi), true);
+  assert.equal(matchesPinyinTextAnswer("bu4yao4", buYao), true);
+  assert.equal(matchesPinyinTextAnswer("bu2yao4", buYao), true);
+  assert.equal(matchesPinyinTextAnswer("bu3yao4", buYao), false);
+  assert.equal(matchesPinyinTextAnswer("bu2hao3", buHao), false, "不 does not become tone 2 before tone 3");
+
+  assert.equal(matchesPinyinTextAnswer("yi1qi3", yiQi), true);
+  assert.equal(matchesPinyinTextAnswer("yi4qi3", yiQi), true);
+  assert.equal(matchesPinyinTextAnswer("yi2qi3", yiQi), false);
+  assert.equal(matchesPinyinTextAnswer("yi1ding4", yiDing), true);
+  assert.equal(matchesPinyinTextAnswer("yi2ding4", yiDing), true);
+  assert.equal(matchesPinyinTextAnswer("yi2xia4", yiXiaCitation), true);
+  assert.equal(matchesPinyinTextAnswer("yi2yuan4", yiYuan), false, "医 is not 一 and cannot take sandhi tone 2");
+});
+
+test("segmentHanziSpans and maskSentencePinyin align by full word and syllable boundaries", () => {
+  const known = new Set(["大学", "大学生", "他", "是"]);
+  const seg = segmentHanziSpans("他是大学生。", known);
+  assert.equal(seg.tokenSet.has("大学生"), true);
+  assert.equal(seg.tokenSet.has("大学"), false, "greedy longest-match protects compound 大学生");
+
+  // Syllable alignment: "shí" (tone 2) must not mask "shì" (tone 4) or "shī" inside "lǎoshī"
+  const maskedShi = maskSentencePinyin(
+    "Tā shì lǎoshī, yǒu shí běn shū.",
+    [{ entry: ["十", "shí", "num", "ten", "hsk-1"], at: 9 }],
+    { zh: "他是老师，有十本书。" },
+  );
+  assert.equal(maskedShi, "Tā shì lǎoshī, yǒu ____ běn shū.");
+
+  // Syllable alignment: "yī" must not mask "yi" inside "Diànyǐng"
+  const maskedYi = maskSentencePinyin(
+    "Diànyǐng hěn hǎo, yī gè rén kàn.",
+    [{ entry: ["一", "yī", "num", "one", "hsk-1"], at: 6 }],
+    { zh: "电影很好，一个人看。" },
+  );
+  assert.equal(maskedYi, "Diànyǐng hěn hǎo, ____ gè rén kàn.");
+
+  // Failed alignment returns null so UI hides the pinyin hint instead of leaking the answer
+  assert.equal(
+    maskSentencePinyin("Completely unrelated pinyin", [["苹果", "píngguǒ"]]),
+    null,
+  );
 });

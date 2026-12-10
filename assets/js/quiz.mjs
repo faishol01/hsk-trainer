@@ -8,11 +8,33 @@ import { quizToQ } from "./flashcard-model.mjs";
 import { createSpeechPlayer, speakWithWebSpeech } from "./audio.mjs";
 import {
   buildPinyinDistractors,
+  maskSentencePinyin,
+  matchesPinyinTextAnswer,
   normalizePinyinInput,
   parseCharacterRelationshipsTSV,
+  parseCharacterShapeWeights,
+  segmentHanziSpans,
   splitPinyinSyllables,
 } from "./pinyin-utils.mjs";
-import { classifyWordPriority, orderByPriority } from "./quiz-priority.mjs";
+import {
+  PRIORITY_TIER,
+  classifyWordPriority,
+  orderByPriority,
+} from "./quiz-priority.mjs";
+import {
+  buildExplorerConnectionIndex,
+  ensureWordNeighborSets,
+  inspectDistractorDatasetSignals,
+  isDirectWordConnectionNeighbor,
+} from "./relationships.mjs";
+import { renderWordConnectionsReview } from "./word-connections-ui.mjs";
+
+export const RECENT_COOLDOWN_WINDOW = 6;
+
+const cleanHanzi = (s) =>
+  String(s || "")
+    .replace(/\d+$/, "")
+    .trim();
 
 const normalizeHanziAnswer = (s) =>
   String(s || "")
@@ -20,11 +42,98 @@ const normalizeHanziAnswer = (s) =>
     .replace(/\d+$/, "")
     .replace(/[\s\p{P}\p{S}]+/gu, "");
 
+const normalizeMeaningPrompt = (s) =>
+  String(s || "")
+    .normalize("NFKC")
+    .trim()
+    .toLowerCase()
+    .replace(/\s+/g, " ");
+
+export function filterWithCooldown(
+  pool,
+  previous = -1,
+  recentIds = null,
+  maxWindow = RECENT_COOLDOWN_WINDOW,
+) {
+  if (!Array.isArray(pool) || pool.length <= 1) return pool || [];
+  const poolSet = new Set(pool);
+  const orderedRecent = [];
+  const seen = new Set();
+  const pushId = (id) => {
+    if (typeof id === "number" && id >= 0 && poolSet.has(id) && !seen.has(id)) {
+      seen.add(id);
+      orderedRecent.push(id);
+    }
+  };
+  pushId(previous);
+  if (Array.isArray(recentIds)) {
+    for (const id of recentIds) pushId(id);
+  }
+  if (!orderedRecent.length) return pool;
+  const cap = Math.min(
+    maxWindow,
+    orderedRecent.length,
+    Math.max(1, pool.length - 3),
+  );
+  const excluded = new Set(orderedRecent.slice(0, cap));
+  const filtered = pool.filter((i) => !excluded.has(i));
+  return filtered.length ? filtered : pool;
+}
+
+export function matchesCharacterTextAnswer(
+  userInput,
+  promptMeaning,
+  targetEntry,
+  allEntries = [],
+) {
+  const normInput = normalizeHanziAnswer(userInput);
+  if (!normInput) return false;
+  if (targetEntry?.[0] && normInput === normalizeHanziAnswer(targetEntry[0])) {
+    return true;
+  }
+  const targetMeaning = normalizeMeaningPrompt(promptMeaning);
+  if (!targetMeaning) return false;
+  return (allEntries || []).some(
+    (entry) =>
+      entry?.[0] &&
+      normalizeMeaningPrompt(entry[3]) === targetMeaning &&
+      normalizeHanziAnswer(entry[0]) === normInput,
+  );
+}
+
+export function scoreQuizEntries({
+  entries = [],
+  blankResults = null,
+  isCorrect = false,
+  responseTime = 0,
+  hintUsed = false,
+  answerType = "multipleChoice",
+} = {}) {
+  return (entries || []).map((entry, idx) => {
+    const entryCorrect =
+      Array.isArray(blankResults) && idx < blankResults.length
+        ? Boolean(blankResults[idx])
+        : Boolean(isCorrect);
+    const qScore = quizToQ({
+      correct: entryCorrect,
+      time: responseTime,
+      usedHint: hintUsed,
+      type: answerType,
+    });
+    return { entry, correct: entryCorrect, qScore };
+  });
+}
+
 export function makeQuizEngine(
   data,
   neighborSets,
-  { getCharShapeMap = () => null } = {},
+  {
+    getCharShapeMap = () => null,
+    getWordThemeMap = () => null,
+    getWordRadicalMap = () => null,
+  } = {},
 ) {
+  const effectiveNeighbors = ensureWordNeighborSets(data, neighborSets);
   const readings = new Map();
   data.forEach((d) => {
     if (!readings.has(d[0])) readings.set(d[0], new Set());
@@ -53,11 +162,25 @@ export function makeQuizEngine(
           ].includes(x),
       ),
     );
+  const extractPos = (s) =>
+    new Set(String(s || "").toLowerCase().match(/[a-z]+/g) || []);
   const textTokens = data.map((d) => tokens(d[3]));
-  const choose = (arr) => arr[Math.floor(Math.random() * arr.length)];
-  const shuffle = (arr) => {
+  const posTags = data.map((d) => extractPos(d[2]));
+  const cleanWords = data.map((d) => cleanHanzi(d[0]));
+  const sharesPos = (i, j) =>
+    posTags[i].size > 0 &&
+    posTags[j].size > 0 &&
+    [...posTags[i]].some((t) => posTags[j].has(t));
+  const isDirectNeighbor = (i, j) =>
+    isDirectWordConnectionNeighbor(i, j, {
+      neighborSets: effectiveNeighbors,
+      cleanWords,
+    });
+  const chooseWith = (arr, rng = Math.random) =>
+    arr[Math.floor(rng() * arr.length)];
+  const shuffleWith = (arr, rng = Math.random) => {
     for (let i = arr.length - 1; i > 0; i--) {
-      let j = Math.floor(Math.random() * (i + 1));
+      let j = Math.floor(rng() * (i + 1));
       [arr[i], arr[j]] = [arr[j], arr[i]];
     }
     return arr;
@@ -69,22 +192,61 @@ export function makeQuizEngine(
         ? d[0].trim()
         : d[1].trim();
   }
-  function score(i, j, mode) {
+  function score(
+    i,
+    j,
+    mode,
+    rng = Math.random,
+    { themeMap = null, radicalMap = null } = {},
+  ) {
     let a = data[i],
       b = data[j],
-      score = neighborSets[i].has(j) ? 7 : 0;
-    if (a[4] === b[4]) score += 1.5;
-    if (a[0] !== b[0] && [...a[0]].some((c) => b[0].includes(c))) score += 2;
+      s = 0;
+    if (a[4] === b[4]) s += 1.5;
+    if (sharesPos(i, j)) s += 2.5;
+    else if (posTags[i].size === 0 && posTags[j].size === 0) s += 1;
+
+    // Score indirect (2-hop) word connections, shared themes, and shared radicals
+    const datasetSignals = inspectDistractorDatasetSignals({
+      aIdx: i,
+      bIdx: j,
+      neighborSets: effectiveNeighbors,
+      cleanWords,
+      wordThemeMap: themeMap,
+      wordRadicalMap: radicalMap,
+    });
+    s += datasetSignals.totalBonus;
+
+    if (
+      mode === "character" &&
+      cleanWords[i].length > 0 &&
+      cleanWords[i].length === cleanWords[j].length
+    ) {
+      s += 2;
+    }
     let ap = strip(a[1]),
       bp = strip(b[1]);
     if (ap && bp) {
-      if (ap === bp) score += mode === "pinyin" ? 16 : 4;
-      else if (ap.slice(0, 2) === bp.slice(0, 2)) score += 2;
+      if (ap === bp) s += mode === "pinyin" ? 16 : 4;
+      else if (ap.slice(0, 2) === bp.slice(0, 2)) s += 2;
     }
     let overlap = 0;
     for (const x of textTokens[i]) if (textTokens[j].has(x)) overlap++;
-    score += Math.min(overlap, 3) * 3;
-    return score + Math.random() * 1.8;
+    if (overlap > 0) {
+      const minSize = Math.max(
+        1,
+        Math.min(textTokens[i].size, textTokens[j].size),
+      );
+      if (mode === "translation") {
+        // Penalize overlapping English gloss tokens to avoid near-synonym ambiguity
+        s -= overlap * 4;
+      } else if (overlap / minSize >= 0.5) {
+        s -= overlap * 4;
+      } else {
+        s += 1.5;
+      }
+    }
+    return s + rng() * 1.5;
   }
   const pinyinLookup = new Map();
   data.forEach((d, idx) => {
@@ -99,11 +261,22 @@ export function makeQuizEngine(
       flashcardMap = null,
       wordProgressMap = null,
       charShapeMap = null,
+      wordThemeMap = null,
+      wordRadicalMap = null,
+      recentIds = null,
       now = Date.now(),
       rng = Math.random,
     } = {},
   ) {
-    if (mode === "mix") mode = choose(["translation", "character", "pinyin"]);
+    const activeThemeMap = wordThemeMap || getWordThemeMap?.() || null;
+    const activeRadicalMap = wordRadicalMap || getWordRadicalMap?.() || null;
+    const scoreMeta = {
+      themeMap: activeThemeMap,
+      radicalMap: activeRadicalMap,
+    };
+    if (mode === "mix") {
+      mode = chooseWith(["translation", "character", "pinyin"], rng);
+    }
     const pool = eligible.filter(
       (i) =>
         data[i][0] &&
@@ -112,7 +285,7 @@ export function makeQuizEngine(
         (mode === "character" || readings.get(data[i][0]).size === 1),
     );
     if (pool.length < 4) return null;
-    const baseCandidates = pool.filter((i) => i !== previous);
+    const baseCandidates = filterWithCooldown(pool, previous, recentIds);
     const candidates =
       flashcardMap || wordProgressMap
         ? orderByPriority(
@@ -125,7 +298,7 @@ export function makeQuizEngine(
               }),
             rng,
           )
-        : shuffle(baseCandidates);
+        : shuffleWith(baseCandidates.slice(), rng);
     for (const id of candidates) {
       let correct = answer(data[id], mode),
         seen = new Set([correct.toLocaleLowerCase()]);
@@ -136,9 +309,15 @@ export function makeQuizEngine(
         // same/shared syllables from another word, and visually similar character shapes
         const targetSylCount = splitPinyinSyllables(correct).length;
         const mixed = buildPinyinDistractors(data[id], {
-          poolEntries: pool.map((idx) => ({ idx, entry: data[idx] })),
+          targetIdx: id,
+          poolEntries: pool
+            .filter((idx) => idx === id || !isDirectNeighbor(id, idx))
+            .map((idx) => ({ idx, entry: data[idx] })),
           pinyinLookup,
           charShapeMap: charShapeMap || getCharShapeMap?.() || null,
+          neighborSets: effectiveNeighbors,
+          wordThemeMap: activeThemeMap,
+          wordRadicalMap: activeRadicalMap,
           count: 3,
           rng,
         });
@@ -149,23 +328,29 @@ export function makeQuizEngine(
           options.push(opt);
           if (options.length === 4) break;
         }
-        // Fallback: same-syllable-count real words if needed
+        // Fallback: same-syllable-count real words if needed (excluding direct neighbors)
         if (options.length < 4) {
           const sameLen = pool
             .filter(
               (j) =>
                 j !== id &&
                 data[j][0] !== data[id][0] &&
+                !isDirectNeighbor(id, j) &&
                 splitPinyinSyllables(data[j][1]).length === targetSylCount,
             )
-            .map((j) => ({ j, s: score(id, j, mode) }))
+            .map((j) => ({ j, s: score(id, j, mode, rng, scoreMeta) }))
             .sort((a, b) => b.s - a.s);
           for (const item of sameLen) {
             const value = answer(data[item.j], mode),
               key = value.toLocaleLowerCase();
             if (!seen.has(key)) {
               seen.add(key);
-              options.push({ id: item.j, text: value, correct: false, entry: data[item.j] });
+              options.push({
+                id: item.j,
+                text: value,
+                correct: false,
+                entry: data[item.j],
+              });
               if (options.length === 4) break;
             }
           }
@@ -178,13 +363,14 @@ export function makeQuizEngine(
             (j) =>
               j !== id &&
               data[j][0] !== data[id][0] &&
+              !isDirectNeighbor(id, j) &&
               (mode !== "character" ||
                 data[j][3].trim().toLowerCase() !==
                   data[id][3].trim().toLowerCase()) &&
               answer(data[j], mode).toLocaleLowerCase() !==
                 correct.toLocaleLowerCase(),
           )
-          .map((j) => ({ j, s: score(id, j, mode) }))
+          .map((j) => ({ j, s: score(id, j, mode, rng, scoreMeta) }))
           .sort((a, b) => b.s - a.s);
         for (const item of distractors) {
           let value = answer(data[item.j], mode),
@@ -206,7 +392,7 @@ export function makeQuizEngine(
           id,
           mode,
           prompt: mode === "character" ? data[id][3] : data[id][0],
-          options: shuffle(options),
+          options: shuffleWith(options, rng),
           entry: data[id],
         };
     }
@@ -215,18 +401,46 @@ export function makeQuizEngine(
   return { question };
 }
 
-export function makeSentenceQuiz(data, neighborSets, sentenceData) {
+export function makeSentenceQuiz(
+  data,
+  neighborSets,
+  sentenceData,
+  {
+    getWordThemeMap = () => null,
+    getWordRadicalMap = () => null,
+  } = {},
+) {
+  const effectiveNeighbors = ensureWordNeighborSets(data, neighborSets);
   const readingCounts = new Map();
   const wordsByChar = new Map();
+  const knownTerms = new Set();
+  let maxLexLen = 1;
   data.forEach((d) => {
     if (!readingCounts.has(d[0])) readingCounts.set(d[0], new Set());
     readingCounts.get(d[0]).add(d[1].toLowerCase().trim());
     if (!wordsByChar.has(d[0])) wordsByChar.set(d[0], d);
+    const term = cleanHanzi(d[0]);
+    if (term) {
+      knownTerms.add(term);
+      if (term.length > maxLexLen) maxLexLen = term.length;
+    }
   });
-  const choose = (a) => a[Math.floor(Math.random() * a.length)];
-  const shuffle = (a) => {
+  const extractPos = (s) =>
+    new Set(String(s || "").toLowerCase().match(/[a-z]+/g) || []);
+  const posTags = data.map((d) => extractPos(d[2]));
+  const cleanWords = data.map((d) => cleanHanzi(d[0]));
+  const sharesPos = (i, j) =>
+    posTags[i].size > 0 &&
+    posTags[j].size > 0 &&
+    [...posTags[i]].some((t) => posTags[j].has(t));
+  const isDirectNeighbor = (i, j) =>
+    isDirectWordConnectionNeighbor(i, j, {
+      neighborSets: effectiveNeighbors,
+      cleanWords,
+    });
+  const shuffleWith = (a, rng = Math.random) => {
     for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
+      const j = Math.floor(rng() * (i + 1));
       [a[i], a[j]] = [a[j], a[i]];
     }
     return a;
@@ -237,47 +451,25 @@ export function makeSentenceQuiz(data, neighborSets, sentenceData) {
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
       .replace(/[^a-z]/g, "");
-  function pinyinHint(pinyin, entries) {
-    const chars = [...pinyin],
-      map = [],
-      flat = [];
-    chars.forEach((c, i) => {
-      for (const a of norm(c)) {
-        flat.push(a);
-        map.push(i);
-      }
-    });
-    let text = flat.join(""),
-      spans = [];
-    for (const entry of entries) {
-      let term = norm(entry[1]);
-      if (!term || !text.includes(term)) return null;
-      let pos = 0;
-      while ((pos = text.indexOf(term, pos)) !== -1) {
-        spans.push([map[pos], map[pos + term.length - 1]]);
-        pos += term.length;
-      }
-    }
-    let hidden = new Set();
-    for (let [a, b] of spans) for (let i = a; i <= b; i++) hidden.add(i);
-    let out = "",
-      was = false;
-    chars.forEach((c, i) => {
-      if (hidden.has(i)) {
-        if (!was) out += "____";
-        was = true;
-      } else {
-        out += c;
-        was = false;
-      }
-    });
-    return out;
+  function pinyinHint(pinyin, entries, zh = "") {
+    return maskSentencePinyin(pinyin, entries, { zh });
   }
   function question(
     eligible,
     previous = -1,
-    { flashcardMap = null, wordProgressMap = null, now = Date.now(), rng = Math.random } = {},
+    {
+      flashcardMap = null,
+      wordProgressMap = null,
+      wordThemeMap = null,
+      wordRadicalMap = null,
+      recentIds = null,
+      now = Date.now(),
+      rng = Math.random,
+    } = {},
   ) {
+    if (!sentenceData?.sentences || !sentenceData?.byWord) return null;
+    const activeThemeMap = wordThemeMap || getWordThemeMap?.() || null;
+    const activeRadicalMap = wordRadicalMap || getWordRadicalMap?.() || null;
     const pool = eligible.filter(
       (i) =>
         data[i][0] &&
@@ -287,47 +479,95 @@ export function makeSentenceQuiz(data, neighborSets, sentenceData) {
         sentenceData.byWord[data[i][0]]?.length,
     );
     if (pool.length < 4) return null;
-    const base = pool.filter((i) => i !== previous);
-    const all =
-      flashcardMap || wordProgressMap
-        ? orderByPriority(
-            base,
-            (i) => classifyWordPriority(data[i], { flashcardMap, wordProgressMap, now }),
-            rng,
-          )
-        : shuffle(base);
+    const poolByTerm = new Map();
+    for (const idx of pool) {
+      const term = cleanWords[idx];
+      if (term && !poolByTerm.has(term)) poolByTerm.set(term, idx);
+    }
+    const hasPriorityMaps = Boolean(flashcardMap || wordProgressMap);
+    const base = filterWithCooldown(pool, previous, recentIds);
+    const all = hasPriorityMaps
+      ? orderByPriority(
+          base,
+          (i) =>
+            classifyWordPriority(data[i], {
+              flashcardMap,
+              wordProgressMap,
+              now,
+            }),
+          rng,
+        )
+      : shuffleWith(base.slice(), rng);
     for (const id of all) {
       let target = data[id],
-        sentences = shuffle([...sentenceData.byWord[target[0]]]);
+        targetTerm = cleanWords[id],
+        sentences = shuffleWith([...sentenceData.byWord[target[0]]], rng);
       for (const sid of sentences) {
-        let row = sentenceData.sentences[sid],
-          zh = row[0],
-          at = zh.indexOf(target[0]);
+        let row = sentenceData.sentences[sid];
+        if (!row?.[0]) continue;
+        let zh = row[0];
+        const { spans, counts } = segmentHanziSpans(zh, knownTerms, maxLexLen);
+        if (counts.get(targetTerm) !== 1) continue;
+        const primarySpan = spans.find((sp) => sp.term === targetTerm);
+        if (!primarySpan) continue;
+        const at = primarySpan.at;
         if (
-          at < 0 ||
-          zh.indexOf(target[0], at + target[0].length) !== -1 ||
-          !pinyinHint(row[1], [target])
-        )
+          !pinyinHint(row[1], [{ entry: target, at }], zh)
+        ) {
           continue;
-        let blanks = [{ id, at, end: at + target[0].length }];
-        if (Math.random() < 0.5) {
-          let candidates = shuffle(
-            pool.filter(
-              (j) =>
-                j !== id && data[j][0] !== target[0] && zh.includes(data[j][0]),
-            ),
-          );
-          for (const j of candidates) {
-            let w = data[j][0],
-              pos = zh.indexOf(w);
-            if (
-              pos < 0 ||
-              zh.indexOf(w, pos + w.length) !== -1 ||
-              !(pos + w.length <= at || pos >= at + target[0].length) ||
-              !pinyinHint(row[1], [target, data[j]])
+        }
+        let blanks = [{ id, entry: target, at, end: primarySpan.end }];
+        if (rng() < 0.5) {
+          const secondarySpans = spans
+            .filter(
+              (sp) =>
+                sp.term !== targetTerm &&
+                counts.get(sp.term) === 1 &&
+                poolByTerm.has(sp.term) &&
+                (sp.end <= primarySpan.at || sp.at >= primarySpan.end),
             )
-              continue;
-            blanks.push({ id: j, at: pos, end: pos + w.length });
+            .map((sp) => {
+              const j = poolByTerm.get(sp.term);
+              const tier = hasPriorityMaps
+                ? classifyWordPriority(data[j], {
+                    flashcardMap,
+                    wordProgressMap,
+                    now,
+                  })
+                : PRIORITY_TIER.NEW;
+              return { j, sp, tier };
+            });
+          const rankedSecondary = [];
+          for (const tier of [
+            PRIORITY_TIER.DUE_HARD,
+            PRIORITY_TIER.NEW,
+            PRIORITY_TIER.EASY,
+          ]) {
+            const group = secondarySpans.filter((x) => x.tier === tier);
+            if (!group.length) continue;
+            rankedSecondary.push(
+              ...shuffleWith(
+                group.filter((x) => x.sp.term.length >= 2),
+                rng,
+              ),
+              ...shuffleWith(
+                group.filter((x) => x.sp.term.length < 2),
+                rng,
+              ),
+            );
+          }
+          for (const cand of rankedSecondary) {
+            const candidateBlanks = [
+              blanks[0],
+              {
+                id: cand.j,
+                entry: data[cand.j],
+                at: cand.sp.at,
+                end: cand.sp.end,
+              },
+            ];
+            if (!pinyinHint(row[1], candidateBlanks, zh)) continue;
+            blanks.push(candidateBlanks[1]);
             break;
           }
         }
@@ -335,35 +575,41 @@ export function makeSentenceQuiz(data, neighborSets, sentenceData) {
         let entries = blanks.map((x) => data[x.id]),
           correct = entries.map((d) => d[0]);
         let alternatives = blanks.map((b) =>
-          shuffle(pool.filter((j) => !correct.includes(data[j][0])))
-            .map((j) => ({
-              j,
-              score:
-                (neighborSets[b.id].has(j) ? 8 : 0) +
-                (data[j][4] === data[b.id][4] ? 2 : 0) +
-                (norm(data[j][1]).slice(0, 2) ===
-                norm(data[b.id][1]).slice(0, 2)
-                  ? 2
-                  : 0) +
-                Math.random(),
-            }))
+          shuffleWith(
+            pool.filter(
+              (j) =>
+                !correct.includes(data[j][0]) && !isDirectNeighbor(b.id, j),
+            ),
+            rng,
+          )
+            .map((j) => {
+              const datasetSignals = inspectDistractorDatasetSignals({
+                aIdx: b.id,
+                bIdx: j,
+                neighborSets: effectiveNeighbors,
+                cleanWords,
+                wordThemeMap: activeThemeMap,
+                wordRadicalMap: activeRadicalMap,
+              });
+              return {
+                j,
+                score:
+                  (cleanWords[j].length === cleanWords[b.id].length ? 4 : 0) +
+                  (sharesPos(b.id, j) ? 2.5 : 0) +
+                  datasetSignals.totalBonus +
+                  (data[j][4] === data[b.id][4] ? 2 : 0) +
+                  (norm(data[j][1]).slice(0, 2) ===
+                  norm(data[b.id][1]).slice(0, 2)
+                    ? 2
+                    : 0) +
+                  rng(),
+              };
+            })
             .sort((a, b) => b.score - a.score)
             .slice(0, 12)
             .map((x) => data[x.j][0]),
         );
         if (alternatives.some((a) => new Set(a).size < 3)) continue;
-        let variants = [correct];
-        for (let k = 0; variants.length < 4 && k < 20; k++) {
-          let copy = correct.slice(),
-            idx = k % copy.length;
-          copy[idx] = alternatives[idx][k % alternatives[idx].length];
-          if (copy.length === 2 && k % 3 === 2)
-            copy[1 - idx] =
-              alternatives[1 - idx][(k + 3) % alternatives[1 - idx].length];
-          if (!variants.some((v) => v.join("\u0000") === copy.join("\u0000")))
-            variants.push(copy);
-        }
-        if (variants.length < 4) continue;
         let prompt = "",
           cursor = 0;
         blanks.forEach((b, bi) => {
@@ -395,8 +641,9 @@ export function makeSentenceQuiz(data, neighborSets, sentenceData) {
               entries: e ? [e] : [],
             });
           }
-          return shuffle(picked);
+          return shuffleWith(picked, rng);
         });
+        if (blankOptions.some((opts) => opts.length < 4)) continue;
         return {
           id,
           mode: "sentence",
@@ -405,21 +652,9 @@ export function makeSentenceQuiz(data, neighborSets, sentenceData) {
           entry: target,
           entries,
           sentence: row,
-          pinyinHint: pinyinHint(row[1], entries),
+          pinyinHint: pinyinHint(row[1], blanks, zh) || "",
           blankOptions,
-          options: shuffle(
-            variants.map((v, i) => {
-              const matched = v
-                .map((w) => wordsByChar.get(w))
-                .filter(Boolean);
-              return {
-                text: v.join(" / "),
-                correct: i === 0,
-                entry: matched[0] || null,
-                entries: matched,
-              };
-            }),
-          ),
+          options: blankOptions[0],
         };
       }
     }
@@ -460,6 +695,9 @@ export function initQuiz({
   neighborSets,
   localSentenceData,
   cloudReady,
+  loadWordMetadata = null,
+  loadExplorerConnections = null,
+  onExploreWord = null,
   getSentenceCorpus,
   network,
   isLayoutFixed = () => false,
@@ -468,26 +706,93 @@ export function initQuiz({
 }) {
   let charShapeMap = null,
     charShapePromise = null,
+    wordThemeMap = null,
+    wordRadicalMap = null,
+    wordMetaPromise = null,
+    explorerIndexCache = null,
     wordProgressMap = new Map(),
     flashcardMap = new Map();
+
+  async function ensureQuizExplorerIndex() {
+    if (explorerIndexCache) return explorerIndexCache;
+    if (typeof loadExplorerConnections === "function") {
+      try {
+        const loaded = await loadExplorerConnections();
+        if (loaded) {
+          explorerIndexCache = loaded;
+          return explorerIndexCache;
+        }
+      } catch {
+        // fall back to local index below
+      }
+    }
+    explorerIndexCache = buildExplorerConnectionIndex(data, {
+      themesData: wordThemeMap ? { by_word: wordThemeMap } : null,
+      radicalsData: wordRadicalMap ? { by_word: wordRadicalMap } : null,
+    });
+    return explorerIndexCache;
+  }
 
   function ensureCharShapeMap() {
     if (charShapeMap) return Promise.resolve(charShapeMap);
     if (!charShapePromise) {
-      charShapePromise = fetch(
-        new URL("../../data/character-relationships.tsv", import.meta.url),
-      )
-        .then((res) => (res.ok ? res.text() : ""))
-        .then((text) => {
+      charShapePromise = (async () => {
+        try {
+          const compactRes = await fetch(
+            new URL("../../data/character-shape-weights.json", import.meta.url),
+          );
+          if (compactRes.ok) {
+            charShapeMap = parseCharacterShapeWeights(await compactRes.json());
+            return charShapeMap;
+          }
+        } catch {
+          // fall back to TSV
+        }
+        try {
+          const tsvRes = await fetch(
+            new URL("../../data/character-relationships.tsv", import.meta.url),
+          );
+          const text = tsvRes.ok ? await tsvRes.text() : "";
           charShapeMap = text ? parseCharacterRelationshipsTSV(text) : new Map();
           return charShapeMap;
-        })
-        .catch(() => {
+        } catch {
           charShapePromise = null;
           return null;
-        });
+        }
+      })();
     }
     return charShapePromise;
+  }
+
+  function ensureWordMetaMaps() {
+    if (wordThemeMap && wordRadicalMap) {
+      return Promise.resolve({ wordThemeMap, wordRadicalMap });
+    }
+    if (!wordMetaPromise) {
+      const loader =
+        typeof loadWordMetadata === "function"
+          ? loadWordMetadata().then((res) => [
+              res?.themesData || null,
+              res?.radicalsData || null,
+            ])
+          : Promise.all([
+              fetch(new URL("../../data/word-themes.json", import.meta.url))
+                .then((res) => (res.ok ? res.json() : null))
+                .catch(() => null),
+              fetch(new URL("../../data/word-radicals.json", import.meta.url))
+                .then((res) => (res.ok ? res.json() : null))
+                .catch(() => null),
+            ]);
+      wordMetaPromise = loader.then(([themesJson, radicalsJson]) => {
+        if (themesJson?.by_word) wordThemeMap = themesJson.by_word;
+        if (radicalsJson?.by_word) wordRadicalMap = radicalsJson.by_word;
+        if (explorerIndexCache && (wordThemeMap || wordRadicalMap)) {
+          explorerIndexCache = null;
+        }
+        return { wordThemeMap, wordRadicalMap };
+      });
+    }
+    return wordMetaPromise;
   }
 
   async function refreshPriorityMaps() {
@@ -519,9 +824,14 @@ export function initQuiz({
     return quizEntries;
   }
 
-  const sentenceQuiz = makeSentenceQuiz(data, neighborSets, localSentenceData);
+  const sentenceQuiz = makeSentenceQuiz(data, neighborSets, localSentenceData, {
+    getWordThemeMap: () => wordThemeMap,
+    getWordRadicalMap: () => wordRadicalMap,
+  });
   const quizEngine = makeQuizEngine(data, neighborSets, {
       getCharShapeMap: () => charShapeMap,
+      getWordThemeMap: () => wordThemeMap,
+      getWordRadicalMap: () => wordRadicalMap,
     }),
     quizOverlay = document.querySelector("#quiz-overlay"),
     quizMode = document.querySelector("#quiz-mode"),
@@ -540,6 +850,7 @@ export function initQuiz({
   const flashcardStore = createFlashcardStore(window.indexedDB, cloudReady);
   let quizCurrent = null,
     quizLast = -1,
+    quizRecentIds = [],
     quizCorrect = 0,
     quizTotal = 0,
     questionStartTime = Date.now(),
@@ -612,18 +923,35 @@ export function initQuiz({
           quizNext.disabled = false;
         }
       }
-      question =
-        sentenceAIQueue.shift() ||
-        sentenceQuiz.question(eligible, quizLast, {
+      question = sentenceAIQueue.shift() || null;
+      if (!question) {
+        if (
+          !localSentenceData?.sentences &&
+          typeof getSentenceCorpus === "function"
+        ) {
+          quizNext.disabled = true;
+          quizWordProgress.textContent = "Loading local sentence corpus…";
+          try {
+            await getSentenceCorpus();
+          } catch {
+            // handled below if question remains null
+          } finally {
+            quizNext.disabled = false;
+          }
+        }
+        question = sentenceQuiz.question(eligible, quizLast, {
           flashcardMap,
           wordProgressMap,
+          recentIds: quizRecentIds,
         });
+      }
       if (sentenceAILevels.length) maybePrefetchSentences();
     } else {
       question = quizEngine.question(mode, eligible, quizLast, {
         flashcardMap,
         wordProgressMap,
         charShapeMap,
+        recentIds: quizRecentIds,
       });
     }
     quizNext.hidden = true;
@@ -635,6 +963,12 @@ export function initQuiz({
     document.querySelector("#quiz-setup-error").textContent = "";
     quizCurrent = question;
     quizLast = question.id ?? -1;
+    if (typeof question.id === "number" && question.id >= 0) {
+      quizRecentIds = [
+        question.id,
+        ...quizRecentIds.filter((x) => x !== question.id),
+      ].slice(0, RECENT_COOLDOWN_WINDOW);
+    }
     quizWordProgress.textContent = "";
     questionStartTime = Date.now();
     hintUsed = false;
@@ -711,7 +1045,7 @@ export function initQuiz({
               return `<button type="button" class="quiz-option" data-option="${i}"><span class="quiz-option-text">${esc(o.text)}</span>${detail ? `<span class="quiz-option-detail" hidden style="display: none;">${detail}</span>` : ""}</button>`;
             })
             .join("")}</div>`;
-    quizBody.innerHTML = `<p class="quiz-prompt-label">${label}</p><div class="quiz-prompt">${esc(question.prompt)}</div>${hints}${answerArea}<p class="quiz-feedback" aria-live="polite"></p><div id="quiz-vocab-audio" hidden><button type="button" class="grammar-speak-btn" data-vocab-speak="1">🔊 Play</button></div><div id="quiz-sentence-explain" class="grammar-quiz-card" hidden></div>`;
+    quizBody.innerHTML = `<p class="quiz-prompt-label">${label}</p><div class="quiz-prompt">${esc(question.prompt)}</div>${hints}${answerArea}<p class="quiz-feedback" aria-live="polite"></p><div id="quiz-vocab-audio" hidden><button type="button" class="grammar-speak-btn" data-vocab-speak="1">🔊 Play</button></div><div id="quiz-sentence-explain" class="grammar-quiz-card" hidden></div><div id="quiz-word-connections" class="review-connections" hidden></div>`;
     if (isTextMode) {
       (quizBody.querySelector("[data-vocab-blank='0']") ||
         quizBody.querySelector("#quiz-text-answer"))?.focus();
@@ -737,6 +1071,7 @@ export function initQuiz({
     sentenceUsedBlanks = new Map();
     quizCurrent = null;
     quizLast = -1;
+    quizRecentIds = [];
     quizCorrect = quizTotal = 0;
     quizScore.textContent = "Score: 0 / 0";
     grammarCurrent = null;
@@ -773,15 +1108,9 @@ export function initQuiz({
       grammarResources = Promise.all([
         import("./grammar-quiz.mjs"),
         import("./grammar-model.mjs"),
-        fetch(new URL("../../data/hsk-1-6-grammar.tsv", import.meta.url)).then(
-          (res) => {
-            if (!res.ok) throw new Error("Could not load grammar data.");
-            return res.text();
-          },
-        ),
       ])
-        .then(async ([quizMod, modelMod, tsvText]) => {
-          const entries = modelMod.parseGrammarTSV(tsvText);
+        .then(async ([quizMod, modelMod]) => {
+          const entries = await modelMod.loadGrammarEntries();
           grammarEngine = quizMod.makeGrammarQuizEngine(entries);
           grammarStore = quizMod.createGrammarProgressStore(window.indexedDB);
           try {
@@ -1036,6 +1365,10 @@ export function initQuiz({
         words: data,
         wordLevels: sentenceAILevels,
         neighborSets,
+        wordThemeMap,
+        wordRadicalMap,
+        flashcardMap,
+        wordProgressMap,
         excludeBlankKeys: used.keys,
         excludePositions: used.positions,
       },
@@ -1071,6 +1404,10 @@ export function initQuiz({
           words: data,
           wordLevels,
           neighborSets,
+          wordThemeMap,
+          wordRadicalMap,
+          flashcardMap,
+          wordProgressMap,
         }),
       )
       .filter(Boolean);
@@ -1094,6 +1431,27 @@ export function initQuiz({
           if (gen === sentenceAIGen) sentenceAIPrefetch = null;
         });
     }
+  }
+
+  async function renderQuizAnswerConnections(question, extraEntries = []) {
+    const connEl = quizBody?.querySelector?.("#quiz-word-connections");
+    if (!connEl || !question) return;
+    const primaryEntries = question.entries?.length
+      ? question.entries
+      : question.entry
+        ? [question.entry]
+        : [];
+    if (!primaryEntries.length) return;
+    const explorerIndex = await ensureQuizExplorerIndex();
+    if (quizCurrent !== question) return;
+    renderWordConnectionsReview(connEl, {
+      data,
+      explorerIndex,
+      primaryEntries,
+      extraEntries,
+      defaultOpen: true,
+      onExploreWord,
+    });
   }
 
   function renderSentenceExplainCard(question) {
@@ -1659,6 +2017,7 @@ export function initQuiz({
           <p class="quiz-meta"><strong>Grammar:</strong> <span lang="zh-Hans">${esc(g.structure)}</span>${g.meaning ? ` — ${esc(g.meaning)}` : ""} (HSK ${esc(g.level)})${item.grammarNote ? `. ${esc(item.grammarNote)}` : ""}</p>
           ${grammarLine}
           ${wordLine}
+          ${u?.entries?.length ? `<div class="review-connections" data-translate-connections="${i}" hidden></div>` : ""}
         </article>`;
       })
       .join("");
@@ -1675,6 +2034,27 @@ export function initQuiz({
         <button type="button" data-translate="retest">🔀 Retest (reshuffled)</button>
         <button type="button" class="translate-primary" data-translate="again">New session</button>
       </div>`;
+    if (updates.some((u) => u?.entries?.length)) {
+      ensureQuizExplorerIndex()
+        .then((explorerIndex) => {
+          if (translateSession !== session) return;
+          updates.forEach((u, idx) => {
+            if (!u?.entries?.length) return;
+            const connEl = translateBody.querySelector?.(
+              `[data-translate-connections="${idx}"]`,
+            );
+            if (!connEl) return;
+            renderWordConnectionsReview(connEl, {
+              data,
+              explorerIndex,
+              primaryEntries: u.entries,
+              defaultOpen: false,
+              onExploreWord,
+            });
+          });
+        })
+        .catch(() => {});
+    }
     translateBody.querySelector("[data-translate='again']")?.focus();
   }
 
@@ -1858,6 +2238,12 @@ export function initQuiz({
     if (modes.includes("pinyin") && !charShapeMap) {
       await ensureCharShapeMap();
     }
+    if (
+      document.querySelectorAll(".quiz-mode-option:checked").length > 0 &&
+      (!wordThemeMap || !wordRadicalMap)
+    ) {
+      await ensureWordMetaMaps();
+    }
     if (modes.includes("sentence")) {
       startButton.disabled = true;
       sentenceAIGen++;
@@ -1904,25 +2290,26 @@ export function initQuiz({
     if (submitBtn) submitBtn.disabled = true;
 
     let isCorrect = false;
+    let blankResults = null;
     if (question.mode === "sentence") {
       const inputs = [...form.querySelectorAll("[data-vocab-blank]")];
-      isCorrect = true;
-      inputs.forEach((input, idx) => {
+      blankResults = inputs.map((input, idx) => {
         const ok =
           normalizeHanziAnswer(input.value) ===
           normalizeHanziAnswer(question.blanks[idx]);
-        if (!ok) isCorrect = false;
         input.disabled = true;
         input.classList.add(ok ? "correct" : "wrong");
+        return ok;
       });
+      isCorrect = blankResults.length > 0 && blankResults.every(Boolean);
     } else {
       const input = form.querySelector("#quiz-text-answer");
       if (!input || input.disabled) return;
       const d = question.entry;
       isCorrect =
         question.mode === "character"
-          ? normalizeHanziAnswer(input.value) === normalizeHanziAnswer(d[0])
-          : normalizePinyinInput(input.value) === normalizePinyinInput(d[1]);
+          ? matchesCharacterTextAnswer(input.value, question.prompt, d, data)
+          : matchesPinyinTextAnswer(input.value, d);
       input.disabled = true;
       input.classList.add(isCorrect ? "correct" : "wrong");
     }
@@ -1939,29 +2326,46 @@ export function initQuiz({
     });
     const d = question.entry;
     const timeFormatted = `${responseTime.toFixed(1)}s`;
+    const correctBlanks = blankResults
+      ? blankResults.filter(Boolean).length
+      : 0;
+    const prefix = isCorrect
+      ? "Correct. "
+      : blankResults && correctBlanks > 0
+        ? `Partly correct (${correctBlanks}/${blankResults.length}). `
+        : "Not quite. ";
     quizBody.querySelector(".quiz-feedback").textContent =
-      (isCorrect ? "Correct. " : "Not quite. ") +
+      prefix +
       (question.mode === "sentence"
         ? `Answer: ${question.blanks.join(" / ")}`
         : `${d[0]} · ${d[1]} · ${d[3]}`) +
       ` (Score: ${qQuiz}/5 · ${timeFormatted}${hintUsed ? " · hint used" : ""})`;
     renderSentenceExplainCard(question);
+    renderQuizAnswerConnections(question);
     recordSentenceGrammarIfPresent(question, isCorrect);
     maybeReuseSentenceQuestion(question, isCorrect);
     quizNext.hidden = false;
     quizNext.focus();
     quizWordProgress.textContent = "Saving word progress…";
     const entries = question.entries || (d ? [d] : []);
+    const perEntry = scoreQuizEntries({
+      entries,
+      blankResults,
+      isCorrect,
+      responseTime,
+      hintUsed,
+      answerType: "typed",
+    });
     Promise.all([
-      ...entries.map((entry) =>
-        progressStore.record(entry, question.mode, isCorrect, {
-          qScore: qQuiz,
+      ...perEntry.map(({ entry, correct: entryCorrect, qScore }) =>
+        progressStore.record(entry, question.mode, entryCorrect, {
+          qScore,
           time: responseTime,
           usedHint: hintUsed,
         }),
       ),
-      ...entries.map((entry) =>
-        flashcardStore.record(entry, qQuiz, { isQuiz: true }),
+      ...perEntry.map(({ entry, qScore }) =>
+        flashcardStore.record(entry, qScore, { isQuiz: true }),
       ),
     ])
       .then((saved) => {
@@ -2020,9 +2424,10 @@ export function initQuiz({
       });
       if (question.blankSelections.every((sel) => sel !== null)) {
         question.answered = true;
-        const isCorrect = question.blankSelections.every(
-          (sel, idx) => question.blankOptions[idx]?.[sel]?.correct,
+        const blankResults = question.blankSelections.map((sel, idx) =>
+          Boolean(question.blankOptions[idx]?.[sel]?.correct),
         );
+        const isCorrect = blankResults.every(Boolean);
         quizTotal++;
         if (isCorrect) quizCorrect++;
         quizScore.textContent = `Score: ${quizCorrect} / ${quizTotal}`;
@@ -2049,27 +2454,48 @@ export function initQuiz({
           type: "multipleChoice",
         });
         const timeFormatted = `${responseTime.toFixed(1)}s`;
+        const correctBlanks = blankResults.filter(Boolean).length;
+        const prefix = isCorrect
+          ? "Correct. "
+          : correctBlanks > 0
+            ? `Partly correct (${correctBlanks}/${blankResults.length}). `
+            : "Not quite. ";
         quizBody.querySelector(".quiz-feedback").textContent =
-          (isCorrect ? "Correct. " : "Not quite. ") +
+          prefix +
           question.sentence[0] +
           ` (Score: ${qQuiz}/4 · ${timeFormatted}${hintUsed ? " · hint used" : ""})`;
+        const wrongChoiceEntries = question.blankSelections
+          .map((sel, idx) => {
+            const opt = question.blankOptions[idx]?.[sel];
+            return opt && !opt.correct && opt.entry ? opt.entry : null;
+          })
+          .filter(Boolean);
         renderSentenceExplainCard(question);
+        renderQuizAnswerConnections(question, wrongChoiceEntries);
         recordSentenceGrammarIfPresent(question, isCorrect);
         maybeReuseSentenceQuestion(question, isCorrect);
         quizNext.hidden = false;
         quizNext.focus();
         quizWordProgress.textContent = "Saving word progress…";
         const entries = question.entries || [];
+        const perEntry = scoreQuizEntries({
+          entries,
+          blankResults,
+          isCorrect,
+          responseTime,
+          hintUsed,
+          answerType: "multipleChoice",
+        });
         Promise.all([
-          ...entries.map((entry) =>
-            progressStore.record(entry, question.mode, isCorrect, {
-              qScore: qQuiz,
+          ...perEntry.map(({ entry, correct: entryCorrect, qScore }) =>
+            progressStore.record(entry, question.mode, entryCorrect, {
+              qScore,
               time: responseTime,
               usedHint: hintUsed,
             }),
           ),
-          ...entries.map((entry) =>
-            flashcardStore.record(entry, qQuiz, { isQuiz: true }),
+          ...perEntry.map(({ entry, qScore }) =>
+            flashcardStore.record(entry, qScore, { isQuiz: true }),
           ),
         ])
           .then((saved) => {
@@ -2128,6 +2554,10 @@ export function initQuiz({
         : d[0] + " · " + d[1] + " · " + d[3]) +
       ` (Score: ${qQuiz}/4 · ${timeFormatted}${hintUsed ? " · hint used" : ""})`;
     renderSentenceExplainCard(question);
+    renderQuizAnswerConnections(
+      question,
+      !chosen.correct && chosen.entry ? [chosen.entry] : [],
+    );
     recordSentenceGrammarIfPresent(question, chosen.correct);
     maybeReuseSentenceQuestion(question, chosen.correct);
     quizNext.hidden = false;

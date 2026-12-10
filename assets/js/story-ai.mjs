@@ -1,31 +1,21 @@
 // Firebase AI Logic and App Check (reCAPTCHA Enterprise) story generation service
-import { parseGrammarTSV } from "./grammar-model.mjs";
+import { loadGrammarEntries } from "./grammar-model.mjs";
 
 export const SDK_VERSION = "13.2.0";
 
 let appPromise = null;
 let appCheckInitialized = false;
-let grammarDataPromise = null;
 
 /**
  * Loads and caches HSK grammar structures from data/hsk-1-6-grammar.tsv
  */
 export async function loadGrammarData(fetcher = fetch) {
-  if (!grammarDataPromise) {
-    grammarDataPromise = (async () => {
-      try {
-        const url = new URL("../../data/hsk-1-6-grammar.tsv", import.meta.url);
-        const res = await fetcher(url);
-        if (!res.ok) return [];
-        const text = await res.text();
-        return parseGrammarTSV(text);
-      } catch (err) {
-        console.warn("Could not load grammar TSV for AI prompt:", err);
-        return [];
-      }
-    })();
+  try {
+    return await loadGrammarEntries(fetcher);
+  } catch (err) {
+    console.warn("Could not load grammar TSV for AI prompt:", err);
+    return [];
   }
-  return grammarDataPromise;
 }
 
 /**

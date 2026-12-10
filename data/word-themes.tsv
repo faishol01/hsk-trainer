@@ -1,0 +1,2112 @@
+theme_id	theme_label	word	pinyin	part_of_speech	meaning	level
+question_particle	Question particle & interrogatives	多少	duōshao	pronoun	how many, how much	hsk-1
+question_particle	Question particle & interrogatives	几	jǐ	pronoun、number	how many, a few	hsk-1
+question_particle	Question particle & interrogatives	吗	ma	auxiliary	question particle	hsk-1
+question_particle	Question particle & interrogatives	哪	nǎ	pronoun	which	hsk-1
+question_particle	Question particle & interrogatives	哪个	nǎge	pronoun	which one	hsk-1
+question_particle	Question particle & interrogatives	哪里	nǎlǐ	pronoun	where	hsk-1
+question_particle	Question particle & interrogatives	哪儿	nǎr	pronoun	where	hsk-1
+question_particle	Question particle & interrogatives	哪些	nǎxiē	pronoun	which ones	hsk-1
+question_particle	Question particle & interrogatives	呢	ne	auxiliary	question or continuation particle	hsk-1
+question_particle	Question particle & interrogatives	谁	shéi/shuí	pronoun	who	hsk-1
+question_particle	Question particle & interrogatives	什么	shénme	pronoun	what	hsk-1
+question_particle	Question particle & interrogatives	怎么	zěnme	pronoun	how	hsk-1
+question_particle	Question particle & interrogatives	怎么样	zěnmeyàng	pronoun	how about, what do you think	hsk-1
+question_particle	Question particle & interrogatives	为什么	wèi shénme		why	hsk-2
+question_particle	Question particle & interrogatives	怎么办	zěnme bàn		what to do	hsk-3
+question_particle	Question particle & interrogatives	怎样	zěnyàng	pronoun	how	hsk-3
+question_particle	Question particle & interrogatives	多么	duōme	adverb	how, so, what	hsk-4
+question_particle	Question particle & interrogatives	究竟	jiūjìng	adverb、（noun）	actually, exactly, after all (used for emphasis in questions); the outcome, the details of a situation	hsk-4
+question_particle	Question particle & interrogatives	难道	nándào	adverb	could it be that…?	hsk-4
+question_particle	Question particle & interrogatives	能否	néng fǒu		whether or not, can or cannot	hsk-4
+question_particle	Question particle & interrogatives	是否	shìfǒu	adverb	whether or not, if	hsk-4
+position	Position & direction	边	biān	noun、suffix	side; suffix indicating direction	hsk-1
+position	Position & direction	后	hòu	noun	behind, later	hsk-1
+position	Position & direction	里	lǐ	noun	inside, in, mile	hsk-1
+position	Position & direction	那边	nàbiān	pronoun	over there	hsk-1
+position	Position & direction	那里	nàlǐ	pronoun	there	hsk-1
+position	Position & direction	那儿	nàr	pronoun	there	hsk-1
+position	Position & direction	前	qián	noun	front, before	hsk-1
+position	Position & direction	上	shàng	noun、verb	up, above; to go up	hsk-1
+position	Position & direction	外	wài	noun	outside, exterior	hsk-1
+position	Position & direction	外边	wàibian	noun	outside	hsk-1
+position	Position & direction	下	xià	noun、verb、classifier	down, below; to go down; measure word for times	hsk-1
+position	Position & direction	这边	zhèbiān	pronoun	here	hsk-1
+position	Position & direction	这里	zhèlǐ	pronoun	here	hsk-1
+position	Position & direction	这儿	zhèr	pronoun	here	hsk-1
+position	Position & direction	后面	hòumiàn	noun	behind, back	hsk-2
+position	Position & direction	里面	lǐmiàn	noun	inside	hsk-2
+position	Position & direction	面	miàn	suffix、（verb、noun、classifier）	suffix indicating a person with a certain characteristic; (to face; side, aspect; measure word for flat objects)	hsk-2
+position	Position & direction	旁边	pángbiān	noun	side	hsk-2
+position	Position & direction	前面	qiánmiàn	noun	front	hsk-2
+position	Position & direction	上面	shàngmiàn	noun	above, top	hsk-2
+position	Position & direction	外面	wàimiàn	noun	outside	hsk-2
+position	Position & direction	下面	xiàmiàn	noun	below, under	hsk-2
+position	Position & direction	右	yòu	noun	right	hsk-2
+position	Position & direction	右边	yòubian	noun	right side	hsk-2
+position	Position & direction	左	zuǒ	noun	left	hsk-2
+position	Position & direction	左边	zuǒbian	noun	left side	hsk-2
+position	Position & direction	北	běi	noun	north	hsk-3
+position	Position & direction	北方	běifāng	noun	north	hsk-3
+position	Position & direction	到处	dàochù	adverb	everywhere	hsk-3
+position	Position & direction	东	dōng	noun	east	hsk-3
+position	Position & direction	东北	dōngběi	noun	northeast	hsk-3
+position	Position & direction	东方	dōngfāng	noun	east	hsk-3
+position	Position & direction	东南	dōngnán	noun	southeast	hsk-3
+position	Position & direction	方向	fāngxiàng	noun	direction	hsk-3
+position	Position & direction	附近	fùjìn	noun	nearby	hsk-3
+position	Position & direction	路边	lùbiān	noun	roadside	hsk-3
+position	Position & direction	面前	miànqián	noun	in front of	hsk-3
+position	Position & direction	南	nán	noun	south	hsk-3
+position	Position & direction	南方	nánfāng	noun	south	hsk-3
+position	Position & direction	身边	shēnbiān	noun	by one’s side	hsk-3
+position	Position & direction	西	xī	noun	west	hsk-3
+position	Position & direction	西北	xīběi	noun	northwest	hsk-3
+position	Position & direction	西方	xīfāng	noun	west	hsk-3
+position	Position & direction	西南	xīnán	noun	southwest	hsk-3
+position	Position & direction	以上	yǐshàng	noun	above, more than	hsk-3
+position	Position & direction	以外	yǐwài	noun	except, besides	hsk-3
+position	Position & direction	以下	yǐxià	noun	below, less than	hsk-3
+position	Position & direction	中	zhōng	noun	middle	hsk-3
+position	Position & direction	中间	zhōngjiān	noun	middle, between	hsk-3
+position	Position & direction	北部	běibù	noun	northern part, north	hsk-4
+position	Position & direction	底	dǐ	noun	bottom, base	hsk-4
+position	Position & direction	底下	dǐxia	noun	below, underneath	hsk-4
+position	Position & direction	东部	dōngbù	noun	eastern part	hsk-4
+position	Position & direction	对面	duìmiàn	noun	opposite side	hsk-4
+position	Position & direction	距离	jùlí	verb、noun	to be away from, to be at a distance from; distance, gap	hsk-4
+position	Position & direction	南部	nánbù	noun	southern part, south	hsk-4
+position	Position & direction	内	nèi	noun	inside, within	hsk-4
+position	Position & direction	其中	qízhōng	noun	among them, inside	hsk-4
+position	Position & direction	前方	qiánfāng	noun	ahead, front	hsk-4
+position	Position & direction	前后	qiánhòu	noun	front and back, around, about	hsk-4
+position	Position & direction	西部	xībù	noun	western region, west part	hsk-4
+position	Position & direction	眼前	yǎnqián	noun	before one’s eyes, at the moment	hsk-4
+position	Position & direction	以内	yǐnèi	noun	within	hsk-4
+position	Position & direction	之间	zhījiān	noun	between, among	hsk-4
+position	Position & direction	之中	zhīzhōng	noun	among, inside	hsk-4
+position	Position & direction	周围	zhōuwéi	noun	around, surrounding	hsk-4
+position	Position & direction	左右	zuǒyòu	noun、（verb）	about, around, left and right; (to control)	hsk-4
+animal	Animal	狗	gǒu	noun	dog	hsk-1
+animal	Animal	猫	māo	noun	cat	hsk-1
+animal	Animal	鸟	niǎo	noun	bird	hsk-2
+animal	Animal	鱼	yú	noun	fish	hsk-2
+animal	Animal	大熊猫	dàxióngmāo	noun	giant panda	hsk-3
+animal	Animal	动物	dòngwù	noun	animal	hsk-3
+animal	Animal	鸡	jī	noun	chicken	hsk-3
+animal	Animal	马	mǎ	noun	horse	hsk-3
+animal	Animal	牛	niú	noun、（adjective）	cow; (awesome)	hsk-3
+animal	Animal	羊	yáng	noun	sheep	hsk-3
+animal	Animal	老虎	lǎohǔ	noun	tiger	hsk-4
+animal	Animal	熊	xióng	noun	bear	hsk-4
+plant_nature	Plants, nature & geography	水	shuǐ	noun	water	hsk-1
+plant_nature	Plants, nature & geography	地	de	auxiliary	particle modifying an adjective into an adverb	hsk-2
+plant_nature	Plants, nature & geography	花2	huā	noun、（adjective）	flower; (colorful)	hsk-2
+plant_nature	Plants, nature & geography	草	cǎo	noun	grass	hsk-3
+plant_nature	Plants, nature & geography	草地	cǎodì	noun	grassland	hsk-3
+plant_nature	Plants, nature & geography	地	dì	noun	ground, earth, land	hsk-3
+plant_nature	Plants, nature & geography	海	hǎi	noun	sea	hsk-3
+plant_nature	Plants, nature & geography	河	hé	noun	river	hsk-3
+plant_nature	Plants, nature & geography	环境	huánjìng	noun	environment	hsk-3
+plant_nature	Plants, nature & geography	开花	kāihuā	verb	to bloom	hsk-3
+plant_nature	Plants, nature & geography	山	shān	noun	mountain	hsk-3
+plant_nature	Plants, nature & geography	树	shù	noun	tree	hsk-3
+plant_nature	Plants, nature & geography	太阳	tàiyáng	noun	sun	hsk-3
+plant_nature	Plants, nature & geography	月亮	yuèliang	noun	moon	hsk-3
+plant_nature	Plants, nature & geography	茶叶	cháyè	noun	tea leaf	hsk-4
+plant_nature	Plants, nature & geography	大自然	dàzìrán	noun	nature, the natural world	hsk-4
+plant_nature	Plants, nature & geography	地球	dìqiú	noun	earth	hsk-4
+plant_nature	Plants, nature & geography	风景	fēngjǐng	noun	scenery, landscape	hsk-4
+plant_nature	Plants, nature & geography	海洋	hǎiyáng	noun	ocean, sea	hsk-4
+plant_nature	Plants, nature & geography	火	huǒ	noun、adjective	fire; urgent, popular, hot	hsk-4
+plant_nature	Plants, nature & geography	江	jiāng	noun	river	hsk-4
+plant_nature	Plants, nature & geography	景色	jǐngsè	noun	scenery	hsk-4
+plant_nature	Plants, nature & geography	空气	kōngqì	noun	atmosphere, air	hsk-4
+plant_nature	Plants, nature & geography	美景	měijǐng	noun	beautiful scenery	hsk-4
+plant_nature	Plants, nature & geography	热闹	rènao	adjective、verb、noun	lively, bustling; to liven up; lively atmosphere	hsk-4
+plant_nature	Plants, nature & geography	森林	sēnlín	noun	forest	hsk-4
+plant_nature	Plants, nature & geography	树林	shùlín	noun	woods, forest	hsk-4
+plant_nature	Plants, nature & geography	土	tǔ	noun、（adjective）	earth, soil, land; (rustic, unrefined)	hsk-4
+plant_nature	Plants, nature & geography	鲜花	xiānhuā	noun	fresh flower	hsk-4
+plant_nature	Plants, nature & geography	星星	xīngxing	noun	star	hsk-4
+plant_nature	Plants, nature & geography	性	xìng	suffix	suffix meaning nature, character, quality	hsk-4
+plant_nature	Plants, nature & geography	叶子	yèzi	noun	Leaf	hsk-4
+plant_nature	Plants, nature & geography	植物	zhíwù	noun	plant, vegetation	hsk-4
+plant_nature	Plants, nature & geography	自然	zìrán	noun、adjective、adverb	nature; natural; naturally, of course	hsk-4
+weather_climate	Weather, seasons & climate	冷	lěng	adjective	cold	hsk-1
+weather_climate	Weather, seasons & climate	热	rè	adjective	hot	hsk-1
+weather_climate	Weather, seasons & climate	天气	tiānqì	noun	weather	hsk-1
+weather_climate	Weather, seasons & climate	下雨	xià yǔ		to rain	hsk-1
+weather_climate	Weather, seasons & climate	雪	xuě	noun	snow	hsk-1
+weather_climate	Weather, seasons & climate	雨	yǔ	noun	rain	hsk-1
+weather_climate	Weather, seasons & climate	晴	qíng	adjective	sunny, clear	hsk-2
+weather_climate	Weather, seasons & climate	阴	yīn	adjective	cloudy	hsk-2
+weather_climate	Weather, seasons & climate	春天	chūntiān	noun	spring	hsk-3
+weather_climate	Weather, seasons & climate	冬天	dōngtiān	noun	winter	hsk-3
+weather_climate	Weather, seasons & climate	风	fēng	noun	wind	hsk-3
+weather_climate	Weather, seasons & climate	干	gàn	verb	to do, to work	hsk-3
+weather_climate	Weather, seasons & climate	刮	guā	verb	to scrape, to blow	hsk-3
+weather_climate	Weather, seasons & climate	季	jì	noun	season	hsk-3
+weather_climate	Weather, seasons & climate	季节	jìjié	noun	season	hsk-3
+weather_climate	Weather, seasons & climate	凉快	liángkuai	adjective	cool	hsk-3
+weather_climate	Weather, seasons & climate	秋天	qiūtiān	noun	autumn	hsk-3
+weather_climate	Weather, seasons & climate	四季	sìjì	noun	four seasons	hsk-3
+weather_climate	Weather, seasons & climate	夏天	xiàtiān	noun	summer	hsk-3
+weather_climate	Weather, seasons & climate	吹	chuī	verb	to blow	hsk-4
+weather_climate	Weather, seasons & climate	低温	dīwēn	noun	low temperature	hsk-4
+weather_climate	Weather, seasons & climate	干	gān	adjective、（noun）	dry; (dried food)	hsk-4
+weather_climate	Weather, seasons & climate	高温	gāowēn	noun	high temperature	hsk-4
+weather_climate	Weather, seasons & climate	寒假	hánjià	noun	the winter vacation	hsk-4
+weather_climate	Weather, seasons & climate	寒冷	hánlěng	adjective	cold, frigid, chilly	hsk-4
+weather_climate	Weather, seasons & climate	降温	jiàngwēn	verb	to cool down, to lower the temperature	hsk-4
+weather_climate	Weather, seasons & climate	节假日	jiéjiàrì	noun	festivals and holidays, holiday season	hsk-4
+weather_climate	Weather, seasons & climate	凉	liáng	adjective	cool, cold	hsk-4
+weather_climate	Weather, seasons & climate	零下	líng xià		below zero	hsk-4
+weather_climate	Weather, seasons & climate	暖和	nuǎnhuo	adjective、verb	warm; to warm up	hsk-4
+weather_climate	Weather, seasons & climate	气候	qìhòu	noun	climate	hsk-4
+weather_climate	Weather, seasons & climate	气温	qìwēn	noun	air temperature	hsk-4
+weather_climate	Weather, seasons & climate	暑假	shǔjià	noun	summer vacation	hsk-4
+weather_climate	Weather, seasons & climate	弹	tán	verb	to play , to spring	hsk-4
+weather_climate	Weather, seasons & climate	体温	tǐwēn	noun	body temperature	hsk-4
+weather_climate	Weather, seasons & climate	温度	wēndù	noun	temperature	hsk-4
+weather_climate	Weather, seasons & climate	阳光	yángguāng	noun	sunlight, sunshine	hsk-4
+weather_climate	Weather, seasons & climate	云	yún	noun	cloud	hsk-4
+time_date	Time, dates & calendar	白天	báitiān	noun	daytime	hsk-1
+time_date	Time, dates & calendar	分	fēn	classifier、（verb、noun）	minute; (to divide, to separate; component, part)	hsk-1
+time_date	Time, dates & calendar	分钟	fēnzhōng	classifier	minute	hsk-1
+time_date	Time, dates & calendar	今年	jīnnián	noun	this year	hsk-1
+time_date	Time, dates & calendar	今天	jīntiān	noun	today	hsk-1
+time_date	Time, dates & calendar	明年	míngnián	noun	next year	hsk-1
+time_date	Time, dates & calendar	明天	míngtiān	noun	tomorrow	hsk-1
+time_date	Time, dates & calendar	年	nián	noun、classifier	year; measure word for years	hsk-1
+time_date	Time, dates & calendar	去年	qùnián	noun	last year	hsk-1
+time_date	Time, dates & calendar	日	rì	classifier、（noun）	measure word for days; (sun)	hsk-1
+time_date	Time, dates & calendar	上午	shàngwǔ	noun	morning	hsk-1
+time_date	Time, dates & calendar	时候	shíhou	noun	moment, time	hsk-1
+time_date	Time, dates & calendar	时间	shíjiān	noun	time	hsk-1
+time_date	Time, dates & calendar	天	tiān	noun、classifier	day; measure word for days	hsk-1
+time_date	Time, dates & calendar	晚	wǎn	adjective	late	hsk-1
+time_date	Time, dates & calendar	晚上	wǎnshang	noun	evening	hsk-1
+time_date	Time, dates & calendar	下午	xiàwǔ	noun	afternoon	hsk-1
+time_date	Time, dates & calendar	现在	xiànzài	noun	now	hsk-1
+time_date	Time, dates & calendar	小时	xiǎoshí	noun	hour	hsk-1
+time_date	Time, dates & calendar	星期	xīngqī	noun	week	hsk-1
+time_date	Time, dates & calendar	星期日	xīngqīrì	noun	Sunday	hsk-1
+time_date	Time, dates & calendar	星期天	xīngqītiān	noun	Sunday	hsk-1
+time_date	Time, dates & calendar	月	yuè	noun	month; moon	hsk-1
+time_date	Time, dates & calendar	早	zǎo	adjective	early	hsk-1
+time_date	Time, dates & calendar	早上	zǎoshang	noun	morning	hsk-1
+time_date	Time, dates & calendar	中午	zhōngwǔ	noun	noon	hsk-1
+time_date	Time, dates & calendar	昨天	zuótiān	noun	yesterday	hsk-1
+time_date	Time, dates & calendar	过年	guònián	verb	to celebrate the New Year	hsk-2
+time_date	Time, dates & calendar	过去	guòqù	verb	to go over	hsk-2
+time_date	Time, dates & calendar	生日	shēngrì	noun	birthday	hsk-2
+time_date	Time, dates & calendar	时	shí	noun、（classifier）	time, moment; (season, period)	hsk-2
+time_date	Time, dates & calendar	小时候	xiǎoshíhou	noun	childhood	hsk-2
+time_date	Time, dates & calendar	一会儿	yíhuìr	numberclassifier、（adverb）	a while, a moment; (soon, in a little while)	hsk-2
+time_date	Time, dates & calendar	周	zhōu	noun、（classifier）	week; (measure word for circumference, cycle)	hsk-2
+time_date	Time, dates & calendar	半天	bàntiān	number-classifier	half a day, a long time	hsk-3
+time_date	Time, dates & calendar	不久	bùjiǔ	adjective	soon, not long after	hsk-3
+time_date	Time, dates & calendar	放假	fàngjià	verb	to have a holiday	hsk-3
+time_date	Time, dates & calendar	刚才	gāngcái	noun	just now	hsk-3
+time_date	Time, dates & calendar	刚刚	gānggāng	adverb	just now, a moment ago	hsk-3
+time_date	Time, dates & calendar	工作日	gōngzuòrì	noun	workday	hsk-3
+time_date	Time, dates & calendar	过节	guòjié	verb	to celebrate a festival	hsk-3
+time_date	Time, dates & calendar	过去	guòqù	noun	past	hsk-3
+time_date	Time, dates & calendar	好久	hǎojiǔ	adjective	a long time	hsk-3
+time_date	Time, dates & calendar	后来	hòulái	noun	later, afterwards	hsk-3
+time_date	Time, dates & calendar	后年	hòunián	noun	the year after next	hsk-3
+time_date	Time, dates & calendar	后天	hòutiān	noun	the day after tomorrow	hsk-3
+time_date	Time, dates & calendar	假期	jiàqī	noun	vacation	hsk-3
+time_date	Time, dates & calendar	节	jié	classifier、noun、（verb）	measure word for segments, sections, lessons; festival, joint; (to save, to control)	hsk-3
+time_date	Time, dates & calendar	节日	jiérì	noun	festival	hsk-3
+time_date	Time, dates & calendar	久	jiǔ	adjective	long	hsk-3
+time_date	Time, dates & calendar	刻	kè	classifier、（verb）	quarter; to carve	hsk-3
+time_date	Time, dates & calendar	平时	píngshí	noun	usually	hsk-3
+time_date	Time, dates & calendar	前年	qiánnián	noun	the year before last	hsk-3
+time_date	Time, dates & calendar	前天	qiántiān	noun	the day before yesterday	hsk-3
+time_date	Time, dates & calendar	新年	xīnnián	noun	New Year	hsk-3
+time_date	Time, dates & calendar	休假	xiūjià	verb	to take a holiday	hsk-3
+time_date	Time, dates & calendar	以后	yǐhòu	noun	later, after	hsk-3
+time_date	Time, dates & calendar	以前	yǐqián	noun	before	hsk-3
+time_date	Time, dates & calendar	周末	zhōumò	noun	weekend	hsk-3
+time_date	Time, dates & calendar	最近	zuìjìn	noun	recently	hsk-3
+time_date	Time, dates & calendar	按时	ànshí	adverb	on time, on schedule	hsk-4
+time_date	Time, dates & calendar	此次	cǐ cì		this time	hsk-4
+time_date	Time, dates & calendar	当时	dāngshí	noun	at that time, then	hsk-4
+time_date	Time, dates & calendar	度假	dùjià	verb	to go on vacation	hsk-4
+time_date	Time, dates & calendar	寒假	hánjià	noun	the winter vacation	hsk-4
+time_date	Time, dates & calendar	及时	jíshí	adjective、adverb	timely, prompt, in time; without delay, promptly, in a timely manner	hsk-4
+time_date	Time, dates & calendar	假日	jiàrì	noun	holiday, day off, vacation	hsk-4
+time_date	Time, dates & calendar	将来	jiānglái	noun	future	hsk-4
+time_date	Time, dates & calendar	节假日	jiéjiàrì	noun	festivals and holidays, holiday season	hsk-4
+time_date	Time, dates & calendar	今后	jīnhòu	noun	from now on, in the future, henceforth	hsk-4
+time_date	Time, dates & calendar	秒	miǎo	classifier	second, unit of time	hsk-4
+time_date	Time, dates & calendar	末	mò	noun	end, last	hsk-4
+time_date	Time, dates & calendar	目前	mùqián	noun	currently, at present	hsk-4
+time_date	Time, dates & calendar	年底	niándǐ	noun	end of the year	hsk-4
+time_date	Time, dates & calendar	平常	píngcháng	adjective、noun	ordinary, usual; usually, ordinarily	hsk-4
+time_date	Time, dates & calendar	日期	rìqī	noun	date	hsk-4
+time_date	Time, dates & calendar	日子	rìzi	noun	day, life, time	hsk-4
+time_date	Time, dates & calendar	时间表	shíjiānbiǎo	noun	schedule, timetable	hsk-4
+time_date	Time, dates & calendar	世纪	shìjì	noun	century	hsk-4
+time_date	Time, dates & calendar	暑假	shǔjià	noun	summer vacation	hsk-4
+time_date	Time, dates & calendar	童年	tóngnián	noun	childhood	hsk-4
+time_date	Time, dates & calendar	夜	yè	noun、classifier	night; measure word for segments of the night	hsk-4
+time_date	Time, dates & calendar	夜晚	yèwǎn	noun	night, evening	hsk-4
+time_date	Time, dates & calendar	一生	yìshēng	noun	lifetime, all one’s life	hsk-4
+time_date	Time, dates & calendar	永远	yǒngyuǎn	adverb、noun	forever, always; eternity, forever	hsk-4
+time_date	Time, dates & calendar	约会	yuēhuì	verb、noun	to date, to meet up; date, appointment	hsk-4
+time_date	Time, dates & calendar	月份	yuèfèn	noun	month	hsk-4
+time_date	Time, dates & calendar	暂时	zànshí	adjective	temporary, for the time being	hsk-4
+time_date	Time, dates & calendar	早晨	zǎochen	noun	morning	hsk-4
+time_date	Time, dates & calendar	之后	zhīhòu	noun	after, later, behind	hsk-4
+time_date	Time, dates & calendar	之前	zhīqián	noun	before, prior to	hsk-4
+time_date	Time, dates & calendar	准时	zhǔnshí	adjective	on time, punctual	hsk-4
+number_quantity	Numbers & quantities	八	bā	number	eight	hsk-1
+number_quantity	Numbers & quantities	百	bǎi	number	hundred	hsk-1
+number_quantity	Numbers & quantities	半	bàn	number、（adverb）	half; (half, semi-)	hsk-1
+number_quantity	Numbers & quantities	第	dì	prefix	prefix for ordinal numbers	hsk-1
+number_quantity	Numbers & quantities	多	duō	adjective、verb、pronoun、（number、adverb）	many, much; to have more; how many, how much; (more, over)	hsk-1
+number_quantity	Numbers & quantities	二	èr	number	two	hsk-1
+number_quantity	Numbers & quantities	号	hào	noun、classifier	number; measure word for people, items	hsk-1
+number_quantity	Numbers & quantities	九	jiǔ	number	nine	hsk-1
+number_quantity	Numbers & quantities	两	liǎng	number	two	hsk-1
+number_quantity	Numbers & quantities	零	líng	number	zero	hsk-1
+number_quantity	Numbers & quantities	六	liù	number	six	hsk-1
+number_quantity	Numbers & quantities	七	qī	number	seven	hsk-1
+number_quantity	Numbers & quantities	千	qiān	number	thousand	hsk-1
+number_quantity	Numbers & quantities	三	sān	number	three	hsk-1
+number_quantity	Numbers & quantities	少	shǎo	adjective、verb	few, little; to lack	hsk-1
+number_quantity	Numbers & quantities	十	shí	number	ten	hsk-1
+number_quantity	Numbers & quantities	四	sì	number	four	hsk-1
+number_quantity	Numbers & quantities	五	wǔ	number	five	hsk-1
+number_quantity	Numbers & quantities	一	yī	number	one	hsk-1
+number_quantity	Numbers & quantities	一半	yíbàn	number	half	hsk-1
+number_quantity	Numbers & quantities	一点儿	yìdiǎnr	number-classifier	a little, a bit	hsk-1
+number_quantity	Numbers & quantities	一些	yìxiē	number-classifier	some, a few	hsk-1
+number_quantity	Numbers & quantities	万	wàn	number	ten thousand	hsk-2
+number_quantity	Numbers & quantities	半天	bàntiān	number-classifier	half a day, a long time	hsk-3
+number_quantity	Numbers & quantities	好多	hǎoduō	number	many, a lot	hsk-3
+number_quantity	Numbers & quantities	号码	hàomǎ	noun	number, code	hsk-3
+number_quantity	Numbers & quantities	加	jiā	verb	to add	hsk-3
+number_quantity	Numbers & quantities	身边	shēnbiān	noun	by one’s side	hsk-3
+number_quantity	Numbers & quantities	四季	sìjì	noun	four seasons	hsk-3
+number_quantity	Numbers & quantities	一共	yígòng	adverb	altogether, in total	hsk-3
+number_quantity	Numbers & quantities	倍	bèi	classifier	measure word meaning times, -fold	hsk-4
+number_quantity	Numbers & quantities	部分	bùfen	noun	part, portion	hsk-4
+number_quantity	Numbers & quantities	大量	dàliàng	adjective	large quantity, a large amount	hsk-4
+number_quantity	Numbers & quantities	大约	dàyuē	adverb	approximately, about	hsk-4
+number_quantity	Numbers & quantities	多数	duōshù	noun	majority	hsk-4
+number_quantity	Numbers & quantities	分数	fēnshù	noun	score, grade, fraction	hsk-4
+number_quantity	Numbers & quantities	各个	gègè	pronoun、adverb	each, every; one by one	hsk-4
+number_quantity	Numbers & quantities	减	jiǎn	verb	to reduce, to decrease, to subtract, to lessen	hsk-4
+number_quantity	Numbers & quantities	减少	jiǎnshǎo	verb	to reduce, to decrease, to cut down, to diminish	hsk-4
+number_quantity	Numbers & quantities	俩	liǎ	number-classifier	two, both	hsk-4
+number_quantity	Numbers & quantities	两	liǎng	classifier	measure word for vehicles, animals, etc.	hsk-4
+number_quantity	Numbers & quantities	零下	líng xià		below zero	hsk-4
+number_quantity	Numbers & quantities	千万	qiānwàn	adverb	ten million, by all means, absolutely	hsk-4
+number_quantity	Numbers & quantities	全部	quánbù	noun	all, the whole thing	hsk-4
+number_quantity	Numbers & quantities	人数	rénshù	noun	number of people	hsk-4
+number_quantity	Numbers & quantities	少量	shǎoliàng	adjective	small amount, a little	hsk-4
+number_quantity	Numbers & quantities	少数	shǎoshù	noun	minority, small number	hsk-4
+number_quantity	Numbers & quantities	数	shù	noun、number	number, figure; several, a few	hsk-4
+number_quantity	Numbers & quantities	数量	shùliàng	noun	quantity, amount	hsk-4
+number_quantity	Numbers & quantities	数字	shùzì	noun	digit, figure, number	hsk-4
+number_quantity	Numbers & quantities	顺序	shùnxù	noun	order, sequence	hsk-4
+number_quantity	Numbers & quantities	算	suàn	verb、adverb	to calculate, to count; considered, at last	hsk-4
+number_quantity	Numbers & quantities	随便	suíbiàn	verb、adjective、conjunction	to do as one pleases, casual; casual, informal; anyway, whatever	hsk-4
+number_quantity	Numbers & quantities	所有	suǒyǒu	adjective、（verb、noun）	all, every; (to possess, to own; possessions, belongings)	hsk-4
+number_quantity	Numbers & quantities	抬头	táitóu	verb	to raise one’s head, to look up	hsk-4
+number_quantity	Numbers & quantities	许多	xǔduō	number	many, numerous	hsk-4
+number_quantity	Numbers & quantities	眼前	yǎnqián	noun	before one’s eyes, at the moment	hsk-4
+number_quantity	Numbers & quantities	增加	zēngjiā	verb	to increase, to add, to raise	hsk-4
+number_quantity	Numbers & quantities	自习	zìxí	verb	to study on one’s own	hsk-4
+measure_word	Measure words & units	本	běn	classifier	measure word for books	hsk-1
+measure_word	Measure words & units	点	diǎn	classifier、（noun）	measure word for small round things; (point, dot)	hsk-1
+measure_word	Measure words & units	分	fēn	classifier、（verb、noun）	minute; (to divide, to separate; component, part)	hsk-1
+measure_word	Measure words & units	个	gè	classifier	measure word for general objects	hsk-1
+measure_word	Measure words & units	号	hào	noun、classifier	number; measure word for people, items	hsk-1
+measure_word	Measure words & units	回	huí	verb、（classifier）	to return; (measure word for times)	hsk-1
+measure_word	Measure words & units	家	jiā	noun、classifier、（suffix）	home, family; measure word for families; (suffix indicating a person specializing in something)	hsk-1
+measure_word	Measure words & units	件	jiàn	classifier	measure word for items	hsk-1
+measure_word	Measure words & units	口	kǒu	noun、classifier	mouth; measure word for family members, bites	hsk-1
+measure_word	Measure words & units	块	kuài	classifier	measure word for pieces, chunks, money	hsk-1
+measure_word	Measure words & units	年	nián	noun、classifier	year; measure word for years	hsk-1
+measure_word	Measure words & units	日	rì	classifier、（noun）	measure word for days; (sun)	hsk-1
+measure_word	Measure words & units	岁	suì	classifier	measure word for age	hsk-1
+measure_word	Measure words & units	天	tiān	noun、classifier	day; measure word for days	hsk-1
+measure_word	Measure words & units	下	xià	noun、verb、classifier	down, below; to go down; measure word for times	hsk-1
+measure_word	Measure words & units	些	xiē	classifier	measure word for an indefinite amount	hsk-1
+measure_word	Measure words & units	元	yuán	classifier	yuan	hsk-1
+measure_word	Measure words & units	只	zhī	classifier	measure word for animals, one of a pair	hsk-1
+measure_word	Measure words & units	班	bān	noun、（classifier）	class, team; (measure word for groups)	hsk-2
+measure_word	Measure words & units	包	bāo	verb、noun、classifier	to wrap, to pack; bag; measure word for bundles	hsk-2
+measure_word	Measure words & units	笔	bǐ	noun、（classifier）	pen; (measure word for writing tools)	hsk-2
+measure_word	Measure words & units	次	cì	classifier、（adjective）	measure word of time or occasion; (next in order)	hsk-2
+measure_word	Measure words & units	点	diǎn	verb、（noun、classifier）	to light, to ignite; (point, dot; to order)	hsk-2
+measure_word	Measure words & units	间	jiān	classifier、（noun）	measure word for rooms; between	hsk-2
+measure_word	Measure words & units	面	miàn	suffix、（verb、noun、classifier）	suffix indicating a person with a certain characteristic; (to face; side, aspect; measure word for flat objects)	hsk-2
+measure_word	Measure words & units	名	míng	noun、classifier	name, reputation; measure word for people	hsk-2
+measure_word	Measure words & units	条	tiáo	classifier、（noun）	measure word for long, thin, or strip-like objects; (clause, item)	hsk-2
+measure_word	Measure words & units	头	tóu	noun、（classifier）、（adjective）	head; (measure word for animals); (first)	hsk-2
+measure_word	Measure words & units	位	wèi	classifier	measure word for people	hsk-2
+measure_word	Measure words & units	周	zhōu	noun、（classifier）	week; (measure word for circumference, cycle)	hsk-2
+measure_word	Measure words & units	把	bǎ	classifier、preposition	measure word for objects with handles; particle for object-fronting	hsk-3
+measure_word	Measure words & units	遍	biàn	classifier	measure word for actions	hsk-3
+measure_word	Measure words & units	层	céng	classifier	measure word for layer, floor	hsk-3
+measure_word	Measure words & units	段	duàn	classifier	measure word of segment, paragraph	hsk-3
+measure_word	Measure words & units	封	fēng	classifier、（verb）	measure word for letters; (to seal)	hsk-3
+measure_word	Measure words & units	公斤	gōngjīn	classifier	kilogram	hsk-3
+measure_word	Measure words & units	角	jiǎo	classifier	measure word for fractions, angle, currency	hsk-3
+measure_word	Measure words & units	节	jié	classifier、noun、（verb）	measure word for segments, sections, lessons; festival, joint; (to save, to control)	hsk-3
+measure_word	Measure words & units	斤	jīn	classifier	catty	hsk-3
+measure_word	Measure words & units	句	jù	classifier	measure word of sentence	hsk-3
+measure_word	Measure words & units	辆	liàng	classifier	measure word for vehicles	hsk-3
+measure_word	Measure words & units	毛	máo	classifier、（noun）	measure word for money; (hair)	hsk-3
+measure_word	Measure words & units	米	mǐ	classifier	meter	hsk-3
+measure_word	Measure words & units	起	qǐ	verb、（classifier）	to rise, to get up; (measure word for events)	hsk-3
+measure_word	Measure words & units	声	shēng	noun、classifier	sound, voice; measure word for sounds	hsk-3
+measure_word	Measure words & units	双	shuāng	classifier	pair, measure word for pairs	hsk-3
+measure_word	Measure words & units	页	yè	classifier	measure word for page	hsk-3
+measure_word	Measure words & units	张	zhāng	verb、classifier	to open; measure word for flat objects	hsk-3
+measure_word	Measure words & units	种	zhǒng	classifier	measure word for kinds	hsk-3
+measure_word	Measure words & units	倍	bèi	classifier	measure word meaning times, -fold	hsk-4
+measure_word	Measure words & units	部	bù	noun、classifier	department, part; measure word for books, machines, etc.	hsk-4
+measure_word	Measure words & units	场	chǎng	classifier	measure word for events, performances, etc.	hsk-4
+measure_word	Measure words & units	道	dào	noun、classifier	path, way, method; measure word for long objects	hsk-4
+measure_word	Measure words & units	等	děng	auxiliary、（noun、classifier）	and so on, etc.; (class, grade; measure word)	hsk-4
+measure_word	Measure words & units	队	duì	noun、（classifier）	team, squad; (measure word for teams)	hsk-4
+measure_word	Measure words & units	顿	dùn	classifier、（verb）	measure word for meals, scolding; (to pause)	hsk-4
+measure_word	Measure words & units	份	fèn	classifier	measure word for copies, shares	hsk-4
+measure_word	Measure words & units	幅	fú	classifier	measure word for paintings, photos, etc.	hsk-4
+measure_word	Measure words & units	公里	gōnglǐ	classifier	kilometer	hsk-4
+measure_word	Measure words & units	管	guǎn	verb、（noun、classifier）	control, manage, care about, bother with; (pipe, tube); (measure word for tubular objects)	hsk-4
+measure_word	Measure words & units	棵	kē	classifier	measure word for trees, plants, and other similar objects	hsk-4
+measure_word	Measure words & units	克	kè	classifier	gram	hsk-4
+measure_word	Measure words & units	两	liǎng	classifier	measure word for vehicles, animals, etc.	hsk-4
+measure_word	Measure words & units	列	liè	verb、classifier	to arrange in a row, to list; measure word for rows or lines	hsk-4
+measure_word	Measure words & units	排	pái	verb、noun、classifier	to line up, to arrange; row, line; measure word for rows	hsk-4
+measure_word	Measure words & units	篇	piān	noun、classifier	measure word for essays, articles, papers; piece, sheet	hsk-4
+measure_word	Measure words & units	片	piàn	noun、classifier	piece, slice, area; measure word for flat objects	hsk-4
+measure_word	Measure words & units	期	qī	classifier	period, phase; measure word for issues, semesters, etc.	hsk-4
+measure_word	Measure words & units	千克	qiānkè	classifier	kilogram	hsk-4
+measure_word	Measure words & units	摄氏度	shèshìdù	classifier	degrees Celsius	hsk-4
+measure_word	Measure words & units	身	shēn	noun、classifier	body, oneself; measure word for clothes	hsk-4
+measure_word	Measure words & units	首	shǒu	classifier	measure word for songs, poems, etc.	hsk-4
+measure_word	Measure words & units	台	tái	classifier、（noun）	measure word for machines, vehicles, etc.; (platform, stage)	hsk-4
+measure_word	Measure words & units	趟	tàng	classifier	measure word for trips, journeys	hsk-4
+measure_word	Measure words & units	通	tōng	verb、adjective、（classifier）	to go through, to be open; to lead to, to connect; (measure word for whole sets)	hsk-4
+measure_word	Measure words & units	项	xiàng	classifier	measure word for projects, items	hsk-4
+measure_word	Measure words & units	夜	yè	noun、classifier	night; measure word for segments of the night	hsk-4
+measure_word	Measure words & units	组	zǔ	noun、（verb、classifier）	group, team; (to organize; measure word for groups)	hsk-4
+measure_word	Measure words & units	座	zuò	noun、classifier	seat, place; measure word for seats	hsk-4
+family_kinship	Family & kinship	爸爸	bàba	noun	dad	hsk-1
+family_kinship	Family & kinship	弟弟	dìdi	noun	younger brother	hsk-1
+family_kinship	Family & kinship	儿子	érzi	noun	son	hsk-1
+family_kinship	Family & kinship	哥哥	gēge	noun	older brother	hsk-1
+family_kinship	Family & kinship	孩子	háizi	noun	child	hsk-1
+family_kinship	Family & kinship	家	jiā	noun、classifier、（suffix）	home, family; measure word for families; (suffix indicating a person specializing in something)	hsk-1
+family_kinship	Family & kinship	家人	jiārén	noun	family member	hsk-1
+family_kinship	Family & kinship	姐姐	jiějie	noun	older sister	hsk-1
+family_kinship	Family & kinship	妈妈	māma	noun	mom	hsk-1
+family_kinship	Family & kinship	妹妹	mèimei	noun	younger sister	hsk-1
+family_kinship	Family & kinship	女儿	nǚ’ér	noun	daughter	hsk-1
+family_kinship	Family & kinship	先生	xiānsheng	noun	Mr., husband	hsk-1
+family_kinship	Family & kinship	奶奶	nǎinai	noun	grandmother	hsk-2
+family_kinship	Family & kinship	妻子	qīzi	noun	wife	hsk-2
+family_kinship	Family & kinship	小孩儿	xiǎoháir	noun	child, little kid	hsk-2
+family_kinship	Family & kinship	爷爷	yéye	noun	grandfather	hsk-2
+family_kinship	Family & kinship	丈夫	zhàngfu	noun	husband	hsk-2
+family_kinship	Family & kinship	阿姨	āyí	noun	aunt	hsk-3
+family_kinship	Family & kinship	爱人	àiren	noun	spouse	hsk-3
+family_kinship	Family & kinship	夫妻	fūqī	noun	husband and wife	hsk-3
+family_kinship	Family & kinship	结婚	jiéhūn	verb	to marry	hsk-3
+family_kinship	Family & kinship	姐妹	jiěmèi	noun	sister	hsk-3
+family_kinship	Family & kinship	叔叔	shūshu	noun	uncle	hsk-3
+family_kinship	Family & kinship	父母	fùmǔ	noun	parents	hsk-4
+family_kinship	Family & kinship	父女	fùnǚ	noun	father and daughter	hsk-4
+family_kinship	Family & kinship	父亲	fùqīn	noun	father	hsk-4
+family_kinship	Family & kinship	父子	fùzǐ	noun	father and son	hsk-4
+family_kinship	Family & kinship	家庭	jiātíng	noun	family	hsk-4
+family_kinship	Family & kinship	家长	jiāzhǎng	noun	parent, the head of the family	hsk-4
+family_kinship	Family & kinship	母女	mǔnǚ	noun	mother and daughter	hsk-4
+family_kinship	Family & kinship	母亲	mǔqīn	noun	mother	hsk-4
+family_kinship	Family & kinship	母子	mǔzǐ	noun	mother and son	hsk-4
+family_kinship	Family & kinship	亲戚	qīnqi	noun	relative, relative family member	hsk-4
+family_kinship	Family & kinship	孙女	sūnnǚ	noun	granddaughter	hsk-4
+family_kinship	Family & kinship	孙子	sūnzi	noun	grandson	hsk-4
+family_kinship	Family & kinship	兄弟	xiōngdì	noun	brothers	hsk-4
+people_occupation	People, roles & occupations	大学生	dàxuéshēng	noun	university student	hsk-1
+people_occupation	People, roles & occupations	老师	lǎoshī	noun	teacher	hsk-1
+people_occupation	People, roles & occupations	名字	míngzi	noun	name	hsk-1
+people_occupation	People, roles & occupations	男朋友	nánpéngyou	noun	boyfriend	hsk-1
+people_occupation	People, roles & occupations	女朋友	nǚpéngyou	noun	girlfriend	hsk-1
+people_occupation	People, roles & occupations	女士	nǚshì	noun	lady, Ms.	hsk-1
+people_occupation	People, roles & occupations	朋友	péngyou	noun	friend	hsk-1
+people_occupation	People, roles & occupations	人	rén	noun	person	hsk-1
+people_occupation	People, roles & occupations	同学	tóngxué	noun	classmate	hsk-1
+people_occupation	People, roles & occupations	先生	xiānsheng	noun	Mr., husband	hsk-1
+people_occupation	People, roles & occupations	小朋友	xiǎopéngyǒu	noun	little friend, child	hsk-1
+people_occupation	People, roles & occupations	小学生	xiǎoxuéshēng	noun	primary school student	hsk-1
+people_occupation	People, roles & occupations	学生	xuéshēng	noun	student	hsk-1
+people_occupation	People, roles & occupations	医生	yīshēng	noun	doctor	hsk-1
+people_occupation	People, roles & occupations	中学生	zhōngxuéshēng	noun	middle school student	hsk-1
+people_occupation	People, roles & occupations	男孩儿	nánháir	noun	boy	hsk-2
+people_occupation	People, roles & occupations	女孩儿	nǚháir	noun	girl	hsk-2
+people_occupation	People, roles & occupations	姓	xìng	noun、verb	surname; to be surnamed	hsk-2
+people_occupation	People, roles & occupations	姓名	xìngmíng	noun	full name	hsk-2
+people_occupation	People, roles & occupations	病人	bìngrén	noun	patient	hsk-3
+people_occupation	People, roles & occupations	大人	dàren	noun	adult	hsk-3
+people_occupation	People, roles & occupations	画家	huàjiā	noun	painter, artist	hsk-3
+people_occupation	People, roles & occupations	经理	jīnglǐ	noun	manager	hsk-3
+people_occupation	People, roles & occupations	客人	kèrén	noun	guest	hsk-3
+people_occupation	People, roles & occupations	老人	lǎorén	noun	elderly person	hsk-3
+people_occupation	People, roles & occupations	邻居	línjū	noun	neighbor	hsk-3
+people_occupation	People, roles & occupations	留学生	liúxuéshēng	noun	overseas student	hsk-3
+people_occupation	People, roles & occupations	名人	míngrén	noun	famous person	hsk-3
+people_occupation	People, roles & occupations	男人	nánrén	noun	man	hsk-3
+people_occupation	People, roles & occupations	男生	nánshēng	noun	boy student	hsk-3
+people_occupation	People, roles & occupations	女人	nǚrén	noun	woman	hsk-3
+people_occupation	People, roles & occupations	女生	nǚshēng	noun	girl student	hsk-3
+people_occupation	People, roles & occupations	司机	sījī	noun	driver	hsk-3
+people_occupation	People, roles & occupations	同事	tóngshì	noun	colleague	hsk-3
+people_occupation	People, roles & occupations	校长	xiàozhǎng	noun	principal, headmaster	hsk-3
+people_occupation	People, roles & occupations	游客	yóukè	noun	tourist	hsk-3
+people_occupation	People, roles & occupations	运动员	yùndòngyuán	noun	athlete	hsk-3
+people_occupation	People, roles & occupations	毕业生	bìyèshēng	noun	graduate	hsk-4
+people_occupation	People, roles & occupations	博士	bóshì	noun	doctor	hsk-4
+people_occupation	People, roles & occupations	乘客	chéngkè	noun	passenger	hsk-4
+people_occupation	People, roles & occupations	厨师	chúshī	noun	chef, cook	hsk-4
+people_occupation	People, roles & occupations	大巴	dàbā	noun	large bus, coach	hsk-4
+people_occupation	People, roles & occupations	大夫	dàifu	noun	doctor (medical)	hsk-4
+people_occupation	People, roles & occupations	导游	dǎoyóu	verb、noun	tour guide; to guide	hsk-4
+people_occupation	People, roles & occupations	读者	dúzhě	noun	reader	hsk-4
+people_occupation	People, roles & occupations	队员	duìyuán	noun	team member	hsk-4
+people_occupation	People, roles & occupations	队长	duìzhǎng	noun	team leader	hsk-4
+people_occupation	People, roles & occupations	儿童	értóng	noun	child	hsk-4
+people_occupation	People, roles & occupations	房东	fángdōng	noun	landlord	hsk-4
+people_occupation	People, roles & occupations	负责人	fùzérén	noun	person in charge	hsk-4
+people_occupation	People, roles & occupations	歌手	gēshǒu	noun	singer	hsk-4
+people_occupation	People, roles & occupations	工人	gōngrén	noun	worker	hsk-4
+people_occupation	People, roles & occupations	姑娘	gūniang	noun	girl	hsk-4
+people_occupation	People, roles & occupations	顾客	gùkè	noun	customer	hsk-4
+people_occupation	People, roles & occupations	观众	guānzhòng	noun	audience	hsk-4
+people_occupation	People, roles & occupations	护士	hùshi	noun	nurse	hsk-4
+people_occupation	People, roles & occupations	会员	huìyuán	noun	membership	hsk-4
+people_occupation	People, roles & occupations	记者	jìzhě	noun	reporter	hsk-4
+people_occupation	People, roles & occupations	交警	jiāojǐng	noun	traffic police	hsk-4
+people_occupation	People, roles & occupations	教练	jiàoliàn	noun	coach	hsk-4
+people_occupation	People, roles & occupations	教师	jiàoshī	noun	teacher	hsk-4
+people_occupation	People, roles & occupations	教授	jiàoshòu	noun	professor	hsk-4
+people_occupation	People, roles & occupations	警察	jǐngchá	noun	police	hsk-4
+people_occupation	People, roles & occupations	景点	jǐngdiǎn	noun	scenic spot, tourist attraction, point of interest	hsk-4
+people_occupation	People, roles & occupations	景区	jǐngqū	noun	scenic area, tourist attraction zone	hsk-4
+people_occupation	People, roles & occupations	考生	kǎoshēng	noun	examinee	hsk-4
+people_occupation	People, roles & occupations	老年	lǎonián	noun	elderly	hsk-4
+people_occupation	People, roles & occupations	旅客	lǚkè	noun	traveler, passenger	hsk-4
+people_occupation	People, roles & occupations	律师	lǜshī	noun	lawyer, attorney	hsk-4
+people_occupation	People, roles & occupations	耐心	nàixīn	adjective、noun	patient; patience	hsk-4
+people_occupation	People, roles & occupations	男士	nánshì	noun	man, gentleman	hsk-4
+people_occupation	People, roles & occupations	男性	nánxìng	noun	male, masculine	hsk-4
+people_occupation	People, roles & occupations	年龄	niánlíng	noun	age	hsk-4
+people_occupation	People, roles & occupations	女性	nǚxìng	noun	female, feminine	hsk-4
+people_occupation	People, roles & occupations	青年	qīngnián	noun	youth, young people	hsk-4
+people_occupation	People, roles & occupations	球迷	qiúmí	noun	fan, sports enthusiast	hsk-4
+people_occupation	People, roles & occupations	人员	rényuán	noun	personnel, staff	hsk-4
+people_occupation	People, roles & occupations	少年	shàonián	noun	juvenile, teenager, youth	hsk-4
+people_occupation	People, roles & occupations	师傅	shīfu	noun	master, skilled worker, respectful address for a tradesperson	hsk-4
+people_occupation	People, roles & occupations	师生	shīshēng	noun	teacher and student, teachers and students	hsk-4
+people_occupation	People, roles & occupations	售票员	shòupiàoyuán	noun	ticket seller, conductor	hsk-4
+people_occupation	People, roles & occupations	听众	tīngzhòng	noun	audience, listeners	hsk-4
+people_occupation	People, roles & occupations	网友	wǎngyǒu	noun	netizen, internet user	hsk-4
+people_occupation	People, roles & occupations	小伙子	xiǎohuǒzi	noun	young man, lad	hsk-4
+people_occupation	People, roles & occupations	性别	xìngbié	noun	gender, sex	hsk-4
+people_occupation	People, roles & occupations	研究生	yánjiūshēng	noun	graduate student, postgraduate	hsk-4
+people_occupation	People, roles & occupations	演员	yǎnyuán	noun	actor, performer	hsk-4
+people_occupation	People, roles & occupations	院长	yuànzhǎng	noun	dean, head of a college or institute	hsk-4
+people_occupation	People, roles & occupations	中年	zhōngnián	noun	middle age	hsk-4
+people_occupation	People, roles & occupations	作家	zuòjiā	noun	writer, author	hsk-4
+people_occupation	People, roles & occupations	作者	zuòzhě	noun	author, writer	hsk-4
+pronoun_determiner	Pronouns & demonstratives	大家	dàjiā	pronoun	everyone	hsk-1
+pronoun_determiner	Pronouns & demonstratives	那	nà	pronoun、（conjunction）	that; (then)	hsk-1
+pronoun_determiner	Pronouns & demonstratives	那个	nàge	pronoun	that one	hsk-1
+pronoun_determiner	Pronouns & demonstratives	那些	nàxiē	pronoun	those	hsk-1
+pronoun_determiner	Pronouns & demonstratives	你	nǐ	pronoun	you	hsk-1
+pronoun_determiner	Pronouns & demonstratives	你们	nǐmen	pronoun	you plural	hsk-1
+pronoun_determiner	Pronouns & demonstratives	您	nín	pronoun	you	hsk-1
+pronoun_determiner	Pronouns & demonstratives	他	tā	pronoun	he, him	hsk-1
+pronoun_determiner	Pronouns & demonstratives	它	tā	pronoun	it	hsk-1
+pronoun_determiner	Pronouns & demonstratives	她	tā	pronoun	she	hsk-1
+pronoun_determiner	Pronouns & demonstratives	他们	tāmen	pronoun	they	hsk-1
+pronoun_determiner	Pronouns & demonstratives	它们	tāmen	pronoun	they	hsk-1
+pronoun_determiner	Pronouns & demonstratives	她们	tāmen	pronoun	they	hsk-1
+pronoun_determiner	Pronouns & demonstratives	我	wǒ	pronoun	I	hsk-1
+pronoun_determiner	Pronouns & demonstratives	我们	wǒmen	pronoun	we	hsk-1
+pronoun_determiner	Pronouns & demonstratives	有的	yǒude	pronoun	some of them	hsk-1
+pronoun_determiner	Pronouns & demonstratives	有些	yǒuxiē	pronoun、（adverb）	some, some of; (somewhat, rather)	hsk-1
+pronoun_determiner	Pronouns & demonstratives	这	zhè	pronoun	this	hsk-1
+pronoun_determiner	Pronouns & demonstratives	这个	zhège	pronoun	this one	hsk-1
+pronoun_determiner	Pronouns & demonstratives	这些	zhèxiē	pronoun	these	hsk-1
+pronoun_determiner	Pronouns & demonstratives	每	měi	pronoun、（adverb）	every, each; (per)	hsk-2
+pronoun_determiner	Pronouns & demonstratives	那么	nàme	pronoun、conjunction	so, like that; then	hsk-2
+pronoun_determiner	Pronouns & demonstratives	那样	nàyàng	pronoun	like that	hsk-2
+pronoun_determiner	Pronouns & demonstratives	这么	zhème	pronoun	so, such, like this	hsk-2
+pronoun_determiner	Pronouns & demonstratives	这样	zhèyàng	pronoun	like this, so	hsk-2
+pronoun_determiner	Pronouns & demonstratives	自己	zìjǐ	pronoun	oneself	hsk-2
+pronoun_determiner	Pronouns & demonstratives	别的	biéde	pronoun	other	hsk-3
+pronoun_determiner	Pronouns & demonstratives	别人	biérén	pronoun	other people	hsk-3
+pronoun_determiner	Pronouns & demonstratives	其他	qítā	pronoun	other	hsk-3
+pronoun_determiner	Pronouns & demonstratives	咱们	zánmen	pronoun	we	hsk-3
+pronoun_determiner	Pronouns & demonstratives	此	cǐ	pronoun	this	hsk-4
+pronoun_determiner	Pronouns & demonstratives	对方	duìfāng	noun	the other party, counterpart	hsk-4
+pronoun_determiner	Pronouns & demonstratives	各	gè	pronoun、adverb	each, every; respectively	hsk-4
+pronoun_determiner	Pronouns & demonstratives	各个	gègè	pronoun、adverb	each, every; one by one	hsk-4
+pronoun_determiner	Pronouns & demonstratives	各位	gèwèi	pronoun	everyone, all (respectful)	hsk-4
+pronoun_determiner	Pronouns & demonstratives	各种	gèzhǒng	pronoun	various kinds, all kinds	hsk-4
+pronoun_determiner	Pronouns & demonstratives	另	lìng	pronoun、（adverb）	other, another; (separately, otherwise)	hsk-4
+pronoun_determiner	Pronouns & demonstratives	另外	lìngwài	pronoun、adverb、conjunction	other, else; in addition, moreover; besides, furthermore	hsk-4
+pronoun_determiner	Pronouns & demonstratives	其次	qícì	pronoun	next, secondly, then	hsk-4
+pronoun_determiner	Pronouns & demonstratives	其中	qízhōng	noun	among them, inside	hsk-4
+pronoun_determiner	Pronouns & demonstratives	任何	rènhé	pronoun	any, whatever	hsk-4
+pronoun_determiner	Pronouns & demonstratives	一切	yíqiè	pronoun	everything	hsk-4
+body_appearance	Body & physical appearance	好看	hǎokàn	adjective	good-looking	hsk-1
+body_appearance	Body & physical appearance	口	kǒu	noun、classifier	mouth; measure word for family members, bites	hsk-1
+body_appearance	Body & physical appearance	漂亮	piàoliang	adjective	beautiful	hsk-1
+body_appearance	Body & physical appearance	高	gāo	adjective、noun	tall, high; height	hsk-2
+body_appearance	Body & physical appearance	个子	gèzi	noun	height, stature	hsk-2
+body_appearance	Body & physical appearance	身体	shēntǐ	noun	body	hsk-2
+body_appearance	Body & physical appearance	手	shǒu	noun	hand	hsk-2
+body_appearance	Body & physical appearance	头	tóu	noun、（classifier）、（adjective）	head; (measure word for animals); (first)	hsk-2
+body_appearance	Body & physical appearance	眼睛	yǎnjing	noun	eye	hsk-2
+body_appearance	Body & physical appearance	矮	ǎi	adjective	short	hsk-3
+body_appearance	Body & physical appearance	耳朵	ěrduo	noun	ear	hsk-3
+body_appearance	Body & physical appearance	脚	jiǎo	noun	foot	hsk-3
+body_appearance	Body & physical appearance	老	lǎo	adjective、prefix、（adverb）	old, aged; prefix indicating seniority or endearment; (always, constantly)	hsk-3
+body_appearance	Body & physical appearance	脸	liǎn	noun	face	hsk-3
+body_appearance	Body & physical appearance	难看	nánkàn	adjective	ugly	hsk-3
+body_appearance	Body & physical appearance	年轻	niánqīng	adjective	young	hsk-3
+body_appearance	Body & physical appearance	胖	pàng	adjective	fat	hsk-3
+body_appearance	Body & physical appearance	身高	shēngāo	noun	height	hsk-3
+body_appearance	Body & physical appearance	瘦	shòu	adjective	thin, slim	hsk-3
+body_appearance	Body & physical appearance	头发	tóufa	noun	hair	hsk-3
+body_appearance	Body & physical appearance	腿	tuǐ	noun	leg	hsk-3
+body_appearance	Body & physical appearance	向	xiàng	verb、preposition	to face, to turn toward; toward, to	hsk-3
+body_appearance	Body & physical appearance	牙	yá	noun	tooth	hsk-3
+body_appearance	Body & physical appearance	嘴	zuǐ	noun	mouth	hsk-3
+body_appearance	Body & physical appearance	鼻子	bízi	noun	nose	hsk-4
+body_appearance	Body & physical appearance	肚子	dùzi	noun	belly, stomach	hsk-4
+body_appearance	Body & physical appearance	胳膊	gēbo	noun	arm	hsk-4
+body_appearance	Body & physical appearance	汗	hàn	noun	sweat	hsk-4
+body_appearance	Body & physical appearance	交	jiāo	verb、（noun）	to hand in, to submit; to meet, to cross; to make friends with; friend, acquaintance, relationship	hsk-4
+body_appearance	Body & physical appearance	理发	lǐfà	verb	to have a haircut, to cut hair	hsk-4
+body_appearance	Body & physical appearance	力气	lìqi	noun	strength, physical power	hsk-4
+body_appearance	Body & physical appearance	美	měi	adjective	beautiful, pretty	hsk-4
+body_appearance	Body & physical appearance	美丽	měilì	adjective	beautiful, lovely	hsk-4
+body_appearance	Body & physical appearance	面对	miànduì	verb	to face, to confront	hsk-4
+body_appearance	Body & physical appearance	皮肤	pífū	noun	skin	hsk-4
+body_appearance	Body & physical appearance	全身	quánshēn	noun	whole body	hsk-4
+body_appearance	Body & physical appearance	身	shēn	noun、classifier	body, oneself; measure word for clothes	hsk-4
+body_appearance	Body & physical appearance	帅	shuài	adjective	handsome, good-looking	hsk-4
+body_appearance	Body & physical appearance	体温	tǐwēn	noun	body temperature	hsk-4
+body_appearance	Body & physical appearance	体重	tǐzhòng	noun	body weight	hsk-4
+body_appearance	Body & physical appearance	血	xiě	noun	blood	hsk-4
+body_appearance	Body & physical appearance	心	xīn	noun	heart	hsk-4
+body_appearance	Body & physical appearance	样子	yàngzi	noun	appearance, look, manner	hsk-4
+health_medical	Health, illness & medical care	病	bìng	noun、verb	illness, disease; to be ill	hsk-1
+health_medical	Health, illness & medical care	看病	kànbìng	verb	to see a doctor	hsk-1
+health_medical	Health, illness & medical care	生病	shēngbìng	verb	to get sick	hsk-1
+health_medical	Health, illness & medical care	医生	yīshēng	noun	doctor	hsk-1
+health_medical	Health, illness & medical care	医院	yīyuàn	noun	hospital	hsk-1
+health_medical	Health, illness & medical care	疼	téng	adjective、（verb）	painful, sore; (to hurt)	hsk-2
+health_medical	Health, illness & medical care	药	yào	noun	medicine, drug	hsk-2
+health_medical	Health, illness & medical care	药店	yàodiàn	noun	pharmacy	hsk-2
+health_medical	Health, illness & medical care	病人	bìngrén	noun	patient	hsk-3
+health_medical	Health, illness & medical care	出生	chūshēng	verb	to be born	hsk-3
+health_medical	Health, illness & medical care	出院	chūyuàn	verb	to be discharged from hospital	hsk-3
+health_medical	Health, illness & medical care	发烧	fāshāo	verb	to have a fever	hsk-3
+health_medical	Health, illness & medical care	感冒	gǎnmào	noun、verb	cold; to catch a cold	hsk-3
+health_medical	Health, illness & medical care	健康	jiànkāng	adjective	healthy	hsk-3
+health_medical	Health, illness & medical care	住院	zhùyuàn	verb	to be hospitalized	hsk-3
+health_medical	Health, illness & medical care	打针	dǎzhēn	verb	to get an injection, to receive a shot	hsk-4
+health_medical	Health, illness & medical care	大夫	dàifu	noun	doctor (medical)	hsk-4
+health_medical	Health, illness & medical care	护士	hùshi	noun	nurse	hsk-4
+health_medical	Health, illness & medical care	活	huó	verb、adjective、noun	live; alive, living, flexible; work, job, livelihood	hsk-4
+health_medical	Health, illness & medical care	咳	ké	verb	to cough	hsk-4
+health_medical	Health, illness & medical care	咳嗽	késou	verb	to cough	hsk-4
+health_medical	Health, illness & medical care	难受	nánshòu	adjective	uncomfortable, painful, hard to bear	hsk-4
+health_medical	Health, illness & medical care	生命	shēngmìng	noun	life	hsk-4
+health_medical	Health, illness & medical care	受伤	shòushāng	verb	to be injured, to get hurt	hsk-4
+health_medical	Health, illness & medical care	死	sǐ	verb、adjective、（adverb）	to die, to be dead; dead, extreme; extremely, to death	hsk-4
+health_medical	Health, illness & medical care	体检	tǐjiǎn	verb	to undergo a physical examination, to have a medical checkup	hsk-4
+health_medical	Health, illness & medical care	痛	tòng	adjective、（adverb）	painful, sore; (extremely, bitterly)	hsk-4
+health_medical	Health, illness & medical care	头痛	tóutòng	adjective	headache	hsk-4
+health_medical	Health, illness & medical care	卫生	wèishēng	adjective、noun	hygiene, sanitation; clean, hygienic	hsk-4
+health_medical	Health, illness & medical care	烟	yān	noun	cigarette, smoke, mist	hsk-4
+food_dining	Food, cooking & dining	包子	bāozi	noun	steamed stuffed bun	hsk-1
+food_dining	Food, cooking & dining	菜	cài	noun	vegetable, dish	hsk-1
+food_dining	Food, cooking & dining	吃	chī	verb	to eat	hsk-1
+food_dining	Food, cooking & dining	饭	fàn	noun	cooked rice, meal	hsk-1
+food_dining	Food, cooking & dining	饭店	fàndiàn	noun	restaurant	hsk-1
+food_dining	Food, cooking & dining	好吃	hǎochī	adjective	delicious, tasty	hsk-1
+food_dining	Food, cooking & dining	鸡蛋	jīdàn	noun	egg	hsk-1
+food_dining	Food, cooking & dining	饺子	jiǎozi	noun	dumpling	hsk-1
+food_dining	Food, cooking & dining	米饭	mǐfàn	noun	cooked rice	hsk-1
+food_dining	Food, cooking & dining	面包	miànbāo	noun	bread	hsk-1
+food_dining	Food, cooking & dining	面条儿	miàntiáor	noun	noodles	hsk-1
+food_dining	Food, cooking & dining	苹果	píngguǒ	noun	apple	hsk-1
+food_dining	Food, cooking & dining	水果	shuǐguǒ	noun	fruit	hsk-1
+food_dining	Food, cooking & dining	晚饭	wǎnfàn	noun	dinner	hsk-1
+food_dining	Food, cooking & dining	午饭	wǔfàn	noun	lunch	hsk-1
+food_dining	Food, cooking & dining	早饭	zǎofàn	noun	breakfast	hsk-1
+food_dining	Food, cooking & dining	做饭	zuò fàn	verb	to cook	hsk-1
+food_dining	Food, cooking & dining	饭馆	fànguǎn	noun	restaurant	hsk-2
+food_dining	Food, cooking & dining	肉	ròu	noun	meat	hsk-2
+food_dining	Food, cooking & dining	饱	bǎo	adjective	full	hsk-3
+food_dining	Food, cooking & dining	冰激凌	bīngjīlíng	noun	ice cream	hsk-3
+food_dining	Food, cooking & dining	菜单	càidān	noun	menu	hsk-3
+food_dining	Food, cooking & dining	尝	cháng	verb	to taste	hsk-3
+food_dining	Food, cooking & dining	蛋糕	dàngāo	noun	cake	hsk-3
+food_dining	Food, cooking & dining	饿	è	adjective	hungry	hsk-3
+food_dining	Food, cooking & dining	方便面	fāngbiànmiàn	noun	instant noodles	hsk-3
+food_dining	Food, cooking & dining	筷子	kuàizi	noun	chopsticks	hsk-3
+food_dining	Food, cooking & dining	盘子	pánzi	noun	plate	hsk-3
+food_dining	Food, cooking & dining	请客	qǐngkè	verb	to invite guests, to treat someone	hsk-3
+food_dining	Food, cooking & dining	勺子	sháozi	noun	spoon	hsk-3
+food_dining	Food, cooking & dining	糖	táng	noun	candy, sugar	hsk-3
+food_dining	Food, cooking & dining	甜	tián	adjective	sweet	hsk-3
+food_dining	Food, cooking & dining	外卖	wàimài	verb、noun	takeaway; to order takeout	hsk-3
+food_dining	Food, cooking & dining	碗	wǎn	noun	bowl	hsk-3
+food_dining	Food, cooking & dining	西瓜	xīguā	noun	watermelon	hsk-3
+food_dining	Food, cooking & dining	香蕉	xiāngjiāo	noun	banana	hsk-3
+food_dining	Food, cooking & dining	新鲜	xīnxiān	adjective	fresh	hsk-3
+food_dining	Food, cooking & dining	饼干	bǐnggān	noun	biscuit, cracker	hsk-4
+food_dining	Food, cooking & dining	餐厅	cāntīng	noun	restaurant, dining hall	hsk-4
+food_dining	Food, cooking & dining	厨房	chúfáng	noun	kitchen	hsk-4
+food_dining	Food, cooking & dining	刀	dāo	noun	knife	hsk-4
+food_dining	Food, cooking & dining	果汁	guǒzhī	noun	fruit juice	hsk-4
+food_dining	Food, cooking & dining	聚餐	jùcān	verb	to have a dinner together, to dine together	hsk-4
+food_dining	Food, cooking & dining	烤	kǎo	verb	to bake, to roast, to grill, to toast	hsk-4
+food_dining	Food, cooking & dining	苦	kǔ	adjective	bitter	hsk-4
+food_dining	Food, cooking & dining	快餐	kuàicān	noun	fast food	hsk-4
+food_dining	Food, cooking & dining	辣	là	adjective	hot, spicy	hsk-4
+food_dining	Food, cooking & dining	零食	língshí	noun	snacks, between-meal nibbles	hsk-4
+food_dining	Food, cooking & dining	馒头	mántou	noun	steamed bun, mantou	hsk-4
+food_dining	Food, cooking & dining	美食	měishí	noun	delicious food, cuisine	hsk-4
+food_dining	Food, cooking & dining	葡萄	pútao	noun	grape	hsk-4
+food_dining	Food, cooking & dining	葡萄酒	pútaojiǔ	noun	wine, grape wine	hsk-4
+food_dining	Food, cooking & dining	巧克力	qiǎokèlì	noun	chocolate	hsk-4
+food_dining	Food, cooking & dining	食品	shípǐn	noun	food, provisions	hsk-4
+food_dining	Food, cooking & dining	食堂	shítáng	noun	cafeteria, dining hall	hsk-4
+food_dining	Food, cooking & dining	食物	shíwù	noun	food	hsk-4
+food_dining	Food, cooking & dining	熟	shú/shóu	adjective	ripe, cooked, mature	hsk-4
+food_dining	Food, cooking & dining	酸	suān	adjective	sour, tart	hsk-4
+food_dining	Food, cooking & dining	汤	tāng	noun	soup	hsk-4
+food_dining	Food, cooking & dining	晚餐	wǎncān	noun	dinner, supper	hsk-4
+food_dining	Food, cooking & dining	味	wèi	noun	taste, flavor	hsk-4
+food_dining	Food, cooking & dining	味道	wèidào	noun	taste, flavor	hsk-4
+food_dining	Food, cooking & dining	午餐	wǔcān	noun	lunch	hsk-4
+food_dining	Food, cooking & dining	西红柿	xīhóngshì	noun	tomato	hsk-4
+food_dining	Food, cooking & dining	咸	xián	adjective	salty	hsk-4
+food_dining	Food, cooking & dining	香	xiāng	adjective	fragrant	hsk-4
+food_dining	Food, cooking & dining	小吃	xiǎochī	noun	snack, light meal	hsk-4
+food_dining	Food, cooking & dining	盐	yán	noun	salt	hsk-4
+food_dining	Food, cooking & dining	油	yóu	noun	oil, fat, grease	hsk-4
+food_dining	Food, cooking & dining	月饼	yuèbing	noun	mooncake	hsk-4
+food_dining	Food, cooking & dining	早餐	zǎocān	noun	breakfast	hsk-4
+food_dining	Food, cooking & dining	中餐	zhōngcān	noun	Chinese food, Chinese meal	hsk-4
+drink_beverage	Drinks & beverages	茶	chá	noun	tea	hsk-1
+drink_beverage	Drinks & beverages	喝	hē	verb	to drink	hsk-1
+drink_beverage	Drinks & beverages	牛奶	niúnǎi	noun	milk	hsk-1
+drink_beverage	Drinks & beverages	水	shuǐ	noun	water	hsk-1
+drink_beverage	Drinks & beverages	红茶	hóngchá	noun	black tea	hsk-2
+drink_beverage	Drinks & beverages	咖啡	kāfēi	noun	coffee	hsk-2
+drink_beverage	Drinks & beverages	绿茶	lǜchá	noun	green tea	hsk-2
+drink_beverage	Drinks & beverages	奶茶	nǎichá	noun	milk tea	hsk-2
+drink_beverage	Drinks & beverages	酒	jiǔ	noun	alcohol	hsk-3
+drink_beverage	Drinks & beverages	渴	kě	adjective	thirsty	hsk-3
+drink_beverage	Drinks & beverages	矿泉水	kuàngquánshuǐ	noun	mineral water	hsk-3
+drink_beverage	Drinks & beverages	啤酒	píjiǔ	noun	beer	hsk-3
+drink_beverage	Drinks & beverages	饮料	yǐnliào	noun	beverage	hsk-3
+drink_beverage	Drinks & beverages	白酒	báijiǔ	noun	liquor, spirit	hsk-4
+drink_beverage	Drinks & beverages	茶叶	cháyè	noun	tea leaf	hsk-4
+drink_beverage	Drinks & beverages	干杯	gānbēi	verb	to toast, cheers	hsk-4
+drink_beverage	Drinks & beverages	果汁	guǒzhī	noun	fruit juice	hsk-4
+drink_beverage	Drinks & beverages	葡萄酒	pútaojiǔ	noun	wine, grape wine	hsk-4
+drink_beverage	Drinks & beverages	汽水	qìshuǐ	noun	soda, soft drink	hsk-4
+drink_beverage	Drinks & beverages	酸奶	suānnǎi	noun	yogurt	hsk-4
+clothing_accessories	Clothing & accessories	穿	chuān	verb	to wear	hsk-1
+clothing_accessories	Clothing & accessories	衣服	yīfu	noun	clothes	hsk-1
+clothing_accessories	Clothing & accessories	包	bāo	verb、noun、classifier	to wrap, to pack; bag; measure word for bundles	hsk-2
+clothing_accessories	Clothing & accessories	裤子	kùzi	noun	pants	hsk-2
+clothing_accessories	Clothing & accessories	手表	shǒubiǎo	noun	watch, wristwatch	hsk-2
+clothing_accessories	Clothing & accessories	书包	shūbāo	noun	backpack, schoolbag	hsk-2
+clothing_accessories	Clothing & accessories	衬衫	chènshān	noun	shirt	hsk-3
+clothing_accessories	Clothing & accessories	大衣	dàyī	noun	coat	hsk-3
+clothing_accessories	Clothing & accessories	短裤	duǎnkù	noun	shorts	hsk-3
+clothing_accessories	Clothing & accessories	裙子	qúnzi	noun	skirt	hsk-3
+clothing_accessories	Clothing & accessories	伞	sǎn	noun	umbrella	hsk-3
+clothing_accessories	Clothing & accessories	上衣	shàngyī	noun	jacket, top garment	hsk-3
+clothing_accessories	Clothing & accessories	鞋	xié	noun	shoe	hsk-3
+clothing_accessories	Clothing & accessories	雨衣	yǔyī	noun	raincoat	hsk-3
+clothing_accessories	Clothing & accessories	背包	bēibāo	noun	backpack	hsk-4
+clothing_accessories	Clothing & accessories	戴	dài	verb	to wear, to put on	hsk-4
+clothing_accessories	Clothing & accessories	袋子	dàizi	noun	bag, sack	hsk-4
+clothing_accessories	Clothing & accessories	毛衣	máoyī	noun	sweater, woolen garment	hsk-4
+clothing_accessories	Clothing & accessories	帽子	màozi	noun	hat, cap	hsk-4
+clothing_accessories	Clothing & accessories	皮鞋	píxié	noun	leather shoes	hsk-4
+clothing_accessories	Clothing & accessories	身	shēn	noun、classifier	body, oneself; measure word for clothes	hsk-4
+clothing_accessories	Clothing & accessories	脱	tuō	verb	to take off, to shed	hsk-4
+clothing_accessories	Clothing & accessories	袜子	wàzi	noun	socks	hsk-4
+clothing_accessories	Clothing & accessories	外套	wàitào	noun	coat, jacket	hsk-4
+clothing_accessories	Clothing & accessories	眼镜	yǎnjìng	noun	eyeglasses, glasses	hsk-4
+color	Color	白色	báisè	noun	white	hsk-2
+color	Color	黑色	hēisè	noun	black	hsk-2
+color	Color	红色	hóngsè	noun	red	hsk-2
+color	Color	绿色	lǜsè	noun、（adjective）	green color; (green)	hsk-2
+color	Color	颜色	yánsè	noun	color	hsk-2
+color	Color	黄色	huángsè	noun	yellow	hsk-3
+color	Color	蓝	lán	adjective	blue	hsk-3
+home_daily_items	Home, furniture & household items	杯子	bēizi	noun	cup, glass	hsk-1
+home_daily_items	Home, furniture & household items	东西	dōngxi	noun	thing, object	hsk-1
+home_daily_items	Home, furniture & household items	房间	fángjiān	noun	room	hsk-1
+home_daily_items	Home, furniture & household items	椅子	yǐzi	noun	chair	hsk-1
+home_daily_items	Home, furniture & household items	住	zhù	verb	to live, to reside	hsk-1
+home_daily_items	Home, furniture & household items	桌子	zhuōzi	noun	table, desk	hsk-1
+home_daily_items	Home, furniture & household items	床	chuáng	noun	bed	hsk-2
+home_daily_items	Home, furniture & household items	楼	lóu	noun	building, floor	hsk-2
+home_daily_items	Home, furniture & household items	门	mén	noun	door, gate	hsk-2
+home_daily_items	Home, furniture & household items	门口	ménkǒu	noun	doorway, entrance	hsk-2
+home_daily_items	Home, furniture & household items	洗	xǐ	verb	to wash	hsk-2
+home_daily_items	Home, furniture & household items	洗手间	xǐshǒujiān	noun	restroom, toilet	hsk-2
+home_daily_items	Home, furniture & household items	搬家	bānjiā	verb	to move house	hsk-3
+home_daily_items	Home, furniture & household items	冰箱	bīngxiāng	noun	refrigerator	hsk-3
+home_daily_items	Home, furniture & household items	打扫	dǎsǎo	verb	to clean	hsk-3
+home_daily_items	Home, furniture & household items	灯	dēng	noun	lamp, light	hsk-3
+home_daily_items	Home, furniture & household items	电梯	diàntī	noun	elevator	hsk-3
+home_daily_items	Home, furniture & household items	房子	fángzi	noun	house	hsk-3
+home_daily_items	Home, furniture & household items	干净	gānjìng	adjective	clean	hsk-3
+home_daily_items	Home, furniture & household items	空调	kōngtiáo	noun	air conditioner	hsk-3
+home_daily_items	Home, furniture & household items	楼梯	lóutī	noun	stairs	hsk-3
+home_daily_items	Home, furniture & household items	瓶子	píngzi	noun	bottle	hsk-3
+home_daily_items	Home, furniture & household items	扫	sǎo	verb	to sweep	hsk-3
+home_daily_items	Home, furniture & household items	沙发	shāfā	noun	sofa	hsk-3
+home_daily_items	Home, furniture & household items	刷	shuā	verb	to brush, to scrub	hsk-3
+home_daily_items	Home, furniture & household items	卫生间	wèishēngjiān	noun	bathroom, restroom	hsk-3
+home_daily_items	Home, furniture & household items	屋子	wūzi	noun	room, house	hsk-3
+home_daily_items	Home, furniture & household items	洗衣机	xǐyījī	noun	washing machine	hsk-3
+home_daily_items	Home, furniture & household items	洗澡	xǐzǎo	verb	to take a bath	hsk-3
+home_daily_items	Home, furniture & household items	箱子	xiāngzi	noun	box, case	hsk-3
+home_daily_items	Home, furniture & household items	牙刷	yáshuā	noun	toothbrush	hsk-3
+home_daily_items	Home, furniture & household items	脏	zāng	adjective	dirty	hsk-3
+home_daily_items	Home, furniture & household items	纸	zhǐ	noun	paper	hsk-3
+home_daily_items	Home, furniture & household items	表	biǎo	noun、（verb）	watch, meter, table, form; (to express)	hsk-4
+home_daily_items	Home, furniture & household items	表格	biǎogé	noun	form, table	hsk-4
+home_daily_items	Home, furniture & household items	擦	cā	verb	to wipe, to rub	hsk-4
+home_daily_items	Home, furniture & household items	厕所	cèsuǒ	noun	toilet, restroom	hsk-4
+home_daily_items	Home, furniture & household items	厨房	chúfáng	noun	kitchen	hsk-4
+home_daily_items	Home, furniture & household items	窗	chuāng	noun	window	hsk-4
+home_daily_items	Home, furniture & household items	窗户	chuānghu	noun	window	hsk-4
+home_daily_items	Home, furniture & household items	关键	guānjiàn	noun、adjective	crux; key, crucial	hsk-4
+home_daily_items	Home, furniture & household items	盒子	hézi	noun	box	hsk-4
+home_daily_items	Home, furniture & household items	家具	jiājù	noun	furniture	hsk-4
+home_daily_items	Home, furniture & household items	镜子	jìngzi	noun	mirror	hsk-4
+home_daily_items	Home, furniture & household items	客厅	kètīng	noun	living room, parlor	hsk-4
+home_daily_items	Home, furniture & household items	垃圾	lājī	noun	garbage, trash, rubbish	hsk-4
+home_daily_items	Home, furniture & household items	乱	luàn	adjective、adverb	messy, disorderly; arbitrarily, recklessly	hsk-4
+home_daily_items	Home, furniture & household items	毛巾	máojīn	noun	towel	hsk-4
+home_daily_items	Home, furniture & household items	乒乓球	pīngpāngqiú	noun	table tennis, ping-pong	hsk-4
+home_daily_items	Home, furniture & household items	收拾	shōushi	verb	to put in order, to tidy up, to pack	hsk-4
+home_daily_items	Home, furniture & household items	塑料	sùliào	noun	plastic	hsk-4
+home_daily_items	Home, furniture & household items	桶	tǒng	noun	bucket, barrel	hsk-4
+home_daily_items	Home, furniture & household items	牙膏	yágāo	noun	toothpaste	hsk-4
+home_daily_items	Home, furniture & household items	钥匙	yàoshi	noun	key	hsk-4
+home_daily_items	Home, furniture & household items	院子	yuànzi	noun	courtyard, yard	hsk-4
+home_daily_items	Home, furniture & household items	整理	zhěnglǐ	verb	to arrange, to put in order, to tidy up	hsk-4
+home_daily_items	Home, furniture & household items	纸巾	zhǐjīn	noun	tissue paper, napkin	hsk-4
+home_daily_items	Home, furniture & household items	重点	zhòngdiǎn	noun、adverb	key point, emphasis; mainly, emphatically	hsk-4
+transport_travel	Transportation & travel	车	chē	noun	vehicle, car	hsk-1
+transport_travel	Transportation & travel	出租车	chūzūchē	noun	taxi	hsk-1
+transport_travel	Transportation & travel	飞机	fēijī	noun	airplane	hsk-1
+transport_travel	Transportation & travel	火车	huǒchē	noun	train	hsk-1
+transport_travel	Transportation & travel	开车	kāichē	verb	to drive	hsk-1
+transport_travel	Transportation & travel	车站	chēzhàn	noun	station	hsk-2
+transport_travel	Transportation & travel	出国	chūguó	verb	to go abroad	hsk-2
+transport_travel	Transportation & travel	打车	dǎchē	verb	to take a taxi	hsk-2
+transport_travel	Transportation & travel	地铁	dìtiě	noun	subway, metro	hsk-2
+transport_travel	Transportation & travel	飞	fēi	verb	to fly	hsk-2
+transport_travel	Transportation & travel	公交车	gōngjiāochē	noun	bus	hsk-2
+transport_travel	Transportation & travel	机场	jīchǎng	noun	airport	hsk-2
+transport_travel	Transportation & travel	机票	jīpiào	noun	airplane ticket	hsk-2
+transport_travel	Transportation & travel	酒店	jiǔdiàn	noun	hotel	hsk-2
+transport_travel	Transportation & travel	路	lù	noun	road, path	hsk-2
+transport_travel	Transportation & travel	路上	lùshang	noun	on the road	hsk-2
+transport_travel	Transportation & travel	旅游	lǚyóu	verb	to travel	hsk-2
+transport_travel	Transportation & travel	门票	ménpiào	noun	ticket	hsk-2
+transport_travel	Transportation & travel	票	piào	noun	ticket	hsk-2
+transport_travel	Transportation & travel	宾馆	bīnguǎn	noun	hotel	hsk-3
+transport_travel	Transportation & travel	出发	chūfā	verb	to set out, to leave	hsk-3
+transport_travel	Transportation & travel	船	chuán	noun	boat	hsk-3
+transport_travel	Transportation & travel	地图	dìtú	noun	map	hsk-3
+transport_travel	Transportation & travel	高铁	gāotiě	noun	high-speed rail	hsk-3
+transport_travel	Transportation & travel	红绿灯	hóng-lǜdēng	noun	traffic light	hsk-3
+transport_travel	Transportation & travel	护照	hùzhào	noun	passport	hsk-3
+transport_travel	Transportation & travel	检票	jiǎnpiào	verb	ticket checking	hsk-3
+transport_travel	Transportation & travel	街	jiē	noun	street	hsk-3
+transport_travel	Transportation & travel	路口	lùkǒu	noun	intersection	hsk-3
+transport_travel	Transportation & travel	马路	mǎlù	noun	road	hsk-3
+transport_travel	Transportation & travel	骑	qí	verb	to ride	hsk-3
+transport_travel	Transportation & travel	起飞	qǐfēi	verb	to take off	hsk-3
+transport_travel	Transportation & travel	汽车	qìchē	noun	car	hsk-3
+transport_travel	Transportation & travel	行李	xíngli	noun	luggage	hsk-3
+transport_travel	Transportation & travel	自行车	zìxíngchē	noun	bicycle	hsk-3
+transport_travel	Transportation & travel	安检	ānjiǎn	verb	security check, to conduct security check	hsk-4
+transport_travel	Transportation & travel	步	bù	noun	step, pace	hsk-4
+transport_travel	Transportation & travel	参观	cānguān	verb	to visit, to tour	hsk-4
+transport_travel	Transportation & travel	车速	chēsù	noun	vehicle speed	hsk-4
+transport_travel	Transportation & travel	车位	chēwèi	noun	parking space	hsk-4
+transport_travel	Transportation & travel	乘	chéng	verb	to ride, to take, to multiply	hsk-4
+transport_travel	Transportation & travel	乘坐	chéngzuò	verb	to ride, to take transportation	hsk-4
+transport_travel	Transportation & travel	出差	chūchāi	verb	to go on a business trip	hsk-4
+transport_travel	Transportation & travel	出口	chūkǒu	noun、（verb）	exit; (to export)	hsk-4
+transport_travel	Transportation & travel	出行	chūxíng	verb	to travel, to go out	hsk-4
+transport_travel	Transportation & travel	大巴	dàbā	noun	large bus, coach	hsk-4
+transport_travel	Transportation & travel	导游	dǎoyóu	verb、noun	tour guide; to guide	hsk-4
+transport_travel	Transportation & travel	道路	dàolù	noun	road, path	hsk-4
+transport_travel	Transportation & travel	登机	dēngjī	verb	to board a plane	hsk-4
+transport_travel	Transportation & travel	电动车	diàndòngchē	noun	electric vehicle, e-bike	hsk-4
+transport_travel	Transportation & travel	动车	dòngchē	noun	high-speed train	hsk-4
+transport_travel	Transportation & travel	堵车	dǔchē	verb	traffic jam	hsk-4
+transport_travel	Transportation & travel	度假	dùjià	verb	to go on vacation	hsk-4
+transport_travel	Transportation & travel	高速	gāosù	adjective	high speed	hsk-4
+transport_travel	Transportation & travel	公路	gōnglù	noun	highway, road	hsk-4
+transport_travel	Transportation & travel	航班	hángbān	noun	flight	hsk-4
+transport_travel	Transportation & travel	换乘	huànchéng	verb	transfer, change	hsk-4
+transport_travel	Transportation & travel	加油	jiāyóu	verb	oil, refuel,  make an all-out effort	hsk-4
+transport_travel	Transportation & travel	加油站	jiāyóuzhàn	noun	gas station	hsk-4
+transport_travel	Transportation & travel	降落	jiàngluò	verb	to descend, to land, to touch down	hsk-4
+transport_travel	Transportation & travel	交警	jiāojǐng	noun	traffic police	hsk-4
+transport_travel	Transportation & travel	交通	jiāotōng	noun	traffic	hsk-4
+transport_travel	Transportation & travel	教练	jiàoliàn	noun	coach	hsk-4
+transport_travel	Transportation & travel	街道	jiēdào	noun	street	hsk-4
+transport_travel	Transportation & travel	景点	jǐngdiǎn	noun	scenic spot, tourist attraction, point of interest	hsk-4
+transport_travel	Transportation & travel	景区	jǐngqū	noun	scenic area, tourist attraction zone	hsk-4
+transport_travel	Transportation & travel	路过	lùguò	verb	to pass by, to go by	hsk-4
+transport_travel	Transportation & travel	旅馆	lǚguǎn	noun	hotel, inn	hsk-4
+transport_travel	Transportation & travel	旅行	lǚxíng	verb	to travel	hsk-4
+transport_travel	Transportation & travel	目的地	mùdìdì	noun	destination	hsk-4
+transport_travel	Transportation & travel	签证	qiānzhèng	verb、noun	visa; to issue a visa	hsk-4
+transport_travel	Transportation & travel	桥	qiáo	noun	bridge	hsk-4
+transport_travel	Transportation & travel	入口	rùkǒu	noun	entrance	hsk-4
+transport_travel	Transportation & travel	入住	rùzhù	verb	to check in, to move in	hsk-4
+transport_travel	Transportation & travel	身份证	shēnfènzhèng	noun	ID card, identification card	hsk-4
+transport_travel	Transportation & travel	十字路口	shízì lùkǒu		intersection, crossroads	hsk-4
+transport_travel	Transportation & travel	售票员	shòupiàoyuán	noun	ticket seller, conductor	hsk-4
+transport_travel	Transportation & travel	速度	sùdù	noun	speed	hsk-4
+transport_travel	Transportation & travel	停车	tíngchē	verb	to park, to stop a vehicle	hsk-4
+transport_travel	Transportation & travel	停车场	tíngchēchǎng	noun	parking lot	hsk-4
+transport_travel	Transportation & travel	游玩	yóuwán	verb	to play, to have fun, to go sightseeing	hsk-4
+transport_travel	Transportation & travel	证	zhèng	noun	certificate, proof, evidence	hsk-4
+transport_travel	Transportation & travel	证件	zhèngjiàn	noun	ID card, credentials, identification papers	hsk-4
+transport_travel	Transportation & travel	转机	zhuǎnjī	verb	to transfer (flight), to change planes	hsk-4
+transport_travel	Transportation & travel	座位	zuòwèi	noun	seat	hsk-4
+places_buildings	Places, venues & geography	超市	chāoshì	noun	supermarket	hsk-1
+places_buildings	Places, venues & geography	电影院	diànyǐngyuàn	noun	cinema	hsk-1
+places_buildings	Places, venues & geography	公司	gōngsī	noun	company	hsk-1
+places_buildings	Places, venues & geography	国	guó	noun	country	hsk-1
+places_buildings	Places, venues & geography	商店	shāngdiàn	noun	store, shop	hsk-1
+places_buildings	Places, venues & geography	书店	shūdiàn	noun	bookstore	hsk-1
+places_buildings	Places, venues & geography	学校	xuéxiào	noun	school	hsk-1
+places_buildings	Places, venues & geography	医院	yīyuàn	noun	hospital	hsk-1
+places_buildings	Places, venues & geography	中国	Zhōngguó	noun	China	hsk-1
+places_buildings	Places, venues & geography	教室	jiàoshì	noun	classroom	hsk-2
+places_buildings	Places, venues & geography	商场	shāngchǎng	noun	shopping mall	hsk-2
+places_buildings	Places, venues & geography	外国	wàiguó	noun	foreign country	hsk-2
+places_buildings	Places, venues & geography	药店	yàodiàn	noun	pharmacy	hsk-2
+places_buildings	Places, venues & geography	办公室	bàngōngshì	noun	office	hsk-3
+places_buildings	Places, venues & geography	城市	chéngshì	noun	city	hsk-3
+places_buildings	Places, venues & geography	地点	dìdiǎn	noun	place, location	hsk-3
+places_buildings	Places, venues & geography	地方	dìfang	noun	place	hsk-3
+places_buildings	Places, venues & geography	动物园	dòngwùyuán	noun	zoo	hsk-3
+places_buildings	Places, venues & geography	公园	gōngyuán	noun	park	hsk-3
+places_buildings	Places, venues & geography	国家	guójiā	noun	country	hsk-3
+places_buildings	Places, venues & geography	花园	huāyuán	noun	garden	hsk-3
+places_buildings	Places, venues & geography	市	shì	noun	city	hsk-3
+places_buildings	Places, venues & geography	室	shì	noun	room	hsk-3
+places_buildings	Places, venues & geography	世界	shìjiè	noun	world	hsk-3
+places_buildings	Places, venues & geography	体育馆	tǐyùguǎn	noun	gymnasium	hsk-3
+places_buildings	Places, venues & geography	图书馆	túshūguǎn	noun	library	hsk-3
+places_buildings	Places, venues & geography	外地	wàidì	noun	other place	hsk-3
+places_buildings	Places, venues & geography	小区	xiǎoqū	noun	residential community	hsk-3
+places_buildings	Places, venues & geography	校园	xiàoyuán	noun	campus	hsk-3
+places_buildings	Places, venues & geography	银行	yínháng	noun	bank	hsk-3
+places_buildings	Places, venues & geography	银行卡	yínhángkǎ	noun	bank card	hsk-3
+places_buildings	Places, venues & geography	园	yuán	noun	garden	hsk-3
+places_buildings	Places, venues & geography	操场	cāochǎng	noun	playground	hsk-4
+places_buildings	Places, venues & geography	厂	chǎng	noun	factory, plant	hsk-4
+places_buildings	Places, venues & geography	城	chéng	noun	city, town	hsk-4
+places_buildings	Places, venues & geography	村	cūn	noun	village	hsk-4
+places_buildings	Places, venues & geography	大厅	dàtīng	noun	hall, lobby	hsk-4
+places_buildings	Places, venues & geography	大自然	dàzìrán	noun	nature, the natural world	hsk-4
+places_buildings	Places, venues & geography	地址	dìzhǐ	noun	address	hsk-4
+places_buildings	Places, venues & geography	各地	gèdì	noun	various places	hsk-4
+places_buildings	Places, venues & geography	工厂	gōngchǎng	noun	factory	hsk-4
+places_buildings	Places, venues & geography	国籍	guójí	noun	nationality	hsk-4
+places_buildings	Places, venues & geography	国际	guójì	adjective、noun	international; world	hsk-4
+places_buildings	Places, venues & geography	家乡	jiāxiāng	noun	hometown	hsk-4
+places_buildings	Places, venues & geography	健身房	jiànshēnfáng	noun	gym	hsk-4
+places_buildings	Places, venues & geography	郊区	jiāoqū	noun	suburb	hsk-4
+places_buildings	Places, venues & geography	剧院	jùyuàn	noun	theater, opera house, playhouse	hsk-4
+places_buildings	Places, venues & geography	老家	lǎojiā	noun	hometown, home state	hsk-4
+places_buildings	Places, venues & geography	民族	mínzú	noun	ethnic group, nationality	hsk-4
+places_buildings	Places, venues & geography	农村	nóngcūn	noun	rural area, countryside	hsk-4
+places_buildings	Places, venues & geography	区	qū	noun	district, area, region	hsk-4
+places_buildings	Places, venues & geography	全球	quánqiú	noun	the whole world, global	hsk-4
+places_buildings	Places, venues & geography	社会	shèhuì	noun	society, community	hsk-4
+places_buildings	Places, venues & geography	省	shěng	noun	province	hsk-4
+places_buildings	Places, venues & geography	使馆	shǐguǎn	noun	embassy	hsk-4
+places_buildings	Places, venues & geography	市场	shìchǎng	noun	market, marketplace	hsk-4
+places_buildings	Places, venues & geography	市区	shìqū	noun	urban area, city center	hsk-4
+places_buildings	Places, venues & geography	首都	shǒudū	noun	capital	hsk-4
+places_buildings	Places, venues & geography	亚洲	Yàzhōu	noun	Asia	hsk-4
+education_study	Education, school & study	大学	dàxué	noun	university	hsk-1
+education_study	Education, school & study	大学生	dàxuéshēng	noun	university student	hsk-1
+education_study	Education, school & study	读	dú	verb	to read	hsk-1
+education_study	Education, school & study	读书	dúshū	verb	to read a book	hsk-1
+education_study	Education, school & study	课	kè	noun	class, lesson	hsk-1
+education_study	Education, school & study	上课	shàngkè	verb	to attend class	hsk-1
+education_study	Education, school & study	上学	shàngxué	verb	to go to school	hsk-1
+education_study	Education, school & study	书	shū	noun	book	hsk-1
+education_study	Education, school & study	问题	wèntí	noun	question	hsk-1
+education_study	Education, school & study	下课	xiàkè	verb	to finish class	hsk-1
+education_study	Education, school & study	小学	xiǎoxué	noun	primary school	hsk-1
+education_study	Education, school & study	小学生	xiǎoxuéshēng	noun	primary school student	hsk-1
+education_study	Education, school & study	写	xiě	verb	to write	hsk-1
+education_study	Education, school & study	学	xué	verb	to learn, to study	hsk-1
+education_study	Education, school & study	学习	xuéxí	verb	to study	hsk-1
+education_study	Education, school & study	中学	zhōngxué	noun	middle school	hsk-1
+education_study	Education, school & study	中学生	zhōngxuéshēng	noun	middle school student	hsk-1
+education_study	Education, school & study	班	bān	noun、（classifier）	class, team; (measure word for groups)	hsk-2
+education_study	Education, school & study	本子	běnzi	noun	notebook	hsk-2
+education_study	Education, school & study	笔	bǐ	noun、（classifier）	pen; (measure word for writing tools)	hsk-2
+education_study	Education, school & study	高中	gāozhōng	noun	high school	hsk-2
+education_study	Education, school & study	教	jiāo	verb	to teach	hsk-2
+education_study	Education, school & study	教室	jiàoshì	noun	classroom	hsk-2
+education_study	Education, school & study	开学	kāixué	verb	school starts	hsk-2
+education_study	Education, school & study	考	kǎo	verb	to test, to take an exam	hsk-2
+education_study	Education, school & study	考试	kǎoshì	verb、noun	to take an exam; exam	hsk-2
+education_study	Education, school & study	题	tí	noun	question, problem, topic	hsk-2
+education_study	Education, school & study	班级	bānjí	noun	class, grade	hsk-3
+education_study	Education, school & study	笔记	bǐjì	noun	notes	hsk-3
+education_study	Education, school & study	笔记本	bǐjìběn	noun	notebook	hsk-3
+education_study	Education, school & study	成绩	chéngjì	noun	score, grade, achievement	hsk-3
+education_study	Education, school & study	初中	chūzhōng	noun	junior high school	hsk-3
+education_study	Education, school & study	词典	cídiǎn	noun	dictionary	hsk-3
+education_study	Education, school & study	电子书	diànzǐshū	noun	e-book	hsk-3
+education_study	Education, school & study	放学	fàngxué	verb	school is over	hsk-3
+education_study	Education, school & study	复习	fùxí	verb	to review	hsk-3
+education_study	Education, school & study	黑板	hēibǎn	noun	blackboard	hsk-3
+education_study	Education, school & study	课本	kèběn	noun	textbook	hsk-3
+education_study	Education, school & study	课文	kèwén	noun	text	hsk-3
+education_study	Education, school & study	历史	lìshǐ	noun	history	hsk-3
+education_study	Education, school & study	练	liàn	verb	to practice	hsk-3
+education_study	Education, school & study	练习	liànxí	verb、noun	to practice; exercise	hsk-3
+education_study	Education, school & study	留学	liúxué	verb	to study abroad	hsk-3
+education_study	Education, school & study	难题	nántí	noun	difficult problem	hsk-3
+education_study	Education, school & study	年级	niánjí	noun	grade	hsk-3
+education_study	Education, school & study	铅笔	qiānbǐ	noun	pencil	hsk-3
+education_study	Education, school & study	数学	shùxué	noun	mathematics	hsk-3
+education_study	Education, school & study	水平	shuǐpíng	noun	level, standard	hsk-3
+education_study	Education, school & study	体育	tǐyù	noun	physical education	hsk-3
+education_study	Education, school & study	文化	wénhuà	noun	culture	hsk-3
+education_study	Education, school & study	学期	xuéqī	noun	semester	hsk-3
+education_study	Education, school & study	字典	zìdiǎn	noun	dictionary	hsk-3
+education_study	Education, school & study	作业	zuòyè	noun	homework	hsk-3
+education_study	Education, school & study	报考	bàokǎo	verb	to apply for an exam, to register for a test	hsk-4
+education_study	Education, school & study	本科	běnkē	noun	undergraduate program	hsk-4
+education_study	Education, school & study	笔试	bǐshì	verb	written test, to take a written exam	hsk-4
+education_study	Education, school & study	毕业	bìyè	verb	to graduate	hsk-4
+education_study	Education, school & study	毕业生	bìyèshēng	noun	graduate	hsk-4
+education_study	Education, school & study	博士	bóshì	noun	doctor	hsk-4
+education_study	Education, school & study	材料	cáiliào	noun	material, data	hsk-4
+education_study	Education, school & study	答案	dá’àn	noun	answer, solution	hsk-4
+education_study	Education, school & study	分数	fēnshù	noun	score, grade, fraction	hsk-4
+education_study	Education, school & study	高考	gāokǎo	noun	Gaokao, college entrance examination	hsk-4
+education_study	Education, school & study	功课	gōngkè	noun	schoolwork, homework	hsk-4
+education_study	Education, school & study	基础	jīchǔ	noun	Basics	hsk-4
+education_study	Education, school & study	奖学金	jiǎngxuéjīn	noun	scholarship, fellowship	hsk-4
+education_study	Education, school & study	教学	jiàoxué	noun	teach	hsk-4
+education_study	Education, school & study	教育	jiàoyù	noun、verb	education; to educate	hsk-4
+education_study	Education, school & study	经历	jīnglì	verb、noun	to experience, to go through; experience, past, history	hsk-4
+education_study	Education, school & study	科技	kējì	noun	science and technology	hsk-4
+education_study	Education, school & study	科学	kēxué	noun、adjective	science; scientific	hsk-4
+education_study	Education, school & study	课程	kèchéng	noun	curriculum	hsk-4
+education_study	Education, school & study	课堂	kètáng	noun	classroom	hsk-4
+education_study	Education, school & study	期末	qīmò	noun	end of term, end of semester	hsk-4
+education_study	Education, school & study	期中	qīzhōng	noun	midterm, middle of the term	hsk-4
+education_study	Education, school & study	入学	rùxué	verb	to enter school, to enroll	hsk-4
+education_study	Education, school & study	试题	shìtí	noun	test questions, exam paper	hsk-4
+education_study	Education, school & study	硕士	shuòshì	noun	master	hsk-4
+education_study	Education, school & study	体检	tǐjiǎn	verb	to undergo a physical examination, to have a medical checkup	hsk-4
+education_study	Education, school & study	学费	xuéfèi	noun	tuition fee	hsk-4
+education_study	Education, school & study	学院	xuéyuàn	noun	college, academy, institute	hsk-4
+education_study	Education, school & study	研究	yánjiū	verb	to research, to study	hsk-4
+education_study	Education, school & study	研究生	yánjiūshēng	noun	graduate student, postgraduate	hsk-4
+education_study	Education, school & study	预习	yùxí	verb	to preview, to prepare	hsk-4
+education_study	Education, school & study	院长	yuànzhǎng	noun	dean, head of a college or institute	hsk-4
+education_study	Education, school & study	阅读	yuèdú	verb	to read, to read aloud	hsk-4
+education_study	Education, school & study	知识	zhīshi	noun	knowledge	hsk-4
+education_study	Education, school & study	专业	zhuānyè	noun、adjective	specialty, major; professional, specialized	hsk-4
+education_study	Education, school & study	自习	zìxí	verb	to study on one’s own	hsk-4
+education_study	Education, school & study	自学	zìxué	verb	to teach oneself, to self-study	hsk-4
+language_communication	Language, writing & communication	打电话	dǎ diànhuà		to make a phone call	hsk-1
+language_communication	Language, writing & communication	电话	diànhuà	noun	telephone, phone call	hsk-1
+language_communication	Language, writing & communication	汉语	Hànyǔ	noun	Chinese language	hsk-1
+language_communication	Language, writing & communication	汉字	Hànzì	noun	Chinese character	hsk-1
+language_communication	Language, writing & communication	请问	qǐngwèn	verb	may I ask	hsk-1
+language_communication	Language, writing & communication	说	shuō	verb	to speak, to say	hsk-1
+language_communication	Language, writing & communication	说话	shuōhuà	verb	to talk	hsk-1
+language_communication	Language, writing & communication	听	tīng	verb	to listen	hsk-1
+language_communication	Language, writing & communication	听见	tīngjiàn	verb	to hear	hsk-1
+language_communication	Language, writing & communication	问	wèn	verb	to ask	hsk-1
+language_communication	Language, writing & communication	中文	Zhōngwén	noun	Chinese language	hsk-1
+language_communication	Language, writing & communication	字	zì	noun	character, script	hsk-1
+language_communication	Language, writing & communication	词	cí	noun	word, term	hsk-2
+language_communication	Language, writing & communication	告诉	gàosu	verb	to tell	hsk-2
+language_communication	Language, writing & communication	介绍	jièshào	verb	to introduce	hsk-2
+language_communication	Language, writing & communication	报纸	bàozhǐ	noun	newspaper	hsk-3
+language_communication	Language, writing & communication	对话	duìhuà	verb	dialogue, conversation	hsk-3
+language_communication	Language, writing & communication	故事	gùshi	noun	story	hsk-3
+language_communication	Language, writing & communication	回答	huídá	verb	to answer	hsk-3
+language_communication	Language, writing & communication	讲	jiǎng	verb	to speak, to talk	hsk-3
+language_communication	Language, writing & communication	句	jù	classifier	measure word of sentence	hsk-3
+language_communication	Language, writing & communication	句子	jùzi	noun	sentence	hsk-3
+language_communication	Language, writing & communication	聊	liáo	verb	to chat	hsk-3
+language_communication	Language, writing & communication	聊天儿	liáotiānr	verb	to chat	hsk-3
+language_communication	Language, writing & communication	名单	míngdān	noun	name list	hsk-3
+language_communication	Language, writing & communication	声	shēng	noun、classifier	sound, voice; measure word for sounds	hsk-3
+language_communication	Language, writing & communication	声音	shēngyīn	noun	sound	hsk-3
+language_communication	Language, writing & communication	听说	tīngshuō	verb	to hear said	hsk-3
+language_communication	Language, writing & communication	外语	wàiyǔ	noun	foreign language	hsk-3
+language_communication	Language, writing & communication	新闻	xīnwén	noun	news	hsk-3
+language_communication	Language, writing & communication	信	xìn	verb、noun	to believe; letter	hsk-3
+language_communication	Language, writing & communication	邮件	yóujiàn	noun	mail	hsk-3
+language_communication	Language, writing & communication	语言	yǔyán	noun	language	hsk-3
+language_communication	Language, writing & communication	表格	biǎogé	noun	form, table	hsk-4
+language_communication	Language, writing & communication	表扬	biǎoyáng	verb	to praise, to commend	hsk-4
+language_communication	Language, writing & communication	词语	cíyǔ	noun	word, phrase	hsk-4
+language_communication	Language, writing & communication	答	dá	verb	to answer, to reply	hsk-4
+language_communication	Language, writing & communication	打招呼	dǎ zhāohu		to greet, to say hello	hsk-4
+language_communication	Language, writing & communication	道歉	dàoqiàn	verb	to apologize	hsk-4
+language_communication	Language, writing & communication	短信	duǎnxìn	noun	text message	hsk-4
+language_communication	Language, writing & communication	翻译	fānyì	verb、noun	to translate; translation	hsk-4
+language_communication	Language, writing & communication	喊	hǎn	verb	shout	hsk-4
+language_communication	Language, writing & communication	回复	huífù	verb	reply	hsk-4
+language_communication	Language, writing & communication	回信	huíxìn	verb、noun	reply to a letter, write backl; reply letter, response	hsk-4
+language_communication	Language, writing & communication	奖	jiǎng	noun、（verb）	prize, award, reward; to award, to reward, to praise	hsk-4
+language_communication	Language, writing & communication	交流	jiāoliú	verb	communicate	hsk-4
+language_communication	Language, writing & communication	解释	jiěshì	verb	to explain, to interpret, to account for	hsk-4
+language_communication	Language, writing & communication	口语	kǒuyǔ	noun	spoken language	hsk-4
+language_communication	Language, writing & communication	例子	lìzi	noun	example, instance	hsk-4
+language_communication	Language, writing & communication	联系	liánxì	verb	to contact, to connect	hsk-4
+language_communication	Language, writing & communication	流利	liúlì	adjective	fluent, smooth	hsk-4
+language_communication	Language, writing & communication	内容	nèiróng	noun	content, substance	hsk-4
+language_communication	Language, writing & communication	批评	pīpíng	verb	to criticize	hsk-4
+language_communication	Language, writing & communication	普通话	pǔtōnghuà	noun	Mandarin Chinese, standard Chinese	hsk-4
+language_communication	Language, writing & communication	日记	rìjì	noun	diary	hsk-4
+language_communication	Language, writing & communication	商量	shāngliang	verb	to discuss, to consult	hsk-4
+language_communication	Language, writing & communication	收听	shōutīng	verb	to listen in, to tune in	hsk-4
+language_communication	Language, writing & communication	说法	shuōfǎ	noun	way of saying something, version, statement	hsk-4
+language_communication	Language, writing & communication	说明	shuōmíng	verb、noun	to explain, to clarify; explanation, instructions	hsk-4
+language_communication	Language, writing & communication	说明书	shuōmíngshū	noun	instruction manual, user guide, explanatory booklet	hsk-4
+language_communication	Language, writing & communication	谈	tán	verb	to talk, to discuss	hsk-4
+language_communication	Language, writing & communication	讨论	tǎolùn	verb	to discuss, to talk over	hsk-4
+language_communication	Language, writing & communication	提醒	tíxǐng	verb	to remind, to alert	hsk-4
+language_communication	Language, writing & communication	填写	tiánxiě	verb	to fill in, to complete (a form)	hsk-4
+language_communication	Language, writing & communication	听力	tīnglì	noun	listening ability, hearing	hsk-4
+language_communication	Language, writing & communication	通知	tōngzhī	verb、noun	to notify, to inform; notice, notification	hsk-4
+language_communication	Language, writing & communication	文件	wénjiàn	noun	document, file	hsk-4
+language_communication	Language, writing & communication	文章	wénzhāng	noun	essay, article	hsk-4
+language_communication	Language, writing & communication	文字	wénzì	noun	writing, character	hsk-4
+language_communication	Language, writing & communication	响	xiǎng	verb、adjective	to make a sound, to ring; loud	hsk-4
+language_communication	Language, writing & communication	消息	xiāoxi	noun	news, message, information	hsk-4
+language_communication	Language, writing & communication	小说	xiǎoshuō	noun	novel, fiction	hsk-4
+language_communication	Language, writing & communication	信息	xìnxī	noun	information, message	hsk-4
+language_communication	Language, writing & communication	性	xìng	suffix	suffix meaning nature, character, quality	hsk-4
+language_communication	Language, writing & communication	性格	xìnggé	noun	character	hsk-4
+language_communication	Language, writing & communication	语法	yǔfǎ	noun	grammar	hsk-4
+language_communication	Language, writing & communication	杂志	zázhì	noun	magazine	hsk-4
+language_communication	Language, writing & communication	资料	zīliào	noun	materials, data, information	hsk-4
+language_communication	Language, writing & communication	作品	zuòpǐn	noun	work, composition, creation	hsk-4
+language_communication	Language, writing & communication	作文	zuòwén	verb、noun	composition; to write a composition	hsk-4
+work_business	Work, career & business	工作	gōngzuò	verb、noun	work; to work	hsk-1
+work_business	Work, career & business	会	huì	verb	can, to be able to	hsk-1
+work_business	Work, career & business	上班	shàngbān	verb	to go to work	hsk-1
+work_business	Work, career & business	事	shì	noun	matter, thing	hsk-1
+work_business	Work, career & business	下班	xiàbān	verb	to get off work	hsk-1
+work_business	Work, career & business	事情	shìqing	noun	matter, affair	hsk-2
+work_business	Work, career & business	办	bàn	verb	to do, to handle	hsk-3
+work_business	Work, career & business	发展	fāzhǎn	verb	to develop	hsk-3
+work_business	Work, career & business	放假	fàngjià	verb	to have a holiday	hsk-3
+work_business	Work, career & business	服务	fúwù	verb	to serve	hsk-3
+work_business	Work, career & business	干	gàn	verb	to do, to work	hsk-3
+work_business	Work, career & business	会	huì	noun	meeting	hsk-3
+work_business	Work, career & business	会议	huìyì	noun	meeting	hsk-3
+work_business	Work, career & business	机会	jīhuì	noun	opportunity	hsk-3
+work_business	Work, career & business	开会	kāihuì	verb	to have a meeting	hsk-3
+work_business	Work, career & business	请假	qǐngjià	verb	to ask for leave	hsk-3
+work_business	Work, career & business	休假	xiūjià	verb	to take a holiday	hsk-3
+work_business	Work, career & business	安排	ānpái	verb	to arrange	hsk-4
+work_business	Work, career & business	办公	bàngōng	verb	to handle official business, to work	hsk-4
+work_business	Work, career & business	办理	bànlǐ	verb	to handle, to process	hsk-4
+work_business	Work, career & business	办事	bànshì	verb	to handle matters, to take care of things	hsk-4
+work_business	Work, career & business	报名	bàomíng	verb	to sign up, to register	hsk-4
+work_business	Work, career & business	标准	biāozhǔn	noun、adjective	standard; standard, typical	hsk-4
+work_business	Work, career & business	部门	bùmén	noun	department, unit	hsk-4
+work_business	Work, career & business	产生	chǎnshēng	verb	to produce, to generate, to arise	hsk-4
+work_business	Work, career & business	成功	chénggōng	verb、adjective	to succeed; successful	hsk-4
+work_business	Work, career & business	出差	chūchāi	verb	to go on a business trip	hsk-4
+work_business	Work, career & business	打工	dǎgōng	verb	to work a temporary job	hsk-4
+work_business	Work, career & business	单位	dānwèi	noun	unit, department	hsk-4
+work_business	Work, career & business	法	fǎ	noun	law	hsk-4
+work_business	Work, career & business	法律	fǎlǜ	noun	law	hsk-4
+work_business	Work, career & business	负责	fùzé	verb、adjective	to be responsible; responsible	hsk-4
+work_business	Work, career & business	干	gān	adjective、（noun）	dry; (dried food)	hsk-4
+work_business	Work, career & business	干活儿	gànhuór	verb	to work	hsk-4
+work_business	Work, career & business	工资	gōngzī	noun	wage, salary	hsk-4
+work_business	Work, career & business	管	guǎn	verb、（noun、classifier）	control, manage, care about, bother with; (pipe, tube); (measure word for tubular objects)	hsk-4
+work_business	Work, career & business	管理	guǎnlǐ	verb	manage	hsk-4
+work_business	Work, career & business	规定	guīdìng	verb、noun	stipulate, prescribe, set rules; regulation, rule, stipulation	hsk-4
+work_business	Work, career & business	过程	guòchéng	noun	process	hsk-4
+work_business	Work, career & business	合格	hégé	adjective	qualified	hsk-4
+work_business	Work, career & business	计划	jìhuà	noun、verb	plan, project, program, scheme; to plan, to map out, to intend	hsk-4
+work_business	Work, career & business	技术	jìshù	noun	technology	hsk-4
+work_business	Work, career & business	加班	jiābān	verb	work overtime	hsk-4
+work_business	Work, career & business	奖金	jiǎngjīn	noun	bonus, prize money, cash award	hsk-4
+work_business	Work, career & business	进行	jìnxíng	verb	to carry out, to conduct, to proceed with, to undertake	hsk-4
+work_business	Work, career & business	经济	jīngjì	noun、（adjective）	economy, economics; economical, affordable	hsk-4
+work_business	Work, career & business	经历	jīnglì	verb、noun	to experience, to go through; experience, past, history	hsk-4
+work_business	Work, career & business	经验	jīngyàn	noun	experience	hsk-4
+work_business	Work, career & business	竞争	jìngzhēng	verb	compete	hsk-4
+work_business	Work, career & business	举办	jǔbàn	verb	to hold, to host, to organize (an event, activity)	hsk-4
+work_business	Work, career & business	举行	jǔxíng	verb	to hold, to convene, to conduct (a ceremony, meeting, event)	hsk-4
+work_business	Work, career & business	聚会	jùhuì	verb、noun	to get together, to meet, to gather; party, gathering, meeting	hsk-4
+work_business	Work, career & business	面试	miànshì	verb	interview, audition; to interview	hsk-4
+work_business	Work, career & business	能力	nénglì	noun	ability, capability, capacity	hsk-4
+work_business	Work, career & business	情况	qíngkuàng	noun	situation, circumstance	hsk-4
+work_business	Work, career & business	任务	rènwu	noun	task, assignment, mission	hsk-4
+work_business	Work, career & business	申请	shēnqǐng	verb	to apply, to file an application	hsk-4
+work_business	Work, career & business	生意	shēngyi	noun	business, trade	hsk-4
+work_business	Work, career & business	失败	shībài	verb、adjective	to fail; failed, unsuccessful	hsk-4
+work_business	Work, career & business	收入	shōurù	verb、noun	to receive, to take in; income, revenue	hsk-4
+work_business	Work, career & business	提供	tígōng	verb	to provide, to supply, to offer	hsk-4
+work_business	Work, career & business	条件	tiáojiàn	noun	condition, requirement, terms	hsk-4
+work_business	Work, career & business	小组	xiǎozǔ	noun	small group, team	hsk-4
+work_business	Work, career & business	效果	xiàoguǒ	noun	effect, result	hsk-4
+work_business	Work, career & business	应聘	yìngpìn	verb	to apply for a job, to respond to a job advertisement	hsk-4
+work_business	Work, career & business	有效	yǒuxiào	verb	effective, to be effective	hsk-4
+work_business	Work, career & business	责任	zérèn	noun	responsibility, duty	hsk-4
+work_business	Work, career & business	招聘	zhāopìn	verb	to recruit, to hire	hsk-4
+work_business	Work, career & business	职业	zhíyè	noun	occupation, profession	hsk-4
+work_business	Work, career & business	质量	zhìliàng	noun	quality	hsk-4
+work_business	Work, career & business	赚	zhuàn	verb	to earn, to make a profit	hsk-4
+work_business	Work, career & business	总结	zǒngjié	verb、noun	to summarize, to sum up; summary	hsk-4
+work_business	Work, career & business	租	zū	verb	to rent, to hire	hsk-4
+money_shopping	Money, prices & shopping	店	diàn	noun	shop, store	hsk-1
+money_shopping	Money, prices & shopping	贵	guì	adjective	expensive	hsk-1
+money_shopping	Money, prices & shopping	块	kuài	classifier	measure word for pieces, chunks, money	hsk-1
+money_shopping	Money, prices & shopping	买	mǎi	verb	to buy	hsk-1
+money_shopping	Money, prices & shopping	卖	mài	verb	to sell	hsk-1
+money_shopping	Money, prices & shopping	便宜	piányi	adjective	cheap	hsk-1
+money_shopping	Money, prices & shopping	钱	qián	noun	money	hsk-1
+money_shopping	Money, prices & shopping	商店	shāngdiàn	noun	store, shop	hsk-1
+money_shopping	Money, prices & shopping	花	huā	verb	to spend (money or time)	hsk-2
+money_shopping	Money, prices & shopping	还	huán	verb	to return, to give back	hsk-3
+money_shopping	Money, prices & shopping	借	jiè	verb	to borrow	hsk-3
+money_shopping	Money, prices & shopping	卡	kǎ	noun	card	hsk-3
+money_shopping	Money, prices & shopping	毛	máo	classifier、（noun）	measure word for money; (hair)	hsk-3
+money_shopping	Money, prices & shopping	信用卡	xìnyòngkǎ	noun	credit card	hsk-3
+money_shopping	Money, prices & shopping	银行卡	yínhángkǎ	noun	bank card	hsk-3
+money_shopping	Money, prices & shopping	不便	búbiàn	adjective、verb	inconvenient; to be short of money	hsk-4
+money_shopping	Money, prices & shopping	出租	chūzū	verb	to rent out	hsk-4
+money_shopping	Money, prices & shopping	存	cún	verb	to store, to keep, to exist	hsk-4
+money_shopping	Money, prices & shopping	打折	dǎzhé	verb	to give a discount	hsk-4
+money_shopping	Money, prices & shopping	低价	dījià	noun	low price	hsk-4
+money_shopping	Money, prices & shopping	房租	fángzū	noun	rent	hsk-4
+money_shopping	Money, prices & shopping	费	fèi	noun、verb	fee, expense; to spend	hsk-4
+money_shopping	Money, prices & shopping	费用	fèiyong	noun	cost, expense	hsk-4
+money_shopping	Money, prices & shopping	付	fù	verb	to pay	hsk-4
+money_shopping	Money, prices & shopping	高价	gāojià	noun	high price	hsk-4
+money_shopping	Money, prices & shopping	购买	gòumǎi	verb	to purchase	hsk-4
+money_shopping	Money, prices & shopping	购物	gòuwù	verb	to shop	hsk-4
+money_shopping	Money, prices & shopping	逛	guàng	verb	stroll, roam, browse, shop around	hsk-4
+money_shopping	Money, prices & shopping	红包	hóngbāo	noun	red envelope, red packet	hsk-4
+money_shopping	Money, prices & shopping	货	huò	noun	goods, commodity, money	hsk-4
+money_shopping	Money, prices & shopping	价格	jiàgé	noun	price	hsk-4
+money_shopping	Money, prices & shopping	价钱	jiàqián	noun	price	hsk-4
+money_shopping	Money, prices & shopping	奖金	jiǎngjīn	noun	bonus, prize money, cash award	hsk-4
+money_shopping	Money, prices & shopping	降价	jiàngjià	verb	to descend, to land, to touch down	hsk-4
+money_shopping	Money, prices & shopping	节约	jiéyuē	verb	to save, to economize, to conserve	hsk-4
+money_shopping	Money, prices & shopping	结账	jiézhàng	verb	to pay the bill, to settle an account, to check out	hsk-4
+money_shopping	Money, prices & shopping	快递	kuàidì	noun	express delivery	hsk-4
+money_shopping	Money, prices & shopping	浪费	làngfèi	verb	to waste, to squander	hsk-4
+money_shopping	Money, prices & shopping	零花钱	línghuāqián	noun	pocket money, spending money	hsk-4
+money_shopping	Money, prices & shopping	零钱	língqián	noun	change, small denominations of money	hsk-4
+money_shopping	Money, prices & shopping	免费	miǎnfèi	verb	free of charge, to be free	hsk-4
+money_shopping	Money, prices & shopping	牌	pái	noun	card, brand, plaque, sign	hsk-4
+money_shopping	Money, prices & shopping	牌子	páizi	noun	brand, sign, label	hsk-4
+money_shopping	Money, prices & shopping	扫码	sǎomǎ	verb	to scan a code	hsk-4
+money_shopping	Money, prices & shopping	商品	shāngpǐn	noun	product, commodity	hsk-4
+money_shopping	Money, prices & shopping	收费	shōufèi	verb	to charge a fee, to collect payment	hsk-4
+money_shopping	Money, prices & shopping	网购	wǎnggòu	verb	to shop online	hsk-4
+money_shopping	Money, prices & shopping	现金	xiànjīn	noun	cash	hsk-4
+money_shopping	Money, prices & shopping	学费	xuéfèi	noun	tuition fee	hsk-4
+money_shopping	Money, prices & shopping	支付	zhīfù	verb	to pay (money)	hsk-4
+money_shopping	Money, prices & shopping	值	zhí	verb、adjective	to be worth, to be equal in value; valuable, worthwhile	hsk-4
+money_shopping	Money, prices & shopping	值得	zhídé	verb	to be worth, to deserve	hsk-4
+money_shopping	Money, prices & shopping	重视	zhòngshì	verb	to pay attention to, to value	hsk-4
+money_shopping	Money, prices & shopping	租	zū	verb	to rent, to hire	hsk-4
+technology_media	Technology, internet & media	电脑	diànnǎo	noun	computer	hsk-1
+technology_media	Technology, internet & media	电视	diànshì	noun	television	hsk-1
+technology_media	Technology, internet & media	电影	diànyǐng	noun	movie, film	hsk-1
+technology_media	Technology, internet & media	手机	shǒujī	noun	cell phone	hsk-1
+technology_media	Technology, internet & media	上网	shàngwǎng	verb	to go online, to surf the Internet	hsk-2
+technology_media	Technology, internet & media	网上	wǎngshang	noun	online	hsk-2
+technology_media	Technology, internet & media	查	chá	verb	to check	hsk-3
+technology_media	Technology, internet & media	电	diàn	noun、（verb）	electricity; (to give an electric shock)	hsk-3
+technology_media	Technology, internet & media	耳机	ěrjī	noun	earphone	hsk-3
+technology_media	Technology, internet & media	关机	guānjī	verb	to turn off device	hsk-3
+technology_media	Technology, internet & media	节目	jiémù	noun	program	hsk-3
+technology_media	Technology, internet & media	开机	kāijī	verb	to turn on device	hsk-3
+technology_media	Technology, internet & media	拍照	pāizhào	verb	to take a photo	hsk-3
+technology_media	Technology, internet & media	网站	wǎngzhàn	noun	website	hsk-3
+technology_media	Technology, internet & media	相机	xiàngjī	noun	camera	hsk-3
+technology_media	Technology, internet & media	邮箱	yóuxiāng	noun	mailbox	hsk-3
+technology_media	Technology, internet & media	照	zhào	verb	to shine, to photograph	hsk-3
+technology_media	Technology, internet & media	照片	zhàopiàn	noun	photo	hsk-3
+technology_media	Technology, internet & media	照相	zhàoxiàng	verb	to take a picture	hsk-3
+technology_media	Technology, internet & media	播放	bōfàng	verb	to broadcast, to play	hsk-4
+technology_media	Technology, internet & media	查看	chákàn	verb	to check, to view	hsk-4
+technology_media	Technology, internet & media	查找	cházhǎo	verb	to search for, to look up	hsk-4
+technology_media	Technology, internet & media	打印	dǎyìn	verb	to print	hsk-4
+technology_media	Technology, internet & media	打印机	dǎyìnjī	noun	printer	hsk-4
+technology_media	Technology, internet & media	电视剧	diànshìjù	noun	TV drama	hsk-4
+technology_media	Technology, internet & media	发出	fāchū	verb	to send out, to issue	hsk-4
+technology_media	Technology, internet & media	发送	fāsòng	verb	to send	hsk-4
+technology_media	Technology, internet & media	复印	fùyìn	verb	to photocopy, to duplicate	hsk-4
+technology_media	Technology, internet & media	广播	guǎngbō	verb、noun	broadcast, air; radio broadcast, boradcasting	hsk-4
+technology_media	Technology, internet & media	广告	guǎnggào	noun	advertisement	hsk-4
+technology_media	Technology, internet & media	互联网	hùliánwǎng	noun	Internet	hsk-4
+technology_media	Technology, internet & media	科技	kējì	noun	science and technology	hsk-4
+technology_media	Technology, internet & media	密码	mìmǎ	noun	password, PIN code	hsk-4
+technology_media	Technology, internet & media	视频	shìpín	noun	video, video clip	hsk-4
+technology_media	Technology, internet & media	图	tú	noun、（verb）	picture, drawing, diagram; (to plan, to scheme)	hsk-4
+technology_media	Technology, internet & media	图片	túpiàn	noun	picture, image, photograph	hsk-4
+technology_media	Technology, internet & media	网购	wǎnggòu	verb	to shop online	hsk-4
+technology_media	Technology, internet & media	网页	wǎngyè	noun	webpage	hsk-4
+technology_media	Technology, internet & media	网友	wǎngyǒu	noun	netizen, internet user	hsk-4
+technology_media	Technology, internet & media	网址	wǎngzhǐ	noun	website URL, web address	hsk-4
+technology_media	Technology, internet & media	线上	xiànshàng	noun	online, on the internet	hsk-4
+technology_media	Technology, internet & media	线下	xiànxià	noun	offline	hsk-4
+technology_media	Technology, internet & media	信号	xìnhào	noun	signal	hsk-4
+technology_media	Technology, internet & media	应聘	yìngpìn	verb	to apply for a job, to respond to a job advertisement	hsk-4
+technology_media	Technology, internet & media	转发	zhuǎnfā	verb	to forward (a message), to retweet	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	唱	chàng	verb	to sing	hsk-1
+sports_arts_leisure	Sports, arts & entertainment	歌	gē	noun	song	hsk-1
+sports_arts_leisure	Sports, arts & entertainment	好玩儿	hǎowánr	adjective	fun, amusing	hsk-1
+sports_arts_leisure	Sports, arts & entertainment	玩	wán	verb	to play	hsk-1
+sports_arts_leisure	Sports, arts & entertainment	爱好	àihào	verb、noun	to like; hobby	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	画	huà	verb、noun	to draw, to paint; painting, picture	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	篮球	lánqiú	noun	basketball	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	跑	pǎo	verb	to run	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	跑步	pǎobù	verb	to run, jogging	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	球	qiú	noun	ball, sphere	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	踢	tī	verb	to kick	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	跳舞	tiàowǔ	verb	to dance	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	游	yóu	verb	to swim	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	游泳	yóuyǒng	verb	to swim	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	有意思	yǒu yìsi		interesting, enjoyable	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	运动	yùndòng	verb、noun	to move, to exercise; sports, exercise	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	走	zǒu	verb	to walk	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	走路	zǒulù	verb	to walk	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	足球	zúqiú	noun	soccer, football	hsk-2
+sports_arts_leisure	Sports, arts & entertainment	比赛	bǐsài	verb、noun	to compete; game, match	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	表演	biǎoyǎn	verb	to perform, to act	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	得分	défēn	verb、noun	to score; score	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	锻炼	duànliàn	verb	to exercise	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	感兴趣	gǎn xìngqù		to be interested in	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	礼物	lǐwù	noun	gift	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	爬	pá	verb	to climb	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	球场	qiúchǎng	noun	sports field, court	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	跳	tiào	verb	to jump	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	晚会	wǎnhuì	noun	evening party	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	网球	wǎngqiú	noun	tennis	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	兴趣	xìngqù	noun	interest	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	音乐	yīnyuè	noun	music	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	游戏	yóuxì	noun	game	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	羽毛球	yǔmáoqiú	noun	badminton	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	运动会	yùndònghuì	noun	sports meet	hsk-3
+sports_arts_leisure	Sports, arts & entertainment	表现	biǎoxiàn	verb	to show, to display, to perform	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	参赛	cānsài	verb	to enter a competition	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	打败	dǎbài	verb	to defeat, to beat	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	大赛	dàsài	noun	major competition, grand contest	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	电视剧	diànshìjù	noun	TV drama	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	钢琴	gāngqín	noun	piano	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	歌声	gēshēng	noun	sound of singing, song	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	功夫	gōngfu	noun	kung fu, skill, effort	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	话剧	huàjù	noun	drama	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	获奖	huòjiǎng	verb	win a prize, receive an award	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	健身	jiànshēn	verb	to exercise, to work out, to keep fit, to engage in fitness activities	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	奖	jiǎng	noun、（verb）	prize, award, reward; to award, to reward, to praise	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	精彩	jīngcǎi	adjective	brilliant, splendid, wonderful, exciting	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	京剧	jīngjù	noun	Beijing opera	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	竞争	jìngzhēng	verb	compete	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	聚会	jùhuì	verb、noun	to get together, to meet, to gather; party, gathering, meeting	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	剧院	jùyuàn	noun	theater, opera house, playhouse	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	排球	páiqiú	noun	volleyball	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	乒乓球	pīngpāngqiú	noun	table tennis, ping-pong	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	琴	qín	noun	musical instrument, piano, etc.	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	庆祝	qìngzhù	verb	to celebrate	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	球队	qiúduì	noun	sports team, ball team	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	球迷	qiúmí	noun	fan, sports enthusiast	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	热闹	rènao	adjective、verb、noun	lively, bustling; to liven up; lively atmosphere	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	散步	sànbù	verb	to take a walk, to stroll	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	输	shū	verb	to lose, to be defeated; to transport	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	弹	tán	verb	to play , to spring	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	演	yǎn	verb	to act, to perform, to play	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	演唱	yǎnchàng	verb	to sing, to perform vocally	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	演出	yǎnchū	verb	to perform, to put on a show	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	艺术	yìshù	noun	art	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	赢	yíng	verb	win	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	赢得	yíngdé	verb	gain, win	hsk-4
+sports_arts_leisure	Sports, arts & entertainment	有趣	yǒuqù	adjective	interesting, enjoyable, fun	hsk-4
+emotion_personality	Emotions, feelings & personality	爱	ài	verb	to love	hsk-1
+emotion_personality	Emotions, feelings & personality	高兴	gāoxìng	adjective	happy, glad	hsk-1
+emotion_personality	Emotions, feelings & personality	喜欢	xǐhuan	verb	to like	hsk-1
+emotion_personality	Emotions, feelings & personality	快乐	kuàilè	adjective	happy, joyful	hsk-2
+emotion_personality	Emotions, feelings & personality	没意思	méi yìsi		boring, uninteresting	hsk-2
+emotion_personality	Emotions, feelings & personality	舒服	shūfu	adjective	comfortable	hsk-2
+emotion_personality	Emotions, feelings & personality	笑	xiào	verb	to laugh, to smile	hsk-2
+emotion_personality	Emotions, feelings & personality	聪明	cōngmíng	adjective	smart, clever	hsk-3
+emotion_personality	Emotions, feelings & personality	担心	dānxīn	verb	to worry	hsk-3
+emotion_personality	Emotions, feelings & personality	放心	fàngxīn	verb	to relax, to feel at ease	hsk-3
+emotion_personality	Emotions, feelings & personality	感到	gǎndào	verb	to feel	hsk-3
+emotion_personality	Emotions, feelings & personality	害怕	hàipà	verb	to be afraid	hsk-3
+emotion_personality	Emotions, feelings & personality	急	jí	adjective、verb	urgent; (to worry)	hsk-3
+emotion_personality	Emotions, feelings & personality	开心	kāixīn	adjective	happy	hsk-3
+emotion_personality	Emotions, feelings & personality	可爱	kě’ài	adjective	lovely	hsk-3
+emotion_personality	Emotions, feelings & personality	哭	kū	verb	to cry	hsk-3
+emotion_personality	Emotions, feelings & personality	满意	mǎnyì	verb	satisfied	hsk-3
+emotion_personality	Emotions, feelings & personality	难过	nánguò	adjective	sad	hsk-3
+emotion_personality	Emotions, feelings & personality	努力	nǔlì	verb、adjective	to work hard; hardworking	hsk-3
+emotion_personality	Emotions, feelings & personality	怕	pà	verb、（adverb）	to fear; (perhaps)	hsk-3
+emotion_personality	Emotions, feelings & personality	热情	rèqíng	adjective	enthusiastic	hsk-3
+emotion_personality	Emotions, feelings & personality	认真	rènzhēn	adjective	serious, earnest	hsk-3
+emotion_personality	Emotions, feelings & personality	生气	shēngqì	verb	to get angry	hsk-3
+emotion_personality	Emotions, feelings & personality	喜爱	xǐ’ài	verb	to like, to love	hsk-3
+emotion_personality	Emotions, feelings & personality	小心	xiǎoxīn	verb、adjective	to be careful; careful	hsk-3
+emotion_personality	Emotions, feelings & personality	心里	xīnlǐ	noun	heart, mind	hsk-3
+emotion_personality	Emotions, feelings & personality	着急	zháojí	adjective	anxious	hsk-3
+emotion_personality	Emotions, feelings & personality	爱情	àiqíng	noun	love	hsk-4
+emotion_personality	Emotions, feelings & personality	爱心	àixīn	noun	compassion, caring	hsk-4
+emotion_personality	Emotions, feelings & personality	抱歉	bàoqiàn	adjective	sorry, apologetic	hsk-4
+emotion_personality	Emotions, feelings & personality	笨	bèn	adjective	stupid, foolish	hsk-4
+emotion_personality	Emotions, feelings & personality	不满	bùmǎn	adjective	dissatisfied, displeased	hsk-4
+emotion_personality	Emotions, feelings & personality	诚实	chéngshí	adjective	honest	hsk-4
+emotion_personality	Emotions, feelings & personality	吃惊	chījīng	verb	to be startled, to be shocked	hsk-4
+emotion_personality	Emotions, feelings & personality	粗心	cūxīn	adjective	careless	hsk-4
+emotion_personality	Emotions, feelings & personality	得意	déyì	adjective	proud, complacent	hsk-4
+emotion_personality	Emotions, feelings & personality	烦	fán	adjective、verb	annoyed, vexed; to bother	hsk-4
+emotion_personality	Emotions, feelings & personality	烦恼	fánnǎo	adjective	worried, distressed	hsk-4
+emotion_personality	Emotions, feelings & personality	感动	gǎndòng	adjective、verb	moved, touched; to move, to touch	hsk-4
+emotion_personality	Emotions, feelings & personality	感觉	gǎnjué	noun、verb	feeling, sense; to feel	hsk-4
+emotion_personality	Emotions, feelings & personality	感情	gǎnqíng	noun	emotion, feeling	hsk-4
+emotion_personality	Emotions, feelings & personality	感人	gǎnrén	adjective	touching, moving	hsk-4
+emotion_personality	Emotions, feelings & personality	感受	gǎnshòu	verb、noun	feeling, experience; to feel	hsk-4
+emotion_personality	Emotions, feelings & personality	鼓励	gǔlì	verb	to encourage	hsk-4
+emotion_personality	Emotions, feelings & personality	害羞	hàixiū	adjective	shy, bshful	hsk-4
+emotion_personality	Emotions, feelings & personality	好笑	hǎoxiào	adjective	funny, ridiculous	hsk-4
+emotion_personality	Emotions, feelings & personality	后悔	hòuhuǐ	verb	regret	hsk-4
+emotion_personality	Emotions, feelings & personality	环保	huánbǎo	noun、adjective	environmental protection; environmentally friendly, green	hsk-4
+emotion_personality	Emotions, feelings & personality	活泼	huópō	adjective	lively	hsk-4
+emotion_personality	Emotions, feelings & personality	激动	jīdòng	adjective、verb	excited, agitated, emotionally moved; to excite, to agitate, to move (emotionally)	hsk-4
+emotion_personality	Emotions, feelings & personality	骄傲	jiāo’ào	adjective、noun	proud, arrogant, conceited; pride, arrogance	hsk-4
+emotion_personality	Emotions, feelings & personality	紧张	jǐnzhāng	adjective	nervous, tense, strained, in short supply	hsk-4
+emotion_personality	Emotions, feelings & personality	开玩笑	kāi wánxiào		make fun of	hsk-4
+emotion_personality	Emotions, feelings & personality	可惜	kěxī	adjective	regrettable, unfortunate, a pity	hsk-4
+emotion_personality	Emotions, feelings & personality	客气	kèqi	adjective、verb	polite, courteous; to be polite, to say polite remarks	hsk-4
+emotion_personality	Emotions, feelings & personality	恐怕	kǒngpà	verb、adverb	to fear, to be afraid; I’m afraid, perhaps, maybe	hsk-4
+emotion_personality	Emotions, feelings & personality	懒	lǎn	adjective	lazy, idle	hsk-4
+emotion_personality	Emotions, feelings & personality	浪漫	làngmàn	adjective	romantic	hsk-4
+emotion_personality	Emotions, feelings & personality	冷静	lěngjìng	adjective	calm, cool-headed	hsk-4
+emotion_personality	Emotions, feelings & personality	礼貌	lǐmào	noun、adjective	courtesy, politeness; polite	hsk-4
+emotion_personality	Emotions, feelings & personality	耐心	nàixīn	adjective、noun	patient; patience	hsk-4
+emotion_personality	Emotions, feelings & personality	内心	nèixīn	noun	heart, inner self	hsk-4
+emotion_personality	Emotions, feelings & personality	脾气	píqi	noun	temperament, disposition, temper	hsk-4
+emotion_personality	Emotions, feelings & personality	气	qì	noun、verb	air, gas, breath; to anger, to make angry	hsk-4
+emotion_personality	Emotions, feelings & personality	巧	qiǎo	adjective	skillful, clever, opportune	hsk-4
+emotion_personality	Emotions, feelings & personality	轻松	qīngsōng	adjective	relaxed, light, easy	hsk-4
+emotion_personality	Emotions, feelings & personality	伤心	shāngxīn	adjective	sad, heartbroken	hsk-4
+emotion_personality	Emotions, feelings & personality	失望	shīwàng	verb、adjective	to be disappointed, to lose hope; disappointed	hsk-4
+emotion_personality	Emotions, feelings & personality	实在	shízài	adjective、adverb	honest, reliable; really, indeed	hsk-4
+emotion_personality	Emotions, feelings & personality	受不了	shòubuliǎo	verb	to be unable to bear, to be unable to stand	hsk-4
+emotion_personality	Emotions, feelings & personality	态度	tàidù	noun	attitude, manner	hsk-4
+emotion_personality	Emotions, feelings & personality	讨厌	tǎoyàn	adjective、verb	disgusting, annoying; to dislike, to loathe	hsk-4
+emotion_personality	Emotions, feelings & personality	无聊	wúliáo	adjective	boring, dull	hsk-4
+emotion_personality	Emotions, feelings & personality	吸引	xīyǐn	verb	to attract	hsk-4
+emotion_personality	Emotions, feelings & personality	细心	xìxīn	adjective	careful, attentive	hsk-4
+emotion_personality	Emotions, feelings & personality	羡慕	xiànmù	verb	to envy, to admire	hsk-4
+emotion_personality	Emotions, feelings & personality	笑话	xiàohua	noun、verb	joke, laughter; to joke, to laugh at	hsk-4
+emotion_personality	Emotions, feelings & personality	心情	xīnqíng	noun	mood, feeling	hsk-4
+emotion_personality	Emotions, feelings & personality	信心	xìnxīn	noun	confidence, faith	hsk-4
+emotion_personality	Emotions, feelings & personality	兴奋	xīngfèn	adjective、verb	excited, thrilled; to excite, to get excited	hsk-4
+emotion_personality	Emotions, feelings & personality	幸福	xìngfú	noun、adjective	happiness; happy, blissful	hsk-4
+emotion_personality	Emotions, feelings & personality	性格	xìnggé	noun	character	hsk-4
+emotion_personality	Emotions, feelings & personality	压力	yālì	noun	pressure, stress	hsk-4
+emotion_personality	Emotions, feelings & personality	严格	yángé	adjective、verb	strict, stringent; to restrict strictly	hsk-4
+emotion_personality	Emotions, feelings & personality	勇敢	yǒnggǎn	adjective	brave, courageous	hsk-4
+emotion_personality	Emotions, feelings & personality	幽默	yōumò	adjective	humorous	hsk-4
+emotion_personality	Emotions, feelings & personality	友好	yǒuhǎo	adjective	friendly	hsk-4
+emotion_personality	Emotions, feelings & personality	友情	yǒuqíng	noun	friendship	hsk-4
+emotion_personality	Emotions, feelings & personality	友谊	yǒuyì	noun	friendship	hsk-4
+emotion_personality	Emotions, feelings & personality	愉快	yúkuài	adjective	pleasant, cheerful	hsk-4
+emotion_personality	Emotions, feelings & personality	仔细	zǐxì	adjective	careful, attentive, meticulous	hsk-4
+emotion_personality	Emotions, feelings & personality	自信	zìxìn	verb、noun、adjective	to believe in oneself; self-confidence, confidence; confident	hsk-4
+emotion_personality	Emotions, feelings & personality	尊重	zūnzhòng	verb、adjective	to respect, to value; respected	hsk-4
+cognition_mental	Thinking, memory & opinion	觉得	juéde	verb	to feel, to think	hsk-1
+cognition_mental	Thinking, memory & opinion	认识	rènshi	verb	to know, to recognize	hsk-1
+cognition_mental	Thinking, memory & opinion	想	xiǎng	verb	to think; to want	hsk-1
+cognition_mental	Thinking, memory & opinion	怎么样	zěnmeyàng	pronoun	how about, what do you think	hsk-1
+cognition_mental	Thinking, memory & opinion	知道	zhīdào	verb	to know	hsk-1
+cognition_mental	Thinking, memory & opinion	懂	dǒng	verb	to understand	hsk-2
+cognition_mental	Thinking, memory & opinion	记得	jìde	verb	to remember	hsk-2
+cognition_mental	Thinking, memory & opinion	忘	wàng	verb	to forget	hsk-2
+cognition_mental	Thinking, memory & opinion	希望	xīwàng	verb	to hope	hsk-2
+cognition_mental	Thinking, memory & opinion	意思	yìsi	noun	meaning, idea	hsk-2
+cognition_mental	Thinking, memory & opinion	办法	bànfǎ	noun	way, solution	hsk-3
+cognition_mental	Thinking, memory & opinion	打算	dǎsuàn	verb、noun	to plan, intend; plan	hsk-3
+cognition_mental	Thinking, memory & opinion	懂得	dǒngde	verb	to understand	hsk-3
+cognition_mental	Thinking, memory & opinion	发现	fāxiàn	verb	to find, to discover	hsk-3
+cognition_mental	Thinking, memory & opinion	方法	fāngfǎ	noun	method	hsk-3
+cognition_mental	Thinking, memory & opinion	关心	guānxīn	verb	to care about, to be concerned	hsk-3
+cognition_mental	Thinking, memory & opinion	关注	guānzhù	verb	to pay attention to, to follow	hsk-3
+cognition_mental	Thinking, memory & opinion	记	jì	verb	to remember	hsk-3
+cognition_mental	Thinking, memory & opinion	坚持	jiānchí	verb	to persist	hsk-3
+cognition_mental	Thinking, memory & opinion	检查	jiǎnchá	verb	to check, to inspect	hsk-3
+cognition_mental	Thinking, memory & opinion	解决	jiějué	verb	to solve	hsk-3
+cognition_mental	Thinking, memory & opinion	决定	juédìng	verb、noun	to decide; decision	hsk-3
+cognition_mental	Thinking, memory & opinion	了解	liǎojiě	verb	to understand	hsk-3
+cognition_mental	Thinking, memory & opinion	明白	míngbai	adjective、verb	to understand; clear	hsk-3
+cognition_mental	Thinking, memory & opinion	清楚	qīngchu	adjective、verb	clear, obvious; to understand	hsk-3
+cognition_mental	Thinking, memory & opinion	认得	rènde	verb	to recognize, to know	hsk-3
+cognition_mental	Thinking, memory & opinion	认为	rènwéi	verb	to think, to consider	hsk-3
+cognition_mental	Thinking, memory & opinion	同意	tóngyì	verb	to agree	hsk-3
+cognition_mental	Thinking, memory & opinion	忘记	wàngjì	verb	to forget	hsk-3
+cognition_mental	Thinking, memory & opinion	相信	xiāngxìn	verb	to believe	hsk-3
+cognition_mental	Thinking, memory & opinion	信	xìn	verb、noun	to believe; letter	hsk-3
+cognition_mental	Thinking, memory & opinion	选	xuǎn	verb	to choose	hsk-3
+cognition_mental	Thinking, memory & opinion	选择	xuǎnzé	verb	to choose	hsk-3
+cognition_mental	Thinking, memory & opinion	要求	yāoqiú	verb、noun	to demand; requirement	hsk-3
+cognition_mental	Thinking, memory & opinion	以为	yǐwéi	verb	to think, to believe	hsk-3
+cognition_mental	Thinking, memory & opinion	愿意	yuànyì	verb	willing	hsk-3
+cognition_mental	Thinking, memory & opinion	注意	zhùyì	verb	to pay attention to	hsk-3
+cognition_mental	Thinking, memory & opinion	保证	bǎozhèng	verb、noun	to guarantee, to ensure; guarantee, assurance	hsk-4
+cognition_mental	Thinking, memory & opinion	猜	cāi	verb	to guess	hsk-4
+cognition_mental	Thinking, memory & opinion	答应	dāying	verb	to agree, to promise, to reply	hsk-4
+cognition_mental	Thinking, memory & opinion	调查	diàochá	verb	to investigate	hsk-4
+cognition_mental	Thinking, memory & opinion	反对	fǎnduì	verb	to oppose, to be against	hsk-4
+cognition_mental	Thinking, memory & opinion	方面	fāngmiàn	noun	aspect, side	hsk-4
+cognition_mental	Thinking, memory & opinion	方式	fāngshì	noun	way, method	hsk-4
+cognition_mental	Thinking, memory & opinion	放弃	fàngqì	verb	to give up	hsk-4
+cognition_mental	Thinking, memory & opinion	估计	gūjì	verb	to estimate, to guess	hsk-4
+cognition_mental	Thinking, memory & opinion	故意	gùyì	adverb	deliberately, on purpose	hsk-4
+cognition_mental	Thinking, memory & opinion	好处	hǎochù	noun	benefit	hsk-4
+cognition_mental	Thinking, memory & opinion	怀疑	huáiyí	verb	doubt	hsk-4
+cognition_mental	Thinking, memory & opinion	坏处	huàichù	noun	disadvantage, harm	hsk-4
+cognition_mental	Thinking, memory & opinion	回忆	huíyì	verb	memory	hsk-4
+cognition_mental	Thinking, memory & opinion	建议	jiànyì	verb、noun	to suggest, to propose, to recommend; suggestion, proposal, recommendation	hsk-4
+cognition_mental	Thinking, memory & opinion	结果	jiéguǒ	noun、conjunction	result, outcome, consequence; as a result, consequently, in the end	hsk-4
+cognition_mental	Thinking, memory & opinion	禁止	jìnzhǐ	verb	to prohibit, to forbid, to ban	hsk-4
+cognition_mental	Thinking, memory & opinion	拒绝	jùjué	verb	to refuse, to reject, to decline	hsk-4
+cognition_mental	Thinking, memory & opinion	看法	kànfǎ	noun	view	hsk-4
+cognition_mental	Thinking, memory & opinion	考虑	kǎolǜ	verb	to consider, to think over, to contemplate	hsk-4
+cognition_mental	Thinking, memory & opinion	理解	lǐjiě	verb	to understand, to comprehend	hsk-4
+cognition_mental	Thinking, memory & opinion	理想	lǐxiǎng	noun、adjective	ideal, dream; ideal	hsk-4
+cognition_mental	Thinking, memory & opinion	梦	mèng	noun、verb	dream; to dream	hsk-4
+cognition_mental	Thinking, memory & opinion	梦想	mèngxiǎng	verb、noun	to dream; dream	hsk-4
+cognition_mental	Thinking, memory & opinion	目标	mùbiāo	noun	goal, target, objective	hsk-4
+cognition_mental	Thinking, memory & opinion	目的	mùdì	noun	purpose, aim, goal	hsk-4
+cognition_mental	Thinking, memory & opinion	难忘	nánwàng	verb	unforgettable, to be hard to forget	hsk-4
+cognition_mental	Thinking, memory & opinion	判断	pànduàn	verb	to judge, to determine	hsk-4
+cognition_mental	Thinking, memory & opinion	缺点	quēdiǎn	noun	shortcoming, defect	hsk-4
+cognition_mental	Thinking, memory & opinion	人生	rénshēng	noun	life	hsk-4
+cognition_mental	Thinking, memory & opinion	熟悉	shúxi	verb	to be familiar with, to know well	hsk-4
+cognition_mental	Thinking, memory & opinion	特点	tèdiǎn	noun	characteristic, feature	hsk-4
+cognition_mental	Thinking, memory & opinion	误会	wùhuì	verb、noun	to misunderstand; misunderstanding	hsk-4
+cognition_mental	Thinking, memory & opinion	想法	xiǎngfǎ	noun	thought, idea, opinion	hsk-4
+cognition_mental	Thinking, memory & opinion	意见	yìjiàn	noun	opinion	hsk-4
+cognition_mental	Thinking, memory & opinion	印象	yìnxiàng	noun	impression	hsk-4
+cognition_mental	Thinking, memory & opinion	优点	yōudiǎn	noun	advantage, merit, strong point	hsk-4
+cognition_mental	Thinking, memory & opinion	原谅	yuánliàng	verb	to forgive, to excuse, to pardon	hsk-4
+cognition_mental	Thinking, memory & opinion	原因	yuányīn	noun	cause, reason	hsk-4
+cognition_mental	Thinking, memory & opinion	允许	yǔnxǔ	verb	to permit, to allow, to give permission	hsk-4
+cognition_mental	Thinking, memory & opinion	证明	zhèngmíng	verb、noun	to prove, to demonstrate; proof, certificate	hsk-4
+cognition_mental	Thinking, memory & opinion	重视	zhòngshì	verb	to pay attention to, to value	hsk-4
+cognition_mental	Thinking, memory & opinion	主意	zhǔyi	noun	idea, thought, plan	hsk-4
+cognition_mental	Thinking, memory & opinion	自信	zìxìn	verb、noun、adjective	to believe in oneself; self-confidence, confidence; confident	hsk-4
+cognition_mental	Thinking, memory & opinion	做法	zuòfǎ	noun	way of doing things, practice	hsk-4
+cognition_mental	Thinking, memory & opinion	做梦	zuòmèng	verb	to dream, to have a dream	hsk-4
+politeness_greeting	Greetings & polite expressions	不客气	bú kèqi		you’re welcome	hsk-1
+politeness_greeting	Greetings & polite expressions	对不起	duìbuqǐ	verb	sorry	hsk-1
+politeness_greeting	Greetings & polite expressions	没关系	méi guānxi		never mind, it’s okay	hsk-1
+politeness_greeting	Greetings & polite expressions	没事	méishì	verb	to have nothing to do, it doesn’t matter	hsk-1
+politeness_greeting	Greetings & polite expressions	你好	nǐ hǎo		hello	hsk-1
+politeness_greeting	Greetings & polite expressions	请	qǐng	verb	please	hsk-1
+politeness_greeting	Greetings & polite expressions	请问	qǐngwèn	verb	may I ask	hsk-1
+politeness_greeting	Greetings & polite expressions	喂	wèi	interjection	hello used when answering the phone)	hsk-1
+politeness_greeting	Greetings & polite expressions	谢谢	xièxie	verb	to thank	hsk-1
+politeness_greeting	Greetings & polite expressions	再见	zàijiàn	verb	goodbye	hsk-1
+politeness_greeting	Greetings & polite expressions	不好意思	bù hǎoyìsi		sorry, embarrassed	hsk-2
+politeness_greeting	Greetings & polite expressions	欢迎	huānyíng	verb	to welcome	hsk-3
+politeness_greeting	Greetings & polite expressions	抱歉	bàoqiàn	adjective	sorry, apologetic	hsk-4
+politeness_greeting	Greetings & polite expressions	打招呼	dǎ zhāohu		to greet, to say hello	hsk-4
+politeness_greeting	Greetings & polite expressions	打扰	dǎrǎo	verb	to disturb, to bother	hsk-4
+politeness_greeting	Greetings & polite expressions	感谢	gǎnxiè	verb	to thank	hsk-4
+politeness_greeting	Greetings & polite expressions	麻烦	máfan	adjective、verb、noun	troublesome, annoying; to trouble, to bother; trouble, inconvenience	hsk-4
+politeness_greeting	Greetings & polite expressions	晚安	wǎn’ān	verb	good night	hsk-4
+politeness_greeting	Greetings & polite expressions	祝	zhù	verb	to wish, to express good wishes	hsk-4
+politeness_greeting	Greetings & polite expressions	祝贺	zhùhè	verb	to congratulate, to offer congratulations	hsk-4
+movement_action	Movement & physical actions	到	dào	verb	to arrive	hsk-1
+movement_action	Movement & physical actions	给	gěi	verb、（preposition）	to give; (to, for)	hsk-1
+movement_action	Movement & physical actions	见	jiàn	verb	to see	hsk-1
+movement_action	Movement & physical actions	开	kāi	verb	to open	hsk-1
+movement_action	Movement & physical actions	看	kàn	verb	to see, to look	hsk-1
+movement_action	Movement & physical actions	看见	kànjiàn	verb	to see	hsk-1
+movement_action	Movement & physical actions	来	lái	verb	to come	hsk-1
+movement_action	Movement & physical actions	起床	qǐchuáng	verb	to get up	hsk-1
+movement_action	Movement & physical actions	去	qù	verb	to go	hsk-1
+movement_action	Movement & physical actions	是	shì	verb	to be	hsk-1
+movement_action	Movement & physical actions	睡	shuì	verb	to sleep	hsk-1
+movement_action	Movement & physical actions	睡觉	shuìjiào	verb	to sleep	hsk-1
+movement_action	Movement & physical actions	休息	xiūxi	verb	to rest	hsk-1
+movement_action	Movement & physical actions	有	yǒu	verb	to have, to exist	hsk-1
+movement_action	Movement & physical actions	找	zhǎo	verb	to look for	hsk-1
+movement_action	Movement & physical actions	坐	zuò	verb	to sit	hsk-1
+movement_action	Movement & physical actions	做	zuò	verb	to do, to make	hsk-1
+movement_action	Movement & physical actions	帮	bāng	verb	to help	hsk-2
+movement_action	Movement & physical actions	帮忙	bāngmáng	verb	to help	hsk-2
+movement_action	Movement & physical actions	出	chū	verb	to go out, to leave	hsk-2
+movement_action	Movement & physical actions	出来	chūlái	verb	to come out	hsk-2
+movement_action	Movement & physical actions	出门	chūmén	verb	to go out	hsk-2
+movement_action	Movement & physical actions	出去	chūqù	verb	to go out	hsk-2
+movement_action	Movement & physical actions	打	dǎ	verb	to hit, to play, to make	hsk-2
+movement_action	Movement & physical actions	打开	dǎkāi	verb	to open	hsk-2
+movement_action	Movement & physical actions	得	de	auxiliary	particle indicating degree or manner	hsk-2
+movement_action	Movement & physical actions	等	děng	verb、（preposition）	to wait; (and so on, until)	hsk-2
+movement_action	Movement & physical actions	动	dòng	verb	to move, to act	hsk-2
+movement_action	Movement & physical actions	过	guò	verb	to pass, to cross; excessive	hsk-2
+movement_action	Movement & physical actions	过来	guòlái	verb	to come over	hsk-2
+movement_action	Movement & physical actions	过	guo	auxiliary	particle indicating past experience	hsk-2
+movement_action	Movement & physical actions	回来	huílái	verb	to come back	hsk-2
+movement_action	Movement & physical actions	回去	huíqù	verb	to go back	hsk-2
+movement_action	Movement & physical actions	进	jìn	verb	to enter	hsk-2
+movement_action	Movement & physical actions	进来	jìnlái	verb	to come in	hsk-2
+movement_action	Movement & physical actions	进去	jìnqù	verb	to go in	hsk-2
+movement_action	Movement & physical actions	开始	kāishǐ	verb、noun	to start; beginning	hsk-2
+movement_action	Movement & physical actions	拿	ná	verb	to take, to hold	hsk-2
+movement_action	Movement & physical actions	起来	qǐlái	verb	to get up, to stand up; used after verbs to indicate upward movement or beginning	hsk-2
+movement_action	Movement & physical actions	上来	shànglái	verb	to come up	hsk-2
+movement_action	Movement & physical actions	上去	shàngqù	verb	to go up	hsk-2
+movement_action	Movement & physical actions	送	sòng	verb	to give, to send, to see off	hsk-2
+movement_action	Movement & physical actions	完	wán	verb	to finish	hsk-2
+movement_action	Movement & physical actions	下来	xiàlái	verb	to come down	hsk-2
+movement_action	Movement & physical actions	下去	xiàqù	verb	to go down	hsk-2
+movement_action	Movement & physical actions	站	zhàn	noun	station, stop; to stand	hsk-2
+movement_action	Movement & physical actions	准备	zhǔnbèi	verb	to prepare	hsk-2
+movement_action	Movement & physical actions	搬	bān	verb	to move, to carry	hsk-3
+movement_action	Movement & physical actions	帮助	bāngzhù	verb	help	hsk-3
+movement_action	Movement & physical actions	变	biàn	verb	to change, to become	hsk-3
+movement_action	Movement & physical actions	变成	biànchéng	verb	to become, to turn into	hsk-3
+movement_action	Movement & physical actions	变化	biànhuà	verb、noun	to change; change	hsk-3
+movement_action	Movement & physical actions	冰	bīng	noun、（verb）	ice; (to freeze)	hsk-3
+movement_action	Movement & physical actions	不见	bújiàn	verb	to disappear, to not see	hsk-3
+movement_action	Movement & physical actions	参加	cānjiā	verb	to join, to attend	hsk-3
+movement_action	Movement & physical actions	迟到	chídào	verb	to be late	hsk-3
+movement_action	Movement & physical actions	带	dài	verb、（noun）	to bring, to take; (belt)	hsk-3
+movement_action	Movement & physical actions	得	dé	verb	to get, to obtain	hsk-3
+movement_action	Movement & physical actions	得到	dédào	verb	to get, to obtain	hsk-3
+movement_action	Movement & physical actions	得	děi	verb	must, need	hsk-3
+movement_action	Movement & physical actions	丢	diū	verb	to lose, to throw away	hsk-3
+movement_action	Movement & physical actions	发	fā	verb	to send, to issue	hsk-3
+movement_action	Movement & physical actions	发生	fāshēng	verb	to happen	hsk-3
+movement_action	Movement & physical actions	放	fàng	verb	to put, to place	hsk-3
+movement_action	Movement & physical actions	分开	fēnkāi	verb	to separate	hsk-3
+movement_action	Movement & physical actions	关	guān	verb、（noun）	to close, to turn off; pass	hsk-3
+movement_action	Movement & physical actions	关系	guānxì	noun、（verb）	relationship; (to relate)	hsk-3
+movement_action	Movement & physical actions	换	huàn	verb	to exchange, to change	hsk-3
+movement_action	Movement & physical actions	见面	jiànmiàn	verb	to meet	hsk-3
+movement_action	Movement & physical actions	接	jiē	verb	to pick up, to receive	hsk-3
+movement_action	Movement & physical actions	结束	jiéshù	verb	to end	hsk-3
+movement_action	Movement & physical actions	经过	jīngguò	verb、noun	to pass; process	hsk-3
+movement_action	Movement & physical actions	看来	kànlái	verb	it seems, it appears	hsk-3
+movement_action	Movement & physical actions	离开	líkāi	verb	to leave	hsk-3
+movement_action	Movement & physical actions	生活	shēnghuó	noun、verb	life; to live	hsk-3
+movement_action	Movement & physical actions	试	shì	verb	to try	hsk-3
+movement_action	Movement & physical actions	收	shōu	verb	to receive	hsk-3
+movement_action	Movement & physical actions	收到	shōudào	verb	to receive	hsk-3
+movement_action	Movement & physical actions	受	shòu	verb	to receive, to be affected	hsk-3
+movement_action	Movement & physical actions	受到	shòudào	verb	to receive, to be subjected to	hsk-3
+movement_action	Movement & physical actions	提高	tígāo	verb	to raise, to improve	hsk-3
+movement_action	Movement & physical actions	完成	wánchéng	verb	to complete	hsk-3
+movement_action	Movement & physical actions	晚点	wǎndiǎn	verb	to be late	hsk-3
+movement_action	Movement & physical actions	习惯	xíguàn	verb、noun	to be used to; habit	hsk-3
+movement_action	Movement & physical actions	养	yǎng	verb	to raise, to keep	hsk-3
+movement_action	Movement & physical actions	影响	yǐngxiǎng	verb、noun	to affect; influence	hsk-3
+movement_action	Movement & physical actions	用	yòng	verb	to use	hsk-3
+movement_action	Movement & physical actions	遇到	yùdào	verb	to encounter	hsk-3
+movement_action	Movement & physical actions	遇见	yùjiàn	verb	to meet	hsk-3
+movement_action	Movement & physical actions	站	zhàn	verb	to stand; station	hsk-3
+movement_action	Movement & physical actions	照顾	zhàogù	verb	to take care of	hsk-3
+movement_action	Movement & physical actions	直到	zhídào	verb	until	hsk-3
+movement_action	Movement & physical actions	做客	zuòkè	verb	to be a guest	hsk-3
+movement_action	Movement & physical actions	按	àn	verb、preposition	to press, to push; according to	hsk-4
+movement_action	Movement & physical actions	保护	bǎohù	verb	to protect	hsk-4
+movement_action	Movement & physical actions	抱	bào	verb	to hold, to embrace, to hug	hsk-4
+movement_action	Movement & physical actions	背	bēi	verb	to carry on the back	hsk-4
+movement_action	Movement & physical actions	便于	biànyú	verb	to be convenient for, to facilitate	hsk-4
+movement_action	Movement & physical actions	表示	biǎoshì	verb	to express, to indicate, to show	hsk-4
+movement_action	Movement & physical actions	不如	bùrú	verb	not as good as, inferior to	hsk-4
+movement_action	Movement & physical actions	超过	chāoguò	verb	to exceed, to surpass	hsk-4
+movement_action	Movement & physical actions	成为	chéngwéi	verb	to become	hsk-4
+movement_action	Movement & physical actions	出现	chūxiàn	verb	to appear, to emerge	hsk-4
+movement_action	Movement & physical actions	错过	cuòguò	verb	to miss, to let slip	hsk-4
+movement_action	Movement & physical actions	达到	dádào	verb	to reach, to achieve	hsk-4
+movement_action	Movement & physical actions	待	dāi	verb	to stay	hsk-4
+movement_action	Movement & physical actions	倒	dào	verb、（adverb）	to fall, to collapse; (however, but)	hsk-4
+movement_action	Movement & physical actions	到来	dàolái	verb	to arrive	hsk-4
+movement_action	Movement & physical actions	低于	dīyú	verb	to be lower than	hsk-4
+movement_action	Movement & physical actions	点名	diǎnmíng	verb	to call the roll, to mention by name	hsk-4
+movement_action	Movement & physical actions	点头	diǎntóu	verb	to nod	hsk-4
+movement_action	Movement & physical actions	掉	diào	verb	to fall, to drop	hsk-4
+movement_action	Movement & physical actions	订	dìng	verb	to order, to book	hsk-4
+movement_action	Movement & physical actions	定	dìng	verb	to fix, to set, to determine	hsk-4
+movement_action	Movement & physical actions	动作	dòngzuò	noun	movement, action	hsk-4
+movement_action	Movement & physical actions	放松	fàngsōng	verb	to relax	hsk-4
+movement_action	Movement & physical actions	分为	fēnwéi	verb	to be divided into	hsk-4
+movement_action	Movement & physical actions	符合	fúhé	verb	to conform to, to match	hsk-4
+movement_action	Movement & physical actions	改	gǎi	verb	to change, to alter	hsk-4
+movement_action	Movement & physical actions	改变	gǎibiàn	verb	to change	hsk-4
+movement_action	Movement & physical actions	赶	gǎn	verb	to hurry, to catch up	hsk-4
+movement_action	Movement & physical actions	赶上	gǎnshàng	verb	to catch up, to keep up with	hsk-4
+movement_action	Movement & physical actions	高于	gāoyú	verb	higher than, above	hsk-4
+movement_action	Movement & physical actions	挂	guà	verb	to hang, to suspend	hsk-4
+movement_action	Movement & physical actions	观看	guānkàn	verb	to watch, to view	hsk-4
+movement_action	Movement & physical actions	活动	huódòng	verb、noun	move, exercise, beactive; activity, event, exercise	hsk-4
+movement_action	Movement & physical actions	获得	huòdé	verb	get	hsk-4
+movement_action	Movement & physical actions	获取	huòqǔ	verb	gain, obtain	hsk-4
+movement_action	Movement & physical actions	积累	jīlěi	verb	to accumulate, to build up, to amass	hsk-4
+movement_action	Movement & physical actions	寄	jì	verb	send	hsk-4
+movement_action	Movement & physical actions	继续	jìxù	verb	continue	hsk-4
+movement_action	Movement & physical actions	加快	jiākuài	verb	speed up, accelerate	hsk-4
+movement_action	Movement & physical actions	加强	jiāqiáng	verb	strengthen, reinforce	hsk-4
+movement_action	Movement & physical actions	加入	jiārù	verb	add, mix, join, become a member	hsk-4
+movement_action	Movement & physical actions	减轻	jiǎnqīng	verb	to lighten, to ease, to alleviate, to reduce (burden, weight, pressure)	hsk-4
+movement_action	Movement & physical actions	降	jiàng	verb	to fall, to drop, to descend, to lower	hsk-4
+movement_action	Movement & physical actions	降低	jiàngdī	verb	to reduce, to lower, to bring down	hsk-4
+movement_action	Movement & physical actions	叫作	jiàozuò	verb	be called, be known as	hsk-4
+movement_action	Movement & physical actions	接受	jiēshòu	verb	accept	hsk-4
+movement_action	Movement & physical actions	进入	jìnrù	verb	to enter, to access, to be admitted to	hsk-4
+movement_action	Movement & physical actions	举	jǔ	verb	to raise, to lift; to hold (an event); to give (an example); to recommend	hsk-4
+movement_action	Movement & physical actions	聚	jù	verb	to gather, to assemble, to get together	hsk-4
+movement_action	Movement & physical actions	拉	lā	verb	to pull, to drag, to draw	hsk-4
+movement_action	Movement & physical actions	量	liáng	verb	to measure, to weigh	hsk-4
+movement_action	Movement & physical actions	留	liú	verb	to stay, to remain, to keep	hsk-4
+movement_action	Movement & physical actions	流	liú	verb	to flow, to circulate	hsk-4
+movement_action	Movement & physical actions	留下	liúxia	verb	to leave behind, to remain	hsk-4
+movement_action	Movement & physical actions	流行	liúxíng	verb	to be popular, to be in fashion, to spread	hsk-4
+movement_action	Movement & physical actions	落	luò	verb	to fall, to drop, to land	hsk-4
+movement_action	Movement & physical actions	弄	nòng	verb	to do, to handle, to mess with	hsk-4
+movement_action	Movement & physical actions	拍	pāi	verb、noun	to pat, to clap, to take (a photo); beat, rhythm	hsk-4
+movement_action	Movement & physical actions	排队	páiduì	verb	to line up, to queue up	hsk-4
+movement_action	Movement & physical actions	陪	péi	verb	to accompany, to keep someone company	hsk-4
+movement_action	Movement & physical actions	破	pò	verb、adjective	broken, damaged; to break, to ruin	hsk-4
+movement_action	Movement & physical actions	起到	qǐdào	verb	to play the role of, to function as, to act as	hsk-4
+movement_action	Movement & physical actions	敲	qiāo	verb	to knock, to tap, to strike	hsk-4
+movement_action	Movement & physical actions	区别	qūbié	verb、noun	difference; to distinguish, to differ	hsk-4
+movement_action	Movement & physical actions	取	qǔ	verb	to take, to get, to obtain	hsk-4
+movement_action	Movement & physical actions	取得	qǔdé	verb	to obtain, to gain	hsk-4
+movement_action	Movement & physical actions	取消	qǔxiāo	verb	to cancel, to call off	hsk-4
+movement_action	Movement & physical actions	缺	quē	verb	to lack, to be short of	hsk-4
+movement_action	Movement & physical actions	缺少	quēshǎo	verb	to lack, to be short of	hsk-4
+movement_action	Movement & physical actions	扔	rēng	verb	to throw, to toss	hsk-4
+movement_action	Movement & physical actions	入	rù	verb	to enter, to go in	hsk-4
+movement_action	Movement & physical actions	上门	shàngmén	verb	to visit, to go to someone’s house	hsk-4
+movement_action	Movement & physical actions	生	shēng	verb	to give birth, to produce, to grow	hsk-4
+movement_action	Movement & physical actions	剩	shèng	verb	to be left over, to remain	hsk-4
+movement_action	Movement & physical actions	失去	shīqù	verb	to lose, to be lost	hsk-4
+movement_action	Movement & physical actions	使	shǐ	verb	to make, to cause, to use	hsk-4
+movement_action	Movement & physical actions	使用	shǐyòng	verb	to use, to employ	hsk-4
+movement_action	Movement & physical actions	适合	shìhé	verb	to suit, to fit, to be suitable	hsk-4
+movement_action	Movement & physical actions	适应	shìyìng	verb	to adapt, to fit, to suit	hsk-4
+movement_action	Movement & physical actions	抬	tái	verb	to lift, to raise	hsk-4
+movement_action	Movement & physical actions	躺	tǎng	verb	to lie down	hsk-4
+movement_action	Movement & physical actions	提	tí	verb	to carry, to lift, to mention, to bring up	hsk-4
+movement_action	Movement & physical actions	提出	tíchū	verb	to put forward, to propose, to raise	hsk-4
+movement_action	Movement & physical actions	提到	tídào	verb	to mention, to refer to	hsk-4
+movement_action	Movement & physical actions	提前	tíqián	verb	to advance, to move up, to do something ahead of time	hsk-4
+movement_action	Movement & physical actions	停	tíng	verb	to stop, to halt	hsk-4
+movement_action	Movement & physical actions	停止	tíngzhǐ	verb	to stop, to cease	hsk-4
+movement_action	Movement & physical actions	推	tuī	verb	to push, to shove	hsk-4
+movement_action	Movement & physical actions	推迟	tuīchí	verb	to postpone, to delay	hsk-4
+movement_action	Movement & physical actions	推出	tuīchū	verb	to launch, to push out, to introduce	hsk-4
+movement_action	Movement & physical actions	外出	wàichū	verb	to go out, to leave home	hsk-4
+movement_action	Movement & physical actions	为	wéi	verb	to do, to act, to serve as	hsk-4
+movement_action	Movement & physical actions	闻	wén	verb	to smell, to sniff	hsk-4
+movement_action	Movement & physical actions	污染	wūrǎn	verb	contaminated	hsk-4
+movement_action	Movement & physical actions	吸	xī	verb	to suck, to inhale, to absorb	hsk-4
+movement_action	Movement & physical actions	下降	xiàjiàng	verb	to decline, to drop, to go down	hsk-4
+movement_action	Movement & physical actions	相比	xiāngbǐ	verb	to compare with, to contrast	hsk-4
+movement_action	Movement & physical actions	醒	xǐng	verb	to wake up, to sober up	hsk-4
+movement_action	Movement & physical actions	修	xiū	verb	to repair, to fix	hsk-4
+movement_action	Movement & physical actions	修理	xiūlǐ	verb	to repair, to fix	hsk-4
+movement_action	Movement & physical actions	压	yā	verb	to press, to push down, to weigh down	hsk-4
+movement_action	Movement & physical actions	养成	yǎngchéng	verb	to develop, to cultivate, to form	hsk-4
+movement_action	Movement & physical actions	邀请	yāoqǐng	verb	to invite	hsk-4
+movement_action	Movement & physical actions	引起	yǐnqǐ	verb	cause	hsk-4
+movement_action	Movement & physical actions	用来	yònglái	verb	to be used for, to serve as	hsk-4
+movement_action	Movement & physical actions	用于	yòngyú	verb	to be used for, to be applied to	hsk-4
+movement_action	Movement & physical actions	有着	yǒuzhe	verb	to have, to possess	hsk-4
+movement_action	Movement & physical actions	远离	yuǎnlí	verb	to stay away from, to keep away from	hsk-4
+movement_action	Movement & physical actions	约	yuē	verb、adverb	to make an appointment, to arrange; about, approximately	hsk-4
+movement_action	Movement & physical actions	暂停	zàntíng	verb	to suspend, to pause	hsk-4
+movement_action	Movement & physical actions	增长	zēngzhǎng	verb	to increase, to grow, to rise	hsk-4
+movement_action	Movement & physical actions	着火	zháohuǒ	verb	to catch fire, to ignite	hsk-4
+movement_action	Movement & physical actions	支持	zhīchí	verb	to support, to back	hsk-4
+movement_action	Movement & physical actions	指	zhǐ	verb	to point to, to indicate	hsk-4
+movement_action	Movement & physical actions	指出	zhǐchū	verb	to point out, to indicate	hsk-4
+movement_action	Movement & physical actions	种	zhòng	verb	to plant, to grow	hsk-4
+movement_action	Movement & physical actions	转	zhuǎn	verb	to turn, to shift, to transfer	hsk-4
+movement_action	Movement & physical actions	装	zhuāng	verb	to load, to pack, to pretend, to install	hsk-4
+movement_action	Movement & physical actions	作用	zuòyòng	noun、（verb）	function, role; (to serve as, to play a role)	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	不	bù	adverb	not, no	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	不要	búyào	adverb	don’t, not want	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	大	dà	adjective	big	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	都	dōu	adverb	all, both	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	对	duì	adjective、preposition、（verb、classifier）	correct, right; to, toward, for; (to treat; pair)	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	非常	fēicháng	adverb	very, extremely	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	还	hái	adverb	still, also; quite	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	好	hǎo	adjective、（adverb）、（verb）	good; (well); (to be fond of)	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	好听	hǎotīng	adjective	pleasant to listen to	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	很	hěn	adverb	very	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	可以	kěyǐ	verb、adjective	can, may; okay, fine	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	忙	máng	adjective、verb	busy; to be busy	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	没有	méiyǒu	verb、adverb	to not have; have not	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	男	nán	adjective	male	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	能	néng	verb	can, be able to	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	女	nǚ	adjective	female	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	太	tài	adverb	too, extremely	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	小	xiǎo	adjective、prefix	small; prefix indicating small size or endearment	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	新	xīn	adjective	new	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	要	yào	verb	to want, to need	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	也	yě	adverb	also, too	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	一下	yíxià	numberclassifier、（adverb）	once, a little; (in a short while)	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	有点儿	yǒudiǎnr	adverb	a little, slightly	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	再	zài	adverb	again, then	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	真	zhēn	adverb、（adjective）	really; (true)	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	正在	zhèngzài	adverb	in the process of	hsk-1
+quality_state_modifier	Qualities, states & degree adverbs	别	bié	adverb	don’t, not bad	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	不错	búcuò	adjective	not bad, pretty good	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	长	cháng	adjective	long	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	从小	cóngxiǎo	adverb	from childhood	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	错	cuò	adjective	wrong, mistaken	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	得	de	auxiliary	particle indicating degree or manner	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	坏	huài	adjective	bad, broken	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	近	jìn	adjective	near, close	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	经常	jīngcháng	adverb	often	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	可能	kěnéng	adjective、noun、verb	possible; possibility; may	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	快	kuài	adjective、adverb	fast; soon, quickly	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	快要	kuàiyào	adverb	soon, almost	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	累	lèi	adjective、verb	tired; to tire	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	慢	màn	adjective	slow	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	已经	yǐjīng	adverb	already	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	一起	yìqǐ	adverb	together	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	有时	yǒushí	adverb	sometimes	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	远	yuǎn	adjective	far	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	正	zhèng	adverb、（adjective）	just, exactly, right; (straight)	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	最	zuì	adverb	most, -est	hsk-2
+quality_state_modifier	Qualities, states & degree adverbs	安静	ānjìng	adjective	quiet	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	安全	ānquán	adjective	safe	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	必须	bìxū	adverb	must	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	不用	búyòng	adverb	need not	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	不同	bù tóng		different	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	不行	bùxíng	verb、adjective	not allowed, won’t do; not good	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	才	cái	adverb	just, only	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	差	chà	adjective、verb	bad, poor; to lack	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	差不多	chàbuduō	adjective、adverb	almost, similar; nearly	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	常	cháng	adverb	often, frequent	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	常见	cháng jiàn		common	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	常用	cháng yòng		commonly used	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	常常	chángcháng	adverb	often	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	大概	dàgài	adjective、adverb、（noun）	general, rough; probably, approximately; (general idea)	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	大小	dàxiǎo	noun	size	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	当然	dāngrán	adverb	of course	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	得	dé	verb	to get, to obtain	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	得	děi	verb	must, need	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	短	duǎn	adjective	short	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	方便	fāngbiàn	adjective	convenient	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	该	gāi	verb	should	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	刚	gāng	adverb	just, just now	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	更	gèng	adverb	more	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	好像	hǎoxiàng	verb、adverb	to seem, as if; perhaps	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	合适	héshì	adjective	suitable	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	几乎	jīhū	adverb	almost	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	极	jí	adverb	extremely	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	简单	jiǎndān	adjective	simple	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	旧	jiù	adjective	old	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	马上	mǎshàng	adverb	immediately	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	难	nán	adjective、（verb）	difficult; (to make difficult)	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	难听	nántīng	adjective	unpleasant to hear	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	奇怪	qíguài	adjective	strange	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	其实	qíshí	adverb	actually	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	容易	róngyì	adjective	easy	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	特别	tèbié	adjective、adverb	special; particularly	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	挺	tǐng	adverb、（verb）	quite, rather; (to endure)	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	突然	tūrán	adjective	sudden	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	先	xiān	adverb	first, before	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	像	xiàng	verb、（adverb）、（noun）	to resemble, to be like; (as if, such as); (image, statue, portrait)	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	行	xíng	verb、adjective	to go; okay, permissible	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	需要	xūyào	verb、noun	to need; need	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	一定	yídìng	adjective、adverb	certain; certainly	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	一块儿	yíkuàir	noun、adverb	the same place; together	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	一样	yíyàng	adjective	same	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	一般	yìbān	adjective	general, ordinary	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	一边	yìbiān	adverb	at the same time	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	一直	yìzhí	adverb	always, straight	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	应该	yīnggāi	verb	should, ought to	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	有名	yǒumíng	adjective	famous	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	有用	yǒuyòng	adjective	useful	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	又	yòu	adverb	again, also	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	越	yuè	adverb	more, increasingly	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	长	zhǎng	verb、suffix	to grow; suffix for head	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	只	zhǐ	adverb	only, merely	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	只能	zhǐ néng		can only	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	只是	zhǐshì	adverb、conjunction	only, merely; but	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	终于	zhōngyú	adverb	finally	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	重要	zhòngyào	adjective	important	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	主要	zhǔyào	adjective	main	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	总	zǒng	adverb、（verb、adjective）	always, invariably; (to sum up, to assemble; total, overall)	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	总是	zǒngshì	adverb	always	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	最好	zuìhǎo	adverb	best	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	最后	zuìhòu	noun	last, final	hsk-3
+quality_state_modifier	Qualities, states & degree adverbs	棒	bàng	adjective、（noun）	great, excellent; (stick, club)	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	本来	běnlái	adjective、adverb	original, former; originally, actually	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	不必	búbì	adverb	need not, not necessary	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	不断	búduàn	verb、adverb	continuous, unceasing; continuously, constantly	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	不够	búgòu	verb、adverb	not enough, insufficient; not sufficiently	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	不得不	bùdébù	adverb	have to, cannot but	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	差点儿	chàdiǎnr	adjective、adverb	poor, not good enough; almost, nearly	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	迟	chí	adjective	late, delayed	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	重	chóng	adverb、（verb）	again, once more; (to repeat)	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	重新	chóngxīn	adverb	again, anew	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	从来	cónglái	adverb	always, at all times	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	粗	cū	adjective	coarse, rough, thick	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	错误	cuòwù	adjective、noun	wrong, mistaken; mistake, error	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	大大	dàdà	adverb	greatly, significantly	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	到底	dàodǐ	adverb	finally, after all, to the end	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	低	dī	adjective、verb	low; to lower	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	多样	duōyàng	adjective	diverse, varied	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	丰富	fēngfù	adjective	rich, abundant	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	复杂	fùzá	adjective	complicated, complex	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	敢	gǎn	verb	to dare	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	赶紧	gǎnjǐn	adverb	quickly, promptly	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	赶快	gǎnkuài	adverb	quickly, at once	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	更加	gèngjiā	adverb	more, even more	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	公共	gōnggòng	adjective	public, common	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	共	gòng	adverb	together, in total	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	共同	gòngtóng	adjective	common, joint	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	够	gòu	verb、adverb	enough; sufficiently	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	光	guāng	noun、adjective、verb、adverb	light, rayl smooth, shiny, used up; bare, expose; only, merely, solely	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	好好	hǎohǎo	adjective、adverb	good, nice, proper; well, thoroughly, serious, all out	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	厚	hòu	adjective	thick	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	忽然	hūrán	adverb	suddenly	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	互相	hùxiāng	adverb	each other	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	基本	jīběn	adjective、adverb	basic, fundamental, essential; basically, essentially, on the whole	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	基本上	jīběnshàng	adverb	basically	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	积极	jījí	adjective	positive	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	假	jiǎ	adjective	false, fake	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	将要	jiāngyào	adverb	will, be going to, be about to	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	仅	jǐn	adverb	only, merely, solely	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	仅仅	jǐnjǐn	adverb	only, merely, barely, simply	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	竟然	jìngrán	adverb	unexpectedly	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	肯定	kěndìng	verb、adjective、adverb	to be certain, to be sure, to affirm; positive, affirmative, definite; surely, certainly, definitely	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	空	kōng	adjective、（adverb）	empty, vacant, hollow; （in vain, for nothing）	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	空	kòng	verb、adjective、noun	to leave empty, to make time, to free up; empty, free, unoccupied; free time, empty space	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	快速	kuàisù	adjective	fast, high-speed	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	困	kùn	adjective、（verb）	sleepy, tired; （to trap, to confine）	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	困难	kùnnan	adjective、noun	difficult, hard; difficulty, trouble	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	来不及	láibují	verb	there’s not enough time, it’s too late	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	来得及	láidejí	verb	there’s still time, can make it in time	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	老是	lǎoshì	adverb	always, constantly	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	厉害	lìhai	adjective	severe, fierce, impressive, excellent	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	亮	liàng	adjective、verb	bright, light; to shine, to show	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	满	mǎn	adjective、verb	full, filled; to fill	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	美好	měihǎo	adjective	beautiful, splendid	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	能够	nénggòu	verb	can, be able to, be capable of	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	偶尔	ǒu’ěr	adverb、adjective	occasionally, sometimes; occasional	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	普遍	pǔbiàn	adjective	widespread, universal, common	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	普通	pǔtōng	adjective	ordinary, common	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	强	qiáng	adjective	strong, powerful	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	轻	qīng	adjective	light, not heavy, gentle, easy	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	全	quán	adjective、adverb	whole, entire; completely, entirely	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	全都	quándōu	adverb	all, entirely	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	确实	quèshí	adverb	indeed, really	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	仍	réng	adverb	still, yet	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	仍然	réngrán	adverb	still, yet	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	日常	rìcháng	adjective	daily, everyday	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	稍	shāo	adverb	a little, slightly	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	稍微	shāowēi	adverb	a little, slightly	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	少见	shǎojiàn	adjective	rare, seldom seen	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	深	shēn	adjective、（adverb）	deep, profound; (deeply, late)	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	生	shēng	adjective、（adverb）	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	十分	shífēn	adverb	very, extremely, fully	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	实际	shíjì	noun、adjective	reality, actuality; actual, practical	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	实际上	shíjìshàng	adverb	actually, in fact	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	首先	shǒuxiān	adverb、pronoun	first, firstly; first of all	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	顺便	shùnbiàn	adverb	conveniently, in passing	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	顺利	shùnlì	adjective	smooth, successful, going well	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	同样	tóngyàng	adjective	same, similar	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	完全	wánquán	adjective、adverb	complete, total; completely, absolutely	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	往往	wǎngwǎng	adverb	often, frequently	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	危险	wēixiǎn	adjective、noun	dangerous; danger	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	无	wú	verb	to lack, to not have	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	无法	wúfǎ	verb	unable, incapable	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	细	xì	adjective	thin, fine, detailed	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	鲜	xiān	adjective	fresh	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	现有	xiànyǒu	verb、adjective	existing, currently available; to have currently	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	相反	xiāngfǎn	adjective、conjunction	opposite, contrary; on the contrary	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	相互	xiānghù	adverb	mutual, each other	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	相同	xiāngtóng	adjective	same, identical	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	详细	xiángxì	adjective	detailed, thorough	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	辛苦	xīnkǔ	adjective、verb	hard, laborious; to work hard, to toil	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	严重	yánzhòng	adjective	serious, severe, grave	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	也许	yěxǔ	adverb	maybe, perhaps	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	已	yǐ	adverb	already	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	优秀	yōuxiù	adjective	excellent, outstanding	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	尤其	yóuqí	adverb	especially, particularly	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	原来	yuánlái	noun、adjective、adverb	original, former; originally, actually	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	再次	zàicì	adverb	once again, once more	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	真正	zhēnzhèng	adjective、adverb	true, genuine; truly, indeed	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	整	zhěng	adjective	whole, complete, entire	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	整个	zhěnggè	adjective	whole, entire, all	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	正常	zhèngcháng	adjective	normal, regular, proper	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	正好	zhènghǎo	adjective、adverb	exactly right, just in time; coincidentally	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	正确	zhèngquè	adjective	correct, right, accurate	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	正式	zhèngshì	adjective	formal, official	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	直接	zhíjiē	adjective	direct, straightforward	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	只好	zhǐhǎo	adverb	have to, be forced to	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	至少	zhìshǎo	adverb	at least	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	重	zhòng	noun、adjective	weight, importance; heavy, important	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	著名	zhùmíng	adjective	famous, well-known	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	专门	zhuānmén	adverb、adjective	specially, specifically; special	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	准	zhǔn	adjective、（adverb）	accurate, exact, standard; (definitely, certainly)	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	准确	zhǔnquè	adjective	accurate, precise	hsk-4
+quality_state_modifier	Qualities, states & degree adverbs	最终	zuìzhōng	noun	final, ultimate	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	吧	ba	auxiliary	particle indicating suggestion, confirmation, or hesitation	hsk-1
+grammar_connector_particle	Particles, prepositions & conjunctions	的	de	auxiliary	possessive or modifying particle	hsk-1
+grammar_connector_particle	Particles, prepositions & conjunctions	对	duì	adjective、preposition、（verb、classifier）	correct, right; to, toward, for; (to treat; pair)	hsk-1
+grammar_connector_particle	Particles, prepositions & conjunctions	和	hé	preposition、conjunction	and, with	hsk-1
+grammar_connector_particle	Particles, prepositions & conjunctions	叫	jiào	verb、（preposition）	to be called, to call; to make; (by)	hsk-1
+grammar_connector_particle	Particles, prepositions & conjunctions	了	le	auxiliary	particle indicating completed action or change of state	hsk-1
+grammar_connector_particle	Particles, prepositions & conjunctions	们	men	suffix	plural suffix for pronouns and nouns	hsk-1
+grammar_connector_particle	Particles, prepositions & conjunctions	在	zài	verb、preposition、adverb	to be at; at; in the middle of	hsk-1
+grammar_connector_particle	Particles, prepositions & conjunctions	啊	a	auxiliary	ah, oh	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	比	bǐ	verb、preposition	to compare; than	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	从	cóng	preposition、（adverb）	from; (ever)	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	但	dàn	conjunction、（adverb）	but, however; (only, merely)	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	但是	dànshì	conjunction	but, however	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	得	de	auxiliary	particle indicating degree or manner	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	等	děng	verb、（preposition）	to wait; (and so on, until)	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	跟	gēn	preposition、conjunction、（noun、verb）	with; and; (heel; to follow, to accompany)	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	过	guo	auxiliary	particle indicating past experience	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	还是	háishi	adverb、conjunction	still; or	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	就	jiù	adverb、（preposition）	just, then; (as early as, only, as soon as)	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	离	lí	verb	to leave, to be away from	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	让	ràng	verb、（preposition）	to let, to allow; (by)	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	虽然	suīrán	conjunction	although	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	所以	suǒyǐ	conjunction	so, therefore	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	往	wǎng	verb、preposition	to go; toward	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	因为	yīnwèi	preposition、conjunction	because; because of	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	着	zhe	auxiliary	particle indicating ongoing action or state	hsk-2
+grammar_connector_particle	Particles, prepositions & conjunctions	被	bèi	preposition	by	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	比较	bǐjiào	verb、preposition、adverb	to compare; quite, relatively; than	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	比如	bǐrú	verb	for example	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	不但	búdàn	conjunction	not only	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	除了	chúle	preposition	except, besides	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	的话	dehuà	auxiliary	particle used after a condition clause, if…	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	而且	érqiě	conjunction	and, moreover	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	根据	gēnjù	verb、preposition、（noun）	to base on; according to; (basis)	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	关于	guānyú	preposition	about, regarding	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	或	huò	conjunction、（adverb）	or; (perhaps, maybe)	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	或者	huòzhě	conjunction	or	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	可	kě	conjunction、（adverb）	but; (yet)	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	可是	kěshì	conjunction	but	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	来自	láizì	verb	to come from	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	然后	ránhòu	conjunction	then, afterwards	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	如果	rúguǒ	conjunction	if	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	为	wèi	preposition	for, because of, to	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	为了	wèile	preposition	in order to	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	有关	yǒuguān	verb、preposition	to have to do with; concerning	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	员	yuán	suffix	suffix for person with a certain job	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	只要	zhǐyào	conjunction	as long as	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	只有	zhǐyǒu	conjunction	only if	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	子	zi	suffix	noun suffix	hsk-3
+grammar_connector_particle	Particles, prepositions & conjunctions	啊	ā	interjection	ah, oh	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	按	àn	verb、preposition	to press, to push; according to	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	按照	ànzhào	preposition	according to, in accordance with	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	并	bìng	verb、adverb、conjunction	to combine, to merge; actually, indeed; and, also	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	并且	bìngqiě	conjunction	and, moreover, furthermore	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	不过	búguò	conjunction、（adverb）	but, however; (only, merely)	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	不论	búlùn	conjunction	no matter, regardless	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	不管	bùguǎn	conjunction	no matter, regardless of	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	不光	bùguāng	adverb、conjunction	not only; not only… (but also)	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	不仅	bùjǐn	conjunction	not only	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	此外	cǐwài	conjunction	besides, in addition, moreover	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	从此	cóngcǐ	adverb	from then on, since then	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	从中	cóngzhōng	adverb	from among, from it	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	当	dāng	verb、preposition	to serve as, to be; at the time of	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	等到	děngdào	preposition	until, by the time	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	对于	duìyú	preposition	regarding, concerning	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	而	ér	conjunction	but, and, yet	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	否则	fǒuzé	conjunction	otherwise, if not	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	感	gǎn	suffix	sense, feeling, as suffix	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	即使	jíshǐ	conjunction	even if	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	既	jì	adverb、conjunction	already, since; both … and …, as well as (used in the pattern 既…又/也…)	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	既然	jìrán	conjunction	since	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	加上	jiāshàng	conjunction	plus, add,  with the addition of	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	将	jiāng	preposition、adverb	with, by (used to introduce the object of a verb, similar to 把); will, shall, be about to	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	接着	jiēzhe	verb、adverb	to continue, to follow, to catch; then, next, subsequently	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	尽管	jǐnguǎn	adverb、conjunction	feel free to, not hesitate to (often in the pattern 尽管 + verb); although, even though, despite	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	就是	jiùshì	auxiliary、adverb、conjunction	precisely, exactly (used for emphasis); only, merely, simply; even if, even (as in 就是…也…)	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	举例	jǔlì	verb	to give an example, to illustrate with an example	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	例如	lìrú	verb	for example, such as	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	连	lián	preposition、（verb、adverb）	used to introduce the object of a verb, linking; (even, including); (to connect, to link)	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	嗯	ǹg	interjection	uh-huh, hmm	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	却	què	adverb	but, yet, however	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	然而	rán’ér	conjunction	however, but	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	甚至	shènzhì	conjunction	even, so much as that	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	随着	suízhe	preposition	along with, following	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	通过	tōngguò	verb、preposition	to pass through, to go through; by means of	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	同时	tóngshí	noun、conjunction	at the same time; meanwhile, moreover	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	无论	wúlùn	conjunction	no matter what, regardless	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	要是	yàoshi	conjunction	if, suppose	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	因此	yīncǐ	conjunction	therefore	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	由	yóu	preposition	by, through, from, because of	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	由于	yóuyú	preposition、conjunction	because of, due to; owing to	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	于是	yúshì	conjunction	therefore, hence, so	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	与	yǔ	preposition、conjunction	with, and	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	再说	zàishuō	verb、conjunction	to put off, to postpone; besides, moreover	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	着	zháo	verb	to touch, to get to, to catch (fire)	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	者	zhě	auxiliary	suffix meaning person, one who	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	之	zhī	auxiliary	auxiliary word (classical)	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	自	zì	preposition	from, since, oneself	hsk-4
+grammar_connector_particle	Particles, prepositions & conjunctions	作为	zuòwéi	verb、preposition	to act as, to serve as; as, being	hsk-4

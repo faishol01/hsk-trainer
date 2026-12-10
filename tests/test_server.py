@@ -38,7 +38,9 @@ class ViewerServerTests(unittest.TestCase):
 
     def test_html_data_and_assets_are_public(self):
         for path in ["/", "/index.html", "/data/firebase-config.json",
-                     "/data/vocabulary.mjs", "/assets/css/viewer.css",
+                     "/data/vocabulary.mjs", "/data/sentences-indexed.json",
+                     "/data/character-shape-weights.json", "/data/word-themes.json",
+                     "/data/word-radicals.json", "/assets/css/viewer.css",
                      "/assets/js/app.mjs", "/assets/js/bootstrap.js",
                      "/assets/vendor/vis-network.min.js"]:
             for method in ["GET", "HEAD"]:
@@ -51,6 +53,7 @@ class ViewerServerTests(unittest.TestCase):
         for path, mime in [("/assets/js/app.mjs", "text/javascript"),
                            ("/assets/js/bootstrap.js", "text/javascript"),
                            ("/data/vocabulary.mjs", "text/javascript"),
+                           ("/data/word-themes.json", "application/json"),
                            ("/assets/css/viewer.css", "text/css")]:
             with self.subTest(path=path):
                 status, content_type, _ = self.fetch(path)

@@ -1,5 +1,6 @@
 import {
   parseGrammarTSV,
+  loadGrammarEntries,
   filterGrammar,
   grammarCounts,
 } from "./grammar-model.mjs";
@@ -87,11 +88,7 @@ export function initGrammarExplorer() {
     el("retry").hidden = true;
     loading = (async () => {
       try {
-        const response = await fetch(
-          new URL("../../data/hsk-1-6-grammar.tsv", import.meta.url),
-        );
-        if (!response.ok) throw new Error("Grammar TSV unavailable");
-        entries = parseGrammarTSV(await response.text());
+        entries = await loadGrammarEntries();
         const counts = grammarCounts(entries);
         for (const option of el("level").options) {
           if (option.value !== "all")

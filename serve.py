@@ -18,6 +18,8 @@ class ViewerHandler(SimpleHTTPRequestHandler):
         ".mjs": "text/javascript",
         ".js": "text/javascript",
         ".css": "text/css",
+        ".json": "application/json",
+        ".tsv": "text/tab-separated-values; charset=utf-8",
     }
 
     def __init__(self, *args, **kwargs):

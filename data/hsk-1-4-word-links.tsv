@@ -44,8 +44,7 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 不	bù	not, no	hsk-1	不够	búgòu	not enough, insufficient; not sufficiently	hsk-4	prefix
 不	bù	not, no	hsk-1	不过	búguò	but, however; (only, merely)	hsk-4	prefix
 不	bù	not, no	hsk-1	不论	búlùn	no matter, regardless	hsk-4	prefix
-不	bù	not, no	hsk-1	不得不	bùdébù	have to, cannot but	hsk-4	prefix
-不	bù	not, no	hsk-1	不得不	bùdébù	have to, cannot but	hsk-4	suffix
+不	bù	not, no	hsk-1	不得不	bùdébù	have to, cannot but	hsk-4	prefix/suffix
 不	bù	not, no	hsk-1	不管	bùguǎn	no matter, regardless of	hsk-4	prefix
 不	bù	not, no	hsk-1	不光	bùguāng	not only; not only… (but also)	hsk-4	prefix
 不	bù	not, no	hsk-1	不仅	bùjǐn	not only	hsk-4	prefix
@@ -86,8 +85,7 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 大	dà	big	hsk-1	大熊猫	dàxióngmāo	giant panda	hsk-3	prefix
 大	dà	big	hsk-1	大衣	dàyī	coat	hsk-3	prefix
 大	dà	big	hsk-1	大巴	dàbā	large bus, coach	hsk-4	prefix
-大	dà	big	hsk-1	大大	dàdà	greatly, significantly	hsk-4	prefix
-大	dà	big	hsk-1	大大	dàdà	greatly, significantly	hsk-4	suffix
+大	dà	big	hsk-1	大大	dàdà	greatly, significantly	hsk-4	prefix/suffix
 大	dà	big	hsk-1	大夫	dàifu	doctor (medical)	hsk-4	prefix
 大	dà	big	hsk-1	大量	dàliàng	large quantity, a large amount	hsk-4	prefix
 大	dà	big	hsk-1	大赛	dàsài	major competition, grand contest	hsk-4	prefix
@@ -114,18 +112,18 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 的	de	possessive or modifying particle	hsk-1	的话	dehuà	particle used after a condition clause, if…	hsk-3	prefix
 的	de	possessive or modifying particle	hsk-1	目的	mùdì	purpose, aim, goal	hsk-4	suffix
 的	de	possessive or modifying particle	hsk-1	目的地	mùdìdì	destination	hsk-4	infix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	一点儿	yìdiǎnr	a little, a bit	hsk-1	infix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	有点儿	yǒudiǎnr	a little, slightly	hsk-1	infix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	地点	dìdiǎn	place, location	hsk-3	suffix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	晚点	wǎndiǎn	to be late	hsk-3	suffix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	差点儿	chàdiǎnr	poor, not good enough; almost, nearly	hsk-4	infix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	点名	diǎnmíng	to call the roll, to mention by name	hsk-4	prefix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	点头	diǎntóu	to nod	hsk-4	prefix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	景点	jǐngdiǎn	scenic spot, tourist attraction, point of interest	hsk-4	suffix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	缺点	quēdiǎn	shortcoming, defect	hsk-4	suffix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	特点	tèdiǎn	characteristic, feature	hsk-4	suffix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	优点	yōudiǎn	advantage, merit, strong point	hsk-4	suffix
-点	diǎn	measure word for small round things; (point, dot)	hsk-1	重点	zhòngdiǎn	key point, emphasis; mainly, emphatically	hsk-4	suffix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	一点儿	yìdiǎnr	a little, a bit	hsk-1	infix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	有点儿	yǒudiǎnr	a little, slightly	hsk-1	infix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	地点	dìdiǎn	place, location	hsk-3	suffix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	晚点	wǎndiǎn	to be late	hsk-3	suffix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	差点儿	chàdiǎnr	poor, not good enough; almost, nearly	hsk-4	infix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	点名	diǎnmíng	to call the roll, to mention by name	hsk-4	prefix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	点头	diǎntóu	to nod	hsk-4	prefix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	景点	jǐngdiǎn	scenic spot, tourist attraction, point of interest	hsk-4	suffix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	缺点	quēdiǎn	shortcoming, defect	hsk-4	suffix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	特点	tèdiǎn	characteristic, feature	hsk-4	suffix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	优点	yōudiǎn	advantage, merit, strong point	hsk-4	suffix
+点	diǎn	1. measure word for small round things; (point, dot)  2. to light, to ignite; (point, dot; to order)	hsk-1	重点	zhòngdiǎn	key point, emphasis; mainly, emphatically	hsk-4	suffix
 店	diàn	shop, store	hsk-1	饭店	fàndiàn	restaurant	hsk-1	suffix
 店	diàn	shop, store	hsk-1	商店	shāngdiàn	store, shop	hsk-1	suffix
 店	diàn	shop, store	hsk-1	书店	shūdiàn	bookstore	hsk-1	suffix
@@ -183,7 +181,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 国	guó	country	hsk-1	国籍	guójí	nationality	hsk-4	prefix
 国	guó	country	hsk-1	国际	guójì	international; world	hsk-4	prefix
 还	hái	still, also; quite	hsk-1	还是	háishi	still; or	hsk-2	prefix
-还	hái	still, also; quite	hsk-1	还	huán	to return, to give back	hsk-3	different reading
 好	hǎo	good; (well); (to be fond of)	hsk-1	好吃	hǎochī	delicious, tasty	hsk-1	prefix
 好	hǎo	good; (well); (to be fond of)	hsk-1	好看	hǎokàn	good-looking	hsk-1	prefix
 好	hǎo	good; (well); (to be fond of)	hsk-1	好听	hǎotīng	pleasant to listen to	hsk-1	prefix
@@ -196,8 +193,7 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 好	hǎo	good; (well); (to be fond of)	hsk-1	好像	hǎoxiàng	to seem, as if; perhaps	hsk-3	prefix
 好	hǎo	good; (well); (to be fond of)	hsk-1	最好	zuìhǎo	best	hsk-3	suffix
 好	hǎo	good; (well); (to be fond of)	hsk-1	好处	hǎochù	benefit	hsk-4	prefix
-好	hǎo	good; (well); (to be fond of)	hsk-1	好好	hǎohǎo	good, nice, proper; well, thoroughly, serious, all out	hsk-4	prefix
-好	hǎo	good; (well); (to be fond of)	hsk-1	好好	hǎohǎo	good, nice, proper; well, thoroughly, serious, all out	hsk-4	suffix
+好	hǎo	good; (well); (to be fond of)	hsk-1	好好	hǎohǎo	good, nice, proper; well, thoroughly, serious, all out	hsk-4	prefix/suffix
 好	hǎo	good; (well); (to be fond of)	hsk-1	好笑	hǎoxiào	funny, ridiculous	hsk-4	prefix
 好	hǎo	good; (well); (to be fond of)	hsk-1	美好	měihǎo	beautiful, splendid	hsk-4	suffix
 好	hǎo	good; (well); (to be fond of)	hsk-1	友好	yǒuhǎo	friendly	hsk-4	suffix
@@ -223,17 +219,17 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 回	huí	to return; (measure word for times)	hsk-1	回复	huífù	reply	hsk-4	prefix
 回	huí	to return; (measure word for times)	hsk-1	回信	huíxìn	reply to a letter, write backl; reply letter, response	hsk-4	prefix
 回	huí	to return; (measure word for times)	hsk-1	回忆	huíyì	memory	hsk-4	prefix
-会	huì	can, to be able to	hsk-1	一会儿	yíhuìr	a while, a moment; (soon, in a little while)	hsk-2	infix
-会	huì	can, to be able to	hsk-1	会议	huìyì	meeting	hsk-3	prefix
-会	huì	can, to be able to	hsk-1	机会	jīhuì	opportunity	hsk-3	suffix
-会	huì	can, to be able to	hsk-1	开会	kāihuì	to have a meeting	hsk-3	suffix
-会	huì	can, to be able to	hsk-1	晚会	wǎnhuì	evening party	hsk-3	suffix
-会	huì	can, to be able to	hsk-1	运动会	yùndònghuì	sports meet	hsk-3	suffix
-会	huì	can, to be able to	hsk-1	会员	huìyuán	membership	hsk-4	prefix
-会	huì	can, to be able to	hsk-1	聚会	jùhuì	to get together, to meet, to gather; party, gathering, meeting	hsk-4	suffix
-会	huì	can, to be able to	hsk-1	社会	shèhuì	society, community	hsk-4	suffix
-会	huì	can, to be able to	hsk-1	误会	wùhuì	to misunderstand; misunderstanding	hsk-4	suffix
-会	huì	can, to be able to	hsk-1	约会	yuēhuì	to date, to meet up; date, appointment	hsk-4	suffix
+会	huì	1. can, to be able to  2. meeting	hsk-1	一会儿	yíhuìr	a while, a moment; (soon, in a little while)	hsk-2	infix
+会	huì	1. can, to be able to  2. meeting	hsk-1	会议	huìyì	meeting	hsk-3	prefix
+会	huì	1. can, to be able to  2. meeting	hsk-1	机会	jīhuì	opportunity	hsk-3	suffix
+会	huì	1. can, to be able to  2. meeting	hsk-1	开会	kāihuì	to have a meeting	hsk-3	suffix
+会	huì	1. can, to be able to  2. meeting	hsk-1	晚会	wǎnhuì	evening party	hsk-3	suffix
+会	huì	1. can, to be able to  2. meeting	hsk-1	运动会	yùndònghuì	sports meet	hsk-3	suffix
+会	huì	1. can, to be able to  2. meeting	hsk-1	会员	huìyuán	membership	hsk-4	prefix
+会	huì	1. can, to be able to  2. meeting	hsk-1	聚会	jùhuì	to get together, to meet, to gather; party, gathering, meeting	hsk-4	suffix
+会	huì	1. can, to be able to  2. meeting	hsk-1	社会	shèhuì	society, community	hsk-4	suffix
+会	huì	1. can, to be able to  2. meeting	hsk-1	误会	wùhuì	to misunderstand; misunderstanding	hsk-4	suffix
+会	huì	1. can, to be able to  2. meeting	hsk-1	约会	yuēhuì	to date, to meet up; date, appointment	hsk-4	suffix
 几	jǐ	how many, a few	hsk-1	几乎	jīhū	almost	hsk-3	prefix
 家	jiā	home, family; measure word for families; (suffix indicating a person specializing in something)	hsk-1	大家	dàjiā	everyone	hsk-1	suffix
 家	jiā	home, family; measure word for families; (suffix indicating a person specializing in something)	hsk-1	家人	jiārén	family member	hsk-1	prefix
@@ -413,12 +409,11 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 请	qǐng	please	hsk-1	邀请	yāoqǐng	to invite	hsk-4	suffix
 去	qù	to go	hsk-1	去年	qùnián	last year	hsk-1	prefix
 去	qù	to go	hsk-1	出去	chūqù	to go out	hsk-2	suffix
-去	qù	to go	hsk-1	过去	guòqù	to go over	hsk-2	suffix
+去	qù	to go	hsk-1	过去	guòqù	1. to go over  2. past	hsk-2	suffix
 去	qù	to go	hsk-1	回去	huíqù	to go back	hsk-2	suffix
 去	qù	to go	hsk-1	进去	jìnqù	to go in	hsk-2	suffix
 去	qù	to go	hsk-1	上去	shàngqù	to go up	hsk-2	suffix
 去	qù	to go	hsk-1	下去	xiàqù	to go down	hsk-2	suffix
-去	qù	to go	hsk-1	过去	guòqù	past	hsk-3	suffix
 去	qù	to go	hsk-1	失去	shīqù	to lose, to be lost	hsk-4	suffix
 热	rè	hot	hsk-1	热情	rèqíng	enthusiastic	hsk-3	prefix
 热	rè	hot	hsk-1	热闹	rènao	lively, bustling; to liven up; lively atmosphere	hsk-4	prefix
@@ -706,7 +701,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 这	zhè	this	hsk-1	这样	zhèyàng	like this, so	hsk-2	prefix
 真	zhēn	really; (true)	hsk-1	认真	rènzhēn	serious, earnest	hsk-3	suffix
 真	zhēn	really; (true)	hsk-1	真正	zhēnzhèng	true, genuine; truly, indeed	hsk-4	prefix
-只	zhī	measure word for animals, one of a pair	hsk-1	只	zhǐ	only, merely	hsk-3	different reading
 只	zhī	measure word for animals, one of a pair	hsk-1	只能	zhǐ néng	can only	hsk-3	prefix
 只	zhī	measure word for animals, one of a pair	hsk-1	只是	zhǐshì	only, merely; but	hsk-3	prefix
 只	zhī	measure word for animals, one of a pair	hsk-1	只要	zhǐyào	as long as	hsk-3	prefix
@@ -726,7 +720,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 做	zuò	to do, to make	hsk-1	做客	zuòkè	to be a guest	hsk-3	prefix
 做	zuò	to do, to make	hsk-1	做法	zuòfǎ	way of doing things, practice	hsk-4	prefix
 做	zuò	to do, to make	hsk-1	做梦	zuòmèng	to dream, to have a dream	hsk-4	prefix
-啊	a	ah, oh	hsk-2	啊	ā	ah, oh	hsk-4	different reading
 班	bān	class, team; (measure word for groups)	hsk-2	上班	shàngbān	to go to work	hsk-1	suffix
 班	bān	class, team; (measure word for groups)	hsk-2	下班	xiàbān	to get off work	hsk-1	suffix
 班	bān	class, team; (measure word for groups)	hsk-2	班级	bānjí	class, grade	hsk-3	prefix
@@ -753,7 +746,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 别	bié	don’t, not bad	hsk-2	区别	qūbié	difference; to distinguish, to differ	hsk-4	suffix
 别	bié	don’t, not bad	hsk-2	性别	xìngbié	gender, sex	hsk-4	suffix
 长	cháng	long	hsk-2	校长	xiàozhǎng	principal, headmaster	hsk-3	suffix
-长	cháng	long	hsk-2	长	zhǎng	to grow; suffix for head	hsk-3	different reading
 长	cháng	long	hsk-2	队长	duìzhǎng	team leader	hsk-4	suffix
 长	cháng	long	hsk-2	家长	jiāzhǎng	parent, the head of the family	hsk-4	suffix
 长	cháng	long	hsk-2	院长	yuànzhǎng	dean, head of a college or institute	hsk-4	suffix
@@ -807,10 +799,8 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 但	dàn	but, however; (only, merely)	hsk-2	不但	búdàn	not only	hsk-3	suffix
 得	de	particle indicating degree or manner	hsk-2	觉得	juéde	to feel, to think	hsk-1	suffix
 得	de	particle indicating degree or manner	hsk-2	记得	jìde	to remember	hsk-2	suffix
-得	de	particle indicating degree or manner	hsk-2	得	dé	to get, to obtain	hsk-3	different reading
 得	de	particle indicating degree or manner	hsk-2	得到	dédào	to get, to obtain	hsk-3	prefix
 得	de	particle indicating degree or manner	hsk-2	得分	défēn	to score; score	hsk-3	prefix
-得	de	particle indicating degree or manner	hsk-2	得	děi	must, need	hsk-3	different reading
 得	de	particle indicating degree or manner	hsk-2	懂得	dǒngde	to understand	hsk-3	suffix
 得	de	particle indicating degree or manner	hsk-2	认得	rènde	to recognize, to know	hsk-3	suffix
 得	de	particle indicating degree or manner	hsk-2	不得不	bùdébù	have to, cannot but	hsk-4	infix
@@ -822,7 +812,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 得	de	particle indicating degree or manner	hsk-2	值得	zhídé	to be worth, to deserve	hsk-4	suffix
 地	de	particle modifying an adjective into an adverb	hsk-2	地铁	dìtiě	subway, metro	hsk-2	prefix
 地	de	particle modifying an adjective into an adverb	hsk-2	草地	cǎodì	grassland	hsk-3	suffix
-地	de	particle modifying an adjective into an adverb	hsk-2	地	dì	ground, earth, land	hsk-3	different reading
 地	de	particle modifying an adjective into an adverb	hsk-2	地点	dìdiǎn	place, location	hsk-3	prefix
 地	de	particle modifying an adjective into an adverb	hsk-2	地方	dìfang	place	hsk-3	prefix
 地	de	particle modifying an adjective into an adverb	hsk-2	地图	dìtú	map	hsk-3	prefix
@@ -831,19 +820,7 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 地	de	particle modifying an adjective into an adverb	hsk-2	地址	dìzhǐ	address	hsk-4	prefix
 地	de	particle modifying an adjective into an adverb	hsk-2	各地	gèdì	various places	hsk-4	suffix
 地	de	particle modifying an adjective into an adverb	hsk-2	目的地	mùdìdì	destination	hsk-4	suffix
-等	děng	to wait; (and so on, until)	hsk-2	等到	děngdào	until, by the time	hsk-4	prefix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	一点儿	yìdiǎnr	a little, a bit	hsk-1	infix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	有点儿	yǒudiǎnr	a little, slightly	hsk-1	infix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	地点	dìdiǎn	place, location	hsk-3	suffix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	晚点	wǎndiǎn	to be late	hsk-3	suffix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	差点儿	chàdiǎnr	poor, not good enough; almost, nearly	hsk-4	infix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	点名	diǎnmíng	to call the roll, to mention by name	hsk-4	prefix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	点头	diǎntóu	to nod	hsk-4	prefix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	景点	jǐngdiǎn	scenic spot, tourist attraction, point of interest	hsk-4	suffix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	缺点	quēdiǎn	shortcoming, defect	hsk-4	suffix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	特点	tèdiǎn	characteristic, feature	hsk-4	suffix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	优点	yōudiǎn	advantage, merit, strong point	hsk-4	suffix
-点	diǎn	to light, to ignite; (point, dot; to order)	hsk-2	重点	zhòngdiǎn	key point, emphasis; mainly, emphatically	hsk-4	suffix
+等	děng	1. to wait; (and so on, until)  2. and so on, etc.; (class, grade; measure word)	hsk-2	等到	děngdào	until, by the time	hsk-4	prefix
 懂	dǒng	to understand	hsk-2	懂得	dǒngde	to understand	hsk-3	prefix
 动	dòng	to move, to act	hsk-2	运动	yùndòng	to move, to exercise; sports, exercise	hsk-2	suffix
 动	dòng	to move, to act	hsk-2	动物	dòngwù	animal	hsk-3	prefix
@@ -870,10 +847,8 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 高	gāo	tall, high; height	hsk-2	高于	gāoyú	higher than, above	hsk-4	prefix
 过	guò	to pass, to cross; excessive	hsk-2	过来	guòlái	to come over	hsk-2	prefix
 过	guò	to pass, to cross; excessive	hsk-2	过年	guònián	to celebrate the New Year	hsk-2	prefix
-过	guò	to pass, to cross; excessive	hsk-2	过去	guòqù	to go over	hsk-2	prefix
-过	guò	to pass, to cross; excessive	hsk-2	过	guo	particle indicating past experience	hsk-2	different reading
+过	guò	to pass, to cross; excessive	hsk-2	过去	guòqù	1. to go over  2. past	hsk-2	prefix
 过	guò	to pass, to cross; excessive	hsk-2	过节	guòjié	to celebrate a festival	hsk-3	prefix
-过	guò	to pass, to cross; excessive	hsk-2	过去	guòqù	past	hsk-3	prefix
 过	guò	to pass, to cross; excessive	hsk-2	经过	jīngguò	to pass; process	hsk-3	suffix
 过	guò	to pass, to cross; excessive	hsk-2	难过	nánguò	sad	hsk-3	suffix
 过	guò	to pass, to cross; excessive	hsk-2	不过	búguò	but, however; (only, merely)	hsk-4	suffix
@@ -884,9 +859,8 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 过	guò	to pass, to cross; excessive	hsk-2	通过	tōngguò	to pass through, to go through; by means of	hsk-4	suffix
 过	guo	particle indicating past experience	hsk-2	过来	guòlái	to come over	hsk-2	prefix
 过	guo	particle indicating past experience	hsk-2	过年	guònián	to celebrate the New Year	hsk-2	prefix
-过	guo	particle indicating past experience	hsk-2	过去	guòqù	to go over	hsk-2	prefix
+过	guo	particle indicating past experience	hsk-2	过去	guòqù	1. to go over  2. past	hsk-2	prefix
 过	guo	particle indicating past experience	hsk-2	过节	guòjié	to celebrate a festival	hsk-3	prefix
-过	guo	particle indicating past experience	hsk-2	过去	guòqù	past	hsk-3	prefix
 过	guo	particle indicating past experience	hsk-2	经过	jīngguò	to pass; process	hsk-3	suffix
 过	guo	particle indicating past experience	hsk-2	难过	nánguò	sad	hsk-3	suffix
 过	guo	particle indicating past experience	hsk-2	不过	búguò	but, however; (only, merely)	hsk-4	suffix
@@ -1026,8 +1000,7 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 完	wán	to finish	hsk-2	完成	wánchéng	to complete	hsk-3	prefix
 完	wán	to finish	hsk-2	完全	wánquán	complete, total; completely, absolutely	hsk-4	prefix
 万	wàn	ten thousand	hsk-2	千万	qiānwàn	ten million, by all means, absolutely	hsk-4	suffix
-往	wǎng	to go; toward	hsk-2	往往	wǎngwǎng	often, frequently	hsk-4	prefix
-往	wǎng	to go; toward	hsk-2	往往	wǎngwǎng	often, frequently	hsk-4	suffix
+往	wǎng	to go; toward	hsk-2	往往	wǎngwǎng	often, frequently	hsk-4	prefix/suffix
 忘	wàng	to forget	hsk-2	忘记	wàngjì	to forget	hsk-3	prefix
 忘	wàng	to forget	hsk-2	难忘	nánwàng	unforgettable, to be hard to forget	hsk-4	suffix
 位	wèi	measure word for people	hsk-2	车位	chēwèi	parking space	hsk-4	suffix
@@ -1057,14 +1030,13 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 远	yuǎn	far	hsk-2	远离	yuǎnlí	to stay away from, to keep away from	hsk-4	prefix
 运动	yùndòng	to move, to exercise; sports, exercise	hsk-2	运动会	yùndònghuì	sports meet	hsk-3	prefix
 运动	yùndòng	to move, to exercise; sports, exercise	hsk-2	运动员	yùndòngyuán	athlete	hsk-3	prefix
-站	zhàn	station, stop; to stand	hsk-2	车站	chēzhàn	station	hsk-2	suffix
-站	zhàn	station, stop; to stand	hsk-2	网站	wǎngzhàn	website	hsk-3	suffix
-站	zhàn	station, stop; to stand	hsk-2	加油站	jiāyóuzhàn	gas station	hsk-4	suffix
+站	zhàn	1. station, stop; to stand  2. to stand; station	hsk-2	车站	chēzhàn	station	hsk-2	suffix
+站	zhàn	1. station, stop; to stand  2. to stand; station	hsk-2	网站	wǎngzhàn	website	hsk-3	suffix
+站	zhàn	1. station, stop; to stand  2. to stand; station	hsk-2	加油站	jiāyóuzhàn	gas station	hsk-4	suffix
 着	zhe	particle indicating ongoing action or state	hsk-2	着急	zháojí	anxious	hsk-3	prefix
 着	zhe	particle indicating ongoing action or state	hsk-2	接着	jiēzhe	to continue, to follow, to catch; then, next, subsequently	hsk-4	suffix
 着	zhe	particle indicating ongoing action or state	hsk-2	随着	suízhe	along with, following	hsk-4	suffix
 着	zhe	particle indicating ongoing action or state	hsk-2	有着	yǒuzhe	to have, to possess	hsk-4	suffix
-着	zhe	particle indicating ongoing action or state	hsk-2	着	zháo	to touch, to get to, to catch (fire)	hsk-4	different reading
 着	zhe	particle indicating ongoing action or state	hsk-2	着火	zháohuǒ	to catch fire, to ignite	hsk-4	prefix
 正	zhèng	just, exactly, right; (straight)	hsk-2	正在	zhèngzài	in the process of	hsk-1	prefix
 正	zhèng	just, exactly, right; (straight)	hsk-2	真正	zhēnzhèng	true, genuine; truly, indeed	hsk-4	suffix
@@ -1113,8 +1085,7 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 常	cháng	often, frequent	hsk-3	经常	jīngcháng	often	hsk-2	suffix
 常	cháng	often, frequent	hsk-3	常见	cháng jiàn	common	hsk-3	prefix
 常	cháng	often, frequent	hsk-3	常用	cháng yòng		hsk-3	prefix
-常	cháng	often, frequent	hsk-3	常常	chángcháng	often	hsk-3	prefix
-常	cháng	often, frequent	hsk-3	常常	chángcháng	often	hsk-3	suffix
+常	cháng	often, frequent	hsk-3	常常	chángcháng	often	hsk-3	prefix/suffix
 常	cháng	often, frequent	hsk-3	平常	píngcháng	ordinary, usual; usually, ordinarily	hsk-4	suffix
 常	cháng	often, frequent	hsk-3	日常	rìcháng	daily, everyday	hsk-4	suffix
 常	cháng	often, frequent	hsk-3	正常	zhèngcháng	normal, regular, proper	hsk-4	suffix
@@ -1122,7 +1093,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 得	dé	to get, to obtain	hsk-3	记得	jìde	to remember	hsk-2	suffix
 得	dé	to get, to obtain	hsk-3	得到	dédào	to get, to obtain	hsk-3	prefix
 得	dé	to get, to obtain	hsk-3	得分	défēn	to score; score	hsk-3	prefix
-得	dé	to get, to obtain	hsk-3	得	děi	must, need	hsk-3	different reading
 得	dé	to get, to obtain	hsk-3	懂得	dǒngde	to understand	hsk-3	suffix
 得	dé	to get, to obtain	hsk-3	认得	rènde	to recognize, to know	hsk-3	suffix
 得	dé	to get, to obtain	hsk-3	不得不	bùdébù	have to, cannot but	hsk-4	infix
@@ -1197,12 +1167,10 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 该	gāi	should	hsk-3	应该	yīnggāi	should, ought to	hsk-3	suffix
 干	gàn	to do, to work	hsk-3	干净	gānjìng	clean	hsk-3	prefix
 干	gàn	to do, to work	hsk-3	饼干	bǐnggān	biscuit, cracker	hsk-4	suffix
-干	gàn	to do, to work	hsk-3	干	gān	dry; (dried food)	hsk-4	different reading
 干	gàn	to do, to work	hsk-3	干杯	gānbēi	to toast, cheers	hsk-4	prefix
 干	gàn	to do, to work	hsk-3	干活儿	gànhuór	to work	hsk-4	prefix
 刚	gāng	just, just now	hsk-3	刚才	gāngcái	just now	hsk-3	prefix
-刚	gāng	just, just now	hsk-3	刚刚	gānggāng	just now, a moment ago	hsk-3	prefix
-刚	gāng	just, just now	hsk-3	刚刚	gānggāng	just now, a moment ago	hsk-3	suffix
+刚	gāng	just, just now	hsk-3	刚刚	gānggāng	just now, a moment ago	hsk-3	prefix/suffix
 更	gèng	more	hsk-3	更加	gèngjiā	more, even more	hsk-4	prefix
 关	guān	to close, to turn off; pass	hsk-3	没关系	méi guānxi	never mind, it’s okay	hsk-1	infix
 关	guān	to close, to turn off; pass	hsk-3	关机	guānjī	to turn off device	hsk-3	prefix
@@ -1216,17 +1184,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 海	hǎi	sea	hsk-3	海洋	hǎiyáng	ocean, sea	hsk-4	prefix
 还	huán	to return, to give back	hsk-3	还是	háishi	still; or	hsk-2	prefix
 换	huàn	to exchange, to change	hsk-3	换乘	huànchéng	transfer, change	hsk-4	prefix
-会	huì	meeting	hsk-3	一会儿	yíhuìr	a while, a moment; (soon, in a little while)	hsk-2	infix
-会	huì	meeting	hsk-3	会议	huìyì	meeting	hsk-3	prefix
-会	huì	meeting	hsk-3	机会	jīhuì	opportunity	hsk-3	suffix
-会	huì	meeting	hsk-3	开会	kāihuì	to have a meeting	hsk-3	suffix
-会	huì	meeting	hsk-3	晚会	wǎnhuì	evening party	hsk-3	suffix
-会	huì	meeting	hsk-3	运动会	yùndònghuì	sports meet	hsk-3	suffix
-会	huì	meeting	hsk-3	会员	huìyuán	membership	hsk-4	prefix
-会	huì	meeting	hsk-3	聚会	jùhuì	to get together, to meet, to gather; party, gathering, meeting	hsk-4	suffix
-会	huì	meeting	hsk-3	社会	shèhuì	society, community	hsk-4	suffix
-会	huì	meeting	hsk-3	误会	wùhuì	to misunderstand; misunderstanding	hsk-4	suffix
-会	huì	meeting	hsk-3	约会	yuēhuì	to date, to meet up; date, appointment	hsk-4	suffix
 或	huò	or; (perhaps, maybe)	hsk-3	或者	huòzhě	or	hsk-3	prefix
 鸡	jī	chicken	hsk-3	鸡蛋	jīdàn	egg	hsk-1	prefix
 极	jí	extremely	hsk-3	积极	jījí	positive	hsk-4	suffix
@@ -1350,7 +1307,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 为	wèi	for, because of, to	hsk-3	以为	yǐwéi	to think, to believe	hsk-3	suffix
 为	wèi	for, because of, to	hsk-3	成为	chéngwéi	to become	hsk-4	suffix
 为	wèi	for, because of, to	hsk-3	分为	fēnwéi	to be divided into	hsk-4	suffix
-为	wèi	for, because of, to	hsk-3	为	wéi	to do, to act, to serve as	hsk-4	different reading
 为	wèi	for, because of, to	hsk-3	作为	zuòwéi	to act as, to serve as; as, being	hsk-4	suffix
 西	xī	west	hsk-3	东西	dōngxi	thing, object	hsk-1	suffix
 西	xī	west	hsk-3	西北	xīběi	northwest	hsk-3	prefix
@@ -1408,9 +1364,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 员	yuán	suffix for person with a certain job	hsk-3	人员	rényuán	personnel, staff	hsk-4	suffix
 员	yuán	suffix for person with a certain job	hsk-3	售票员	shòupiàoyuán	ticket seller, conductor	hsk-4	suffix
 员	yuán	suffix for person with a certain job	hsk-3	演员	yǎnyuán	actor, performer	hsk-4	suffix
-站	zhàn	to stand; station	hsk-3	车站	chēzhàn	station	hsk-2	suffix
-站	zhàn	to stand; station	hsk-3	网站	wǎngzhàn	website	hsk-3	suffix
-站	zhàn	to stand; station	hsk-3	加油站	jiāyóuzhàn	gas station	hsk-4	suffix
 张	zhāng	to open; measure word for flat objects	hsk-3	紧张	jǐnzhāng	nervous, tense, strained, in short supply	hsk-4	suffix
 长	zhǎng	to grow; suffix for head	hsk-3	校长	xiàozhǎng	principal, headmaster	hsk-3	suffix
 长	zhǎng	to grow; suffix for head	hsk-3	队长	duìzhǎng	team leader	hsk-4	suffix
@@ -1445,7 +1398,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 中	zhōng	middle	hsk-3	中餐	zhōngcān	Chinese food, Chinese meal	hsk-4	prefix
 中	zhōng	middle	hsk-3	中年	zhōngnián	middle age	hsk-4	prefix
 种	zhǒng	measure word for kinds	hsk-3	各种	gèzhǒng	various kinds, all kinds	hsk-4	suffix
-种	zhǒng	measure word for kinds	hsk-3	种	zhòng	to plant, to grow	hsk-4	different reading
 子	zi	noun suffix	hsk-3	包子	bāozi	steamed stuffed bun	hsk-1	suffix
 子	zi	noun suffix	hsk-3	杯子	bēizi	cup, glass	hsk-1	suffix
 子	zi	noun suffix	hsk-3	儿子	érzi	son	hsk-1	suffix
@@ -1526,7 +1478,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 重	chóng	again, once more; (to repeat)	hsk-4	重新	chóngxīn	again, anew	hsk-4	prefix
 重	chóng	again, once more; (to repeat)	hsk-4	体重	tǐzhòng	body weight	hsk-4	suffix
 重	chóng	again, once more; (to repeat)	hsk-4	严重	yánzhòng	serious, severe, grave	hsk-4	suffix
-重	chóng	again, once more; (to repeat)	hsk-4	重	zhòng	weight, importance; heavy, important	hsk-4	different reading
 重	chóng	again, once more; (to repeat)	hsk-4	重点	zhòngdiǎn	key point, emphasis; mainly, emphatically	hsk-4	prefix
 重	chóng	again, once more; (to repeat)	hsk-4	重视	zhòngshì	to pay attention to, to value	hsk-4	prefix
 重	chóng	again, once more; (to repeat)	hsk-4	尊重	zūnzhòng	to respect, to value; respected	hsk-4	suffix
@@ -1550,7 +1501,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 道	dào	path, way, method; measure word for long objects	hsk-4	街道	jiēdào	street	hsk-4	suffix
 道	dào	path, way, method; measure word for long objects	hsk-4	难道	nándào	could it be that…?	hsk-4	suffix
 道	dào	path, way, method; measure word for long objects	hsk-4	味道	wèidào	taste, flavor	hsk-4	suffix
-等	děng	and so on, etc.; (class, grade; measure word)	hsk-4	等到	děngdào	until, by the time	hsk-4	prefix
 低	dī	low; to lower	hsk-4	低价	dījià	low price	hsk-4	prefix
 低	dī	low; to lower	hsk-4	低温	dīwēn	low temperature	hsk-4	prefix
 低	dī	low; to lower	hsk-4	低于	dīyú	to be lower than	hsk-4	prefix
@@ -1658,8 +1608,7 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 交	jiāo	to hand in, to submit; to meet, to cross; to make friends with; friend, acquaintance, relationship	hsk-4	交流	jiāoliú	communicate	hsk-4	prefix
 交	jiāo	to hand in, to submit; to meet, to cross; to make friends with; friend, acquaintance, relationship	hsk-4	交通	jiāotōng	traffic	hsk-4	prefix
 仅	jǐn	only, merely, solely	hsk-4	不仅	bùjǐn	not only	hsk-4	suffix
-仅	jǐn	only, merely, solely	hsk-4	仅仅	jǐnjǐn	only, merely, barely, simply	hsk-4	prefix
-仅	jǐn	only, merely, solely	hsk-4	仅仅	jǐnjǐn	only, merely, barely, simply	hsk-4	suffix
+仅	jǐn	only, merely, solely	hsk-4	仅仅	jǐnjǐn	only, merely, barely, simply	hsk-4	prefix/suffix
 举	jǔ	to raise, to lift; to hold (an event); to give (an example); to recommend	hsk-4	举办	jǔbàn	to hold, to host, to organize (an event, activity)	hsk-4	prefix
 举	jǔ	to raise, to lift; to hold (an event); to give (an example); to recommend	hsk-4	举例	jǔlì	to give an example, to illustrate with an example	hsk-4	prefix
 举	jǔ	to raise, to lift; to hold (an event); to give (an example); to recommend	hsk-4	举行	jǔxíng	to hold, to convene, to conduct (a ceremony, meeting, event)	hsk-4	prefix
@@ -1671,7 +1620,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 客气	kèqi	polite, courteous; to be polite, to say polite remarks	hsk-4	不客气	bú kèqi	you’re welcome	hsk-1	suffix
 空	kōng	empty, vacant, hollow; （in vain, for nothing）	hsk-4	空调	kōngtiáo	air conditioner	hsk-3	prefix
 空	kōng	empty, vacant, hollow; （in vain, for nothing）	hsk-4	空气	kōngqì	atmosphere, air	hsk-4	prefix
-空	kōng	empty, vacant, hollow; （in vain, for nothing）	hsk-4	空	kòng	to leave empty, to make time, to free up; empty, free, unoccupied; free time, empty space	hsk-4	different reading
 空	kòng	to leave empty, to make time, to free up; empty, free, unoccupied; free time, empty space	hsk-4	空调	kōngtiáo	air conditioner	hsk-3	prefix
 空	kòng	to leave empty, to make time, to free up; empty, free, unoccupied; free time, empty space	hsk-4	空气	kōngqì	atmosphere, air	hsk-4	prefix
 苦	kǔ	bitter	hsk-4	辛苦	xīnkǔ	hard, laborious; to work hard, to toil	hsk-4	suffix
@@ -1769,58 +1717,32 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 身	shēn	body, oneself; measure word for clothes	hsk-4	健身房	jiànshēnfáng	gym	hsk-4	infix
 身	shēn	body, oneself; measure word for clothes	hsk-4	全身	quánshēn	whole body	hsk-4	suffix
 身	shēn	body, oneself; measure word for clothes	hsk-4	身份证	shēnfènzhèng	ID card, identification card	hsk-4	prefix
-生	shēng	to give birth, to produce, to grow	hsk-4	大学生	dàxuéshēng	university student	hsk-1	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	生病	shēngbìng	to get sick	hsk-1	prefix
-生	shēng	to give birth, to produce, to grow	hsk-4	先生	xiānsheng	Mr., husband	hsk-1	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	小学生	xiǎoxuéshēng	primary school student	hsk-1	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	学生	xuéshēng	student	hsk-1	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	医生	yīshēng	doctor	hsk-1	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	中学生	zhōngxuéshēng	middle school student	hsk-1	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	生日	shēngrì	birthday	hsk-2	prefix
-生	shēng	to give birth, to produce, to grow	hsk-4	出生	chūshēng	to be born	hsk-3	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	发生	fāshēng	to happen	hsk-3	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	留学生	liúxuéshēng	overseas student	hsk-3	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	男生	nánshēng	boy student	hsk-3	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	女生	nǚshēng	girl student	hsk-3	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	生活	shēnghuó	life; to live	hsk-3	prefix
-生	shēng	to give birth, to produce, to grow	hsk-4	生气	shēngqì	to get angry	hsk-3	prefix
-生	shēng	to give birth, to produce, to grow	hsk-4	卫生间	wèishēngjiān	bathroom, restroom	hsk-3	infix
-生	shēng	to give birth, to produce, to grow	hsk-4	毕业生	bìyèshēng	graduate	hsk-4	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	产生	chǎnshēng	to produce, to generate, to arise	hsk-4	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	考生	kǎoshēng	examinee	hsk-4	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	人生	rénshēng	life	hsk-4	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	生命	shēngmìng	life	hsk-4	prefix
-生	shēng	to give birth, to produce, to grow	hsk-4	生意	shēngyi	business, trade	hsk-4	prefix
-生	shēng	to give birth, to produce, to grow	hsk-4	师生	shīshēng	teacher and student, teachers and students	hsk-4	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	卫生	wèishēng	hygiene, sanitation; clean, hygienic	hsk-4	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	研究生	yánjiūshēng	graduate student, postgraduate	hsk-4	suffix
-生	shēng	to give birth, to produce, to grow	hsk-4	一生	yìshēng	lifetime, all one’s life	hsk-4	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	大学生	dàxuéshēng	university student	hsk-1	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生病	shēngbìng	to get sick	hsk-1	prefix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	先生	xiānsheng	Mr., husband	hsk-1	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	小学生	xiǎoxuéshēng	primary school student	hsk-1	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	学生	xuéshēng	student	hsk-1	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	医生	yīshēng	doctor	hsk-1	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	中学生	zhōngxuéshēng	middle school student	hsk-1	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生日	shēngrì	birthday	hsk-2	prefix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	出生	chūshēng	to be born	hsk-3	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	发生	fāshēng	to happen	hsk-3	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	留学生	liúxuéshēng	overseas student	hsk-3	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	男生	nánshēng	boy student	hsk-3	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	女生	nǚshēng	girl student	hsk-3	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生活	shēnghuó	life; to live	hsk-3	prefix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生气	shēngqì	to get angry	hsk-3	prefix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	卫生间	wèishēngjiān	bathroom, restroom	hsk-3	infix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	毕业生	bìyèshēng	graduate	hsk-4	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	产生	chǎnshēng	to produce, to generate, to arise	hsk-4	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	考生	kǎoshēng	examinee	hsk-4	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	人生	rénshēng	life	hsk-4	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生命	shēngmìng	life	hsk-4	prefix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生意	shēngyi	business, trade	hsk-4	prefix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	师生	shīshēng	teacher and student, teachers and students	hsk-4	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	卫生	wèishēng	hygiene, sanitation; clean, hygienic	hsk-4	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	研究生	yánjiūshēng	graduate student, postgraduate	hsk-4	suffix
-生	shēng	raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	一生	yìshēng	lifetime, all one’s life	hsk-4	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	大学生	dàxuéshēng	university student	hsk-1	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生病	shēngbìng	to get sick	hsk-1	prefix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	先生	xiānsheng	Mr., husband	hsk-1	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	小学生	xiǎoxuéshēng	primary school student	hsk-1	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	学生	xuéshēng	student	hsk-1	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	医生	yīshēng	doctor	hsk-1	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	中学生	zhōngxuéshēng	middle school student	hsk-1	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生日	shēngrì	birthday	hsk-2	prefix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	出生	chūshēng	to be born	hsk-3	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	发生	fāshēng	to happen	hsk-3	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	留学生	liúxuéshēng	overseas student	hsk-3	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	男生	nánshēng	boy student	hsk-3	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	女生	nǚshēng	girl student	hsk-3	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生活	shēnghuó	life; to live	hsk-3	prefix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生气	shēngqì	to get angry	hsk-3	prefix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	卫生间	wèishēngjiān	bathroom, restroom	hsk-3	infix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	毕业生	bìyèshēng	graduate	hsk-4	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	产生	chǎnshēng	to produce, to generate, to arise	hsk-4	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	考生	kǎoshēng	examinee	hsk-4	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	人生	rénshēng	life	hsk-4	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生命	shēngmìng	life	hsk-4	prefix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	生意	shēngyi	business, trade	hsk-4	prefix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	师生	shīshēng	teacher and student, teachers and students	hsk-4	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	卫生	wèishēng	hygiene, sanitation; clean, hygienic	hsk-4	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	研究生	yánjiūshēng	graduate student, postgraduate	hsk-4	suffix
+生	shēng	1. to give birth, to produce, to grow  2. raw, uncooked, unripe; （very, extremely, terribly）	hsk-4	一生	yìshēng	lifetime, all one’s life	hsk-4	suffix
 实际	shíjì	reality, actuality; actual, practical	hsk-4	实际上	shíjìshàng	actually, in fact	hsk-4	prefix
 使	shǐ	to make, to cause, to use	hsk-4	即使	jíshǐ	even if	hsk-4	suffix
 使	shǐ	to make, to cause, to use	hsk-4	使馆	shǐguǎn	embassy	hsk-4	prefix
@@ -1971,3 +1893,18 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 租	zū	to rent, to hire	hsk-4	房租	fángzū	rent	hsk-4	suffix
 组	zǔ	group, team; (to organize; measure word for groups)	hsk-4	小组	xiǎozǔ	small group, team	hsk-4	suffix
 座	zuò	seat, place; measure word for seats	hsk-4	座位	zuòwèi	seat	hsk-4	prefix
+还	hái	still, also; quite	hsk-1	还	huán	to return, to give back	hsk-3	different reading
+只	zhī	measure word for animals, one of a pair	hsk-1	只	zhǐ	only, merely	hsk-3	different reading
+啊	a	ah, oh	hsk-2	啊	ā	ah, oh	hsk-4	different reading
+长	cháng	long	hsk-2	长	zhǎng	to grow; suffix for head	hsk-3	different reading
+得	de	particle indicating degree or manner	hsk-2	得	dé	to get, to obtain	hsk-3	different reading
+得	de	particle indicating degree or manner	hsk-2	得	děi	must, need	hsk-3	different reading
+地	de	particle modifying an adjective into an adverb	hsk-2	地	dì	ground, earth, land	hsk-3	different reading
+过	guò	to pass, to cross; excessive	hsk-2	过	guo	particle indicating past experience	hsk-2	different reading
+着	zhe	particle indicating ongoing action or state	hsk-2	着	zháo	to touch, to get to, to catch (fire)	hsk-4	different reading
+得	dé	to get, to obtain	hsk-3	得	děi	must, need	hsk-3	different reading
+干	gàn	to do, to work	hsk-3	干	gān	dry; (dried food)	hsk-4	different reading
+为	wèi	for, because of, to	hsk-3	为	wéi	to do, to act, to serve as	hsk-4	different reading
+种	zhǒng	measure word for kinds	hsk-3	种	zhòng	to plant, to grow	hsk-4	different reading
+重	chóng	again, once more; (to repeat)	hsk-4	重	zhòng	weight, importance; heavy, important	hsk-4	different reading
+空	kōng	empty, vacant, hollow; （in vain, for nothing）	hsk-4	空	kòng	to leave empty, to make time, to free up; empty, free, unoccupied; free time, empty space	hsk-4	different reading

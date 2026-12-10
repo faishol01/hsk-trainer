@@ -106,3 +106,34 @@ export function grammarCounts(entries) {
     ]),
   );
 }
+
+let cachedGrammarPromise = null;
+let cachedGrammarFetcher = null;
+
+/**
+ * Shared loader that fetches and parses `data/hsk-1-6-grammar.tsv` at most once
+ * per active `fetch` implementation across Grammar Explorer, Grammar Quiz, and AI features.
+ */
+export function loadGrammarEntries(fetcher = fetch) {
+  if (cachedGrammarPromise && cachedGrammarFetcher === fetcher) {
+    return cachedGrammarPromise;
+  }
+  const url = new URL("../../data/hsk-1-6-grammar.tsv", import.meta.url);
+  const promise = Promise.resolve()
+    .then(() => fetcher(url))
+    .then((res) => {
+      if (!res?.ok) throw new Error("Could not load grammar data.");
+      return res.text();
+    })
+    .then((text) => parseGrammarTSV(text))
+    .catch((err) => {
+      if (cachedGrammarPromise === promise) {
+        cachedGrammarPromise = null;
+        cachedGrammarFetcher = null;
+      }
+      throw err;
+    });
+  cachedGrammarFetcher = fetcher;
+  cachedGrammarPromise = promise;
+  return promise;
+}

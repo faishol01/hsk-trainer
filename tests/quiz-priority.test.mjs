@@ -7,28 +7,51 @@ import {
   orderByPriority,
 } from "../assets/js/quiz-priority.mjs";
 import { flashcardKey } from "../assets/js/flashcard-model.mjs";
-import { makeQuizEngine } from "../assets/js/quiz.mjs";
+import {
+  RECENT_COOLDOWN_WINDOW,
+  filterWithCooldown,
+  makeQuizEngine,
+} from "../assets/js/quiz.mjs";
 import { makeGrammarQuizEngine, grammarKey } from "../assets/js/grammar-quiz.mjs";
 import { pickSessionSpecs } from "../assets/js/translation-quiz.mjs";
 
 const NOW = 1_700_000_000_000;
 const DAY = 86_400_000;
 
-test("classifyWordPriority classifies due/hard, new, and remembered/easy accurately", () => {
+test("classifyWordPriority classifies due/hard, new, and remembered/easy without trapping future-scheduled low-EF words", () => {
   const wDue = ["学习", "xuéxí", "v", "to study", "hsk-1"];
-  const wHard = ["工作", "gōngzuò", "v", "to work", "hsk-1"];
+  const wLapsed = ["工作", "gōngzuò", "v", "to work", "hsk-1"];
+  const wLowEfFuture = ["历史", "lìshǐ", "n", "history", "hsk-2"];
+  const wLowAccFuture = ["地理", "dìlǐ", "n", "geography", "hsk-2"];
+  const wLowAccUnscheduled = ["物理", "wùlǐ", "n", "physics", "hsk-2"];
   const wNew = ["苹果", "píngguǒ", "n", "apple", "hsk-1"];
   const wEasy = ["朋友", "péngyou", "n", "friend", "hsk-1"];
 
   const flashcardMap = new Map([
     [flashcardKey(wDue), { key: flashcardKey(wDue), reviews: 2, dueAt: NOW - 1000, easeFactor: 2.5, lastResult: "remembered" }],
-    [flashcardKey(wHard), { key: flashcardKey(wHard), reviews: 3, dueAt: NOW + 5 * DAY, easeFactor: 1.8, lastResult: "remembered" }],
+    [flashcardKey(wLapsed), { key: flashcardKey(wLapsed), reviews: 3, dueAt: NOW + 5 * 60_000, easeFactor: 1.8, lastResult: "again" }],
+    [flashcardKey(wLowEfFuture), { key: flashcardKey(wLowEfFuture), reviews: 4, dueAt: NOW + 5 * DAY, easeFactor: 1.8, lastResult: "remembered" }],
+    [flashcardKey(wLowAccFuture), { key: flashcardKey(wLowAccFuture), reviews: 4, dueAt: NOW + 2 * DAY, easeFactor: 2.3, lastResult: "remembered" }],
     [flashcardKey(wEasy), { key: flashcardKey(wEasy), reviews: 4, dueAt: NOW + 10 * DAY, easeFactor: 2.6, lastResult: "remembered" }],
   ]);
-  const wordProgressMap = new Map();
+  const wordProgressMap = new Map([
+    [flashcardKey(wLowAccFuture), { key: flashcardKey(wLowAccFuture), correct: 2, incorrect: 4, lastResult: "correct" }],
+    [flashcardKey(wLowAccUnscheduled), { key: flashcardKey(wLowAccUnscheduled), correct: 1, incorrect: 3, lastResult: "correct" }],
+  ]);
 
   assert.equal(classifyWordPriority(wDue, { flashcardMap, wordProgressMap, now: NOW }), PRIORITY_TIER.DUE_HARD);
-  assert.equal(classifyWordPriority(wHard, { flashcardMap, wordProgressMap, now: NOW }), PRIORITY_TIER.DUE_HARD);
+  assert.equal(classifyWordPriority(wLapsed, { flashcardMap, wordProgressMap, now: NOW }), PRIORITY_TIER.DUE_HARD);
+  assert.equal(classifyWordPriority(wLowAccUnscheduled, { flashcardMap, wordProgressMap, now: NOW }), PRIORITY_TIER.DUE_HARD);
+  assert.equal(
+    classifyWordPriority(wLowEfFuture, { flashcardMap, wordProgressMap, now: NOW }),
+    PRIORITY_TIER.EASY,
+    "low easeFactor does not trap a remembered future-scheduled word in DUE_HARD",
+  );
+  assert.equal(
+    classifyWordPriority(wLowAccFuture, { flashcardMap, wordProgressMap, now: NOW }),
+    PRIORITY_TIER.EASY,
+    "low historical accuracy does not trap a correct future-scheduled word in DUE_HARD",
+  );
   assert.equal(classifyWordPriority(wNew, { flashcardMap, wordProgressMap, now: NOW }), PRIORITY_TIER.NEW);
   assert.equal(classifyWordPriority(wEasy, { flashcardMap, wordProgressMap, now: NOW }), PRIORITY_TIER.EASY);
 });
@@ -125,4 +148,16 @@ test("makeQuizEngine, makeGrammarQuizEngine, and pickSessionSpecs follow due/har
   assert.equal(specs[1].grammar.id, 3, "AI session picks new grammar second");
   assert.equal(specs[0].words[0][0], "朋友", "AI session prioritizes due/hard word first");
   assert.equal(specs[0].words[1][0], "苹果", "AI session prioritizes new word second");
+});
+
+test("filterWithCooldown excludes up to RECENT_COOLDOWN_WINDOW recent IDs and decays on small pools", () => {
+  assert.ok(RECENT_COOLDOWN_WINDOW >= 5);
+  const largePool = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
+  const filteredLarge = filterWithCooldown(largePool, 0, [0, 1, 2, 3, 4, 5]);
+  assert.deepEqual(filteredLarge, [6, 7, 8, 9]);
+
+  // On a 4-word minimal pool, cooldown decays to 1 item so distractors/candidates aren't starved
+  const tinyPool = [0, 1, 2, 3];
+  const filteredTiny = filterWithCooldown(tinyPool, 2, [2, 1, 0]);
+  assert.deepEqual(filteredTiny, [0, 1, 3]);
 });

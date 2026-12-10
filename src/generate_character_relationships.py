@@ -133,7 +133,32 @@ def generate(input_path, dictionary_path, output_dir):
     )
     output_dir.mkdir(parents=True, exist_ok=True)
     json_path = output_dir / "character-relationships.json"
-    json_path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    json_path.write_text(
+        json.dumps(result, ensure_ascii=False, separators=(",", ":")) + "\n",
+        encoding="utf-8",
+    )
+    weights_buckets = defaultdict(list)
+    for edge in relationships:
+        types = set(edge["types"])
+        shared_count = len(edge["shared_components"])
+        weight = 0
+        if "visual_similarity" in types:
+            weight = max(weight, 10)
+        if "component_containment" in types:
+            weight = max(weight, 6)
+        if "shared_component" in types:
+            weight = max(weight, 3 + min(shared_count, 3))
+        if weight > 0 and edge["source"] != edge["target"]:
+            weights_buckets[str(weight)].append(edge["source"] + edge["target"])
+    weights_payload = {
+        k: "".join(pairs)
+        for k, pairs in sorted(weights_buckets.items(), key=lambda item: -int(item[0]))
+    }
+    weights_path = output_dir / "character-shape-weights.json"
+    weights_path.write_text(
+        json.dumps(weights_payload, ensure_ascii=False, separators=(",", ":")) + "\n",
+        encoding="utf-8",
+    )
     with (output_dir / "character-relationships.tsv").open("w", encoding="utf-8", newline="") as output:
         writer = csv.writer(output, delimiter="\t")
         writer.writerow(["source", "target", "types", "shared_components", "visual_notes"])

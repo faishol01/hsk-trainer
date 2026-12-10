@@ -5,12 +5,14 @@ import { initWordStats } from "./stats.mjs";
 
 // Shared progress and interfaces initialize once; heavier features remain lazy.
 let features;
-export function ensureFeatures({ onHome, onStatistics } = {}) {
+export function ensureFeatures({ onHome, onStatistics, onExploreWord } = {}) {
   if (features) return features;
   const cloudReady = ensureCloudSync(data);
   const flashcards = initFlashcards(data, cloudReady, {
     bindLaunch: false,
     onClose: onHome,
+    loadExplorerConnections: () => features.ensureExplorerConnections(),
+    onExploreWord,
   });
   const wordStats = initWordStats({
     entries: data,
@@ -44,6 +46,48 @@ export function ensureFeatures({ onHome, onStatistics } = {}) {
           },
         );
       return relationships;
+    },
+    ensureWordMetadata() {
+      if (!features._wordMetadata) {
+        features._wordMetadata = retryable(
+          Promise.all([
+            fetch(new URL("../../data/word-themes.json", import.meta.url))
+              .then((res) => (res.ok ? res.json() : null))
+              .catch(() => null),
+            fetch(new URL("../../data/word-radicals.json", import.meta.url))
+              .then((res) => (res.ok ? res.json() : null))
+              .catch(() => null),
+          ]).then(([themesData, radicalsData]) => ({
+            themesData,
+            radicalsData,
+          })),
+          () => {
+            features._wordMetadata = null;
+          },
+        );
+      }
+      return features._wordMetadata;
+    },
+    ensureExplorerConnections() {
+      if (!features._explorerConnections) {
+        features._explorerConnections = retryable(
+          Promise.all([
+            import("./relationships.mjs"),
+            features.ensureRelationships(),
+            features.ensureWordMetadata(),
+          ]).then(([module, wordRelations, { themesData, radicalsData }]) =>
+            module.buildExplorerConnectionIndex(data, {
+              wordRelations,
+              themesData,
+              radicalsData,
+            }),
+          ),
+          () => {
+            features._explorerConnections = null;
+          },
+        );
+      }
+      return features._explorerConnections;
     },
     ensureSentences() {
       if (!sentences)
@@ -89,6 +133,10 @@ export function ensureFeatures({ onHome, onStatistics } = {}) {
               neighborSets: graph.neighborSets,
               localSentenceData: sentenceData,
               cloudReady,
+              loadWordMetadata: () => features.ensureWordMetadata(),
+              loadExplorerConnections: () =>
+                features.ensureExplorerConnections(),
+              onExploreWord,
               async getSentenceCorpus() {
                 const source = await features.ensureSentences();
                 sentenceData.byWord = source.localSentenceData.byWord;

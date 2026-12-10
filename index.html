@@ -482,7 +482,25 @@
           aria-label="Search Chinese, pinyin, or meaning"
           autocomplete="off"
           placeholder="Search Chinese, pinyin, meaning…"
-        /><label for="sort" class="sort-label">Sort by</label
+        /><label for="connection-mode" class="sort-label">Connect words by</label
+        ><select id="connection-mode" class="sort-select">
+          <option value="word">Word connection (characters)</option>
+          <option value="radical">Radical (部首)</option>
+          <option value="theme">Theme (主题)</option>
+        </select>
+        <div id="radical-filter-wrap" class="subfilter-wrap" hidden>
+          <label for="radical-filter" class="sort-label">Radical</label>
+          <select id="radical-filter" class="sort-select">
+            <option value="all">All radicals</option>
+          </select>
+        </div>
+        <div id="theme-filter-wrap" class="subfilter-wrap" hidden>
+          <label for="theme-filter" class="sort-label">Theme</label>
+          <select id="theme-filter" class="sort-select">
+            <option value="all">All semantic themes</option>
+          </select>
+        </div>
+        <label for="sort" class="sort-label">Sort by</label
         ><select id="sort" class="sort-select">
           <option value="level">HSK level</option>
           <option value="pinyin">Pinyin A–Z</option>
@@ -526,10 +544,16 @@
               HSK 4</label
             >
           </div>
-          <label class="filter-reading"
-            ><input id="reading-filter" type="checkbox" /> ◈ Different reading
-            only</label
-          >
+          <div class="filter-toggles">
+            <label class="filter-reading"
+              ><input id="reading-filter" type="checkbox" /> ◈ Different reading
+              only</label
+            >
+            <label class="filter-reading"
+              ><input id="linked-only-filter" type="checkbox" /> Connected words
+              only</label
+            >
+          </div>
         </fieldset>
         <p class="hint" id="count"></p>
         <div id="list" class="list"></div>
@@ -575,6 +599,7 @@
           ><span id="speech-status" role="status" aria-live="polite"></span>
         </div>
         <p id="desc" class="desc"></p>
+        <div id="word-meta-chips" class="word-meta-chips" hidden></div>
         <div class="network-frame">
           <div id="canvas" class="canvas"></div>
           <div
@@ -612,7 +637,7 @@
           >
             <div class="linked-header">
               <div>
-                <span class="linked-kicker">WORD CONNECTIONS</span>
+                <span class="linked-kicker">WORD DETAIL &amp; CONNECTIONS</span>
                 <h2 id="linked-panel-title">Linked words</h2>
               </div>
               <button
@@ -624,6 +649,12 @@
               </button>
             </div>
             <p id="linked-summary" class="linked-summary"></p>
+            <div
+              id="linked-tabs"
+              class="linked-tabs"
+              role="tablist"
+              aria-label="Connection categories"
+            ></div>
             <div id="linked-list" class="linked-list"></div>
           </section>
           <section
@@ -1279,6 +1310,11 @@
               ></p>
               <p id="flashcard-meaning" class="flashcard-meaning"></p>
               <p id="flashcard-pos" class="flashcard-pos"></p>
+              <div
+                id="flashcard-connections"
+                class="review-connections"
+                hidden
+              ></div>
             </div>
           </div>
           <p id="flashcard-word-progress" class="flashcard-progress"></p>

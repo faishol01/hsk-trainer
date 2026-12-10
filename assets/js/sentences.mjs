@@ -57,6 +57,26 @@ export function readIndexedSentences(text, byWord) {
   return rows;
 }
 
+export function validateIndexedSentences(rows, byWord) {
+  if (!rows || typeof rows !== "object") {
+    throw Error("Invalid indexed sentence JSON payload.");
+  }
+  let missing = 0;
+  const wanted = new Set(Object.values(byWord || {}).flat());
+  for (const id of wanted) {
+    const entry = rows[id];
+    if (!Array.isArray(entry) || entry.length < 3) missing++;
+  }
+  if (missing) {
+    throw Error(
+      "The indexed sentence JSON does not match this sentence index (" +
+        missing +
+        " entries missing).",
+    );
+  }
+  return rows;
+}
+
 export function initSentenceExamples({
   data,
   localSentenceData,
@@ -73,19 +93,33 @@ export function initSentenceExamples({
     sentenceFile = document.querySelector("#sentence-file"),
     sentenceFileStatus = document.querySelector("#sentence-file-status"),
     chooseSentenceFile = document.querySelector("#choose-sentence-file");
-  async function useSentenceText(text) {
-    const rows = readIndexedSentences(text, localSentenceData.byWord);
+  function commitSentenceRows(rows, statusText = "Sentence TSV loaded.") {
     localSentenceData.sentences = rows;
     sentenceCache.clear();
-    sentenceFileStatus.textContent = "Sentence TSV loaded.";
+    sentenceFileStatus.textContent = statusText;
     chooseSentenceFile.hidden = true;
     return rows;
+  }
+  async function useSentenceText(text) {
+    return commitSentenceRows(
+      readIndexedSentences(text, localSentenceData.byWord),
+    );
   }
   function getSentenceCorpus() {
     if (localSentenceData.sentences)
       return Promise.resolve(localSentenceData.sentences);
     if (sentenceLoading) return sentenceLoading;
     sentenceLoading = (async () => {
+      try {
+        const jsonRes = await fetch("./data/sentences-indexed.json");
+        if (jsonRes.ok) {
+          const parsed = validateIndexedSentences(
+            await jsonRes.json(),
+            localSentenceData.byWord,
+          );
+          return commitSentenceRows(parsed, "Indexed sentence JSON loaded.");
+        }
+      } catch (e) {}
       const sources = [
         "./data/cmn_sen_db_2.tsv",
         "https://raw.githubusercontent.com/krmanik/Chinese-Example-Sentences/main/Chinese%20Example%20Sentences/cmn_sen_db_2.tsv",

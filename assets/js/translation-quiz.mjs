@@ -7,11 +7,18 @@ import {
 } from "./story-ai.mjs";
 import { fetchPiperOgg } from "./audio.mjs";
 import { flashcardKey, quizToQ } from "./flashcard-model.mjs";
+import { maskSentencePinyin, segmentHanziSpans } from "./pinyin-utils.mjs";
 import {
+  PRIORITY_TIER,
   classifyGrammarPriority,
   classifyWordPriority,
   orderByPriority,
 } from "./quiz-priority.mjs";
+import {
+  ensureWordNeighborSets,
+  inspectDistractorDatasetSignals,
+  isDirectWordConnectionNeighbor,
+} from "./relationships.mjs";
 
 export const TRANSLATION_DIRECTIONS = {
   "zh-any": {
@@ -593,30 +600,19 @@ export function extractPracticedWords({
     return matches.length === 1 ? matches[0] : null;
   }
 
+  const knownTerms = new Set(byHanzi.keys());
+
   function segmentHanzi(text) {
+    const { spans, tokenSet } = segmentHanziSpans(text, knownTerms, maxLen);
     const ordered = [];
-    const seenTokens = new Set();
-    const s = String(text || "");
-    for (let i = 0; i < s.length; ) {
-      let matched = "";
-      for (let len = Math.min(maxLen, s.length - i); len >= 1; len--) {
-        const sub = s.slice(i, i + len);
-        if (byHanzi.has(sub)) {
-          matched = sub;
-          break;
-        }
-      }
-      if (matched) {
-        if (!seenTokens.has(matched)) {
-          seenTokens.add(matched);
-          ordered.push(matched);
-        }
-        i += matched.length;
-      } else {
-        i += 1;
+    const seen = new Set();
+    for (const sp of spans) {
+      if (!seen.has(sp.term)) {
+        seen.add(sp.term);
+        ordered.push(sp.term);
       }
     }
-    return { ordered, tokenSet: seenTokens };
+    return { ordered, tokenSet };
   }
 
   function collectFromText(text, pinyinSource) {
@@ -634,14 +630,14 @@ export function extractPracticedWords({
 
     for (const entry of item.words || []) {
       const h = cleanHanzi(entry?.[0]);
-      if (h && (tokenSet.has(h) || (h.length >= 2 && text.includes(h)))) {
+      if (h && tokenSet.has(h)) {
         add(entry);
       }
     }
 
     for (const rawWord of item.wordsUsed || []) {
       const h = cleanHanzi(rawWord);
-      if (h && (tokenSet.has(h) || (h.length >= 2 && text.includes(h)))) {
+      if (h && tokenSet.has(h)) {
         const entry = resolveEntry(h, pinyinSource);
         if (entry && inLevel(entry)) add(entry);
       }
@@ -847,6 +843,11 @@ export function buildAISentenceBlankQuestion(
     words = [],
     wordLevels = [],
     neighborSets = null,
+    wordThemeMap = null,
+    wordRadicalMap = null,
+    flashcardMap = null,
+    wordProgressMap = null,
+    now = Date.now(),
     excludeBlankKeys = null,
     excludePositions = null,
     rng = Math.random,
@@ -861,7 +862,16 @@ export function buildAISentenceBlankQuestion(
   if (wordPool.length < 4) return null;
 
   const indexByKey = new Map();
-  words.forEach((w, idx) => indexByKey.set(flashcardKey(w), idx));
+  const allKnownTerms = new Set();
+  let maxLexLen = 1;
+  words.forEach((w, idx) => {
+    indexByKey.set(flashcardKey(w), idx);
+    const h = cleanHanzi(w?.[0]);
+    if (h) {
+      allKnownTerms.add(h);
+      if (h.length > maxLexLen) maxLexLen = h.length;
+    }
+  });
 
   const practiced = extractPracticedWords({
     item,
@@ -871,25 +881,56 @@ export function buildAISentenceBlankQuestion(
     wordLevels,
     maxWords: 8,
   });
-
-  // Locate non-overlapping occurrences of candidate words inside `zh`
-  const located = [];
+  const practicedByTerm = new Map();
   for (const entry of practiced) {
     const term = cleanHanzi(entry[0]);
-    if (!term) continue;
-    const at = zh.indexOf(term);
-    if (at < 0 || zh.indexOf(term, at + term.length) !== -1) continue;
-    located.push({ entry, term, at, end: at + term.length, pos: `${at}-${at + term.length}` });
+    if (term && !practicedByTerm.has(term)) practicedByTerm.set(term, entry);
+  }
+
+  // Restrict blank candidates strictly to segmented token spans so compound words are never bisected
+  const { spans, counts } = segmentHanziSpans(zh, allKnownTerms, maxLexLen);
+  const hasPriorityMaps = Boolean(flashcardMap || wordProgressMap);
+  const located = [];
+  for (const sp of spans) {
+    if (counts.get(sp.term) !== 1) continue;
+    const entry = practicedByTerm.get(sp.term);
+    if (!entry) continue;
+    const tier = hasPriorityMaps
+      ? classifyWordPriority(entry, { flashcardMap, wordProgressMap, now })
+      : PRIORITY_TIER.NEW;
+    located.push({
+      entry,
+      term: sp.term,
+      at: sp.at,
+      end: sp.end,
+      pos: `${sp.at}-${sp.end}`,
+      tier,
+    });
   }
   if (!located.length) return null;
 
   const excludedKeys = new Set(excludeBlankKeys || []);
   const excludedPos = new Set(excludePositions || []);
 
-  // Prefer multi-character words, shuffled within each tier for variety
-  const multi = shuffled(located.filter((x) => x.term.length >= 2), rng);
-  const single = shuffled(located.filter((x) => x.term.length < 2), rng);
-  const ranked = [...multi, ...single];
+  // Rank strictly by priority tier (DUE_HARD -> NEW -> EASY), then multi-char before single-char
+  const ranked = [];
+  for (const tier of [
+    PRIORITY_TIER.DUE_HARD,
+    PRIORITY_TIER.NEW,
+    PRIORITY_TIER.EASY,
+  ]) {
+    const inTier = located.filter((x) => x.tier === tier);
+    if (!inTier.length) continue;
+    const multi = shuffled(
+      inTier.filter((x) => x.term.length >= 2),
+      rng,
+    );
+    const single = shuffled(
+      inTier.filter((x) => x.term.length < 2),
+      rng,
+    );
+    ranked.push(...multi, ...single);
+  }
 
   const keyOf = (list) =>
     list
@@ -939,6 +980,11 @@ export function buildAISentenceBlankQuestion(
     pickBlanks(ranked, false);
   if (!blanks) return null;
 
+  const primaryBlank = blanks
+    .slice()
+    .sort((a, b) => a.tier - b.tier || b.term.length - a.term.length)[0];
+  const primaryId = indexByKey.get(flashcardKey(primaryBlank.entry)) ?? -1;
+
   blanks.sort((a, b) => a.at - b.at);
   const blankKey = blanks.map((b) => b.pos).join(",");
   const blankPositions = blanks.map((b) => b.pos);
@@ -958,53 +1004,24 @@ export function buildAISentenceBlankQuestion(
   prompt += zh.slice(cursor);
   prompt = prompt.replace(/\s{2,}/g, " ").trim();
 
-  // Build masked pinyin hint (replace blanked words' pinyin syllables with ____)
+  // Build syllable-aligned masked pinyin hint; empty string hides hint button if alignment fails
+  const pinyinHint =
+    maskSentencePinyin(item.pinyin || "", blanks, { zh }) || "";
+
   const normPlain = (s) =>
     String(s || "")
       .toLowerCase()
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
       .replace(/[^a-z]/g, "");
-  let pinyinHint = item.pinyin || "";
-  if (pinyinHint) {
-    const chars = [...pinyinHint];
-    const map = [];
-    const flat = [];
-    chars.forEach((c, i) => {
-      for (const a of normPlain(c)) {
-        flat.push(a);
-        map.push(i);
-      }
-    });
-    const text = flat.join("");
-    const hidden = new Set();
-    for (const entry of entries) {
-      const term = normPlain(entry[1]);
-      if (!term) continue;
-      const pos = text.indexOf(term);
-      if (pos >= 0) {
-        for (let i = map[pos]; i <= map[pos + term.length - 1]; i++) {
-          hidden.add(i);
-        }
-      }
-    }
-    if (hidden.size) {
-      let out = "";
-      let was = false;
-      chars.forEach((c, i) => {
-        if (hidden.has(i)) {
-          if (!was) out += "____";
-          was = true;
-        } else {
-          out += c;
-          was = false;
-        }
-      });
-      pinyinHint = out;
-    }
-  }
+  const extractPosTags = (s) =>
+    new Set(String(s || "").toLowerCase().match(/[a-z]+/g) || []);
+  const sharesPos = (posA, posB) =>
+    posA.size > 0 && posB.size > 0 && [...posA].some((t) => posB.has(t));
 
-  // Pick 3 plausible distractors per blank from wordPool
+  // Pick 3 plausible distractors per blank from wordPool (excluding ONLY direct word-connection neighbors)
+  const effectiveNeighbors = ensureWordNeighborSets(words, neighborSets);
+  const cleanWords = words.map((w) => cleanHanzi(w?.[0]));
   const byTerm = new Map();
   wordPool.forEach((w) => {
     const t = cleanHanzi(w[0]);
@@ -1012,26 +1029,56 @@ export function buildAISentenceBlankQuestion(
   });
 
   const blankOptions = blanks.map((b, bi) => {
-    const bIdx = indexByKey.get(flashcardKey(b.entry));
+    const bIdx = indexByKey.get(flashcardKey(b.entry)) ?? -1;
     const bPlain = normPlain(b.entry[1]);
+    const bPos = extractPosTags(b.entry[2]);
     const seenTerms = new Set([b.term]);
     const distractors = shuffled(
-      wordPool.filter((w) => !correctSet.has(cleanHanzi(w[0]))),
+      wordPool.filter((w) => {
+        const wTerm = cleanHanzi(w[0]);
+        if (!wTerm || correctSet.has(wTerm)) return false;
+        const wIdx = indexByKey.get(flashcardKey(w)) ?? -1;
+        return !isDirectWordConnectionNeighbor(bIdx, wIdx, {
+          neighborSets: effectiveNeighbors,
+          cleanWords,
+          wordA: b.term,
+          wordB: wTerm,
+        });
+      }),
       rng,
     )
       .map((w) => {
-        const wIdx = indexByKey.get(flashcardKey(w));
-        const lenMatch = cleanHanzi(w[0]).length === b.term.length ? 4 : 0;
-        const neighbor =
-          neighborSets && bIdx != null && wIdx != null && neighborSets[bIdx]?.has(wIdx)
-            ? 6
-            : 0;
+        const wTerm = cleanHanzi(w[0]);
+        const wIdx = indexByKey.get(flashcardKey(w)) ?? -1;
+        const wPos = extractPosTags(w[2]);
+        const lenMatch = wTerm.length === b.term.length ? 4 : 0;
+        const posMatch = sharesPos(bPos, wPos) ? 2.5 : 0;
+        const datasetSignals = inspectDistractorDatasetSignals({
+          aIdx: bIdx,
+          bIdx: wIdx,
+          wordA: b.term,
+          wordB: wTerm,
+          neighborSets: effectiveNeighbors,
+          cleanWords,
+          wordThemeMap,
+          wordRadicalMap,
+        });
         const levelMatch = w[4] === b.entry[4] ? 2 : 0;
         const phon =
           bPlain.slice(0, 2) && normPlain(w[1]).slice(0, 2) === bPlain.slice(0, 2)
             ? 2
             : 0;
-        return { term: cleanHanzi(w[0]), entry: w, s: lenMatch + neighbor + levelMatch + phon + rng() };
+        return {
+          term: wTerm,
+          entry: w,
+          s:
+            lenMatch +
+            posMatch +
+            datasetSignals.totalBonus +
+            levelMatch +
+            phon +
+            rng(),
+        };
       })
       .sort((a, b2) => b2.s - a.s);
 
@@ -1061,11 +1108,13 @@ export function buildAISentenceBlankQuestion(
   if (blankOptions.some((opts) => !opts)) return null;
 
   return {
+    id: primaryId,
     mode: "sentence",
     prompt,
     blanks: correctTerms,
     blankKey,
     blankPositions,
+    entry: primaryBlank.entry,
     entries,
     blankOptions,
     options: blankOptions[0],

@@ -26,7 +26,8 @@ function shuffleWith(arr, rng = Math.random) {
 
 /**
  * Classifies a vocabulary word entry `[hanzi, pinyin, pos, meaning, level]` into:
- * - `PRIORITY_TIER.DUE_HARD` (0): due for SM-2 review, or hard/missed recently
+ * - `PRIORITY_TIER.DUE_HARD` (0): due for SM-2 review, or missed on the most recent attempt
+ *   (historical low easeFactor / cumulative accuracy only keep a word in `DUE_HARD` when due or unscheduled)
  * - `PRIORITY_TIER.NEW` (1): never reviewed or quizzed yet
  * - `PRIORITY_TIER.EASY` (2): remembered/easy and not yet due
  */
@@ -39,28 +40,39 @@ export function classifyWordPriority(
   const fc = flashcardMap?.get(key) || null;
   const wp = wordProgressMap?.get(key) || null;
 
-  const hasFc = Boolean(fc && (fc.reviews > 0 || typeof fc.dueAt === "number"));
+  const hasDueSchedule = Boolean(fc && typeof fc.dueAt === "number");
+  const isDue = hasDueSchedule && fc.dueAt <= now;
+  const hasFc = Boolean(fc && (fc.reviews > 0 || hasDueSchedule));
   const wpTotal = wp ? (wp.correct || 0) + (wp.incorrect || 0) : 0;
   const hasWp = wpTotal > 0;
 
   if (!hasFc && !hasWp) return PRIORITY_TIER.NEW;
 
   if (hasFc) {
-    if (typeof fc.dueAt === "number" && fc.dueAt <= now) {
+    if (isDue) {
       return PRIORITY_TIER.DUE_HARD;
     }
     if (
       fc.lastResult === "again" ||
-      (typeof fc.easeFactor === "number" && fc.easeFactor < 2.1) ||
       (typeof fc.lastQQuiz === "number" && fc.lastQQuiz < 3)
+    ) {
+      return PRIORITY_TIER.DUE_HARD;
+    }
+    if (
+      !hasDueSchedule &&
+      typeof fc.easeFactor === "number" &&
+      fc.easeFactor < 2.1
     ) {
       return PRIORITY_TIER.DUE_HARD;
     }
   }
 
   if (hasWp) {
+    if (wp.lastResult === "incorrect") {
+      return PRIORITY_TIER.DUE_HARD;
+    }
     const acc = (wp.correct || 0) / wpTotal;
-    if (wp.lastResult === "incorrect" || acc < 0.7) {
+    if ((!hasDueSchedule || isDue) && acc < 0.7) {
       return PRIORITY_TIER.DUE_HARD;
     }
   }

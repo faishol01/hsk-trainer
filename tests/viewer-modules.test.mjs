@@ -5,10 +5,30 @@ import {readFileSync, existsSync} from 'node:fs';
 import {data} from '../data/vocabulary.mjs';
 import {initialPositions} from '../data/initial-positions.mjs';
 import {localSentenceData} from '../data/sentence-index.mjs';
-import {positions, buildWordRelationships, collectLinkedWords} from '../assets/js/relationships.mjs';
+import {
+  positions,
+  buildWordRelationships,
+  collectLinkedWords,
+  buildExplorerConnectionIndex,
+  computeActiveExplorerGraph,
+  sharedGroupLabels,
+  collectAllWordConnections,
+} from '../assets/js/relationships.mjs';
 import {flashcardKey, updateFlashcardProgress, flashcardCandidates, prioritizeFlashcards, calculateSM2, normalizeGrade, quizToQ, combineQ} from '../assets/js/flashcard-model.mjs';
-import {makeQuizEngine, makeSentenceQuiz, optionDetailHTML} from '../assets/js/quiz.mjs';
-import {parseTSVLine, readIndexedSentences} from '../assets/js/sentences.mjs';
+import {
+  initQuiz,
+  makeQuizEngine,
+  makeSentenceQuiz,
+  matchesCharacterTextAnswer,
+  optionDetailHTML,
+  scoreQuizEntries,
+} from '../assets/js/quiz.mjs';
+import {parseTSVLine, readIndexedSentences, validateIndexedSentences} from '../assets/js/sentences.mjs';
+import {loadGrammarEntries} from '../assets/js/grammar-model.mjs';
+import {buildPinyinDistractors} from '../assets/js/pinyin-utils.mjs';
+import {buildAISentenceBlankQuestion} from '../assets/js/translation-quiz.mjs';
+import {initFlashcards} from '../assets/js/flashcards.mjs';
+import {renderWordConnectionsReview, findVocabularyIndex} from '../assets/js/word-connections-ui.mjs';
 import '../assets/js/app.mjs';
 
 const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
@@ -238,4 +258,749 @@ test('cloud configuration is resolved from its data directory after the module m
   const source = readFileSync(new URL('../assets/js/cloud-sync.mjs', import.meta.url), 'utf8');
   assert.match(source, /\.\.\/\.\.\/data\/firebase-config\.json/);
   assert.ok(existsSync(new URL('../data/firebase-config.json', import.meta.url)));
+});
+
+test('word quiz excludes direct neighbors (e.g. 商 and 店 for 商店), penalizes translation near-synonyms, matches character synonyms, and grades 2-blank sentences per blank', () => {
+  const words = [
+    ['商店', 'shāngdiàn', 'noun', 'shop, store', 'hsk-1'],
+    ['商', 'shāng', 'noun', 'commerce, business', 'hsk-2'],
+    ['店', 'diàn', 'noun', 'shop, inn', 'hsk-1'],
+    ['便利商店', 'biànlì shāngdiàn', 'noun', 'convenience store', 'hsk-3'],
+    ['小卖部', 'xiǎomàibù', 'noun', 'small shop, store', 'hsk-3'], // high English overlap with "shop, store"
+    ['医院', 'yīyuàn', 'noun', 'hospital', 'hsk-1'],
+    ['学校', 'xuéxiào', 'noun', 'school', 'hsk-1'],
+    ['饭馆', 'fànguǎn', 'noun', 'restaurant', 'hsk-2'],
+    ['吃', 'chī', 'verb', 'to eat', 'hsk-1'],
+    ['大家', 'dàjiā', 'pronoun', 'everyone', 'hsk-1'],
+    ['人人', 'rénrén', 'pronoun', 'everyone', 'hsk-2'],
+  ];
+  const rel = buildWordRelationships(words);
+  const engine = makeQuizEngine(words, rel.neighborSets);
+  const eligible = words.map((_, i) => i);
+
+  // Pin target id=0 (商店) via priority map
+  const flashcardMap = new Map([
+    [flashcardKey(words[0]), { key: flashcardKey(words[0]), reviews: 1, dueAt: 100, lastResult: 'again' }],
+  ]);
+
+  for (const mode of ['translation', 'character', 'pinyin']) {
+    const q = engine.question(mode, eligible, -1, {
+      flashcardMap,
+      now: 1000,
+      rng: () => 0.2,
+    });
+    assert.ok(q, mode);
+    assert.equal(q.id, 0);
+    const distractorHanzi = q.options
+      .filter(o => !o.correct && o.entry)
+      .map(o => o.entry[0]);
+    assert.ok(!distractorHanzi.includes('商'), `${mode}: excludes direct neighbor 商`);
+    assert.ok(!distractorHanzi.includes('店'), `${mode}: excludes direct neighbor 店`);
+    assert.ok(!distractorHanzi.includes('便利商店'), `${mode}: excludes superstring neighbor 便利商店`);
+    if (mode === 'translation') {
+      assert.ok(
+        !distractorHanzi.includes('小卖部'),
+        'translation mode penalizes overlapping English near-synonym "small shop, store"',
+      );
+    }
+  }
+
+  // Character text mode accepts any vocabulary entry sharing the normalized English meaning
+  assert.equal(matchesCharacterTextAnswer('大家', 'everyone', words[9], words), true);
+  assert.equal(matchesCharacterTextAnswer('人人', 'everyone', words[9], words), true);
+  assert.equal(matchesCharacterTextAnswer('医院', 'everyone', words[9], words), false);
+
+  // 2-blank sentence grading scores each blank independently instead of penalizing the right word
+  const scored = scoreQuizEntries({
+    entries: [words[0], words[5]],
+    blankResults: [true, false],
+    isCorrect: false,
+    responseTime: 3,
+    hintUsed: false,
+    answerType: 'typed',
+  });
+  assert.equal(scored.length, 2);
+  assert.equal(scored[0].correct, true);
+  assert.ok(scored[0].qScore >= 3, 'correct blank receives passing SM-2 qScore');
+  assert.equal(scored[1].correct, false);
+  assert.equal(scored[1].qScore, 1, 'incorrect blank receives failing SM-2 qScore');
+
+  // Local sentence quiz respects compound boundaries (does not slice 车 out of 出租车) and excludes direct neighbors
+  const sentWords = [
+    ['车', 'chē', 'noun', 'car', 'hsk-1'],
+    ['出租车', 'chūzūchē', 'noun', 'taxi', 'hsk-1'],
+    ['商店', 'shāngdiàn', 'noun', 'shop, store', 'hsk-1'],
+    ['商', 'shāng', 'noun', 'commerce', 'hsk-2'],
+    ['店', 'diàn', 'noun', 'shop', 'hsk-1'],
+    ['医院', 'yīyuàn', 'noun', 'hospital', 'hsk-1'],
+    ['学校', 'xuéxiào', 'noun', 'school', 'hsk-1'],
+    ['饭馆', 'fànguǎn', 'noun', 'restaurant', 'hsk-2'],
+  ];
+  const sentRel = buildWordRelationships(sentWords);
+  const sentEngine = makeSentenceQuiz(sentWords, sentRel.neighborSets, {
+    byWord: {
+      '车': [2],
+      '出租车': [1],
+      '商店': [1],
+      '商': [3],
+      '店': [4],
+      '医院': [5],
+      '学校': [6],
+      '饭馆': [7],
+    },
+    sentences: {
+      1: ['我坐出租车去商店。', 'Wǒ zuò chūzūchē qù shāngdiàn.', 'I take a taxi to the store.'],
+    },
+  });
+  const sq = sentEngine.question(sentWords.map((_, i) => i), -1, {
+    flashcardMap: new Map([
+      [flashcardKey(sentWords[2]), { key: flashcardKey(sentWords[2]), reviews: 1, dueAt: 100, lastResult: 'again' }],
+    ]),
+    now: 1000,
+    rng: () => 0.1,
+  });
+  assert.ok(sq);
+  assert.doesNotMatch(sq.prompt, /出租\s*____/, 'does not slice 车 out of 出租车');
+  for (const opts of sq.blankOptions) {
+    const texts = opts.map(o => o.text);
+    if (texts.includes('商店')) {
+      assert.ok(!texts.includes('商'), 'sentence blank excludes direct neighbor 商');
+      assert.ok(!texts.includes('店'), 'sentence blank excludes direct neighbor 店');
+    }
+  }
+});
+
+test('initQuiz lazily loads getSentenceCorpus inside quizNextQuestion when AI sentence queue is empty without throwing', async () => {
+  const { IDBFactory } = await import('fake-indexeddb');
+  class MockEl extends EventTarget {
+    constructor(value = '') {
+      super();
+      this.hidden = true;
+      this.disabled = false;
+      this.value = value;
+      this.textContent = '';
+      this.innerHTML = '';
+      this.dataset = {};
+      this.classList = { add() {}, remove() {}, toggle() {}, contains: () => false };
+    }
+    focus() {}
+    setAttribute() {}
+    querySelector() { return null; }
+    querySelectorAll() { return []; }
+  }
+
+  const keys = ['window', 'document', 'fetch'];
+  const saved = Object.fromEntries(keys.map(k => [k, Object.getOwnPropertyDescriptor(globalThis, k)]));
+  const els = new Map();
+  const getEl = id => {
+    if (!els.has(id)) els.set(id, new MockEl());
+    return els.get(id);
+  };
+  const levelCheck = new MockEl('hsk-1');
+  const doc = new EventTarget();
+  doc.body = new MockEl();
+  doc.querySelector = sel => (sel.startsWith('#') ? getEl(sel.slice(1)) : null);
+  doc.querySelectorAll = sel => (sel === '.quiz-level:checked' ? [levelCheck] : []);
+  const win = new EventTarget();
+  win.indexedDB = new IDBFactory();
+
+  // Grammar TSV whose fallback example contains none of our vocab words -> AI queue stays empty without throwing
+  const minimalGrammarTSV = 'HSK\tCode\tLesson\tStructure\tPinyin\tEnglish Equivalent\tExample\tExample Pinyin\tExample Translation\n1\t1.01\tLesson\t吗\tma\tquestion\t好吗？\thǎo ma?\tOkay?';
+
+  Object.defineProperty(globalThis, 'window', { value: win, configurable: true, writable: true });
+  Object.defineProperty(globalThis, 'document', { value: doc, configurable: true, writable: true });
+  Object.defineProperty(globalThis, 'fetch', {
+    value: async url => {
+      if (String(url).includes('hsk-1-6-grammar.tsv')) {
+        return { ok: true, text: async () => minimalGrammarTSV };
+      }
+      if (String(url).includes('firebase-config.json')) {
+        return { ok: true, json: async () => ({ enabled: false }) };
+      }
+      return { ok: false, status: 404, text: async () => '' };
+    },
+    configurable: true,
+    writable: true,
+  });
+
+  try {
+    const vocab = [
+      ['苹果', 'píngguǒ', 'noun', 'apple', 'hsk-1'],
+      ['医院', 'yīyuàn', 'noun', 'hospital', 'hsk-1'],
+      ['学校', 'xuéxiào', 'noun', 'school', 'hsk-1'],
+      ['朋友', 'péngyou', 'noun', 'friend', 'hsk-1'],
+      ['牛奶', 'niúnǎi', 'noun', 'milk', 'hsk-1'],
+    ];
+    const rel = buildWordRelationships(vocab);
+    const sentenceData = { byWord: {}, sentences: null };
+    let corpusLoads = 0;
+
+    getEl('quiz-mode').value = 'sentence';
+    initQuiz({
+      data: vocab,
+      neighborSets: rel.neighborSets,
+      localSentenceData: sentenceData,
+      cloudReady: Promise.resolve(null),
+      async getSentenceCorpus() {
+        corpusLoads++;
+        sentenceData.byWord = {
+          '苹果': [1],
+          '医院': [2],
+          '学校': [3],
+          '朋友': [4],
+          '牛奶': [5],
+        };
+        sentenceData.sentences = {
+          1: ['我吃苹果。', 'Wǒ chī píngguǒ.', 'I eat apples.'],
+          2: ['他去医院。', 'Tā qù yīyuàn.', 'He goes to the hospital.'],
+          3: ['我去学校。', 'Wǒ qù xuéxiào.', 'I go to school.'],
+          4: ['他是朋友。', 'Tā shì péngyou.', 'He is a friend.'],
+          5: ['我喝牛奶。', 'Wǒ hē niúnǎi.', 'I drink milk.'],
+        };
+        return sentenceData.sentences;
+      },
+      bindLaunch: false,
+    });
+
+    getEl('quiz-start').dispatchEvent(new Event('click'));
+    const deadline = Date.now() + 3000;
+    while (getEl('quiz-test').hidden && Date.now() < deadline) {
+      await new Promise(r => setTimeout(r, 10));
+    }
+
+    assert.equal(corpusLoads, 1, 'lazily loaded sentence corpus inside quizNextQuestion');
+    assert.equal(getEl('quiz-test').hidden, false);
+    assert.match(getEl('quiz-body').innerHTML, /____/);
+  } finally {
+    for (const [k, desc] of Object.entries(saved)) {
+      if (desc) Object.defineProperty(globalThis, k, desc);
+      else delete globalThis[k];
+    }
+  }
+});
+
+test('optimized runtime JSON datasets (sentences-indexed, word-themes, word-radicals) and shared grammar cache are valid and compact', async () => {
+  const sentencesJsonText = readFileSync(new URL('../data/sentences-indexed.json', import.meta.url), 'utf8');
+  const sentencesRows = validateIndexedSentences(JSON.parse(sentencesJsonText), localSentenceData.byWord);
+  assert.equal(Object.keys(sentencesRows).length, 23772);
+
+  const themesJson = JSON.parse(readFileSync(new URL('../data/word-themes.json', import.meta.url), 'utf8'));
+  const radicalsJson = JSON.parse(readFileSync(new URL('../data/word-radicals.json', import.meta.url), 'utf8'));
+  assert.ok(themesJson.by_word['猫']?.includes('animal'));
+  assert.ok(themesJson.by_word['谁']?.includes('question_particle'));
+  assert.ok(themesJson.by_word['旁边']?.includes('position'));
+  assert.ok(radicalsJson.by_word['跑']?.includes('足'));
+  assert.ok(radicalsJson.by_word['路']?.includes('足'));
+  assert.ok(radicalsJson.by_word['跟']?.includes('足'));
+
+  // Same-theme distractors are prioritized when wordThemeMap is supplied
+  const themeWords = [
+    ['猫', 'māo', 'noun', 'cat', 'hsk-1'],
+    ['狗', 'gǒu', 'noun', 'dog', 'hsk-1'],
+    ['鸟', 'niǎo', 'noun', 'bird', 'hsk-2'],
+    ['鱼', 'yú', 'noun', 'fish', 'hsk-2'],
+    ['桌子', 'zhuōzi', 'noun', 'table', 'hsk-1'],
+    ['椅子', 'yǐzi', 'noun', 'chair', 'hsk-1'],
+    ['电脑', 'diànnǎo', 'noun', 'computer', 'hsk-1'],
+  ];
+  const themeEngine = makeQuizEngine(themeWords, themeWords.map(() => new Set()), {
+    getWordThemeMap: () => themesJson.by_word,
+  });
+  const qAnimal = themeEngine.question('character', themeWords.map((_, i) => i), -1, {
+    flashcardMap: new Map([
+      [flashcardKey(themeWords[0]), { key: flashcardKey(themeWords[0]), reviews: 1, dueAt: 100, lastResult: 'again' }],
+    ]),
+    now: 1000,
+    rng: () => 0.1,
+  });
+  assert.equal(qAnimal.id, 0);
+  const pickedAnimals = qAnimal.options.map(o => o.text).sort();
+  assert.deepEqual(pickedAnimals, ['狗', '猫', '鱼', '鸟'].sort());
+
+  // Shared loadGrammarEntries deduplicates concurrent/repeated loads for the same fetcher
+  let fetchCount = 0;
+  const rawGrammar = readFileSync(new URL('../data/hsk-1-6-grammar.tsv', import.meta.url), 'utf8');
+  const mockFetcher = async () => {
+    fetchCount++;
+    return { ok: true, text: async () => rawGrammar };
+  };
+  const [g1, g2] = await Promise.all([loadGrammarEntries(mockFetcher), loadGrammarEntries(mockFetcher)]);
+  assert.equal(fetchCount, 1);
+  assert.equal(g1, g2);
+  assert.equal(g1.length, 692);
+});
+
+test('Word Explorer filters network and word list by radical, theme, or word connection and populates all 3 categories in Word Detail', () => {
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  for (const id of [
+    'connection-mode',
+    'radical-filter',
+    'theme-filter',
+    'linked-only-filter',
+    'word-meta-chips',
+    'linked-tabs',
+  ]) {
+    assert.match(html, new RegExp(`id="${id}"`), `index.html exposes #${id}`);
+  }
+
+  const themesJson = JSON.parse(readFileSync(new URL('../data/word-themes.json', import.meta.url), 'utf8'));
+  const radicalsJson = JSON.parse(readFileSync(new URL('../data/word-radicals.json', import.meta.url), 'utf8'));
+  const wordRelations = buildWordRelationships(data);
+  const explorerIndex = buildExplorerConnectionIndex(data, {
+    wordRelations,
+    themesData: themesJson,
+    radicalsData: radicalsJson,
+  });
+
+  const findWordId = hanzi => data.findIndex(d => d[0] === hanzi);
+  const paoId = findWordId('跑');
+  const luId = findWordId('路');
+  const genId = findWordId('跟');
+  const maoId = findWordId('猫');
+  const gouId = findWordId('狗');
+  const shangdianId = findWordId('商店');
+
+  // 1. Radical criteria ("足"): only 足-radical words and links are visible
+  const footGraph = computeActiveExplorerGraph(data, explorerIndex, {
+    connectionMode: 'radical',
+    selectedRadical: '足',
+  });
+  const visibleFootIds = footGraph.visibleNodes
+    .map((vis, id) => (vis ? id : -1))
+    .filter(id => id !== -1);
+  assert.ok(visibleFootIds.includes(paoId) && visibleFootIds.includes(luId) && visibleFootIds.includes(genId));
+  assert.ok(!visibleFootIds.includes(maoId), 'non-matching word 猫 is hidden in 足 radical view');
+  for (const id of visibleFootIds) {
+    assert.ok(explorerIndex.radicalsByWordId[id].includes('足'), `${data[id][0]} has radical 足`);
+  }
+  assert.ok(footGraph.visibleEdges.length > 0);
+  for (const edge of footGraph.visibleEdges) {
+    assert.equal(edge.mode, 'radical');
+    assert.ok(footGraph.visibleNodes[edge.from] && footGraph.visibleNodes[edge.to]);
+  }
+  assert.ok(footGraph.peerSets[paoId].has(luId) && footGraph.peerSets[paoId].has(genId));
+  assert.deepEqual(
+    sharedGroupLabels(paoId, luId, explorerIndex, 'radical', { selectedRadical: '足' }),
+    ['足 (foot)'],
+  );
+
+  // 2. Theme criteria ("animal"): only animal words and links are visible
+  const animalGraph = computeActiveExplorerGraph(data, explorerIndex, {
+    connectionMode: 'theme',
+    selectedTheme: 'animal',
+  });
+  const visibleAnimalIds = animalGraph.visibleNodes
+    .map((vis, id) => (vis ? id : -1))
+    .filter(id => id !== -1);
+  assert.ok(visibleAnimalIds.includes(maoId) && visibleAnimalIds.includes(gouId));
+  assert.ok(!visibleAnimalIds.includes(paoId), 'non-animal word 跑 is hidden in animal theme view');
+  for (const id of visibleAnimalIds) {
+    assert.ok(explorerIndex.themesByWordId[id].includes('animal'), `${data[id][0]} has theme animal`);
+  }
+  assert.ok(animalGraph.visibleEdges.length > 0);
+  for (const edge of animalGraph.visibleEdges) {
+    assert.equal(edge.mode, 'theme');
+    assert.ok(animalGraph.visibleNodes[edge.from] && animalGraph.visibleNodes[edge.to]);
+  }
+  assert.deepEqual(
+    sharedGroupLabels(maoId, gouId, explorerIndex, 'theme', { selectedTheme: 'animal' }),
+    ['Animal'],
+  );
+
+  // 3. Word connection mode with linkedOnly hides isolated 0-link words
+  const linkedWordGraph = computeActiveExplorerGraph(data, explorerIndex, {
+    connectionMode: 'word',
+    linkedOnly: true,
+  });
+  assert.ok(linkedWordGraph.visibleNodes[shangdianId], 'connected word 商店 stays visible');
+  for (let i = 0; i < data.length; i++) {
+    if (linkedWordGraph.visibleNodes[i]) {
+      assert.ok(linkedWordGraph.peerCounts[i] > 0, 'linkedOnly hides all 0-link words');
+    }
+  }
+
+  // 4. Word Detail collects Word connections, Radical peers, and Theme peers simultaneously
+  const paoDetail = collectAllWordConnections(paoId, data, explorerIndex);
+  assert.ok(
+    paoDetail.wordConnections.some(item => item.entry[0] === '跑步'),
+    '跑 word detail lists word connection 跑步',
+  );
+  const footRadSection = paoDetail.radicalConnections.find(r => r.radical === '足');
+  assert.ok(footRadSection, '跑 word detail includes 足 radical section');
+  assert.ok(footRadSection.items.some(item => item.id === luId));
+  assert.ok(footRadSection.items.some(item => item.id === genId));
+  assert.ok(paoDetail.themeConnections.length > 0, '跑 word detail includes theme connections');
+
+  // Level filter on Word Detail restricts linked words to allowed HSK levels
+  const hsk1OnlyDetail = collectAllWordConnections(shangdianId, data, explorerIndex, {
+    allowedLevels: ['hsk-1'],
+  });
+  for (const item of hsk1OnlyDetail.wordConnections) {
+    assert.equal(item.entry[4], 'hsk-1');
+  }
+  for (const group of hsk1OnlyDetail.radicalConnections) {
+    for (const item of group.items) assert.equal(item.entry[4], 'hsk-1');
+  }
+  for (const group of hsk1OnlyDetail.themeConnections) {
+    for (const item of group.items) assert.equal(item.entry[4], 'hsk-1');
+  }
+});
+
+test('word quiz distractors utilize 2-hop word connections, themes, and radicals while excluding ONLY 1-hop word-connection direct neighbors', () => {
+  const themesJson = JSON.parse(readFileSync(new URL('../data/word-themes.json', import.meta.url), 'utf8'));
+  const radicalsJson = JSON.parse(readFileSync(new URL('../data/word-radicals.json', import.meta.url), 'utf8'));
+
+  // 1. 2-hop Word Connection utilization (zero shared characters: 学 -> 学生/学习/学校 -> 生/习/校)
+  const wcWords = [
+    ['学', 'xué', 'verb', 'to study', 'hsk-1'],       // target (id 0)
+    ['学生', 'xuésheng', 'noun', 'student', 'hsk-1'], // 1-hop direct neighbor (excluded)
+    ['学习', 'xuéxí', 'verb', 'to learn', 'hsk-1'],   // 1-hop direct neighbor (excluded)
+    ['学校', 'xuéxiào', 'noun', 'school', 'hsk-1'],   // 1-hop direct neighbor (excluded)
+    ['生', 'shēng', 'verb', 'to give birth', 'hsk-1'], // 2-hop peer via 学生
+    ['习', 'xí', 'verb', 'to practice', 'hsk-1'],      // 2-hop peer via 学习
+    ['校', 'xiào', 'verb', 'to proofread', 'hsk-1'],   // 2-hop peer via 学校
+    ['吃', 'chī', 'verb', 'to eat', 'hsk-1'],          // unrelated same-POS/same-level/same-len
+    ['喝', 'hē', 'verb', 'to drink', 'hsk-1'],         // unrelated same-POS/same-level/same-len
+    ['买', 'mǎi', 'verb', 'to buy', 'hsk-1'],          // unrelated same-POS/same-level/same-len
+  ];
+  const wcRel = buildWordRelationships(wcWords);
+  const wcEngine = makeQuizEngine(wcWords, wcRel.neighborSets);
+  const qWc = wcEngine.question('character', wcWords.map((_, i) => i), -1, {
+    flashcardMap: new Map([
+      [flashcardKey(wcWords[0]), { key: flashcardKey(wcWords[0]), reviews: 1, dueAt: 100, lastResult: 'again' }],
+    ]),
+    now: 1000,
+    rng: () => 0.1,
+  });
+  assert.equal(qWc.id, 0);
+  const wcPicked = qWc.options.map(o => o.text).sort();
+  assert.deepEqual(
+    wcPicked,
+    ['学', '习', '校', '生'].sort(),
+    'utilizes 2-hop word-connection peers (生, 习, 校) while excluding 1-hop direct neighbors (学生, 学习, 学校)',
+  );
+
+  // 2. Theme dataset: allows direct theme peers (右, 左, 面 for 旁边 in position) while excluding 1-hop word-connection neighbor (边)
+  const posWords = [
+    ['旁边', 'pángbiān', 'noun', 'beside', 'hsk-2'],  // target (id 0)
+    ['边', 'biān', 'noun', 'side', 'hsk-2'],          // in position theme, BUT 1-hop word-connection neighbor -> excluded
+    ['左边', 'zuǒbiān', 'noun', 'left side', 'hsk-2'], // in position theme + 2-hop via 边 (not 1-hop!) -> allowed
+    ['右边', 'yòubiān', 'noun', 'right side', 'hsk-2'], // in position theme + 2-hop via 边 -> allowed
+    ['中间', 'zhōngjiān', 'noun', 'middle', 'hsk-2'], // in position theme -> allowed
+    ['苹果', 'píngguǒ', 'noun', 'apple', 'hsk-2'],    // unrelated same-POS/same-level/same-len
+    ['牛奶', 'niúnǎi', 'noun', 'milk', 'hsk-2'],      // unrelated same-POS/same-level/same-len
+    ['电脑', 'diànnǎo', 'noun', 'computer', 'hsk-2'], // unrelated same-POS/same-level/same-len
+  ];
+  const posRel = buildWordRelationships(posWords);
+  const posEngine = makeQuizEngine(posWords, posRel.neighborSets, {
+    getWordThemeMap: () => themesJson.by_word,
+  });
+  const qPos = posEngine.question('character', posWords.map((_, i) => i), -1, {
+    flashcardMap: new Map([
+      [flashcardKey(posWords[0]), { key: flashcardKey(posWords[0]), reviews: 1, dueAt: 100, lastResult: 'again' }],
+    ]),
+    now: 1000,
+    rng: () => 0.1,
+  });
+  assert.equal(qPos.id, 0);
+  const posPicked = qPos.options.map(o => o.text).sort();
+  assert.ok(!posPicked.includes('边'), 'excludes 1-hop word-connection direct neighbor 边 even though it shares position theme');
+  assert.deepEqual(posPicked, ['中间', '右边', '左边', '旁边'].sort());
+
+  // 3. Radical dataset across character, pinyin, local sentence, and AI sentence modes:
+  //    allows direct radical peers (路, 跟, 跳 for 跑 in 足 radical) while excluding 1-hop word-connection neighbor (跑步)
+  const radWords = [
+    ['跑', 'pǎo', 'verb', 'to run', 'hsk-2'],         // target (id 0, 足)
+    ['跑步', 'pǎobù', 'verb', 'to jog', 'hsk-2'],     // 足 radical, BUT 1-hop word-connection neighbor -> excluded
+    ['跳', 'tiào', 'verb', 'to jump', 'hsk-2'],       // 足 radical peer -> allowed
+    ['踢', 'tī', 'verb', 'to kick', 'hsk-2'],         // 足 radical peer -> allowed
+    ['跟', 'gēn', 'verb', 'to follow', 'hsk-2'],      // 足 radical peer -> allowed
+    ['看', 'kàn', 'verb', 'to look', 'hsk-2'],        // unrelated same-POS/same-level/same-len
+    ['听', 'tīng', 'verb', 'to listen', 'hsk-2'],     // unrelated same-POS/same-level/same-len
+    ['说', 'shuō', 'verb', 'to speak', 'hsk-2'],      // unrelated same-POS/same-level/same-len
+  ];
+  const radRel = buildWordRelationships(radWords);
+  const radEngine = makeQuizEngine(radWords, radRel.neighborSets, {
+    getWordRadicalMap: () => radicalsJson.by_word,
+  });
+  const qRad = radEngine.question('character', radWords.map((_, i) => i), -1, {
+    flashcardMap: new Map([
+      [flashcardKey(radWords[0]), { key: flashcardKey(radWords[0]), reviews: 1, dueAt: 100, lastResult: 'again' }],
+    ]),
+    now: 1000,
+    rng: () => 0.1,
+  });
+  assert.equal(qRad.id, 0);
+  assert.deepEqual(
+    qRad.options.map(o => o.text).sort(),
+    ['跟', '跑', '跳', '踢'].sort(),
+    'character quiz selects 足 radical peers while excluding direct word-connection neighbor 跑步',
+  );
+
+  // Pinyin distractors use radical/theme/2-hop peers as confusable base words while excluding direct neighbors
+  const pinyinOpts = buildPinyinDistractors(radWords[0], {
+    targetIdx: 0,
+    poolEntries: radWords.map((entry, idx) => ({ idx, entry })),
+    neighborSets: radRel.neighborSets,
+    wordRadicalMap: radicalsJson.by_word,
+    template: 'confusable-with-tones',
+    count: 3,
+    rng: () => 0.1,
+  });
+  assert.equal(pinyinOpts.length, 3);
+  assert.ok(
+    pinyinOpts.some(o => o.criterion === 'radical' || o.criterion === 'radical-tone'),
+    'pinyin distractors utilize radical peers',
+  );
+  assert.ok(
+    pinyinOpts.every(o => o.entry?.[0] !== '跑步'),
+    'pinyin distractors exclude direct word-connection neighbor 跑步',
+  );
+
+  // Local sentence quiz utilizes radical dataset while excluding direct word-connection neighbor 跑步
+  const localSentQuiz = makeSentenceQuiz(
+    radWords,
+    radRel.neighborSets,
+    {
+      byWord: Object.fromEntries(radWords.map((w, idx) => [w[0], [idx + 1]])),
+      sentences: {
+        1: ['他在公园里跑。', 'Tā zài gōngyuán lǐ pǎo.', 'He runs in the park.'],
+      },
+    },
+    { getWordRadicalMap: () => radicalsJson.by_word },
+  );
+  const qLocalSent = localSentQuiz.question(radWords.map((_, i) => i), -1, {
+    flashcardMap: new Map([
+      [flashcardKey(radWords[0]), { key: flashcardKey(radWords[0]), reviews: 1, dueAt: 100, lastResult: 'again' }],
+    ]),
+    now: 1000,
+    rng: () => 0.9, // single blank
+  });
+  assert.ok(qLocalSent);
+  assert.deepEqual(
+    qLocalSent.options.map(o => o.text).sort(),
+    ['跟', '跑', '跳', '踢'].sort(),
+    'local sentence quiz selects 足 radical peers and excludes 跑步',
+  );
+
+  // AI sentence blank builder utilizes radical dataset while excluding direct word-connection neighbor 跑步
+  const qAiSent = buildAISentenceBlankQuestion(
+    {
+      hanzi: '他在操场跑。',
+      pinyin: 'Tā zài cāochǎng pǎo.',
+      english: 'He runs on the field.',
+      wordsUsed: ['跑'],
+    },
+    {
+      words: radWords,
+      wordLevels: ['hsk-2'],
+      neighborSets: radRel.neighborSets,
+      wordRadicalMap: radicalsJson.by_word,
+      rng: () => 0.9,
+    },
+  );
+  assert.ok(qAiSent);
+  assert.deepEqual(
+    qAiSent.options.map(o => o.text).sort(),
+    ['跟', '跑', '跳', '踢'].sort(),
+    'AI sentence quiz selects 足 radical peers and excludes 跑步',
+  );
+});
+
+test('word connections panel renders after Flashcard reveal and after Quiz answer review', async () => {
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.match(html, /id="flashcard-connections"/, 'index.html exposes #flashcard-connections inside #flashcard-answer');
+
+  const themesJson = JSON.parse(readFileSync(new URL('../data/word-themes.json', import.meta.url), 'utf8'));
+  const radicalsJson = JSON.parse(readFileSync(new URL('../data/word-radicals.json', import.meta.url), 'utf8'));
+  const explorerIndex = buildExplorerConnectionIndex(data, {
+    themesData: themesJson,
+    radicalsData: radicalsJson,
+  });
+
+  const paoId = findVocabularyIndex(data, ['跑', 'pǎo']);
+  const maoId = findVocabularyIndex(data, ['猫', 'māo']);
+  const luId = findVocabularyIndex(data, ['路', 'lù']);
+  assert.ok(paoId >= 0 && maoId >= 0 && luId >= 0);
+
+  // 1. Direct widget controller verification (Word, Radical, Theme, wrong-choice pill, peer inspection, Explorer jump)
+  const container = new EventTarget();
+  container.hidden = true;
+  container.innerHTML = '';
+  let exploredId = -1;
+  const ctrl = renderWordConnectionsReview(container, {
+    data,
+    explorerIndex,
+    primaryEntries: [data[paoId]],
+    extraEntries: [data[maoId]],
+    onExploreWord: id => {
+      exploredId = id;
+    },
+  });
+  assert.equal(container.hidden, false);
+  assert.match(container.innerHTML, /Word connections/);
+  assert.match(container.innerHTML, /跑步/, 'shows character-containment word connection 跑步');
+  assert.match(container.innerHTML, /部首 足/, 'shows 足 radical connection group');
+  assert.match(container.innerHTML, /路/, 'shows 足 radical peer 路');
+  assert.match(container.innerHTML, /Your choice: <span lang="zh-Hans">猫<\/span>/, 'includes switcher pill for wrong distractor choice');
+  assert.match(container.innerHTML, /Open in Word Explorer/, 'renders Word Explorer jump button');
+
+  ctrl.selectWord(luId);
+  assert.match(container.innerHTML, /Inspecting: <span lang="zh-Hans">路<\/span>/, 'allows inspecting a connected peer word inline');
+  ctrl.setTab('radical');
+  assert.match(container.innerHTML, /aria-selected="true" class="linked-tab active" data-conn-tab="radical"/);
+  ctrl.explore(paoId);
+  assert.equal(exploredId, paoId);
+
+  // 2. End-to-end Flashcard reveal & Quiz answer review verification
+  const { IDBFactory } = await import('fake-indexeddb');
+  class MockEl extends EventTarget {
+    constructor(value = '') {
+      super();
+      this.hidden = true;
+      this.disabled = false;
+      this.value = value;
+      this.textContent = '';
+      this.innerHTML = '';
+      this.dataset = {};
+      this._children = new Map();
+      this.classList = { add() {}, remove() {}, toggle() {}, contains: () => false };
+    }
+    focus() {}
+    setAttribute() {}
+    removeAttribute() {}
+    querySelector(sel) {
+      if (sel === '#quiz-word-connections' || sel === '.quiz-feedback' || sel === '#quiz-vocab-audio' || sel === '#quiz-sentence-explain') {
+        if (!this._children.has(sel)) {
+          const child = new MockEl();
+          child.hidden = sel !== '.quiz-feedback';
+          this._children.set(sel, child);
+        }
+        return this._children.get(sel);
+      }
+      return null;
+    }
+    querySelectorAll() { return []; }
+  }
+
+  const keys = ['window', 'document'];
+  const saved = Object.fromEntries(keys.map(k => [k, Object.getOwnPropertyDescriptor(globalThis, k)]));
+  const els = new Map();
+  const getEl = id => {
+    if (!els.has(id)) els.set(id, new MockEl());
+    return els.get(id);
+  };
+  const vocabSubset = [
+    data[paoId],
+    data[findVocabularyIndex(data, ['跑步', 'pǎobù'])],
+    data[luId],
+    data[maoId],
+    data[findVocabularyIndex(data, ['狗', 'gǒu'])],
+    data[findVocabularyIndex(data, ['学校', 'xuéxiào'])],
+  ];
+  const subsetIndex = buildExplorerConnectionIndex(vocabSubset, {
+    themesData: themesJson,
+    radicalsData: radicalsJson,
+  });
+
+  const flashLevelInputs = ['hsk-1', 'hsk-2'].map(v => {
+    const el = new MockEl(v);
+    el.checked = true;
+    return el;
+  });
+  const quizLevelInputs = ['hsk-1', 'hsk-2'].map(v => {
+    const el = new MockEl(v);
+    el.checked = true;
+    return el;
+  });
+
+  const doc = new EventTarget();
+  doc.body = new MockEl();
+  doc.getElementById = id => getEl(id);
+  doc.querySelector = sel => {
+    if (sel.startsWith('#')) return getEl(sel.slice(1));
+    if (sel === '.flashcard-level') return flashLevelInputs[0];
+    return null;
+  };
+  doc.querySelectorAll = sel => {
+    if (sel === '.flashcard-level' || sel === '.flashcard-level:checked') return flashLevelInputs;
+    if (sel === '.quiz-level' || sel === '.quiz-level:checked') return quizLevelInputs;
+    return [];
+  };
+  const win = new EventTarget();
+  win.indexedDB = new IDBFactory();
+
+  Object.defineProperty(globalThis, 'window', { value: win, configurable: true, writable: true });
+  Object.defineProperty(globalThis, 'document', { value: doc, configurable: true, writable: true });
+
+  try {
+    // A. Flashcards: connections hidden before reveal, shown on reveal, cleared on rating to next card
+    getEl('flashcard-scope').value = 'all';
+    getEl('flashcard-limit').value = '20';
+    const fc = initFlashcards(vocabSubset, Promise.resolve(null), {
+      bindLaunch: false,
+      loadExplorerConnections: async () => subsetIndex,
+    });
+    await fc.open();
+    getEl('flashcard-start').dispatchEvent(new Event('click'));
+
+    assert.equal(getEl('flashcard-connections').hidden, true, 'connections stay hidden before flashcard reveal');
+    assert.equal(getEl('flashcard-connections').innerHTML, '');
+
+    getEl('flashcard-reveal').dispatchEvent(new Event('click'));
+    const fcDeadline = Date.now() + 2000;
+    while (getEl('flashcard-connections').hidden && Date.now() < fcDeadline) {
+      await new Promise(r => setTimeout(r, 10));
+    }
+    assert.equal(getEl('flashcard-connections').hidden, false, 'connections appear after flashcard reveal');
+    assert.match(getEl('flashcard-connections').innerHTML, /Word connections/);
+
+    getEl('flashcard-remembered').dispatchEvent(new Event('click'));
+    const nextCardDeadline = Date.now() + 2000;
+    while (!getEl('flashcard-connections').hidden && Date.now() < nextCardDeadline) {
+      await new Promise(r => setTimeout(r, 10));
+    }
+    assert.equal(getEl('flashcard-connections').hidden, true, 'connections hide again when advancing to next unrevealed card');
+
+    // B. Quiz: connections hidden before answering, shown after reviewing answer
+    getEl('quiz-mode').value = 'translation';
+    const subsetRel = buildWordRelationships(vocabSubset);
+    initQuiz({
+      data: vocabSubset,
+      neighborSets: subsetRel.neighborSets,
+      localSentenceData: { byWord: {}, sentences: null },
+      cloudReady: Promise.resolve(null),
+      loadExplorerConnections: async () => subsetIndex,
+      bindLaunch: false,
+    });
+
+    getEl('quiz-start').dispatchEvent(new Event('click'));
+    const qStartDeadline = Date.now() + 2000;
+    while (getEl('quiz-test').hidden && Date.now() < qStartDeadline) {
+      await new Promise(r => setTimeout(r, 10));
+    }
+    assert.match(getEl('quiz-body').innerHTML, /id="quiz-word-connections"[^>]*hidden/);
+
+    // Simulate clicking option 0 to review the quiz answer
+    const quizBody = getEl('quiz-body');
+    const optBtn = new MockEl();
+    optBtn.dataset = { option: '0' };
+    optBtn.closest = sel => (sel === '[data-option]' ? optBtn : null);
+    const clickEvt = new Event('click');
+    Object.defineProperty(clickEvt, 'target', { value: optBtn });
+    quizBody.dispatchEvent(clickEvt);
+
+    const quizConnEl = quizBody.querySelector('#quiz-word-connections');
+    const qConnDeadline = Date.now() + 2000;
+    while (quizConnEl.hidden && Date.now() < qConnDeadline) {
+      await new Promise(r => setTimeout(r, 10));
+    }
+    assert.equal(quizConnEl.hidden, false, 'word connections appear after reviewing quiz answer');
+    assert.match(quizConnEl.innerHTML, /Word connections/);
+  } finally {
+    for (const [k, desc] of Object.entries(saved)) {
+      if (desc) Object.defineProperty(globalThis, k, desc);
+      else delete globalThis[k];
+    }
+  }
 });

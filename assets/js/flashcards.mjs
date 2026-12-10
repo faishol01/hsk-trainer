@@ -5,11 +5,18 @@ import {
 } from "./flashcard-model.mjs";
 import { createFlashcardStore } from "./progress.mjs";
 import { createSpeechPlayer } from "./audio.mjs";
+import { buildExplorerConnectionIndex } from "./relationships.mjs";
+import { renderWordConnectionsReview } from "./word-connections-ui.mjs";
 
 export function initFlashcards(
   entries,
   cloudReady,
-  { bindLaunch = true, onClose } = {},
+  {
+    bindLaunch = true,
+    onClose,
+    loadExplorerConnections = null,
+    onExploreWord = null,
+  } = {},
 ) {
   const el = (id) => document.getElementById("flashcard-" + id);
   const overlay = el("overlay"),
@@ -27,7 +34,46 @@ export function initFlashcards(
     revealed = false,
     attempts = 0,
     rememberedCount = 0,
-    generation = 0;
+    generation = 0,
+    revealToken = 0,
+    cachedExplorerIndex = null;
+
+  function clearConnectionsPanel() {
+    revealToken++;
+    const connEl = el("connections");
+    if (connEl) {
+      connEl.hidden = true;
+      connEl.innerHTML = "";
+    }
+  }
+
+  async function showConnectionsForEntry(entry) {
+    const connEl = el("connections");
+    if (!connEl || !entry) return;
+    const token = ++revealToken;
+    let explorerIndex = cachedExplorerIndex;
+    if (!explorerIndex) {
+      if (typeof loadExplorerConnections === "function") {
+        try {
+          explorerIndex = await loadExplorerConnections();
+        } catch {
+          explorerIndex = null;
+        }
+      }
+      if (!explorerIndex) {
+        explorerIndex = buildExplorerConnectionIndex(entries);
+      }
+      cachedExplorerIndex = explorerIndex;
+    }
+    if (token !== revealToken || !revealed || current !== entry) return;
+    renderWordConnectionsReview(connEl, {
+      data: entries,
+      explorerIndex,
+      primaryEntries: [entry],
+      defaultOpen: true,
+      onExploreWord,
+    });
+  }
   const selectedLevels = () =>
     new Set(
       [...document.querySelectorAll(".flashcard-level:checked")].map(
@@ -65,6 +111,7 @@ export function initFlashcards(
             : ". Nothing is due. Choose all cards to practice now.");
   }
   function showSetup() {
+    clearConnectionsPanel();
     setup.hidden = false;
     review.hidden = true;
     summary.hidden = true;
@@ -103,6 +150,7 @@ export function initFlashcards(
   function close({ force = false, notify = true } = {}) {
     if (saving && !force) return;
     if (force) setSaving(false);
+    clearConnectionsPanel();
     speech.stopSpeech();
     generation++;
     overlay.hidden = true;
@@ -114,6 +162,7 @@ export function initFlashcards(
     window.dispatchEvent(new Event("resize"));
   }
   function finish(completed) {
+    clearConnectionsPanel();
     speech.stopSpeech();
     setup.hidden = true;
     review.hidden = true;
@@ -127,6 +176,7 @@ export function initFlashcards(
     el("another").focus();
   }
   function showCard() {
+    clearConnectionsPanel();
     speech.stopSpeech();
     const speechStatus = el("speech");
     if (speechStatus) speechStatus.textContent = "";
@@ -160,6 +210,7 @@ export function initFlashcards(
     el("ratings").hidden = false;
     el("reveal").hidden = true;
     el("reveal").setAttribute("aria-expanded", "true");
+    showConnectionsForEntry(current);
     el("again").focus();
   }
   function setSaving(next) {
@@ -284,6 +335,9 @@ export function initFlashcards(
         reveal();
       }
     } else {
+      const inConnections = Boolean(
+        event.target?.closest?.("#flashcard-connections"),
+      );
       if (event.key === "s" || event.key === "S") {
         event.preventDefault();
         if (current?.[0]) speech.playSpeech(current[0], el("speech"));
@@ -293,7 +347,10 @@ export function initFlashcards(
       } else if (event.key === "2") {
         event.preventDefault();
         rate(3);
-      } else if (event.key === "3" || event.key === " " || event.key === "Enter") {
+      } else if (
+        event.key === "3" ||
+        (!inConnections && (event.key === " " || event.key === "Enter"))
+      ) {
         event.preventDefault();
         rate(4);
       } else if (event.key === "4") {
