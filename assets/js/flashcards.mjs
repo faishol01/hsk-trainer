@@ -70,7 +70,7 @@ export function initFlashcards(
       data: entries,
       explorerIndex,
       primaryEntries: [entry],
-      defaultOpen: true,
+      defaultOpen: false,
       onExploreWord,
     });
   }
