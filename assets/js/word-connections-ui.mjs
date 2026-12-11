@@ -54,7 +54,7 @@ export function renderWordConnectionsReview(
     primaryEntries = [],
     extraEntries = [],
     allowedLevels = null,
-    defaultOpen = true,
+    defaultOpen = false,
     onExploreWord = null,
   } = {},
 ) {
