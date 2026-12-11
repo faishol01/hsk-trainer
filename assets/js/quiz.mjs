@@ -1449,7 +1449,7 @@ export function initQuiz({
       explorerIndex,
       primaryEntries,
       extraEntries,
-      defaultOpen: true,
+      defaultOpen: false,
       onExploreWord,
     });
   }
