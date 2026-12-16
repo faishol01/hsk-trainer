@@ -43,6 +43,8 @@
 #quiz-word-levels[hidden],
 .quiz-translate-settings[hidden],
 .quiz-translate[hidden],
+.quiz-comprehension-settings[hidden],
+.quiz-comprehension[hidden],
 .sentence-file-row[hidden] {
   display: none !important;
 }
@@ -588,4 +590,268 @@
   .quiz-type-option span {
     display: block;
   }
+}
+
+/* New HSK Reading & Listening Comprehension Quiz */
+.comp-passage-card {
+  margin-top: 12px;
+  padding: 16px 18px;
+  border: 1.5px solid #d7e6da;
+  border-radius: 14px;
+  background: #fbfdfb;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.comp-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.comp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #eaf5ec;
+  border: 1px solid #c6e0cc;
+  color: #215939;
+}
+
+.comp-badge-topic {
+  font-weight: 600;
+  background: #f3f7f4;
+  border-color: #dce7de;
+  color: #42634e;
+}
+
+.comp-passage-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #1f4830;
+}
+
+.comp-audio-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #eff7f1;
+  border: 1px solid #cfe3d4;
+}
+
+.comp-audio-btn {
+  border: 1px solid #287f50;
+  background: #287f50;
+  color: #fff;
+  border-radius: 8px;
+  padding: 7px 13px;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.comp-audio-btn:hover {
+  background: #216b43;
+}
+
+.comp-audio-secondary {
+  border: 1px solid #c5dac9;
+  background: #fff;
+  color: #286d47;
+  border-radius: 8px;
+  padding: 7px 11px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.comp-audio-secondary:hover {
+  background: #e7f3e9;
+}
+
+.comp-audio-status {
+  font-size: 12.5px;
+  font-weight: 650;
+  color: #1f5c3a;
+  margin-left: 4px;
+}
+
+.comp-transcript[hidden] {
+  display: none !important;
+}
+
+.comp-narrative-text {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.75;
+  color: #1d3c28;
+}
+
+.comp-dialogue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.comp-turn-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #e1ece3;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.comp-turn-row.speaking {
+  border-color: #287f50;
+  background: #ecf8ef;
+  box-shadow: 0 0 0 2px #287f5022;
+}
+
+.comp-speaker-badge {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 26px;
+  padding: 0 7px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.comp-speaker-badge.male {
+  background: #e6f0fb;
+  border: 1px solid #bfd7f2;
+  color: #1b4f82;
+}
+
+.comp-speaker-badge.female {
+  background: #fbeaf1;
+  border: 1px solid #efc5d7;
+  color: #872650;
+}
+
+.comp-turn-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.comp-turn-hanzi {
+  font-size: 16.5px;
+  line-height: 1.55;
+  color: #1e3f2b;
+}
+
+.comp-turn-sub {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #5a7262;
+}
+
+.comp-turn-sub[hidden] {
+  display: none !important;
+}
+
+.comp-turn-play {
+  flex: none;
+  border: 1px solid #d3e4d6;
+  background: #f7fbf8;
+  color: #286d47;
+  border-radius: 7px;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.comp-turn-play:hover {
+  background: #e5f3e8;
+}
+
+.comp-questions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.comp-q-card {
+  padding: 14px 16px;
+  border: 1.5px solid #dce8dd;
+  border-radius: 12px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comp-q-head {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.comp-q-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e442d;
+  line-height: 1.5;
+}
+
+.comp-explain {
+  margin-top: 4px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.55;
+  background: #f4faf5;
+  border: 1px solid #cfe3d3;
+  color: #234730;
+}
+
+.comp-explain.wrong {
+  background: #fff7f5;
+  border-color: #efc8c2;
+}
+
+.comp-explain[hidden] {
+  display: none !important;
+}
+
+.comp-explain p {
+  margin: 0;
+}
+
+.comp-explain p + p {
+  margin-top: 5px;
+}
+
+.comp-trap-note {
+  color: #962b1f;
+}
+
+.comp-nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
 }

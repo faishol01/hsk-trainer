@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   pickChineseVoice,
+  detectChineseVoiceGender,
+  resolveGenderVoiceSettings,
   speakWithWebSpeech,
   fetchPiperOgg,
   createSpeechPlayer,
@@ -148,4 +150,64 @@ test("fetchPiperOgg posts to https://tts.ai/text-to-speech/?model=piper and retu
   assert.equal(capturedBody.speed, 0.75);
   assert.equal(result.mimeType, "audio/ogg");
   assert.deepEqual(result.bytes, oggHeader);
+});
+
+test("male and female dialogue voice selection picks Yunxi/Xiaoxiao voices (or pitch separation) and plays parsed 男/女 turns sequentially", async () => {
+  const dualVoices = [
+    { name: "Microsoft Xiaoxiao Online (Natural)", lang: "zh-CN", localService: false },
+    { name: "Microsoft Yunxi Online (Natural)", lang: "zh-CN", localService: false },
+  ];
+  assert.equal(detectChineseVoiceGender(dualVoices[0]), "female");
+  assert.equal(detectChineseVoiceGender(dualVoices[1]), "male");
+  assert.equal(pickChineseVoice(dualVoices, { gender: "男" })?.name, "Microsoft Yunxi Online (Natural)");
+  assert.equal(pickChineseVoice(dualVoices, { gender: "女" })?.name, "Microsoft Xiaoxiao Online (Natural)");
+
+  // When OS exposes only 1 generic Chinese voice, pitch register distinguishes 男 vs 女
+  const singleVoice = [{ name: "Google 普通话（中国大陆）", lang: "zh-CN" }];
+  const maleRes = resolveGenderVoiceSettings(singleVoice, "male");
+  const femaleRes = resolveGenderVoiceSettings(singleVoice, "female");
+  assert.ok(maleRes.pitch < 1.0, "male single-voice fallback uses lower pitch");
+  assert.ok(femaleRes.pitch > 1.0, "female single-voice fallback uses higher pitch");
+
+  // playDialogue speaks each turn sequentially without reading '男：' / '女：' prefixes aloud
+  const spokenUtterances = [];
+  const turnEvents = [];
+  class MockUtterance {
+    constructor(text) {
+      this.text = text;
+    }
+  }
+  const mockSynth = {
+    getVoices: () => dualVoices,
+    cancel: () => {},
+    speak: (u) => {
+      spokenUtterances.push(u);
+      u.onstart?.();
+      queueMicrotask(() => u.onend?.());
+    },
+  };
+  const player = createSpeechPlayer({
+    speechSynthesisApi: mockSynth,
+    UtteranceCtor: MockUtterance,
+  });
+  const status = { textContent: "" };
+  const completed = await player.playDialogue(
+    [
+      { speaker: "女", gender: "female", text: "女：请先出示身份证。" },
+      { speaker: "男", gender: "male", text: "男：好的，给您。" },
+    ],
+    status,
+    {
+      pauseMs: 0,
+      onTurnStart: (idx, t) => turnEvents.push(`start:${idx}:${t.speaker}`),
+      onTurnEnd: (idx, t) => turnEvents.push(`end:${idx}:${t.speaker}`),
+    },
+  );
+  assert.equal(completed, true);
+  assert.equal(spokenUtterances.length, 2);
+  assert.equal(spokenUtterances[0].text, "请先出示身份证。");
+  assert.equal(spokenUtterances[0].voice.name, "Microsoft Xiaoxiao Online (Natural)");
+  assert.equal(spokenUtterances[1].text, "好的，给您。");
+  assert.equal(spokenUtterances[1].voice.name, "Microsoft Yunxi Online (Natural)");
+  assert.deepEqual(turnEvents, ["start:0:女", "end:0:女", "start:1:男", "end:1:男"]);
 });

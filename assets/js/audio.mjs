@@ -4,9 +4,36 @@
 export const TTS_AI_PIPER_ENDPOINT = "https://tts.ai/text-to-speech/?model=piper";
 export const TTS_AI_PIPER_VOICE = "zh_CN-huayan-medium";
 
-/** Selects the best available Mandarin Chinese voice from a speechSynthesis voice list. */
-export function pickChineseVoice(voices = []) {
+const FEMALE_VOICE_RE =
+  /\bfemale\b|woman|girl|女|xiaoxiao|xiaoyi|xiaohan|xiaomo|xiaoxuan|xiaorui|xiaoshuang|xiaochen|xiaomeng|xiaozhen|huihui|yaoyao|hanhan|ting-?ting|yu-?shu|sin-?ji|meijia|lili/i;
+const MALE_VOICE_NAME_RE =
+  /\bmale\b|man|boy|男|yunxi|yunjian|yunyang|yunze|yunfeng|yunhao|yunxia|yundeng|kangkang|zhiwei|danny|li-?mu|eddy|reed|rocko|grandpa/i;
+
+export function normalizeVoiceGender(gender) {
+  if (!gender) return null;
+  const g = String(gender).trim().toLowerCase();
+  if (g === "male" || g === "m" || g === "男") return "male";
+  if (g === "female" || g === "f" || g === "女") return "female";
+  return null;
+}
+
+export function detectChineseVoiceGender(voice) {
+  const label = `${voice?.name || ""} ${voice?.voiceURI || ""}`;
+  if (FEMALE_VOICE_RE.test(label)) return "female";
+  if (!/female|woman|girl/i.test(label) && MALE_VOICE_NAME_RE.test(label)) {
+    return "male";
+  }
+  return null;
+}
+
+/**
+ * Selects the best available Mandarin Chinese voice from a speechSynthesis voice list.
+ * When `options.gender` (`"male"` / `"男"` or `"female"` / `"女"`) is specified,
+ * prefers a matching male or female Mandarin voice.
+ */
+export function pickChineseVoice(voices = [], options = {}) {
   if (!Array.isArray(voices) || !voices.length) return null;
+  const targetGender = normalizeVoiceGender(options?.gender);
   const norm = (lang) => String(lang || "").toLowerCase().replace(/_/g, "-");
   const isMainland = (v) => {
     const l = norm(v?.lang);
@@ -16,16 +43,75 @@ export function pickChineseVoice(voices = []) {
     const l = norm(v?.lang);
     return l.startsWith("zh") || l.startsWith("cmn");
   };
-  const mainland = voices.filter(isMainland);
-  if (mainland.length) {
+  const isHighQuality = (v) =>
+    /natural|neural|google|xiaoxiao|xiaoyi|yunxi|yunjian|yunyang/i.test(v?.name || "");
+
+  const pickBestFromPool = (pool) => {
+    if (!pool.length) return null;
+    if (targetGender) {
+      const exactGender = pool.filter((v) => detectChineseVoiceGender(v) === targetGender);
+      if (exactGender.length) {
+        return (
+          exactGender.find(isHighQuality) ||
+          exactGender.find((v) => v.localService) ||
+          exactGender[0]
+        );
+      }
+      const opposite = targetGender === "male" ? "female" : "male";
+      const nonOpposite = pool.filter((v) => detectChineseVoiceGender(v) !== opposite);
+      if (nonOpposite.length) {
+        return (
+          nonOpposite.find(isHighQuality) ||
+          nonOpposite.find((v) => v.localService) ||
+          nonOpposite[0]
+        );
+      }
+    }
     return (
-      mainland.find((v) => /natural|neural|google|xiaoxiao|yunxi/i.test(v.name || "")) ||
-      mainland.find((v) => v.localService) ||
-      mainland[0]
+      pool.find((v) => /natural|neural|google|xiaoxiao|yunxi/i.test(v.name || "")) ||
+      pool.find((v) => v.localService) ||
+      pool[0]
     );
-  }
+  };
+
+  const mainland = voices.filter(isMainland);
   const anyZh = voices.filter(isChinese);
-  return anyZh[0] || null;
+
+  // If a specific gender was requested and Mainland lacks an explicit match while another Chinese locale has one, check Mainland explicit match first
+  if (targetGender && mainland.length) {
+    const mainlandExact = mainland.filter(
+      (v) => detectChineseVoiceGender(v) === targetGender,
+    );
+    if (mainlandExact.length) return pickBestFromPool(mainlandExact);
+    const anyZhExact = anyZh.filter(
+      (v) => detectChineseVoiceGender(v) === targetGender,
+    );
+    if (anyZhExact.length) return pickBestFromPool(anyZhExact);
+  }
+
+  if (mainland.length) return pickBestFromPool(mainland);
+  return pickBestFromPool(anyZh);
+}
+
+/**
+ * Resolves `{ voice, pitch }` for a speaker gender so that even on browsers/OSes
+ * exposing only a single shared Chinese voice, `男` (male) and `女` (female)
+ * dialogue turns remain audibly distinct via natural pitch register.
+ */
+export function resolveGenderVoiceSettings(voices = [], gender = null) {
+  const normGender = normalizeVoiceGender(gender);
+  const voice = pickChineseVoice(voices, { gender: normGender });
+  if (!normGender) {
+    return { voice, pitch: null, gender: null, hasDistinctVoice: false };
+  }
+  const detected = voice ? detectChineseVoiceGender(voice) : null;
+  const maleVoice = pickChineseVoice(voices, { gender: "male" });
+  const femaleVoice = pickChineseVoice(voices, { gender: "female" });
+  const hasDistinctVoice =
+    detected === normGender ||
+    Boolean(maleVoice && femaleVoice && maleVoice !== femaleVoice);
+  const pitch = hasDistinctVoice ? 1.0 : normGender === "male" ? 0.8 : 1.18;
+  return { voice, pitch, gender: normGender, hasDistinctVoice };
 }
 
 /** Speaks Chinese text using the browser Web Speech API (`window.speechSynthesis`). */
@@ -33,6 +119,9 @@ export function speakWithWebSpeech(
   text,
   {
     playbackRate = 1,
+    gender = null,
+    pitch = null,
+    cancelPrevious = true,
     speechSynthesisApi = typeof window !== "undefined" ? window.speechSynthesis : null,
     UtteranceCtor = typeof SpeechSynthesisUtterance !== "undefined"
       ? SpeechSynthesisUtterance
@@ -46,13 +135,18 @@ export function speakWithWebSpeech(
     return false;
   }
   try {
-    speechSynthesisApi.cancel?.();
+    if (cancelPrevious) speechSynthesisApi.cancel?.();
     const utterance = new UtteranceCtor(String(text || "").trim());
     utterance.lang = "zh-CN";
     utterance.rate = playbackRate;
     const voices = speechSynthesisApi.getVoices?.() || [];
-    const voice = pickChineseVoice(voices);
-    if (voice) utterance.voice = voice;
+    const resolved = resolveGenderVoiceSettings(voices, gender);
+    if (resolved.voice) utterance.voice = resolved.voice;
+    const effectivePitch =
+      typeof pitch === "number" ? pitch : resolved.pitch;
+    if (typeof effectivePitch === "number") {
+      utterance.pitch = effectivePitch;
+    }
     if (onStart) utterance.onstart = onStart;
     if (onEnd) utterance.onend = onEnd;
     if (onError) utterance.onerror = onError;
@@ -165,8 +259,17 @@ export function createSpeechPlayer({
     speechSynthesisApi?.cancel?.();
   }
 
-  async function playFallbackOgg(text, status, request, playbackRate = 1) {
-    if (request !== speechRequest) return;
+  async function playFallbackOgg(
+    text,
+    status,
+    request,
+    playbackRate = 1,
+    { gender = null, onDone = null } = {},
+  ) {
+    if (request !== speechRequest) {
+      onDone?.(false);
+      return;
+    }
     try {
       if (!AudioCtor || !urlApi?.createObjectURL) {
         throw new Error("Audio playback unavailable");
@@ -175,38 +278,73 @@ export function createSpeechPlayer({
       if (!objectUrl) {
         setStatus(status, "Loading fallback audio…");
         const { bytes, mimeType } = await fallbackTTS({ text, speed: playbackRate });
-        if (request !== speechRequest) return;
+        if (request !== speechRequest) {
+          onDone?.(false);
+          return;
+        }
         objectUrl = urlApi.createObjectURL(new Blob([bytes], { type: mimeType || "audio/ogg" }));
         cacheSet(text, objectUrl);
       }
 
       const audio = new AudioCtor(objectUrl);
-      audio.playbackRate = playbackRate;
+      const normGender = normalizeVoiceGender(gender);
+      if (normGender === "male") {
+        // Piper's default zh_CN-huayan-medium voice is female; shifting pitch register
+        // when pitch-preservation can be disabled gives an audibly deeper male voice.
+        if ("preservesPitch" in audio) audio.preservesPitch = false;
+        else if ("webkitPreservesPitch" in audio) audio.webkitPreservesPitch = false;
+        else if ("mozPreservesPitch" in audio) audio.mozPreservesPitch = false;
+        audio.playbackRate = Number((playbackRate * 0.88).toFixed(3));
+      } else {
+        audio.playbackRate = playbackRate;
+      }
       speechAudio = audio;
+      let settled = false;
+      const finish = (ok) => {
+        if (settled) return;
+        settled = true;
+        onDone?.(ok);
+      };
       audio.onplaying = () => {
         if (request === speechRequest) setStatus(status, "");
       };
       audio.onended = () => {
         if (request === speechRequest) setStatus(status, "");
+        finish(true);
       };
       audio.onerror = () => {
         if (request === speechRequest) setStatus(status, "Speech unavailable");
+        finish(false);
       };
       await audio.play();
+      // Support synchronous mock Audio classes in unit tests that do not fire onended automatically
+      if (!settled && audio.ended) finish(true);
     } catch (err) {
       console.warn("Piper OGG fallback TTS failed:", err);
       if (request === speechRequest) setStatus(status, "Speech unavailable");
+      onDone?.(false);
     }
   }
 
-  async function playSpeech(text, status, { playbackRate = 1 } = {}) {
-    const clean = String(text || "").trim();
+  function stripSpeakerPrefix(text) {
+    return String(text || "")
+      .replace(/^\s*(?:男|女)\s*[：:]\s*/, "")
+      .trim();
+  }
+
+  async function playSpeech(
+    text,
+    status,
+    { playbackRate = 1, gender = null } = {},
+  ) {
+    const clean = gender ? stripSpeakerPrefix(text) : String(text || "").trim();
     if (!clean) return;
     stopSpeech();
     const request = speechRequest;
 
     const started = speakWithWebSpeech(clean, {
       playbackRate,
+      gender,
       speechSynthesisApi,
       UtteranceCtor,
       onStart: () => {
@@ -217,15 +355,127 @@ export function createSpeechPlayer({
       },
       onError: () => {
         if (request === speechRequest) {
-          playFallbackOgg(clean, status, request, playbackRate);
+          playFallbackOgg(clean, status, request, playbackRate, { gender });
         }
       },
     });
 
     if (!started) {
-      await playFallbackOgg(clean, status, request, playbackRate);
+      await playFallbackOgg(clean, status, request, playbackRate, { gender });
     }
   }
 
-  return { stopSpeech, playSpeech };
+  function speakSingleTurn(turn, status, request, playbackRate) {
+    return new Promise((resolve) => {
+      if (request !== speechRequest) {
+        resolve(false);
+        return;
+      }
+      const speakerGender =
+        normalizeVoiceGender(turn?.gender) ||
+        normalizeVoiceGender(turn?.speaker);
+      const clean = stripSpeakerPrefix(turn?.text);
+      if (!clean) {
+        resolve(true);
+        return;
+      }
+      let settled = false;
+      const done = (ok) => {
+        if (settled) return;
+        settled = true;
+        resolve(ok);
+      };
+
+      const started = speakWithWebSpeech(clean, {
+        playbackRate,
+        gender: speakerGender,
+        cancelPrevious: false,
+        speechSynthesisApi,
+        UtteranceCtor,
+        onStart: () => {
+          if (request === speechRequest) {
+            const badge =
+              speakerGender === "male"
+                ? "男 speaking…"
+                : speakerGender === "female"
+                  ? "女 speaking…"
+                  : "Playing…";
+            setStatus(status, badge);
+          }
+        },
+        onEnd: () => {
+          done(true);
+        },
+        onError: () => {
+          if (request !== speechRequest) {
+            done(false);
+            return;
+          }
+          playFallbackOgg(clean, status, request, playbackRate, {
+            gender: speakerGender,
+            onDone: done,
+          });
+        },
+      });
+
+      if (!started) {
+        playFallbackOgg(clean, status, request, playbackRate, {
+          gender: speakerGender,
+          onDone: done,
+        });
+      }
+    });
+  }
+
+  /**
+   * Plays a parsed `男` / `女` dialogue turn-by-turn using the matching male or
+   * female Mandarin voice for each line and pausing briefly between speakers.
+   */
+  async function playDialogue(
+    turns = [],
+    status = null,
+    {
+      playbackRate = 1,
+      pauseMs = 240,
+      onTurnStart = null,
+      onTurnEnd = null,
+      onFinish = null,
+    } = {},
+  ) {
+    if (!Array.isArray(turns) || !turns.length) return false;
+    stopSpeech();
+    const request = speechRequest;
+
+    for (let i = 0; i < turns.length; i++) {
+      if (request !== speechRequest) {
+        onFinish?.({ completed: false, cancelled: true });
+        return false;
+      }
+      const turn = turns[i];
+      onTurnStart?.(i, turn);
+      const ok = await speakSingleTurn(turn, status, request, playbackRate);
+      onTurnEnd?.(i, turn);
+      if (request !== speechRequest) {
+        onFinish?.({ completed: false, cancelled: true });
+        return false;
+      }
+      if (!ok) {
+        onFinish?.({ completed: false, cancelled: false, errorTurn: i });
+        return false;
+      }
+      if (i < turns.length - 1 && pauseMs > 0) {
+        await new Promise((r) => setTimeout(r, pauseMs));
+      }
+    }
+
+    if (request === speechRequest) {
+      setStatus(status, "");
+      onFinish?.({ completed: true, cancelled: false });
+      return true;
+    }
+    onFinish?.({ completed: false, cancelled: true });
+    return false;
+  }
+
+  return { stopSpeech, playSpeech, playDialogue };
 }

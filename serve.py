@@ -20,6 +20,7 @@ class ViewerHandler(SimpleHTTPRequestHandler):
         ".css": "text/css",
         ".json": "application/json",
         ".tsv": "text/tab-separated-values; charset=utf-8",
+        ".csv": "text/csv; charset=utf-8",
     }
 
     def __init__(self, *args, **kwargs):

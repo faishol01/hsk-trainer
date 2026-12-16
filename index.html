@@ -722,6 +722,10 @@
               <input type="radio" name="quiz-type" value="translate" />
               <span>✨ AI translation</span>
             </label>
+            <label class="quiz-type-option">
+              <input type="radio" name="quiz-type" value="comprehension" />
+              <span>🎧 HSK comprehension</span>
+            </label>
           </div>
           <div id="quiz-choice-settings">
           <fieldset class="quiz-modes">
@@ -935,6 +939,51 @@
               with AI when you finish.
             </p>
           </div>
+          <div id="quiz-comprehension-settings" class="quiz-comprehension-settings" hidden>
+            <fieldset class="quiz-modes">
+              <legend>Test section</legend>
+              <div class="quiz-modes-grid">
+                <label class="quiz-mode-card">
+                  <input type="radio" name="comp-section" value="reading" checked />
+                  <span class="quiz-mode-badge" aria-hidden="true">📖 READ</span>
+                  <span class="quiz-mode-info">
+                    <span class="quiz-mode-title">Reading comprehension</span>
+                    <span class="quiz-mode-desc">Read passages or 男/女 dialogues, answer 4-option questions</span>
+                  </span>
+                </label>
+                <label class="quiz-mode-card">
+                  <input type="radio" name="comp-section" value="listening" />
+                  <span class="quiz-mode-badge" aria-hidden="true">🎧 LISTEN</span>
+                  <span class="quiz-mode-info">
+                    <span class="quiz-mode-title">Listening comprehension</span>
+                    <span class="quiz-mode-desc">Listen to spoken passages or 男/女 voices, answer 4-option questions</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset class="quiz-levels quiz-grammar-levels">
+              <legend>HSK level</legend>
+              <label><input type="radio" name="comp-level" class="comp-level" value="HSK 1" /> HSK 1</label>
+              <label><input type="radio" name="comp-level" class="comp-level" value="HSK 2" checked /> HSK 2</label>
+              <label><input type="radio" name="comp-level" class="comp-level" value="HSK 3" /> HSK 3</label>
+              <label><input type="radio" name="comp-level" class="comp-level" value="HSK 4" /> HSK 4</label>
+              <label><input type="radio" name="comp-level" class="comp-level" value="HSK 5" /> HSK 5</label>
+              <label><input type="radio" name="comp-level" class="comp-level" value="HSK 6" /> HSK 6</label>
+            </fieldset>
+            <label class="quiz-translate-count" for="comp-passage-count">
+              Passage count
+              <select id="comp-passage-count">
+                <option value="1">1 passage</option>
+                <option value="2" selected>2 passages</option>
+                <option value="3">3 passages</option>
+                <option value="4">4 passages</option>
+              </select>
+            </label>
+            <p class="quiz-meta">
+              Topics (from official HSK level topics), passage format (narrative or 男/女 dialogue),
+              target vocabulary, and questions per passage are chosen randomly.
+            </p>
+          </div>
           <fieldset id="quiz-word-levels" class="quiz-levels">
             <legend>Word levels</legend>
             <label
@@ -1018,6 +1067,14 @@
           </div>
           <p id="translate-notice" class="quiz-translate-notice" role="status" hidden></p>
           <div id="translate-body" aria-live="polite"></div>
+        </div>
+        <div id="quiz-comprehension" class="quiz-comprehension" hidden>
+          <div class="quiz-test-bar">
+            <span id="comprehension-progress" aria-live="polite"></span>
+            <button id="comprehension-settings" type="button">Change quiz settings</button>
+          </div>
+          <p id="comprehension-notice" class="quiz-translate-notice" role="status" hidden></p>
+          <div id="comprehension-body" aria-live="polite"></div>
         </div>
         <p id="quiz-db-note" class="quiz-meta" role="status"></p>
       </div>

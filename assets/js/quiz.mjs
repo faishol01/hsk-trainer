@@ -846,6 +846,10 @@ export function initQuiz({
     translateBody = document.querySelector("#translate-body"),
     translateProgress = document.querySelector("#translate-progress"),
     translateNotice = document.querySelector("#translate-notice");
+  const quizComprehension = document.querySelector("#quiz-comprehension"),
+    compBody = document.querySelector("#comprehension-body"),
+    compProgress = document.querySelector("#comprehension-progress"),
+    compNotice = document.querySelector("#comprehension-notice");
   const progressStore = createWordProgressStore(window.indexedDB, cloudReady);
   const flashcardStore = createFlashcardStore(window.indexedDB, cloudReady);
   let quizCurrent = null,
@@ -1059,11 +1063,14 @@ export function initQuiz({
     cleanupTranslateAudio();
     grammarSpeech.stopSpeech();
     sentenceAISpeech.stopSpeech();
+    compSpeech.stopSpeech();
     quizSetup.hidden = false;
     quizTest.hidden = true;
     if (quizGrammar) quizGrammar.hidden = true;
     if (quizTranslate) quizTranslate.hidden = true;
+    if (quizComprehension) quizComprehension.hidden = true;
     translateRun++; // cancel any pending AI translation request
+    compRun++; // cancel any pending AI comprehension request
     sentenceAIGen++; // cancel any pending AI sentence prefetch
     sentenceAIQueue = [];
     sentenceAIPrefetch = null;
@@ -1632,7 +1639,9 @@ export function initQuiz({
 
   function getQuizType() {
     const val = document.querySelector('input[name="quiz-type"]:checked')?.value;
-    if (val === "translate" || val === "grammar") return val;
+    if (val === "translate" || val === "grammar" || val === "comprehension") {
+      return val;
+    }
     return "choice";
   }
 
@@ -1641,12 +1650,16 @@ export function initQuiz({
     const choice = document.querySelector("#quiz-choice-settings");
     const grammar = document.querySelector("#quiz-grammar-settings");
     const translate = document.querySelector("#quiz-translate-settings");
+    const comp = document.querySelector("#quiz-comprehension-settings");
     const wordLevels = document.querySelector("#quiz-word-levels");
     const sentenceRow = document.querySelector("#quiz-sentence-row");
     if (choice) choice.hidden = type !== "choice";
     if (grammar) grammar.hidden = type !== "grammar";
     if (translate) translate.hidden = type !== "translate";
-    if (wordLevels) wordLevels.hidden = type === "grammar";
+    if (comp) comp.hidden = type !== "comprehension";
+    if (wordLevels) {
+      wordLevels.hidden = type === "grammar" || type === "comprehension";
+    }
     if (sentenceRow) sentenceRow.hidden = true;
     const start = document.querySelector("#quiz-start");
     if (start) {
@@ -1655,7 +1668,9 @@ export function initQuiz({
           ? "Start grammar quiz"
           : type === "translate"
             ? "Start AI session"
-            : "Start quiz";
+            : type === "comprehension"
+              ? "Start comprehension quiz"
+              : "Start quiz";
     }
     const err = document.querySelector("#quiz-setup-error");
     if (err) err.textContent = "";
@@ -2130,6 +2145,549 @@ export function initQuiz({
   document
     .querySelector("#translate-settings")
     ?.addEventListener("click", showQuizSetup);
+
+  // ---------- New HSK Reading & Listening Comprehension Quiz ----------
+  const compSpeech = createSpeechPlayer();
+  let compModule = null,
+    compSession = null,
+    compPassageIndex = 0,
+    compRun = 0,
+    compPlaybackRate = 1,
+    compAnswers = [],
+    compPassageHints = [],
+    compPassageStartTime = 0,
+    compPassageRecorded = [],
+    compTotalCorrect = 0,
+    compTotalAnswered = 0,
+    lastCompSettings = null;
+
+  function setCompNotice(text) {
+    if (!compNotice) return;
+    compNotice.textContent = text || "";
+    compNotice.hidden = !text;
+  }
+
+  function readComprehensionSettings() {
+    const section =
+      document.querySelector('input[name="comp-section"]:checked')?.value ===
+      "listening"
+        ? "listening"
+        : "reading";
+    const hskLevel =
+      document.querySelector('input[name="comp-level"]:checked')?.value ||
+      "HSK 2";
+    const passageCount = Math.max(
+      1,
+      Math.min(
+        5,
+        parseInt(document.querySelector("#comp-passage-count")?.value, 10) || 2,
+      ),
+    );
+    return { section, hskLevel, passageCount };
+  }
+
+  function updateCompProgressHeader() {
+    if (!compProgress || !compSession) return;
+    const totalQuestions = compSession.passages.reduce(
+      (sum, p) => sum + p.questions.length,
+      0,
+    );
+    const secLabel =
+      compSession.section === "listening" ? "🎧 Listening" : "📖 Reading";
+    compProgress.textContent = `${secLabel} · ${compSession.level} · Passage ${compPassageIndex + 1}/${compSession.passages.length} · Score: ${compTotalCorrect}/${totalQuestions}`;
+  }
+
+  function clearSpeakingRowHighlights() {
+    compBody
+      ?.querySelectorAll?.(".comp-turn-row.speaking")
+      .forEach((el) => el.classList.remove("speaking"));
+  }
+
+  function playCurrentCompPassage() {
+    if (!compSession) return;
+    const passageObj = compSession.passages[compPassageIndex];
+    if (!passageObj) return;
+    const statusEl = compBody?.querySelector?.("#comp-audio-status");
+    clearSpeakingRowHighlights();
+    if (
+      passageObj.format === "dialogue" &&
+      Array.isArray(passageObj.dialogueTurns) &&
+      passageObj.dialogueTurns.length > 0
+    ) {
+      compSpeech.playDialogue(passageObj.dialogueTurns, statusEl, {
+        playbackRate: compPlaybackRate,
+        onTurnStart: (turnIdx) => {
+          clearSpeakingRowHighlights();
+          compBody
+            ?.querySelector?.(`[data-comp-turn-row="${turnIdx}"]`)
+            ?.classList.add("speaking");
+        },
+        onTurnEnd: () => {
+          clearSpeakingRowHighlights();
+        },
+        onFinish: () => {
+          clearSpeakingRowHighlights();
+        },
+      });
+    } else {
+      compSpeech.playSpeech(passageObj.passage, statusEl, {
+        playbackRate: compPlaybackRate,
+      });
+    }
+  }
+
+  function playSingleCompTurn(turnIdx) {
+    if (!compSession) return;
+    const passageObj = compSession.passages[compPassageIndex];
+    const turn = passageObj?.dialogueTurns?.[turnIdx];
+    if (!turn) return;
+    const statusEl = compBody?.querySelector?.("#comp-audio-status");
+    clearSpeakingRowHighlights();
+    compBody
+      ?.querySelector?.(`[data-comp-turn-row="${turnIdx}"]`)
+      ?.classList.add("speaking");
+    compSpeech.playSpeech(turn.text, statusEl, {
+      playbackRate: compPlaybackRate,
+      gender: turn.gender,
+    });
+  }
+
+  function renderCompPassage({ autoPlay = false } = {}) {
+    if (!compSession || !compBody) return;
+    compSpeech.stopSpeech();
+    const pIdx = compPassageIndex;
+    const passageObj = compSession.passages[pIdx];
+    if (!passageObj) return;
+
+    updateCompProgressHeader();
+    compPassageStartTime = Date.now();
+
+    const isListening = compSession.section === "listening";
+    const isDialogue =
+      passageObj.format === "dialogue" && passageObj.dialogueTurns?.length > 0;
+    const answersForPassage = compAnswers[pIdx] || [];
+    const allAnswered = passageObj.questions.every(
+      (_, qi) => typeof answersForPassage[qi] === "number",
+    );
+    const showTranscript = !isListening || allAnswered;
+
+    const audioBtnLabel = isDialogue
+      ? "🔊 Play dialogue (男 & 女)"
+      : "🔊 Play passage";
+
+    const transcriptInner = isDialogue
+      ? `<div class="comp-dialogue-list">${passageObj.dialogueTurns
+          .map((turn, tIdx) => {
+            const speakerClass = turn.gender === "male" ? "male" : "female";
+            return `<div class="comp-turn-row" data-comp-turn-row="${tIdx}">
+              <span class="comp-speaker-badge ${speakerClass}" lang="zh-Hans">${esc(turn.speaker)}</span>
+              <div class="comp-turn-content">
+                <span class="comp-turn-hanzi" lang="zh-Hans">${esc(turn.text)}</span>
+                ${turn.pinyin ? `<span class="comp-turn-sub" data-comp-pinyin lang="zh-Latn" hidden>${esc(turn.pinyin)}</span>` : ""}
+                ${turn.english ? `<span class="comp-turn-sub" data-comp-english hidden>${esc(turn.english)}</span>` : ""}
+              </div>
+              <button type="button" class="comp-turn-play" data-comp-turn="${tIdx}" aria-label="Play ${esc(turn.speaker)} line">🔊</button>
+            </div>`;
+          })
+          .join("")}</div>`
+      : `<div>
+          <p class="comp-narrative-text" lang="zh-Hans">${esc(passageObj.passage)}</p>
+          ${passageObj.passagePinyin ? `<p class="comp-turn-sub" data-comp-pinyin lang="zh-Latn" hidden>${esc(passageObj.passagePinyin)}</p>` : ""}
+          ${passageObj.passageEnglish ? `<p class="comp-turn-sub" data-comp-english hidden>${esc(passageObj.passageEnglish)}</p>` : ""}
+        </div>`;
+
+    const questionsHtml = passageObj.questions
+      .map((q, qi) => {
+        const chosen = answersForPassage[qi];
+        const isAnswered = typeof chosen === "number";
+        const isCorrect = isAnswered && chosen === q.correctIndex;
+        const trapText =
+          isAnswered && !isCorrect && q.distractorRationale?.[chosen]
+            ? q.distractorRationale[chosen]
+            : "";
+        const typeTag = q.comprehensionTypes?.length
+          ? ` · ${q.comprehensionTypes.join(", ")}`
+          : "";
+
+        return `<div class="comp-q-card" data-comp-q="${qi}">
+          <div class="comp-q-head">
+            <p class="comp-q-title" lang="zh-Hans">${qi + 1}. ${esc(q.question)}</p>
+            ${q.questionPinyin ? `<span class="comp-turn-sub" data-comp-q-sub="${qi}" lang="zh-Latn" ${isAnswered ? "" : "hidden"}>${esc(q.questionPinyin)}</span>` : ""}
+            ${q.questionEnglish ? `<span class="comp-turn-sub" data-comp-q-sub="${qi}" ${isAnswered ? "" : "hidden"}>${esc(q.questionEnglish)}</span>` : ""}
+          </div>
+          <div class="quiz-options">${q.options
+            .map((optText, oi) => {
+              const letter = String.fromCharCode(65 + oi);
+              const py = q.optionsPinyin?.[oi] || "";
+              const en = q.optionsEnglish?.[oi] || "";
+              const detail = [
+                py ? `<span class="quiz-option-pinyin" lang="zh-Latn">${esc(py)}</span>` : "",
+                en ? `<span class="quiz-option-meaning">${esc(en)}</span>` : "",
+              ]
+                .filter(Boolean)
+                .join(" · ");
+              const stateCls = isAnswered
+                ? oi === q.correctIndex
+                  ? " correct revealed"
+                  : oi === chosen
+                    ? " wrong revealed"
+                    : " revealed"
+                : "";
+              return `<button type="button" class="quiz-option${stateCls}" data-comp-opt="${oi}" data-comp-q-idx="${qi}" ${isAnswered ? "disabled" : ""}>
+                <span class="quiz-option-text" lang="zh-Hans">${letter}. ${esc(optText)}</span>
+                ${detail ? `<span class="quiz-option-detail" ${isAnswered ? "" : "hidden"}>${detail}</span>` : ""}
+              </button>`;
+            })
+            .join("")}</div>
+          <div class="comp-explain${isAnswered && !isCorrect ? " wrong" : ""}" data-comp-explain="${qi}" ${isAnswered ? "" : "hidden"}>
+            ${
+              isAnswered
+                ? `<p><strong>${isCorrect ? "✓ Correct!" : `✗ Not quite (Answer: ${String.fromCharCode(65 + q.correctIndex)})`}${esc(typeTag)}</strong></p>
+                   ${trapText ? `<p class="comp-trap-note"><strong>Why ${String.fromCharCode(65 + chosen)} is a trap:</strong> ${esc(trapText)}</p>` : ""}
+                   ${q.solution ? `<p><strong>Explanation:</strong> ${esc(q.solution)}</p>` : ""}`
+                : ""
+            }
+          </div>
+        </div>`;
+      })
+      .join("");
+
+    const isLastPassage = pIdx === compSession.passages.length - 1;
+
+    compBody.innerHTML = `
+      <div class="comp-passage-card">
+        <div class="comp-meta-bar">
+          <span class="comp-badge">${isListening ? "🎧 Listening" : "📖 Reading"}</span>
+          <span class="comp-badge">${esc(compSession.level)}</span>
+          <span class="comp-badge">${isDialogue ? "💬 Dialogue (男 / 女)" : "📄 Narrative"}</span>
+          ${passageObj.theme ? `<span class="comp-badge comp-badge-topic">Topic: ${esc(passageObj.theme)}</span>` : ""}
+        </div>
+        ${passageObj.title && !isListening ? `<h3 class="comp-passage-title" lang="zh-Hans">${esc(passageObj.title)}</h3>` : ""}
+        <div class="comp-audio-bar">
+          <button type="button" class="comp-audio-btn" data-comp-action="play">${audioBtnLabel}</button>
+          <button type="button" class="comp-audio-secondary" data-comp-action="stop">⏹ Stop</button>
+          <button type="button" class="comp-audio-secondary" data-comp-action="speed">${playbackRateLabel(compPlaybackRate)}</button>
+          <span id="comp-audio-status" class="comp-audio-status" role="status" aria-live="polite"></span>
+        </div>
+        <div class="quiz-hints">
+          ${isListening && !allAnswered ? `<button type="button" data-comp-toggle="transcript">Show transcript</button>` : ""}
+          <button type="button" data-comp-toggle="pinyin">Show pinyin</button>
+          <button type="button" data-comp-toggle="english">Show translation</button>
+        </div>
+        <div id="comp-transcript" class="comp-transcript" ${showTranscript ? "" : "hidden"}>
+          ${transcriptInner}
+        </div>
+      </div>
+      <div class="comp-questions-list">${questionsHtml}</div>
+      <p id="comp-word-progress" class="quiz-meta" aria-live="polite"></p>
+      <div id="comp-word-connections" class="review-connections" hidden></div>
+      <div class="comp-nav-bar">
+        <div>
+          ${pIdx > 0 ? `<button type="button" class="comp-audio-secondary" data-comp-action="prev">← Previous passage</button>` : ""}
+        </div>
+        <div>
+          ${
+            !isLastPassage
+              ? `<button type="button" class="comp-audio-btn" data-comp-action="next" ${allAnswered ? "" : "hidden"}>Next passage →</button>`
+              : `<button type="button" class="comp-audio-btn" data-comp-action="new-session" ${allAnswered ? "" : "hidden"}>New random session ↻</button>`
+          }
+        </div>
+      </div>`;
+
+    if (allAnswered) {
+      showCompPassageConnections(passageObj);
+    } else if (autoPlay && isListening) {
+      playCurrentCompPassage();
+    }
+  }
+
+  async function showCompPassageConnections(passageObj) {
+    if (!compModule || !compBody) return;
+    const connEl = compBody.querySelector("#comp-word-connections");
+    if (!connEl) return;
+    const practiced = compModule.extractPassagePracticedWords({
+      passageObj,
+      words: data,
+      hskLevel: compSession?.level || "HSK 2",
+      maxWords: 6,
+    });
+    if (!practiced.length) return;
+    const explorerIndex = await ensureQuizExplorerIndex();
+    if (!compSession || compSession.passages[compPassageIndex] !== passageObj) {
+      return;
+    }
+    renderWordConnectionsReview(connEl, {
+      data,
+      explorerIndex,
+      primaryEntries: practiced,
+      defaultOpen: true,
+      onExploreWord,
+    });
+  }
+
+  function recordCompPassageProgressIfComplete(pIdx) {
+    if (!compSession || !compModule || compPassageRecorded[pIdx]) return;
+    const passageObj = compSession.passages[pIdx];
+    const ans = compAnswers[pIdx] || [];
+    if (
+      !passageObj ||
+      !passageObj.questions.every((_, qi) => typeof ans[qi] === "number")
+    ) {
+      return;
+    }
+    compPassageRecorded[pIdx] = true;
+
+    // Reveal transcript automatically once all questions for a listening passage are answered
+    const transcriptEl = compBody?.querySelector?.("#comp-transcript");
+    if (transcriptEl) transcriptEl.hidden = false;
+    const transcriptBtn = compBody?.querySelector?.(
+      '[data-comp-toggle="transcript"]',
+    );
+    if (transcriptBtn) transcriptBtn.hidden = true;
+    compBody
+      ?.querySelectorAll?.('[data-comp-action="next"], [data-comp-action="new-session"]')
+      .forEach((btn) => {
+        btn.hidden = false;
+      });
+
+    showCompPassageConnections(passageObj);
+
+    const practiced = compModule.extractPassagePracticedWords({
+      passageObj,
+      words: data,
+      hskLevel: compSession.level,
+      maxWords: 6,
+    });
+    if (!practiced.length) return;
+
+    const correctCount = passageObj.questions.filter(
+      (q, qi) => ans[qi] === q.correctIndex,
+    ).length;
+    const allRight = correctCount === passageObj.questions.length;
+    const elapsedSec = Math.max(
+      1,
+      (Date.now() - compPassageStartTime) / 1000 / passageObj.questions.length,
+    );
+    const qScore = quizToQ({
+      correct: allRight,
+      nearMiss: !allRight && correctCount > 0,
+      time: elapsedSec,
+      usedHint: Boolean(compPassageHints[pIdx]),
+      type: "multipleChoice",
+    });
+
+    const progEl = compBody?.querySelector?.("#comp-word-progress");
+    if (progEl) progEl.textContent = "Saving word progress…";
+    const modeTag =
+      compSession.section === "listening"
+        ? "comprehension-listening"
+        : "comprehension-reading";
+
+    Promise.all([
+      ...practiced.map((entry) =>
+        progressStore.record(entry, modeTag, allRight, {
+          qScore,
+          time: elapsedSec,
+          usedHint: Boolean(compPassageHints[pIdx]),
+        }),
+      ),
+      ...practiced.map((entry) =>
+        flashcardStore.record(entry, qScore, { isQuiz: true }),
+      ),
+    ])
+      .then((saved) => {
+        const quizEntries = updateCachedWordProgress(saved, practiced.length);
+        if (
+          compSession &&
+          compSession.passages[compPassageIndex] === passageObj &&
+          progEl
+        ) {
+          progEl.textContent =
+            "Practiced words: " +
+            quizEntries
+              .map((v) => `${v.word} (${v.correct}✓ ${v.incorrect}✗)`)
+              .join(" · ");
+        }
+        quizDbNote.textContent =
+          "Progress is saved on this device. Check Cloud sync for upload status.";
+      })
+      .catch(() => {
+        if (progEl) progEl.textContent = "Could not save progress.";
+      });
+  }
+
+  async function runComprehensionSession(settings) {
+    compSpeech.stopSpeech();
+    const run = ++compRun;
+    quizSetup.hidden = true;
+    quizTest.hidden = true;
+    if (quizGrammar) quizGrammar.hidden = true;
+    if (quizTranslate) quizTranslate.hidden = true;
+    if (quizComprehension) quizComprehension.hidden = false;
+    setCompNotice("");
+    compSession = null;
+    if (compProgress) {
+      compProgress.textContent = `${settings.section === "listening" ? "🎧 Listening" : "📖 Reading"} · ${settings.hskLevel}`;
+    }
+    if (compBody) {
+      compBody.innerHTML = `<div class="translate-loading"><div class="translate-spinner" aria-hidden="true"></div><p>Generating ${esc(settings.passageCount)} ${esc(settings.hskLevel)} ${esc(settings.section)} ${settings.passageCount === 1 ? "passage" : "passages"} with random HSK topics…</p></div>`;
+    }
+
+    try {
+      compModule ||= await import("./comprehension-quiz.mjs");
+      await refreshPriorityMaps();
+      const session = await compModule.generateComprehensionSession({
+        ...settings,
+        words: data,
+        flashcardMap,
+        wordProgressMap,
+      });
+      if (run !== compRun) return;
+      compSession = session;
+      compPassageIndex = 0;
+      compTotalCorrect = 0;
+      compTotalAnswered = 0;
+      compAnswers = session.passages.map((p) =>
+        new Array(p.questions.length).fill(null),
+      );
+      compPassageHints = session.passages.map(() => false);
+      compPassageRecorded = session.passages.map(() => false);
+      setCompNotice(session.notice || "");
+      renderCompPassage({ autoPlay: true });
+    } catch (err) {
+      if (run !== compRun) return;
+      if (compBody) {
+        compBody.innerHTML = `<div class="translate-error"><p class="quiz-feedback">${esc(String(err?.message || err))}</p><div class="translate-nav"><button type="button" class="translate-primary" data-comp-action="new-session">Try again</button></div></div>`;
+      }
+    }
+  }
+
+  function startComprehensionQuiz() {
+    const settings = readComprehensionSettings();
+    lastCompSettings = settings;
+    runComprehensionSession(settings);
+  }
+
+  document
+    .querySelector("#comprehension-settings")
+    ?.addEventListener("click", showQuizSetup);
+
+  compBody?.addEventListener("click", (e) => {
+    const turnBtn = e.target.closest?.("[data-comp-turn]");
+    if (turnBtn) {
+      playSingleCompTurn(Number(turnBtn.dataset.compTurn));
+      return;
+    }
+    const toggleBtn = e.target.closest?.("[data-comp-toggle]");
+    if (toggleBtn && compSession) {
+      const kind = toggleBtn.dataset.compToggle;
+      if (kind === "transcript") {
+        const tr = compBody.querySelector("#comp-transcript");
+        if (tr) {
+          tr.hidden = !tr.hidden;
+          if (!tr.hidden) compPassageHints[compPassageIndex] = true;
+          toggleBtn.textContent = tr.hidden
+            ? "Show transcript"
+            : "Hide transcript";
+        }
+      } else if (kind === "pinyin" || kind === "english") {
+        const tr = compBody.querySelector("#comp-transcript");
+        if (tr && tr.hidden) {
+          tr.hidden = false;
+          compPassageHints[compPassageIndex] = true;
+          const trBtn = compBody.querySelector('[data-comp-toggle="transcript"]');
+          if (trBtn) trBtn.textContent = "Hide transcript";
+        }
+        const attr =
+          kind === "pinyin" ? "[data-comp-pinyin]" : "[data-comp-english]";
+        const els = [...compBody.querySelectorAll(attr)];
+        const nextHidden = els.length ? !els[0].hidden : false;
+        els.forEach((el) => {
+          el.hidden = nextHidden;
+        });
+        if (!nextHidden) compPassageHints[compPassageIndex] = true;
+        toggleBtn.textContent =
+          (nextHidden ? "Show " : "Hide ") +
+          (kind === "pinyin" ? "pinyin" : "translation");
+      }
+      return;
+    }
+    const actionBtn = e.target.closest?.("[data-comp-action]");
+    if (actionBtn) {
+      const act = actionBtn.dataset.compAction;
+      if (act === "play") playCurrentCompPassage();
+      else if (act === "stop") {
+        compSpeech.stopSpeech();
+        clearSpeakingRowHighlights();
+      } else if (act === "speed") {
+        const idx = PLAYBACK_RATES.indexOf(compPlaybackRate);
+        compPlaybackRate = PLAYBACK_RATES[(idx + 1) % PLAYBACK_RATES.length];
+        actionBtn.textContent = playbackRateLabel(compPlaybackRate);
+      } else if (act === "prev" && compPassageIndex > 0) {
+        compPassageIndex--;
+        renderCompPassage({ autoPlay: false });
+      } else if (
+        act === "next" &&
+        compSession &&
+        compPassageIndex < compSession.passages.length - 1
+      ) {
+        compPassageIndex++;
+        renderCompPassage({ autoPlay: true });
+      } else if (act === "new-session") {
+        runComprehensionSession(
+          lastCompSettings || readComprehensionSettings(),
+        );
+      }
+      return;
+    }
+    const optBtn = e.target.closest?.("[data-comp-opt]");
+    if (!optBtn || optBtn.disabled || !compSession) return;
+    const qi = Number(optBtn.dataset.compQIdx);
+    const oi = Number(optBtn.dataset.compOpt);
+    const passageObj = compSession.passages[compPassageIndex];
+    const q = passageObj?.questions?.[qi];
+    if (!q || typeof compAnswers[compPassageIndex]?.[qi] === "number") return;
+
+    compAnswers[compPassageIndex][qi] = oi;
+    compTotalAnswered++;
+    const isCorrect = oi === q.correctIndex;
+    if (isCorrect) compTotalCorrect++;
+    updateCompProgressHeader();
+
+    const qCard = compBody.querySelector(`[data-comp-q="${qi}"]`);
+    qCard?.querySelectorAll("[data-comp-opt]").forEach((btn) => {
+      const bIdx = Number(btn.dataset.compOpt);
+      btn.disabled = true;
+      btn.classList?.add?.("revealed");
+      if (bIdx === q.correctIndex) btn.classList?.add?.("correct");
+      else if (bIdx === oi && !isCorrect) btn.classList?.add?.("wrong");
+      const detailEl = btn.querySelector?.(".quiz-option-detail");
+      if (detailEl) {
+        detailEl.hidden = false;
+        detailEl.removeAttribute?.("hidden");
+      }
+    });
+    qCard?.querySelectorAll(`[data-comp-q-sub="${qi}"]`).forEach((el) => {
+      el.hidden = false;
+    });
+    const explainEl = qCard?.querySelector(`[data-comp-explain="${qi}"]`);
+    if (explainEl) {
+      const trapText =
+        !isCorrect && q.distractorRationale?.[oi]
+          ? q.distractorRationale[oi]
+          : "";
+      const typeTag = q.comprehensionTypes?.length
+        ? ` · ${q.comprehensionTypes.join(", ")}`
+        : "";
+      explainEl.hidden = false;
+      if (!isCorrect) explainEl.classList?.add?.("wrong");
+      explainEl.innerHTML = `<p><strong>${isCorrect ? "✓ Correct!" : `✗ Not quite (Answer: ${String.fromCharCode(65 + q.correctIndex)})`}${esc(typeTag)}</strong></p>
+        ${trapText ? `<p class="comp-trap-note"><strong>Why ${String.fromCharCode(65 + oi)} is a trap:</strong> ${esc(trapText)}</p>` : ""}
+        ${q.solution ? `<p><strong>Explanation:</strong> ${esc(q.solution)}</p>` : ""}`;
+    }
+
+    recordCompPassageProgressIfComplete(compPassageIndex);
+  });
   document.querySelector("#translate-mode-all")?.addEventListener("click", () => {
     document
       .querySelectorAll('input[name="translate-direction"]')
@@ -2167,6 +2725,7 @@ export function initQuiz({
     cleanupTranslateAudio();
     grammarSpeech.stopSpeech();
     sentenceAISpeech.stopSpeech();
+    compSpeech.stopSpeech();
     quizOverlay.hidden = true;
     document.body.classList.remove("quiz-active");
     network?.redraw();
@@ -2216,6 +2775,10 @@ export function initQuiz({
     }
     if (quizType === "translate") {
       startTranslationSession();
+      return;
+    }
+    if (quizType === "comprehension") {
+      startComprehensionQuiz();
       return;
     }
     const modes = getSelectedModes();
