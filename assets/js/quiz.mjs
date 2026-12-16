@@ -2481,7 +2481,7 @@ export function initQuiz({
       data,
       explorerIndex,
       primaryEntries: practiced,
-      defaultOpen: true,
+      defaultOpen: false,
       onExploreWord,
     });
   }
