@@ -212,6 +212,9 @@ export function flashcardCandidates(
     if (!levels.has(entry[4]) || seen.has(key)) return false;
     seen.add(key);
     const previous = progress.get(key);
+    if (scope === "due-only") {
+      return Boolean(previous && previous.dueAt <= now);
+    }
     return scope === "all" || !previous || previous.dueAt <= now;
   });
   return prioritizeFlashcards(matched, progress, now, { shuffleNew: false });

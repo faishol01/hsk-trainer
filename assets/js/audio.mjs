@@ -230,7 +230,8 @@ export function createSpeechPlayer({
   maxCache = 50,
 } = {}) {
   let speechAudio = null,
-    speechRequest = 0;
+    speechRequest = 0,
+    cancelActiveWait = null;
   const cache = new Map();
 
   function setStatus(status, message) {
@@ -250,6 +251,11 @@ export function createSpeechPlayer({
 
   function stopSpeech() {
     speechRequest++;
+    if (cancelActiveWait) {
+      const fn = cancelActiveWait;
+      cancelActiveWait = null;
+      fn();
+    }
     if (speechAudio) {
       speechAudio.pause?.();
       speechAudio.removeAttribute?.("src");
@@ -395,11 +401,12 @@ export function createSpeechPlayer({
         onStart: () => {
           if (request === speechRequest) {
             const badge =
-              speakerGender === "male"
+              turn?.statusLabel ||
+              (speakerGender === "male"
                 ? "男 speaking…"
                 : speakerGender === "female"
                   ? "女 speaking…"
-                  : "Playing…";
+                  : "Playing…");
             setStatus(status, badge);
           }
         },
@@ -424,6 +431,43 @@ export function createSpeechPlayer({
           onDone: done,
         });
       }
+    });
+  }
+
+  function waitCancellablePause(durationMs, status, request, nextTurn) {
+    return new Promise((resolve) => {
+      if (durationMs <= 0 || request !== speechRequest) {
+        resolve(request === speechRequest);
+        return;
+      }
+      const endAt = Date.now() + durationMs;
+      let timer = null;
+      let tickInterval = null;
+      const label = nextTurn?.pauseLabel || "Next question";
+
+      const updateCountdown = () => {
+        if (request !== speechRequest) return;
+        const secsLeft = Math.max(1, Math.ceil((endAt - Date.now()) / 1000));
+        setStatus(status, `${label} in ${secsLeft}s…`);
+      };
+
+      const cleanup = (ok) => {
+        if (timer) clearTimeout(timer);
+        if (tickInterval) clearInterval(tickInterval);
+        timer = null;
+        tickInterval = null;
+        if (cancelActiveWait === onCancel) cancelActiveWait = null;
+        resolve(ok);
+      };
+
+      const onCancel = () => cleanup(false);
+      cancelActiveWait = onCancel;
+
+      if (durationMs >= 2000) {
+        updateCountdown();
+        tickInterval = setInterval(updateCountdown, 1000);
+      }
+      timer = setTimeout(() => cleanup(request === speechRequest), durationMs);
     });
   }
 
@@ -463,8 +507,24 @@ export function createSpeechPlayer({
         onFinish?.({ completed: false, cancelled: false, errorTurn: i });
         return false;
       }
-      if (i < turns.length - 1 && pauseMs > 0) {
-        await new Promise((r) => setTimeout(r, pauseMs));
+      if (i < turns.length - 1) {
+        const nextTurn = turns[i + 1];
+        const nextPause =
+          typeof nextTurn?.pauseBeforeMs === "number"
+            ? nextTurn.pauseBeforeMs
+            : pauseMs;
+        if (nextPause > 0) {
+          const waited = await waitCancellablePause(
+            nextPause,
+            status,
+            request,
+            nextTurn,
+          );
+          if (!waited || request !== speechRequest) {
+            onFinish?.({ completed: false, cancelled: true });
+            return false;
+          }
+        }
       }
     }
 

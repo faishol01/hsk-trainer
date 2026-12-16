@@ -154,6 +154,13 @@ test('prioritizeFlashcards puts due cards first ordered by overdueness before ne
   const levels = new Set([e1[4], e2[4], e3[4], e4[4]]);
   const candidates = flashcardCandidates([e3, e4, e2, e1], progress, levels, 'due', now);
   assert.deepEqual(candidates, [e1, e2, e3]);
+
+  // When filtered with scope 'due-only', flashcardCandidates excludes new cards (e3) and future cards (e4), returning only [e1, e2]
+  const dueOnly = flashcardCandidates([e3, e4, e2, e1], progress, levels, 'due-only', now);
+  assert.deepEqual(dueOnly, [e1, e2]);
+
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.match(html, /<option value="due-only">Only due cards<\/option>/);
 });
 
 test('quiz setup provides 3-tab menu, vocabulary modes including AI sentence blanks, and text answer toggle', () => {

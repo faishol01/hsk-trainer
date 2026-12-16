@@ -2199,28 +2199,35 @@ export function initQuiz({
 
   function clearSpeakingRowHighlights() {
     compBody
-      ?.querySelectorAll?.(".comp-turn-row.speaking")
+      ?.querySelectorAll?.(".comp-turn-row.speaking, .comp-q-card.speaking")
       .forEach((el) => el.classList.remove("speaking"));
   }
 
   function playCurrentCompPassage() {
-    if (!compSession) return;
+    if (!compSession || !compModule) return;
     const passageObj = compSession.passages[compPassageIndex];
     if (!passageObj) return;
     const statusEl = compBody?.querySelector?.("#comp-audio-status");
+    const isListening = compSession.section === "listening";
     clearSpeakingRowHighlights();
-    if (
-      passageObj.format === "dialogue" &&
-      Array.isArray(passageObj.dialogueTurns) &&
-      passageObj.dialogueTurns.length > 0
-    ) {
-      compSpeech.playDialogue(passageObj.dialogueTurns, statusEl, {
+
+    const sequence = compModule.buildListeningAudioSequence(passageObj, {
+      includeQuestions: isListening,
+    });
+    if (sequence.length > 0) {
+      compSpeech.playDialogue(sequence, statusEl, {
         playbackRate: compPlaybackRate,
-        onTurnStart: (turnIdx) => {
+        onTurnStart: (_, seg) => {
           clearSpeakingRowHighlights();
-          compBody
-            ?.querySelector?.(`[data-comp-turn-row="${turnIdx}"]`)
-            ?.classList.add("speaking");
+          if (seg?.kind === "dialogue-turn") {
+            compBody
+              ?.querySelector?.(`[data-comp-turn-row="${seg.turnIndex}"]`)
+              ?.classList.add("speaking");
+          } else if (seg?.kind === "question") {
+            compBody
+              ?.querySelector?.(`[data-comp-q="${seg.questionIndex}"]`)
+              ?.classList.add("speaking");
+          }
         },
         onTurnEnd: () => {
           clearSpeakingRowHighlights();
@@ -2234,6 +2241,42 @@ export function initQuiz({
         playbackRate: compPlaybackRate,
       });
     }
+  }
+
+  function playSingleCompQuestion(qIdx) {
+    if (!compSession || !compModule) return;
+    const passageObj = compSession.passages[compPassageIndex];
+    const q = passageObj?.questions?.[qIdx];
+    if (!q) return;
+    const spoken = compModule.formatSpokenQuestionText(
+      q.question,
+      qIdx,
+      passageObj.questions.length,
+    );
+    if (!spoken) return;
+    const statusEl = compBody?.querySelector?.("#comp-audio-status");
+    clearSpeakingRowHighlights();
+    compBody
+      ?.querySelector?.(`[data-comp-q="${qIdx}"]`)
+      ?.classList.add("speaking");
+    compSpeech.playDialogue(
+      [
+        {
+          kind: "question",
+          questionIndex: qIdx,
+          speaker: "问",
+          gender: null,
+          text: spoken,
+          statusLabel: `Question ${qIdx + 1} playing…`,
+        },
+      ],
+      statusEl,
+      {
+        playbackRate: compPlaybackRate,
+        pauseMs: 0,
+        onFinish: () => clearSpeakingRowHighlights(),
+      },
+    );
   }
 
   function playSingleCompTurn(turnIdx) {
@@ -2271,9 +2314,13 @@ export function initQuiz({
     );
     const showTranscript = !isListening || allAnswered;
 
-    const audioBtnLabel = isDialogue
-      ? "🔊 Play dialogue (男 & 女)"
-      : "🔊 Play passage";
+    const audioBtnLabel = isListening
+      ? isDialogue
+        ? "🔊 Play dialogue & questions"
+        : "🔊 Play passage & questions"
+      : isDialogue
+        ? "🔊 Play dialogue (男 & 女)"
+        : "🔊 Play passage";
 
     const transcriptInner = isDialogue
       ? `<div class="comp-dialogue-list">${passageObj.dialogueTurns
@@ -2309,9 +2356,23 @@ export function initQuiz({
           ? ` · ${q.comprehensionTypes.join(", ")}`
           : "";
 
+        const showQuestionText = !isListening || isAnswered;
         return `<div class="comp-q-card" data-comp-q="${qi}">
           <div class="comp-q-head">
-            <p class="comp-q-title" lang="zh-Hans">${qi + 1}. ${esc(q.question)}</p>
+            <div class="comp-q-bar">
+              ${
+                isListening
+                  ? `<button type="button" class="comp-q-audio-btn" data-comp-play-q="${qi}">🔊 Play question ${qi + 1}</button>
+                     ${!isAnswered ? `<button type="button" class="comp-q-text-toggle" data-comp-toggle-q="${qi}">Show question text</button>` : ""}`
+                  : `<p class="comp-q-title" data-comp-q-text="${qi}" lang="zh-Hans">${qi + 1}. ${esc(q.question)}</p>
+                     <button type="button" class="comp-turn-play" data-comp-play-q="${qi}" aria-label="Play question ${qi + 1}">🔊</button>`
+              }
+            </div>
+            ${
+              isListening
+                ? `<p class="comp-q-title" data-comp-q-text="${qi}" lang="zh-Hans" ${showQuestionText ? "" : "hidden"}>${qi + 1}. ${esc(q.question)}</p>`
+                : ""
+            }
             ${q.questionPinyin ? `<span class="comp-turn-sub" data-comp-q-sub="${qi}" lang="zh-Latn" ${isAnswered ? "" : "hidden"}>${esc(q.questionPinyin)}</span>` : ""}
             ${q.questionEnglish ? `<span class="comp-turn-sub" data-comp-q-sub="${qi}" ${isAnswered ? "" : "hidden"}>${esc(q.questionEnglish)}</span>` : ""}
           </div>
@@ -2573,6 +2634,24 @@ export function initQuiz({
     ?.addEventListener("click", showQuizSetup);
 
   compBody?.addEventListener("click", (e) => {
+    const playQBtn = e.target.closest?.("[data-comp-play-q]");
+    if (playQBtn) {
+      playSingleCompQuestion(Number(playQBtn.dataset.compPlayQ));
+      return;
+    }
+    const toggleQBtn = e.target.closest?.("[data-comp-toggle-q]");
+    if (toggleQBtn && compSession) {
+      const qi = Number(toggleQBtn.dataset.compToggleQ);
+      const qTextEl = compBody.querySelector(`[data-comp-q-text="${qi}"]`);
+      if (qTextEl) {
+        qTextEl.hidden = !qTextEl.hidden;
+        if (!qTextEl.hidden) compPassageHints[compPassageIndex] = true;
+        toggleQBtn.textContent = qTextEl.hidden
+          ? "Show question text"
+          : "Hide question text";
+      }
+      return;
+    }
     const turnBtn = e.target.closest?.("[data-comp-turn]");
     if (turnBtn) {
       playSingleCompTurn(Number(turnBtn.dataset.compTurn));
@@ -2667,9 +2746,11 @@ export function initQuiz({
         detailEl.removeAttribute?.("hidden");
       }
     });
-    qCard?.querySelectorAll(`[data-comp-q-sub="${qi}"]`).forEach((el) => {
+    qCard?.querySelectorAll(`[data-comp-q-text="${qi}"], [data-comp-q-sub="${qi}"]`).forEach((el) => {
       el.hidden = false;
     });
+    const qToggleBtn = qCard?.querySelector(`[data-comp-toggle-q="${qi}"]`);
+    if (qToggleBtn) qToggleBtn.hidden = true;
     const explainEl = qCard?.querySelector(`[data-comp-explain="${qi}"]`);
     if (explainEl) {
       const trapText =

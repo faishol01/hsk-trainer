@@ -799,12 +799,64 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.comp-q-card.speaking {
+  border-color: #287f50;
+  box-shadow: 0 0 0 2px #287f5024;
 }
 
 .comp-q-head {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 5px;
+}
+
+.comp-q-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.comp-q-audio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #bcd8c3;
+  background: #eef8f0;
+  color: #1f5c3a;
+  border-radius: 8px;
+  padding: 5px 11px;
+  font-size: 12.5px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.comp-q-audio-btn:hover {
+  background: #dff1e3;
+  border-color: #8cc29b;
+}
+
+.comp-q-text-toggle {
+  border: 1px solid #d4e3d7;
+  background: #fbfdfb;
+  color: #366447;
+  border-radius: 7px;
+  padding: 4px 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.comp-q-text-toggle:hover {
+  background: #eaf4ec;
+}
+
+.comp-q-text-toggle[hidden],
+.comp-q-title[hidden] {
+  display: none !important;
 }
 
 .comp-q-title {

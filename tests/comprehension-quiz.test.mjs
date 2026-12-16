@@ -8,6 +8,9 @@ import {
   pickRandomComprehensionConfig,
   buildComprehensionPrompt,
   parseDialogueTurns,
+  formatSpokenQuestionText,
+  buildListeningAudioSequence,
+  LISTENING_QUESTION_DELAY_MS,
   normalizeComprehensionSession,
   generateComprehensionSession,
   extractPassagePracticedWords,
@@ -217,4 +220,54 @@ test("generateComprehensionSession loads topics.csv, calls AI or curated fallbac
   for (const p of fallbackSession.passages) {
     assert.ok(p.questions.every((q) => q.options.length === 4));
   }
+});
+
+test("listening comprehension formats and appends spoken questions after dialogue or narrative audio", () => {
+  assert.equal(
+    formatSpokenQuestionText("男的需要先做什么？", 0, 1),
+    "问：男的需要先做什么？",
+  );
+  assert.equal(
+    formatSpokenQuestionText("小李最晚几点要从家出发？", 0, 2),
+    "第一题：小李最晚几点要从家出发？",
+  );
+  assert.equal(
+    formatSpokenQuestionText("小李大概几点能到家？", 1, 2),
+    "第二题：小李大概几点能到家？",
+  );
+
+  const parsed = parseDialogueTurns(
+    "男：周末去科技馆坐地铁方便吗？\n女：地铁站离得远，坐十二路公交车能直接到门口。",
+  );
+  const passageObj = {
+    format: "dialogue",
+    passage: "男：...\n女：...",
+    dialogueTurns: parsed.turns,
+    questions: [
+      { question: "女的建议怎么去科技馆？" },
+      { question: "他们坐几路公交车？" },
+    ],
+  };
+
+  const listeningSeq = buildListeningAudioSequence(passageObj, {
+    includeQuestions: true,
+  });
+  assert.equal(LISTENING_QUESTION_DELAY_MS, 10000);
+  assert.equal(listeningSeq.length, 4);
+  assert.deepEqual(
+    listeningSeq.map((s) => [s.kind, s.gender, s.text]),
+    [
+      ["dialogue-turn", "male", "周末去科技馆坐地铁方便吗？"],
+      ["dialogue-turn", "female", "地铁站离得远，坐十二路公交车能直接到门口。"],
+      ["question", null, "第一题：女的建议怎么去科技馆？"],
+      ["question", null, "第二题：他们坐几路公交车？"],
+    ],
+  );
+  assert.equal(listeningSeq[2].pauseBeforeMs, 520, "short transition before first question");
+  assert.equal(listeningSeq[3].pauseBeforeMs, 10000, "10-second delay between questions");
+
+  const readingSeq = buildListeningAudioSequence(passageObj, {
+    includeQuestions: false,
+  });
+  assert.equal(readingSeq.length, 2);
 });

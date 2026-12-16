@@ -108,7 +108,9 @@ export function initFlashcards(
         : `${selected.length} words selected | ${newCount} new | ${dueCount} due | ${candidates.length} available for review` +
           (candidates.length
             ? ""
-            : ". Nothing is due. Choose all cards to practice now.");
+            : el("scope").value === "due-only" && newCount > 0
+              ? ". No cards are due right now. Choose New and due cards or All cards to practice."
+              : ". Nothing is due. Choose all cards to practice now.");
   }
   function showSetup() {
     clearConnectionsPanel();

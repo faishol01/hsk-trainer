@@ -210,4 +210,21 @@ test("male and female dialogue voice selection picks Yunxi/Xiaoxiao voices (or p
   assert.equal(spokenUtterances[1].text, "好的，给您。");
   assert.equal(spokenUtterances[1].voice.name, "Microsoft Yunxi Online (Natural)");
   assert.deepEqual(turnEvents, ["start:0:女", "end:0:女", "start:1:男", "end:1:男"]);
+
+  // 10-second inter-question pause displays countdown and cancels immediately when stopSpeech() runs
+  const startMs = Date.now();
+  const delayedPromise = player.playDialogue(
+    [
+      { speaker: "问", text: "第一题：男的去哪儿？" },
+      { speaker: "问", text: "第二题：几点出发？", pauseBeforeMs: 10000, pauseLabel: "Question 2" },
+    ],
+    status,
+    { pauseMs: 0 },
+  );
+  await new Promise((r) => setTimeout(r, 15));
+  assert.match(status.textContent, /Question 2 in \d+s…/);
+  player.stopSpeech();
+  const delayedDone = await delayedPromise;
+  assert.equal(delayedDone, false);
+  assert.ok(Date.now() - startMs < 2000, "stopSpeech cancels 10s inter-question delay immediately");
 });

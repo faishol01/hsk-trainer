@@ -515,6 +515,93 @@ export function parseDialogueTurns(
   };
 }
 
+const CHINESE_QUESTION_NUMERALS = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"];
+
+/**
+ * Formats a question string as spoken HSK Listening exam audio
+ * (e.g. `"问：男的需要先做什么？"` for 1 question, or `"第一题：..."`, `"第二题：..."` for 2+).
+ */
+export function formatSpokenQuestionText(
+  questionText = "",
+  questionIndex = 0,
+  totalQuestions = 1,
+) {
+  const clean = String(questionText || "")
+    .replace(/^\s*(?:问|问题|第[一二三四五六七八九十\d]+题)\s*[：:]\s*/, "")
+    .trim();
+  if (!clean) return "";
+  if (totalQuestions <= 1) return `问：${clean}`;
+  const ord =
+    CHINESE_QUESTION_NUMERALS[questionIndex] || String(questionIndex + 1);
+  return `第${ord}题：${clean}`;
+}
+
+export const LISTENING_QUESTION_DELAY_MS = 10000;
+
+/**
+ * Builds the full ordered listening audio sequence for a passage:
+ * 1. Dialogue turns (`男` in male voice, `女` in female voice) OR narrative passage,
+ * 2. Followed (when `includeQuestions` is true) by each spoken question (`问：...` / `第一题：...`),
+ *    with a 10-second (`LISTENING_QUESTION_DELAY_MS`) pause between questions.
+ */
+export function buildListeningAudioSequence(
+  passageObj,
+  {
+    includeQuestions = true,
+    beforeFirstQuestionPauseMs = 1000,
+    betweenQuestionsPauseMs = LISTENING_QUESTION_DELAY_MS,
+  } = {},
+) {
+  if (!passageObj) return [];
+  const segments = [];
+  const isDialogue =
+    passageObj.format === "dialogue" &&
+    Array.isArray(passageObj.dialogueTurns) &&
+    passageObj.dialogueTurns.length > 0;
+
+  if (isDialogue) {
+    passageObj.dialogueTurns.forEach((turn, idx) => {
+      segments.push({
+        kind: "dialogue-turn",
+        turnIndex: idx,
+        speaker: turn.speaker,
+        gender: turn.gender,
+        text: turn.text,
+        statusLabel: `${turn.speaker} speaking…`,
+      });
+    });
+  } else if (passageObj.passage) {
+    segments.push({
+      kind: "passage",
+      speaker: "短文",
+      gender: null,
+      text: passageObj.passage,
+      statusLabel: "Passage playing…",
+    });
+  }
+
+  if (includeQuestions && Array.isArray(passageObj.questions)) {
+    const total = passageObj.questions.length;
+    passageObj.questions.forEach((q, qi) => {
+      const spokenText = formatSpokenQuestionText(q?.question, qi, total);
+      if (!spokenText) return;
+      segments.push({
+        kind: "question",
+        questionIndex: qi,
+        speaker: "问",
+        gender: null,
+        text: spokenText,
+        pauseBeforeMs:
+          qi === 0 ? beforeFirstQuestionPauseMs : betweenQuestionsPauseMs,
+        pauseLabel: `Question ${qi + 1}`,
+        statusLabel: `Question ${qi + 1} playing…`,
+      });
+    });
+  }
+
+  return segments;
+}
+
 const NUMERIC_OR_TIME_OPT_RE =
   /^[零一二两三四五六七八九十百千万半点分块元张个件本岁天号月年\d:：]+/;
 
