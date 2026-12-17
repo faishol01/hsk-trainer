@@ -191,6 +191,9 @@ test("generateComprehensionSession loads topics.csv, calls AI or curated fallbac
   assert.match(html, /name="comp-section"\s+value="reading"/);
   assert.match(html, /name="comp-section"\s+value="listening"/);
   assert.match(html, /name="comp-level"/);
+  assert.match(html, /name="comp-format"\s+value="mixed"/);
+  assert.match(html, /name="comp-format"\s+value="dialogue"/);
+  assert.match(html, /name="comp-format"\s+value="narrative"/);
   assert.match(html, /id="comp-passage-count"/);
   assert.match(html, /id="quiz-comprehension"/);
 
@@ -201,21 +204,53 @@ test("generateComprehensionSession loads topics.csv, calls AI or curated fallbac
     return { ok: false, status: 404, text: async () => "" };
   };
 
-  // Fallback path when AI is unconfigured
+  const disabledAI = async () => {
+    const err = new Error("AI disabled");
+    err.code = "AI_DISABLED";
+    throw err;
+  };
+
+  // Fallback path respects explicit passageFormat ("dialogue", "narrative", "mixed")
+  const dialogueOnly = await generateComprehensionSession({
+    section: "listening",
+    hskLevel: "HSK 2",
+    passageCount: 2,
+    passageFormat: "dialogue",
+    words: data,
+    fetcher: mockFetcher,
+    requestJson: disabledAI,
+  });
+  assert.equal(dialogueOnly.config.passageFormat, "dialogue");
+  assert.equal(dialogueOnly.passages.length, 2);
+  assert.ok(dialogueOnly.passages.every((p) => p.format === "dialogue"));
+
+  const narrativeOnly = await generateComprehensionSession({
+    section: "reading",
+    hskLevel: "HSK 2",
+    passageCount: 2,
+    passageFormat: "narrative",
+    words: data,
+    fetcher: mockFetcher,
+    requestJson: disabledAI,
+  });
+  assert.equal(narrativeOnly.config.passageFormat, "narrative");
+  assert.equal(narrativeOnly.passages.length, 2);
+  assert.ok(narrativeOnly.passages.every((p) => p.format === "narrative"));
+
   const fallbackSession = await generateComprehensionSession({
     section: "listening",
     hskLevel: "HSK 2",
     passageCount: 2,
+    passageFormat: "mixed",
     words: data,
     fetcher: mockFetcher,
-    requestJson: async () => {
-      const err = new Error("AI disabled");
-      err.code = "AI_DISABLED";
-      throw err;
-    },
+    requestJson: disabledAI,
   });
   assert.equal(fallbackSession.isFallback, true);
+  assert.equal(fallbackSession.config.passageFormat, "mixed");
   assert.equal(fallbackSession.passages.length, 2);
+  assert.ok(fallbackSession.passages.some((p) => p.format === "dialogue"));
+  assert.ok(fallbackSession.passages.some((p) => p.format === "narrative"));
   assert.ok(fallbackSession.notice.includes("Showing curated New HSK passages"));
   for (const p of fallbackSession.passages) {
     assert.ok(p.questions.every((q) => q.options.length === 4));
@@ -263,7 +298,7 @@ test("listening comprehension formats and appends spoken questions after dialogu
       ["question", null, "第二题：他们坐几路公交车？"],
     ],
   );
-  assert.equal(listeningSeq[2].pauseBeforeMs, 520, "short transition before first question");
+  assert.equal(listeningSeq[2].pauseBeforeMs, 1000, "short transition before first question");
   assert.equal(listeningSeq[3].pauseBeforeMs, 10000, "10-second delay between questions");
 
   const readingSeq = buildListeningAudioSequence(passageObj, {

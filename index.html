@@ -970,6 +970,21 @@
               <label><input type="radio" name="comp-level" class="comp-level" value="HSK 5" /> HSK 5</label>
               <label><input type="radio" name="comp-level" class="comp-level" value="HSK 6" /> HSK 6</label>
             </fieldset>
+            <div class="quiz-answer-format" role="radiogroup" aria-label="Passage format">
+              <span class="quiz-answer-format-label">Passage format:</span>
+              <label class="quiz-format-pill">
+                <input type="radio" name="comp-format" value="mixed" checked />
+                <span>Mix</span>
+              </label>
+              <label class="quiz-format-pill">
+                <input type="radio" name="comp-format" value="dialogue" />
+                <span>💬 Dialogue (男 / 女)</span>
+              </label>
+              <label class="quiz-format-pill">
+                <input type="radio" name="comp-format" value="narrative" />
+                <span>📄 Narrative</span>
+              </label>
+            </div>
             <label class="quiz-translate-count" for="comp-passage-count">
               Passage count
               <select id="comp-passage-count">
@@ -980,8 +995,7 @@
               </select>
             </label>
             <p class="quiz-meta">
-              Topics (from official HSK level topics), passage format (narrative or 男/女 dialogue),
-              target vocabulary, and questions per passage are chosen randomly.
+              Topics (from official HSK level topics), target vocabulary, and questions per passage are chosen randomly.
             </p>
           </div>
           <fieldset id="quiz-word-levels" class="quiz-levels">

@@ -167,6 +167,7 @@ export function pickRandomComprehensionConfig({
   section = "reading",
   hskLevel = "HSK 2",
   passageCount = 2,
+  passageFormat: requestedFormat = null,
   topics = [],
   words = [],
   flashcardMap = null,
@@ -195,9 +196,19 @@ export function pickRandomComprehensionConfig({
           .map((t, idx) => `Passage ${idx + 1}: ${t.label}`)
           .join("\n");
 
-  // 2. Random passageFormat ("narrative" | "dialogue" | "mixed")
+  // 2. Passage format ("narrative" | "dialogue" | "mixed") — honors user selection or randomizes when omitted
+  const normReqFmt = String(requestedFormat || "").trim().toLowerCase();
   let passageFormat;
-  if (resolvedPassageCount === 1) {
+  if (normReqFmt === "dialogue" || normReqFmt === "narrative") {
+    passageFormat = normReqFmt;
+  } else if (normReqFmt === "mixed" || normReqFmt === "mix") {
+    if (resolvedPassageCount === 1) {
+      const dialogueProb = resolvedSection === "listening" ? 0.6 : 0.5;
+      passageFormat = rng() < dialogueProb ? "dialogue" : "narrative";
+    } else {
+      passageFormat = "mixed";
+    }
+  } else if (resolvedPassageCount === 1) {
     const dialogueProb = resolvedSection === "listening" ? 0.6 : 0.5;
     passageFormat = rng() < dialogueProb ? "dialogue" : "narrative";
   } else {
@@ -1050,21 +1061,35 @@ export function buildFallbackComprehensionSession(
   { notice = "", rng = Math.random } = {},
 ) {
   const lvl = config?.levelNum || 2;
-  const matching = CURATED_FALLBACK_BANK.filter(
+  const reqFmt = config?.passageFormat;
+  const byFormat =
+    reqFmt === "dialogue" || reqFmt === "narrative"
+      ? CURATED_FALLBACK_BANK.filter((p) => p.format === reqFmt)
+      : CURATED_FALLBACK_BANK;
+  const baseBank = byFormat.length ? byFormat : CURATED_FALLBACK_BANK;
+  const matching = baseBank.filter(
     (p) => lvl >= p.minLevel && lvl <= p.maxLevel,
   );
-  const pool = matching.length ? matching : CURATED_FALLBACK_BANK;
+  const pool = matching.length ? matching : baseBank;
   const ordered = shuffled(pool, rng);
+  const needed = config?.passageCount || 1;
   const picked = [];
-  while (picked.length < (config?.passageCount || 1)) {
-    const base = ordered[picked.length % ordered.length];
-    picked.push({
-      ...base,
-      theme: config?.topics?.[picked.length]?.label || base.theme,
-    });
+  if (reqFmt === "mixed" && needed >= 2) {
+    const firstDialogue = ordered.find((p) => p.format === "dialogue");
+    const firstNarrative = ordered.find((p) => p.format === "narrative");
+    if (firstDialogue) picked.push(firstDialogue);
+    if (firstNarrative) picked.push(firstNarrative);
   }
+  while (picked.length < needed) {
+    const base = ordered[picked.length % ordered.length];
+    picked.push(base);
+  }
+  const themedPassages = picked.slice(0, needed).map((base, idx) => ({
+    ...base,
+    theme: config?.topics?.[idx]?.label || base.theme,
+  }));
   const normalized = normalizeComprehensionSession(
-    { passages: picked },
+    { passages: themedPassages },
     config,
     { rng },
   );
@@ -1075,13 +1100,14 @@ export function buildFallbackComprehensionSession(
 
 /**
  * Generates a full New HSK Reading or Listening Comprehension quiz session.
- * User supplies ONLY `{ section, hskLevel, passageCount }`; topics (from `data/topics.csv`),
- * passage format, target vocabulary, and questions per passage are randomized automatically.
+ * User supplies `{ section, hskLevel, passageCount, passageFormat }`; topics (from `data/topics.csv`),
+ * target vocabulary, and questions per passage are randomized automatically.
  */
 export async function generateComprehensionSession({
   section = "reading",
   hskLevel = "HSK 2",
   passageCount = 2,
+  passageFormat = null,
   words = [],
   flashcardMap = null,
   wordProgressMap = null,
@@ -1096,6 +1122,7 @@ export async function generateComprehensionSession({
     section,
     hskLevel,
     passageCount,
+    passageFormat,
     topics,
     words,
     flashcardMap,

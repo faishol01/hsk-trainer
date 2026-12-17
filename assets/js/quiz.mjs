@@ -2176,6 +2176,13 @@ export function initQuiz({
     const hskLevel =
       document.querySelector('input[name="comp-level"]:checked')?.value ||
       "HSK 2";
+    const rawFormat =
+      document.querySelector('input[name="comp-format"]:checked')?.value ||
+      "mixed";
+    const passageFormat =
+      rawFormat === "dialogue" || rawFormat === "narrative"
+        ? rawFormat
+        : "mixed";
     const passageCount = Math.max(
       1,
       Math.min(
@@ -2183,7 +2190,7 @@ export function initQuiz({
         parseInt(document.querySelector("#comp-passage-count")?.value, 10) || 2,
       ),
     );
-    return { section, hskLevel, passageCount };
+    return { section, hskLevel, passageCount, passageFormat };
   }
 
   function updateCompProgressHeader() {
