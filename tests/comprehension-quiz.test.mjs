@@ -306,3 +306,42 @@ test("listening comprehension formats and appends spoken questions after dialogu
   });
   assert.equal(readingSeq.length, 2);
 });
+
+test("buildComprehensionPrompt adapts to narrative vs dialogue in listening mode", () => {
+  const base = {
+    section: "listening",
+    hskLevel: "HSK 2",
+    theme: "日常生活 > 交通：坐公交车",
+    passageCount: 2,
+    questionsPerPassage: 2,
+    targetWordsText: "方便, 公交车",
+    allowedWordsText: "方便, 公交车, 地铁",
+  };
+
+  const narrativePrompt = buildComprehensionPrompt({
+    ...base,
+    passageFormat: "narrative",
+  });
+  assert.match(narrativePrompt, /STRICT FORMAT REQUIREMENT — "narrative" ONLY/);
+  assert.match(narrativePrompt, /"format": "narrative"/);
+  assert.match(narrativePrompt, /single-speaker spoken short passage/);
+  assert.doesNotMatch(narrativePrompt, /### 3b\. Dialogue Rules/);
+  assert.doesNotMatch(narrativePrompt, /"format": "narrative \| dialogue"/);
+  assert.doesNotMatch(narrativePrompt, /男的需要先做什么/);
+
+  const dialoguePrompt = buildComprehensionPrompt({
+    ...base,
+    passageFormat: "dialogue",
+  });
+  assert.match(dialoguePrompt, /STRICT FORMAT REQUIREMENT — "dialogue" ONLY/);
+  assert.match(dialoguePrompt, /### 3b\. Dialogue Rules/);
+  assert.match(dialoguePrompt, /"format": "dialogue"/);
+
+  const mixedPrompt = buildComprehensionPrompt({
+    ...base,
+    passageFormat: "mixed",
+  });
+  assert.match(mixedPrompt, /Format selection \("mixed"\)/);
+  assert.match(mixedPrompt, /### 3b\. Dialogue Rules/);
+  assert.match(mixedPrompt, /"format": "narrative \| dialogue"/);
+});

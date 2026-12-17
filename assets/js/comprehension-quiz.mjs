@@ -309,6 +309,108 @@ export function buildComprehensionPrompt(config) {
     allowedWordsText,
   } = config;
 
+  const isNarrativeOnly = passageFormat === "narrative";
+  const isDialogueOnly = passageFormat === "dialogue";
+
+  const sectionDesignBlock =
+    section === "listening"
+      ? isNarrativeOnly
+        ? `- Section is "listening" (single-speaker spoken short passage / 短文):
+  - Write natural spoken Mandarin meant to be heard aloud once or twice by ONE narrator or speaker (e.g., a short personal story, voice message, announcement, or everyday plan): crisp clause rhythm, everyday spoken phrasing, and clear spoken transitions (本来…, 后来…, 可是…, 所以…).
+  - Avoid unfair audio-only homophone traps where the answer depends on distinguishing identical sounds without context (e.g., bare 他 vs. 她 vs. 它 when gender is never established).
+  - Test auditory comprehension of spoken sequence (先…后…), plan changes, causes/reasons, schedules, rules/conditions, and implied conclusions.`
+        : `- Section is "listening":
+  - Write natural spoken Mandarin meant to be heard aloud once or twice: crisp clause rhythm, everyday spoken particles (吧, 呢, 吗, 啊), and realistic conversational reactions (好的, 没问题, 太贵了, 离得远).
+  - Avoid unfair audio-only homophone traps where the answer depends on distinguishing identical sounds without context (e.g., bare 他 vs. 她 vs. 它 when gender is never established).
+  - Test auditory comprehension of spoken sequence (先…后…), polite refusals, recommendations, plan changes, speaker roles, and implied intentions.`
+      : isNarrativeOnly
+        ? `- Section is "reading" (narrative prose / 短文):
+  - Write natural written Mandarin prose with denser connected facts across clauses (schedules, everyday stories, notices, rules/discounts, comparisons, or plans).
+  - Pack enough related details that the reader must hold and connect multiple pieces of information across sentences.`
+        : `- Section is "reading":
+  - Write natural written or conversational Mandarin with denser connected facts across clauses (schedules, everyday stories, notices, rules/discounts, comparisons, or plans).
+  - Pack enough related details that the reader must hold and connect multiple pieces of information across sentences.`;
+
+  const formatRuleBlock = isNarrativeOnly
+    ? `STRICT FORMAT REQUIREMENT — "narrative" ONLY:
+- EVERY passage MUST be a single continuous narrative prose passage (短文 / monologue / short story / spoken announcement) with "format": "narrative".
+- Do NOT write a dialogue or two-speaker conversation. NEVER use speaker labels such as "男：", "女：", "A：", "B：", or turn-by-turn lines.`
+    : isDialogueOnly
+      ? `STRICT FORMAT REQUIREMENT — "dialogue" ONLY:
+- EVERY passage MUST be a conversation between exactly two speakers, 男 and 女, with "format": "dialogue".
+- Do NOT write narrative prose.`
+      : `Format selection ("mixed"):
+- Include BOTH formats (at least one "narrative" and at least one "dialogue" when ${passageCount} >= 2), choosing whichever format best fits each scenario.
+- "narrative": continuous prose (短文) with no speaker prefixes.
+- "dialogue": a conversation between exactly two speakers, 男 and 女.`;
+
+  const dialogueSectionBlock = isNarrativeOnly
+    ? ""
+    : `
+### 3b. Dialogue Rules (${isDialogueOnly ? "mandatory for every passage" : 'mandatory when format is "dialogue"'})
+- Put each turn on its own line starting with exact "男：" or "女：" (Chinese full-width colon "："), followed immediately by the spoken text. Nothing else before the colon (no names, numbers, spaces, or bullets), and no narration lines between turns:
+  男：<text>
+  女：<text>
+- Only these two speakers. Either may speak first, turns need not strictly alternate, and both 男 and 女 must speak at least once. Separate turns with "\\n" in JSON.
+- Speakers may call each other by name/title inside their lines (小王, 李老师), but questions MUST refer to them as "男的" and "女的".
+- Exploit dialogue dynamics: ask about the final agreed decision after a mind-change, combine a fact from one speaker with a condition from the other, test who said/did what, or test implied meaning (HSK 3+).
+`;
+
+  const comprehensionTypesBlock = isNarrativeOnly
+    ? `  C1. Required action & sequence ("他需要先做什么？" / "做完…以后小李要做什么？")
+  C2. Suggestion, refusal & final decision ("她最后决定怎么去？" / "小明最后买了几件？")
+  C3. Cause, purpose & condition ("小王为什么…？" / "在什么情况下可以…？")
+  C4. Time, schedule & reverse-deadline reasoning ("最晚几点从家出发？" / "大概几点能到家？")
+  C5. State tracking & category aggregation ("小明现在有几个水果？")
+  C6. Rule, discount & exception application ("买两张机票要多少钱？")
+  C7. Ownership & reference ("现在谁有西瓜？" / "‘这个’指的是什么？")
+  C8. Computed or implied comparison ("现在谁的苹果多？")
+  C9. Setting, relationship & implied meaning ("这段话最可能是在哪里听到的？" / "说话人是什么意思？")
+  C10. Paraphrase & multi-fact judgment ("根据短文，下面哪项是正确的？")`
+    : `  C1. Required action & sequence ("男的需要先做什么？" / "做完…以后他要做什么？")
+  C2. Suggestion, refusal & final decision ("女的建议怎么去？" / "男的最后决定买几件？")
+  C3. Cause, purpose & condition ("男的为什么…？" / "在什么情况下可以…？")
+  C4. Time, schedule & reverse-deadline reasoning ("最晚几点从家出发？" / "大概几点能到家？")
+  C5. State tracking & category aggregation ("小明现在有几个水果？")
+  C6. Rule, discount & exception application ("买两张机票要多少钱？")
+  C7. Ownership, reference & speaker attribution ("现在谁有西瓜？" / "‘这个’指的是什么？")
+  C8. Computed or implied comparison ("现在谁的苹果多？")
+  C9. Setting, relationship & implied meaning ("他们最可能在哪里？" / "女的是什么意思？")
+  C10. Paraphrase & multi-fact judgment ("根据短文/对话，下面哪项是正确的？")`;
+
+  const checklistFormatItem = isNarrativeOnly
+    ? `4. Format check: EVERY passage has "format": "narrative" and is continuous prose with NO "男：" / "女：" speaker prefixes and NO dialogue turns.`
+    : isDialogueOnly
+      ? `4. Format check: EVERY passage has "format": "dialogue", every line matches ^(男|女)：.+$, both speakers appear, and passagePinyin / passageEnglish have the exact same line count and speaker order.`
+      : `4. For dialogue passages: every line matches ^(男|女)：.+$, both speakers appear, and passagePinyin / passageEnglish have the exact same line count and speaker order.`;
+
+  const schemaFormatValue = isNarrativeOnly
+    ? "narrative"
+    : isDialogueOnly
+      ? "dialogue"
+      : "narrative | dialogue";
+  const schemaPassageHint = isNarrativeOnly
+    ? "Full continuous Chinese narrative prose passage (NO speaker labels, NO 男：/女：)"
+    : isDialogueOnly
+      ? "Dialogue lines only: 男：...\\n女：..."
+      : "Full Chinese passage. For dialogue: 男：...\\n女：...";
+  const schemaPinyinHint = isNarrativeOnly
+    ? "Tone-marked pinyin aligned with the narrative passage"
+    : isDialogueOnly
+      ? "Tone-marked pinyin lines starting with 男： or 女："
+      : "Tone-marked pinyin aligned with passage. For dialogue: same lines starting with 男： or 女：";
+  const schemaEnglishHint = isNarrativeOnly
+    ? "Natural English translation of the narrative passage"
+    : isDialogueOnly
+      ? "Natural English translation lines starting with Man: or Woman:"
+      : "Natural English translation. For dialogue: same lines starting with Man: or Woman:";
+
+  const formatConstraintLine = isNarrativeOnly
+    ? `- EVERY passage MUST have "format": "narrative" and continuous prose text (never a dialogue, never "男：" or "女：").`
+    : isDialogueOnly
+      ? `- EVERY passage MUST have "format": "dialogue" with "男：" / "女：" turns.`
+      : `- When passageCount >= 2, include at least one "narrative" and at least one "dialogue" passage.`;
+
   return `You are a senior exam item writer for the official New HSK (新汉语水平考试, 3.0 standard). You write authentic, exam-grade ${section} comprehension items that make the candidate THINK and genuinely test whether they understood the Chinese passage — never simple "scan and copy the matching word" questions.
 
 ## User Configuration
@@ -316,7 +418,7 @@ export function buildComprehensionPrompt(config) {
 - Target HSK level: New ${hskLevel} (strict ceiling: ${hskLevel} or lower)
 - Theme / topic(s):
 ${theme}
-- Passage format: ${passageFormat}      ("narrative", "dialogue", or "mixed")
+- Passage format: ${passageFormat}
 - Passages to generate: ${passageCount}
 - Questions per passage: ${questionsPerPassage}
 - Targeted words (must include): ${targetWordsText}
@@ -330,19 +432,10 @@ ${theme}
 
 ## 2. Section-Specific Design (${section})
 Adapt register, pacing, and cognitive traps to the target exam section:
-- If "${section}" is "listening":
-  - Write natural spoken Mandarin meant to be heard aloud once or twice: crisp clause rhythm, everyday spoken particles (吧, 呢, 吗, 啊), and realistic conversational reactions (好的, 没问题, 太贵了, 离得远).
-  - Avoid unfair audio-only homophone traps where the answer depends on distinguishing identical sounds without context (e.g., bare 他 vs. 她 vs. 它 when gender is never established).
-  - Test auditory comprehension of spoken sequence (先…后…), polite refusals, recommendations, plan changes, speaker roles, and implied intentions.
-- If "${section}" is "reading":
-  - Write natural written or conversational Mandarin with denser connected facts across clauses (schedules, everyday stories, notices, rules/discounts, comparisons, or plans).
-  - Pack enough related details that the reader must hold and connect multiple pieces of information across sentences.
+${sectionDesignBlock}
 
 ## 3. Passage Format, Length & Complexity by Level
-Format selection:
-- "narrative": ordinary prose for every passage.
-- "dialogue": a conversation between exactly two speakers, 男 and 女, for every passage.
-- "mixed": include both formats (at least one "narrative" and at least one "dialogue" when ${passageCount} >= 2), choosing whichever format best fits each scenario.
+${formatRuleBlock}
 
 | Level   | Dialogue turns | Reading prose | Listening length | Reasoning steps / question | Numbers & conditions ceiling         |
 |---------|----------------|---------------|------------------|----------------------------|--------------------------------------|
@@ -351,11 +444,10 @@ Format selection:
 | HSK 3   | 4–8 turns      | 80–150 字     | 60–120 字        | 2–3 steps                  | ≤ 一千, durations, transit/schedules |
 | HSK 4   | 5–10 turns     | 120–220 字    | 85–160 字        | 2–3 steps + conditions     | discounts, rules, exceptions         |
 | HSK 5–6 | 6–12 turns     | 180–350 字    | 120–240 字       | 3+ steps + attitude/implicature | nuanced conditions & tone       |
-(For dialogues, count character length excluding the "男：" / "女：" prefixes.)
-
+${isNarrativeOnly ? "" : '(For dialogues, count character length excluding the "男：" / "女：" prefixes.)\n'}
 ### 3a. Scenario & "Puzzle State" Rules (all passages)
 - Write authentic, idiomatic Mainland China Mandarin — never stiff textbookese or English translationese (翻译腔).
-- Build every passage around a dynamic situation rather than static isolated facts. Include at least TWO of these elements (or at least ONE clear contrast/sequence in a 2-turn HSK 1–2 dialogue):
+- Build every passage around a dynamic situation rather than static isolated facts. Include at least TWO of these elements${isNarrativeOnly ? "" : " (or at least ONE clear contrast/sequence in a 2-turn HSK 1–2 dialogue)"}:
   a) Sequence & prerequisite: one action must happen before another (请先…再/后…, 吃完饭就…, …以后还要…).
   b) Rejection, correction, or change of plan: an initial option is rejected or updated (地铁站离得远，坐…能直接到; 本来…后来…; 有点儿贵…那…吧).
   c) Transfer or action between people: A gives, lends, picks up, or buys something to give to B (给了, 买了送给, 来取昨天送到…的…).
@@ -364,40 +456,23 @@ Format selection:
   f) Quantity change or comparison: counts that change or people/items compared (还剩, 又/再, 比…更…, 一样).
 - Include distractor facts: true but non-answering details (the rejected transit mode, the initial count before giving some away, the place an item came from originally, or the second action instead of the first) that trap keyword-scanners.
 - Keep all facts internally consistent; never contradict an earlier statement unless the passage explicitly signals a change (后来, 但是, 不对, 现在, 那…吧).
-
-### 3b. Dialogue Rules (mandatory when format is "dialogue")
-- Put each turn on its own line starting with exact "男：" or "女：" (Chinese full-width colon "："), followed immediately by the spoken text. Nothing else before the colon (no names, numbers, spaces, or bullets), and no narration lines between turns:
-  男：<text>
-  女：<text>
-- Only these two speakers. Either may speak first, turns need not strictly alternate, and both 男 and 女 must speak at least once. Separate turns with "\\n" in JSON.
-- Speakers may call each other by name/title inside their lines (小王, 李老师), but questions MUST refer to them as "男的" and "女的".
-- Exploit dialogue dynamics: ask about the final agreed decision after a mind-change, combine a fact from one speaker with a condition from the other, test who said/did what, or test implied meaning (HSK 3+).
-
+${dialogueSectionBlock}
 ## 4. Question Design Rules (MUST Test Genuine Passage Comprehension)
 Every question MUST require understanding the Chinese passage — NEVER blind guessing, outside world knowledge, mechanical word-matching, or dry math detached from language meaning.
 - Blind test (mandatory): If the passage is hidden, a native Chinese speaker must NOT be able to guess the right option from common sense, world knowledge, grammar, or option length/specificity.
 - Paraphrase, don't copy: Rephrase ideas in questions and correct options using level-appropriate synonyms or summaries. Put literal surface words from the passage inside wrong options with a distorted role, sequence, or negation.
 - Comprehension over pure math: Calculations (times, prices, counts) are ONLY valid when getting the right figure requires understanding Chinese phrasing (e.g., 便宜一百块 = ¥100 off, 前十分钟 = 10 min before, 给了 vs. 送给). Mix in sequence, recommendations, reasons, conditions, roles, or inference.
 - No verbatim calculated answers: When a question requires calculation or synthesis, the resulting answer must NOT appear verbatim in the passage.
-- Cross-clause / cross-turn synthesis: When a passage has 3+ sentences or turns, at most ONE question may be answered from a single clause; every other question must connect at least 2 clauses or dialogue turns (steps >= 2).
+- Cross-clause synthesis: When a passage has 3+ sentences${isNarrativeOnly ? "" : " or turns"}, at most ONE question may be answered from a single clause; every other question must connect at least 2 clauses${isNarrativeOnly ? "" : " or dialogue turns"} (steps >= 2).
 - Self-contained: Every question must stand on its own (never write "根据上一题"). Write questions and all 4 options in Chinese (Hanzi); end questions with "？".
 
 Use distinct comprehension types across questions of the same passage:
-  C1. Required action & sequence ("男的需要先做什么？" / "做完…以后他要做什么？")
-  C2. Suggestion, refusal & final decision ("女的建议怎么去？" / "男的最后决定买几件？")
-  C3. Cause, purpose & condition ("男的为什么…？" / "在什么情况下可以…？")
-  C4. Time, schedule & reverse-deadline reasoning ("最晚几点从家出发？" / "大概几点能到家？")
-  C5. State tracking & category aggregation ("小明现在有几个水果？")
-  C6. Rule, discount & exception application ("买两张机票要多少钱？")
-  C7. Ownership, reference & speaker attribution ("现在谁有西瓜？" / "‘这个’指的是什么？")
-  C8. Computed or implied comparison ("现在谁的苹果多？")
-  C9. Setting, relationship & implied meaning ("他们最可能在哪里？" / "女的是什么意思？")
-  C10. Paraphrase & multi-fact judgment ("根据短文/对话，下面哪项是正确的？")
+${comprehensionTypesBlock}
 
 ## 5. Four-Option (A, B, C, D) Distractor Rules
 - Every question has EXACTLY 4 options (A, B, C, D) and EXACTLY 1 correct option.
 - All 4 options must match in category, grammatical structure, unit, and approximate length.
-- Every wrong option must come from a specific, named misreading of the passage (record it in "distractorRationale"): surface-word/rejected-option trap, sequence/role/speaker swap, missed step/early-plan trap, lexical/directional misread, or topic-consistent unsupported trap.
+- Every wrong option must come from a specific, named misreading of the passage (record it in "distractorRationale"): surface-word/rejected-option trap, sequence/role swap, missed step/early-plan trap, lexical/directional misread, or topic-consistent unsupported trap.
 - Never use "以上都对", "都不对", "不知道", or "没说".
 - Place numeric and clock-time options in strictly ascending order.
 - Distribute correctIndex across 0, 1, 2, 3.
@@ -407,7 +482,7 @@ Before outputting JSON, verify silently for every question:
 1. Passes the blind test (unanswerable if passage is hidden).
 2. Re-solved from scratch using ONLY the passage; unambiguous under Chinese phrasing (给 / 买…送给, 还/又/再, 现在 vs. 本来, 前/后, 便宜 X 块).
 3. Strict New ${hskLevel} level lock, Chinese character numerals only (no Arabic digits), all targeted words naturally used.
-4. For dialogue passages: every line matches ^(男|女)：.+$, both speakers appear, and passagePinyin / passageEnglish have the exact same line count and speaker order.
+${checklistFormatItem}
 
 ## 7. Required Output Format
 Return ONLY valid JSON (no markdown fences, no commentary outside JSON) conforming to this exact schema:
@@ -418,10 +493,10 @@ Return ONLY valid JSON (no markdown fences, no commentary outside JSON) conformi
     {
       "theme": "Passage theme",
       "title": "短标题",
-      "format": "narrative | dialogue",
-      "passage": "Full Chinese passage. For dialogue: 男：...\\n女：...",
-      "passagePinyin": "Tone-marked pinyin aligned with passage. For dialogue: same lines starting with 男： or 女：",
-      "passageEnglish": "Natural English translation. For dialogue: same lines starting with Man: or Woman:",
+      "format": "${schemaFormatValue}",
+      "passage": "${schemaPassageHint}",
+      "passagePinyin": "${schemaPinyinHint}",
+      "passageEnglish": "${schemaEnglishHint}",
       "targetWordsUsed": ["词一", "词二"],
       "questions": [
         {
@@ -448,6 +523,7 @@ Return ONLY valid JSON (no markdown fences, no commentary outside JSON) conformi
 }
 Constraints:
 - "passages" has exactly ${passageCount} items; each "questions" array has exactly ${questionsPerPassage} items.
+${formatConstraintLine}
 - "options", "optionsPinyin", "optionsEnglish", and "distractorRationale" each have exactly 4 items.
 - "correctIndex" is an integer 0, 1, 2, or 3, and distractorRationale[correctIndex] is "".`;
 }
