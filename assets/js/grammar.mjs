@@ -38,18 +38,25 @@ export function initGrammarExplorer() {
     el("meaning").textContent =
       entry.meaning || "No English equivalent supplied.";
     const exampleLines = splitGrammarExamples(entry.example);
+    const translationLines = splitGrammarExamples(entry.translation);
     if (exampleLines.length) {
       el("example").innerHTML = exampleLines
-        .map(
-          (line, idx) =>
-            `<span class="grammar-example-line"><span class="grammar-example-text" lang="zh-Hans">${highlightGrammarInExample({ structure: entry.structure, example: line })}</span><button type="button" class="grammar-learn-audio-btn" data-grammar-play-line="${idx}" aria-label="Play example ${idx + 1}">🔊</button></span>`,
-        )
+        .map((line, idx) => {
+          const en =
+            translationLines.length === exampleLines.length
+              ? translationLines[idx]
+              : translationLines[idx] || "";
+          return `<span class="grammar-example-line"><span class="grammar-example-content"><span class="grammar-example-text" lang="zh-Hans">${highlightGrammarInExample({ structure: entry.structure, example: line })}</span>${en ? `<span class="grammar-example-en">${esc(en)}</span>` : ""}</span><button type="button" class="grammar-learn-audio-btn" data-grammar-play-line="${idx}" aria-label="Play example ${idx + 1}">🔊</button></span>`;
+        })
         .join("");
     } else {
       el("example").textContent = "No example supplied.";
     }
     el("example-pinyin").textContent = entry.examplePinyin;
-    el("translation").textContent = entry.translation;
+    el("translation").textContent =
+      translationLines.length && translationLines.length === exampleLines.length
+        ? ""
+        : entry.translation;
     el("speech").textContent = "";
     el("speak").disabled = !entry.example;
     el("detail").hidden = false;

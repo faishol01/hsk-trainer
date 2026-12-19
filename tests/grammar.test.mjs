@@ -30,6 +30,8 @@ test("the supplied grammar TSV loads all 459 entries and all six levels", () => 
   assert.equal(entries[0].code, "1.01");
   assert.equal(entries[0].structure, "小—、第—");
   assert.equal(entries[0].meaning, "前缀");
+  assert.ok(entries[0].translation.includes("Where did Xiao Gao go?"));
+  assert.ok(entries.every((entry) => entry.translation.trim().length > 0));
   assert.equal(entries.at(-1).code, "6.50");
   assert.equal(entries.at(-1).structure, "……，以便……");
   assert.equal(entries.filter((entry) => entry.code === "1.01").length, 1);

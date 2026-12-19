@@ -108,6 +108,7 @@ def convert_grammar_csv(
             grammar_detail = clean_single_line(raw.get("grammarDetail", ""))
             content = clean_single_line(raw.get("content", ""))
             cases = (raw.get("cases") or "").replace("\r\n", "\n").replace("\r", "\n").strip()
+            cases_en = (raw.get("casesEn") or "").replace("\r\n", "\n").replace("\r", "\n").strip()
 
             structure = content or grammar_detail
             label_parts = [p for p in (category_type, grammar_detail) if p]
@@ -124,7 +125,7 @@ def convert_grammar_csv(
                     english_equiv,
                     cases,
                     "",
-                    "",
+                    cases_en,
                 ]
             )
 

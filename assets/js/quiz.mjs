@@ -2728,15 +2728,22 @@ export function initQuiz({
       .split(/\r?\n/)
       .map((line) => line.trim())
       .filter(Boolean);
+    const translationLines = String(grammar.translation || "")
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter(Boolean);
     const exampleHtml = exampleLines.length
       ? `<div class="grammar-learn-example-wrap">
           <div class="grammar-learn-example-label">Implementation examples</div>
           <div class="grammar-learn-example" lang="zh-Hans">
             ${exampleLines
-              .map(
-                (line, idx) =>
-                  `<div class="grammar-example-line"><span class="grammar-example-text">${highlightGrammarText(grammar.structure, line)}</span><button type="button" class="grammar-learn-audio-btn" data-learn-play-example-line="${idx}" aria-label="Play example ${idx + 1}">🔊</button></div>`,
-              )
+              .map((line, idx) => {
+                const en =
+                  translationLines.length === exampleLines.length
+                    ? translationLines[idx]
+                    : translationLines[idx] || "";
+                return `<div class="grammar-example-line"><span class="grammar-example-content"><span class="grammar-example-text">${highlightGrammarText(grammar.structure, line)}</span>${en ? `<span class="grammar-example-en" lang="en">${esc(en)}</span>` : ""}</span><button type="button" class="grammar-learn-audio-btn" data-learn-play-example-line="${idx}" aria-label="Play example ${idx + 1}">🔊</button></div>`;
+              })
               .join("")}
           </div>
         </div>`

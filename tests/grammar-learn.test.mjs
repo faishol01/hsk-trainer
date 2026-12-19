@@ -89,6 +89,8 @@ test("sampleAllowedWords and generation prompt strictly lock vocabulary to HSK l
   });
   assert.match(prompt, /exactly 5/i);
   assert.match(prompt, /因为……所以……/);
+  assert.match(prompt, /HIGH VARIETY/i);
+  assert.match(prompt, /Do NOT clone their sentence template/i);
   assert.match(prompt, /HSK 2 or lower/i);
   assert.match(prompt, /Do NOT use any HSK 3\+ vocabulary/i);
 });

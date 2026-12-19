@@ -581,14 +581,36 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .quiz-type-toggle {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-self: stretch;
+    gap: 8px;
+    padding: 6px;
+    border-radius: 14px;
   }
   .quiz-type-option {
-    flex: 1;
+    display: flex;
     text-align: center;
   }
+  .quiz-type-option:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
   .quiz-type-option span {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 10px;
+    font-size: 14px;
+    line-height: 1.25;
+    border-radius: 10px;
+    background: #ffffff;
+    border: 1px solid #d5e5d8;
+    box-sizing: border-box;
+  }
+  .quiz-type-option input:checked + span {
+    border-color: #287f50;
   }
 }
 

@@ -180,6 +180,16 @@
 .grammar-example-text {
   line-height: 1.5;
 }
+.grammar-example-content {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.grammar-example-en {
+  font-size: 13px;
+  color: #556c5e;
+  line-height: 1.45;
+}
 .grammar-learn-example-wrap {
   margin-top: 12px;
 }

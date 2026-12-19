@@ -1,30 +1,49 @@
 HSK	Code	Lesson	Structure	Pinyin	English Equivalent	Example	Example Pinyin	Example Translation
 1	1.01	语素	小—、第—		前缀	"小高去哪儿了？
-今天我们学习第一课。"		
+今天我们学习第一课。"		"Where did Xiao Gao go?
+Today we are studying Lesson 1."
 1	1.02	语素	—们、—边		后缀	"同学们，你们好！
 学校里边有超市。
 外边正在下雨呢。
-电影院在医院的后边。"		
+电影院在医院的后边。"		"Hello, classmates!
+There is a supermarket inside the school.
+It is raining outside right now.
+The movie theater is behind the hospital."
 1	1.03	词类	上、下、里、外、前、后		名词 · 方位名词	"桌子上有几本书？
 书店里的人很多。
-他们都在国外。"		
+他们都在国外。"		"How many books are on the table?
+There are many people in the bookstore.
+They are all abroad."
 1	1.04	词类	会、能		动词 · 能愿动词	"我会说中文。
 他不会开车。
 你明天能不能去？
-她生病了，不能来上课。"		
+她生病了，不能来上课。"		"I can speak Chinese.
+He doesn't know how to drive.
+Can you go tomorrow?
+She is sick and can't come to class."
 1	1.05	词类	想、要		动词 · 能愿动词	"我想买一些水果。
 你想喝茶吗？
 他们要去书店。
-我要学习汉语。"		
+我要学习汉语。"		"I want to buy some fruit.
+Would you like to drink tea?
+They are going to the bookstore.
+I want to study Chinese."
 1	1.06	词类	可以		动词 · 能愿动词	"这儿不可以吃东西。
-我可以问一个问题吗？"		
+我可以问一个问题吗？"		"You cannot eat here.
+May I ask a question?"
 1	1.07	词类	看病、睡觉、说话、上课、下课、上班、下班、生病		动词 · 离合词	"他去医院看病了。
 我想睡一觉，休息一下（儿）。
 上课不要说话。
 今天我上中文课。
 我下了课要去食堂。
 下了班你做什么？
-她昨天生病了。"		
+她昨天生病了。"		"He went to the hospital to see a doctor.
+I want to take a nap and rest for a bit.
+Don't talk in class.
+Today I have a Chinese class.
+I'm going to the cafeteria after class.
+What do you do after getting off work?
+She got sick yesterday."
 1	1.08	词类	多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么、怎么样		代词 · 疑问代词	"你弟弟多大？
 这件衣服多少钱？
 现在几点？
@@ -35,7 +54,17 @@ HSK	Code	Lesson	Structure	Pinyin	English Equivalent	Example	Example Pinyin	Examp
 那是什么？
 那个人是谁？
 你怎么去学校？
-明天天气怎么样？"		
+明天天气怎么样？"		"How old is your younger brother?
+How much is this piece of clothing?
+What time is it now?
+What country is she from?
+Where are you going?
+Where do you live?
+Which ones are Chinese books?
+What is that?
+Who is that person?
+How do you go to school?
+How will the weather be tomorrow?"
 1	1.09	词类	我、你、您、他、她、我们、你们、他们、她们、它、它们、大家		代词 · 人称代词	"我是学生。
 你是哪国人？
 老师，您好！
@@ -47,7 +76,18 @@ HSK	Code	Lesson	Structure	Pinyin	English Equivalent	Example	Example Pinyin	Examp
 她们都是我的朋友。
 你看，它正在吃饭呢。
 这些小狗真漂亮，它们叫什么名字？
-大家都喜欢学习汉语。"		
+大家都喜欢学习汉语。"		"I am a student.
+What country are you from?
+Hello, teacher!
+Can he drive?
+Is she a teacher?
+We are all university students.
+Are you students?
+Where did they go?
+They are all my friends.
+Look, it's eating right now.
+These puppies are really cute; what are their names?
+Everyone likes studying Chinese."
 1	1.10	词类	这、那、这儿、那儿、这里、那里、这些、那些、有的、这个、那个、有些		代词 · 指示代词	"这是谁的书？
 那个手机多少钱？
 我在这儿学习中文。
@@ -59,50 +99,89 @@ HSK	Code	Lesson	Structure	Pinyin	English Equivalent	Example	Example Pinyin	Examp
 到了饭店，大家有的想吃米饭，有的想吃面条。
 这个杯子多少钱？
 她在那个房间。
-有些学生不在学校住。"		
-1	1.11	词类	一、二/两、三、四、五、六、七、八、九、零、十、百、半、千		数词	一个、两百、五十八、一百零六、两千三百五十、九点半、半个小时		
+有些学生不在学校住。"		"Whose book is this?
+How much is that phone?
+I study Chinese here.
+There is a bookstore over there.
+Here is my home.
+There is a restaurant over there.
+These are the teacher's books.
+I don't know those people.
+After arriving at the restaurant, some wanted to eat rice and some wanted to eat noodles.
+How much is this cup?
+She is in that room.
+Some students don't live at school."
+1	1.11	词类	一、二/两、三、四、五、六、七、八、九、零、十、百、半、千		数词	一个、两百、五十八、一百零六、两千三百五十、九点半、半个小时		one, two hundred, fifty-eight, one hundred and six, two thousand three hundred and fifty, 9:30, half an hour
 1	1.12	词类	专用名量词：本、个、家、口、块、件、只、元		量词 · 名量词	"这本书是中文书。
 我吃了两个包子。
 前边有一家书店。
 你家有几口人？
 我有十块钱。
 这只小猫真漂亮。
-这件衣服三百元。"		
-1	1.13	词类	借用名量词：杯		量词 · 名量词	喝杯茶吧。		
+这件衣服三百元。"		"This book is a Chinese book.
+I ate two steamed buns.
+There is a bookstore up ahead.
+How many people are in your family?
+I have ten yuan.
+This kitten is really pretty.
+This piece of clothing costs 300 yuan."
+1	1.13	词类	借用名量词：杯		量词 · 名量词	喝杯茶吧。		Have a cup of tea.
 1	1.14	词类	日、号、岁、点、分、年、天		量词 · 时量词	"今天几月几日（号）？
 她今年几岁？
 现在八点二十分。
 一年有十二个月。
-你一天学习几个汉字？"		
+你一天学习几个汉字？"		"What is today's date?
+How old is she this year?
+It is 8:20 now.
+There are twelve months in a year.
+How many Chinese characters do you learn in a day?"
 1	1.15	词类	非常、很、太、真、有（一）点儿		副词 · 程度副词	"我非常喜欢学中文。
 这里的水果很便宜。
 房间里太热了。
 这儿的菜真好吃。
-今天天气有点儿冷。"		
+今天天气有点儿冷。"		"I really like learning Chinese.
+The fruit here is very cheap.
+It is too hot in the room.
+The food here is really delicious.
+Today's weather is a little cold."
 1	1.16	词类	都1		副词 · 范围副词	"我们都学习汉语。
-他们都是中国学生。"		
+他们都是中国学生。"		"We all study Chinese.
+They are all Chinese students."
 1	1.17	词类	在、正在		副词 · 时间副词	"他们在做什么？
-学生们正在上课。"		
+学生们正在上课。"		"What are they doing?
+The students are having class right now."
 1	1.18	词类	再1		副词 · 频率副词	"我想再买一本。
-我再问一个问题，可以吗？"		
+我再问一个问题，可以吗？"		"I want to buy one more book.
+May I ask one more question?"
 1	1.19	词类	还1、也		副词 · 关联副词	"我想吃面条儿，还想吃包子。
 我有两个姐姐，还有一个哥哥。
 他是学生，我也是学生。
-我学习汉语，我弟弟也学习汉语。"		
+我学习汉语，我弟弟也学习汉语。"		"I want to eat noodles, and I also want to eat steamed buns.
+I have two older sisters, and also an older brother.
+He is a student, and I am a student too.
+I study Chinese, and my younger brother also studies Chinese."
 1	1.20	词类	不、没（有）、不要		副词 · 否定副词	"她不是老师。
 我没看电视。
 她去超市了，我没有去。
-请大家不要说话。"		
+请大家不要说话。"		"She is not a teacher.
+I didn't watch TV.
+She went to the supermarket; I didn't go.
+Everyone, please don't talk."
 1	1.21	词类	在		介词 · 引出时间、处所	"我想在中国工作。
-你在哪儿学习中文？"		
+你在哪儿学习中文？"		"I want to work in China.
+Where do you study Chinese?"
 1	1.22	词类	和1、对		介词 · 引出对象	"我没和她一起去超市。
-我对老师说“谢谢”。"		
+我对老师说“谢谢”。"		"I didn't go to the supermarket with her.
+I said ""thank you"" to the teacher."
 1	1.23	词类	和2		连词 · 连接词语或短语	"我和姐姐都喜欢唱歌。
-今天和明天都下雨。"		
+今天和明天都下雨。"		"My older sister and I both like singing.
+It will rain both today and tomorrow."
 1	1.24	词类	的1		助词 · 结构助词	"这是你的手机吗？
-她是我的好朋友。"		
+她是我的好朋友。"		"Is this your phone?
+She is my good friend."
 1	1.25	词类	了1		助词 · 动态助词	"今天我们学了十个汉字。
-我买了一些苹果。"		
+我买了一些苹果。"		"Today we learned ten Chinese characters.
+I bought some apples."
 1	1.26	词类	吧1、了2 、吗、呢1、呢2、呢3		助词 · 语气助词	"我们走吧。
 八点了，起床吧。
 她病了，在家休息呢。
@@ -111,177 +190,279 @@ HSK	Code	Lesson	Structure	Pinyin	English Equivalent	Example	Example Pinyin	Examp
 她正在学习呢1。
 我是中国人，你呢2？
 A：你的手机呢3？
-B：我的手机在房间里。"		
+B：我的手机在房间里。"		"Let's go.
+It's eight o'clock; get up.
+She's sick and resting at home.
+Is he Chinese?
+Is this movie good?
+She is studying right now.
+I'm Chinese; what about you?
+A: Where is your phone?
+B: My phone is in the room."
 1	1.27	词类	喂		叹词	"喂，请问，李老师在吗？
-喂，你去哪儿？"		
-1	1.28	短语	联合短语		结构类型 · 基本结构类型	哥哥姐姐、今天和明天、有没有		
-1	1.29	短语	偏正短语		结构类型 · 基本结构类型	好朋友、我的书包、很喜欢		
-1	1.30	短语	动宾短语		结构类型 · 基本结构类型	买东西、回学校、去公司		
-1	1.31	短语	主谓短语		结构类型 · 基本结构类型	我们学习、孩子高兴、房间很大		
-1	1.32	短语	数量短语		结构类型 · 其他结构类型	一杯、两个		
-1	1.33	短语	介宾短语		结构类型 · 其他结构类型	在学校（学习）、对老师（说）、和朋友（说汉语）		
-1	1.34	短语	方位短语		结构类型 · 其他结构类型	桌子上、饭店里、椅子下边		
+喂，你去哪儿？"		"Hello, excuse me, is Teacher Li there?
+Hey, where are you going?"
+1	1.28	短语	联合短语		结构类型 · 基本结构类型	哥哥姐姐、今天和明天、有没有		older brother and older sister, today and tomorrow, have or not
+1	1.29	短语	偏正短语		结构类型 · 基本结构类型	好朋友、我的书包、很喜欢		good friend, my schoolbag, like very much
+1	1.30	短语	动宾短语		结构类型 · 基本结构类型	买东西、回学校、去公司		buy things, return to school, go to the company
+1	1.31	短语	主谓短语		结构类型 · 基本结构类型	我们学习、孩子高兴、房间很大		we study, the child is happy, the room is very big
+1	1.32	短语	数量短语		结构类型 · 其他结构类型	一杯、两个		one cup, two
+1	1.33	短语	介宾短语		结构类型 · 其他结构类型	在学校（学习）、对老师（说）、和朋友（说汉语）		(study) at school, (speak) to the teacher, (speak Chinese) with friends
+1	1.34	短语	方位短语		结构类型 · 其他结构类型	桌子上、饭店里、椅子下边		on the table, inside the restaurant, under the chair
 1	1.35	句子成分	名词、代词或名词性短语作主语		主语	"电影很好看。
 她是老师。
-这本书多少钱？"		
+这本书多少钱？"		"The movie is very good.
+She is a teacher.
+How much is this book?"
 1	1.36	句子成分	名词、代词、数词或数量短语作谓语		谓语	"明天星期三。
 那个饭店怎么样？
 我今年十二，我哥哥十五。
-这本书二十八块。"		
+这本书二十八块。"		"Tomorrow is Wednesday.
+How is that restaurant?
+I am twelve this year, and my older brother is fifteen.
+This book is twenty-eight yuan."
 1	1.37	句子成分	动词或动词性短语、形容词或形容词性短语作谓语		谓语	"老师来了。
 哥哥去学校了。
 我的房间不大。
-这个菜很好吃。"		
+这个菜很好吃。"		"The teacher is here.
+My older brother went to school.
+My room is not big.
+This dish is very delicious."
 1	1.38	句子成分	名词、代词或名词性短语作宾语		宾语	"我喝茶。
 明天我去找你。
-我吃了二十个饺子。"		
+我吃了二十个饺子。"		"I drink tea.
+Tomorrow I will come to see you.
+I ate twenty dumplings."
 1	1.39	句子成分	名词性词语、形容词性短语、数量短语作定语		定语	"她不会唱中文歌。
 我的中文老师是中国人。
 我想买便宜的手机。
-桌子下边有一只小狗。"		
+桌子下边有一只小狗。"		"She can't sing Chinese songs.
+My Chinese teacher is Chinese.
+I want to buy a cheap phone.
+There is a puppy under the table."
 1	1.40	句子成分	副词、形容词作状语 表示时间、处所的词语作状语		状语	"他们都是中国学生。
 你多吃一点儿。
 我们十二点下课。
-我妈妈在医院工作。"		
+我妈妈在医院工作。"		"They are all Chinese students.
+Eat a little more.
+We finish class at twelve o'clock.
+My mom works at a hospital."
 1	1.41	句子成分	动词+动量补语		补语 · 数量补语1	"休息一下吧。
 请问一下，医院在哪儿？
 我想看一下那件衣服。
-请写一下你的名字。"		
+请写一下你的名字。"		"Take a short rest.
+Excuse me, where is the hospital?
+I'd like to take a look at that piece of clothing.
+Please write down your name."
 1	1.42	句子的类型	主谓句1：动词谓语句		句型 · 单句	"我买了一个面包。
-他今天不休息。"		
+他今天不休息。"		"I bought a loaf of bread.
+He is not resting today."
 1	1.43	句子的类型	主谓句2：形容词谓语句		句型 · 单句	"今天天气很热。
-你女儿真漂亮！"		
+你女儿真漂亮！"		"Today's weather is very hot.
+Your daughter is really pretty!"
 1	1.44	句子的类型	主谓句3：名词谓语句		句型 · 单句	"今天星期一。
-现在十二点半。"		
+现在十二点半。"		"Today is Monday.
+It is 12:30 now."
 1	1.45	句子的类型	非主谓句		句型 · 单句	"对不起！
-下雨了。"		
+下雨了。"		"I'm sorry!
+It's raining."
 1	1.46	句子的类型	陈述句		句类 · 陈述句	"她是我的朋友。
-我不想吃面条儿。"		
-1	1.47	句子的类型	是非问句		句类 · 疑问句	他是中国人吗？		
-1	1.48	句子的类型	特指问句		句类 · 疑问句	他是哪国人？		
+我不想吃面条儿。"		"She is my friend.
+I don't want to eat noodles."
+1	1.47	句子的类型	是非问句		句类 · 疑问句	他是中国人吗？		Is he Chinese?
+1	1.48	句子的类型	特指问句		句类 · 疑问句	他是哪国人？		What country is he from?
 1	1.49	句子的类型	正反问句		句类 · 疑问句	"你想不想学中文？
 你吃没吃晚饭？
 同学们都来了没有？
-今天冷不冷？"		
+今天冷不冷？"		"Do you want to study Chinese or not?
+Have you eaten dinner yet?
+Have all the classmates arrived?
+Is it cold today?"
 1	1.50	句子的类型	祈使句		句类 · 祈使句	"您请坐。
 走吧！
-请大家不要说话！"		
+请大家不要说话！"		"Please have a seat.
+Let's go!
+Everyone, please don't talk!"
 1	1.51	句子的类型	感叹句		句类 · 感叹句	"今天真冷啊！
-太贵了！"		
-1	1.52	句子的类型	表示等同或类属		特殊句型 · “是”字句1	我哥哥是大学生。		
-1	1.53	句子的类型	表示领有		特殊句型 · “有”字句1	我有哥哥，没有姐姐。		
+太贵了！"		"It's so cold today!
+Too expensive!"
+1	1.52	句子的类型	表示等同或类属		特殊句型 · “是”字句1	我哥哥是大学生。		My older brother is a university student.
+1	1.53	句子的类型	表示领有		特殊句型 · “有”字句1	我有哥哥，没有姐姐。		I have an older brother, but no older sister.
 1	1.54	句子的类型	所处+是+名词		特殊句型 · 存现句1	"前边是不是电影院？
-超市后边是一家饭店。"		
+超市后边是一家饭店。"		"Is there a movie theater up ahead?
+Behind the supermarket is a restaurant."
 1	1.55	句子的类型	处所+有+数量短语+名词		特殊句型 · 存现句1	"学校外边有一家书店。
-桌子上有一本中文书。"		
+桌子上有一本中文书。"		"There is a bookstore outside the school.
+There is a Chinese book on the table."
 1	1.56	句子的类型	前后动作先后发生，后一动作是前一动作的目的		特殊句型 · 连动句1	"我来中国学汉语。
-晚上我们去电影院看电影。"		
+晚上我们去电影院看电影。"		"I came to China to study Chinese.
+In the evening we are going to the movie theater to watch a movie."
 1	1.57	句子的类型	前一动作是后一动作的方式		特殊句型 · 连动句1	"我坐飞机去上海。
-爸爸每天开车上班。"		
+爸爸每天开车上班。"		"I take a plane to Shanghai.
+Dad drives to work every day."
 1	1.58	句子的类型	主语+动词+宾语1+宾语2		特殊句型 · 双宾语句1	"老师给我一本书。
-我问你一个问题。"		
+我问你一个问题。"		"The teacher gave me a book.
+I'll ask you a question."
 1	1.59	句子的类型	不用关联词语的复句		复句 · 不用关联词语的复句	"这是我哥哥，他学习中文。
 我有一个姐姐，没有妹妹。
 她今天生病了，不能上课。
-上午去，下午去？你说。"		
+上午去，下午去？你说。"		"This is my older brother; he studies Chinese.
+I have an older sister, but no younger sister.
+She is sick today and can't attend class.
+Go in the morning or in the afternoon? You decide."
 1	1.60	句子的类型	……，也……		复句 · 并列复句	"我喜欢唱歌，我弟弟也喜欢唱歌。
-这家饭店的饺子很好吃，也很便宜。"		
+这家饭店的饺子很好吃，也很便宜。"		"I like singing, and my younger brother also likes singing.
+The dumplings at this restaurant are delicious and also very cheap."
 1	1.61	句子的类型	……，还……		复句 · 并列复句	"这个房间很大，还很漂亮。
-我会说英语，还会说汉语。"		
+我会说英语，还会说汉语。"		"This room is very big, and also very pretty.
+I can speak English, and I can also speak Chinese."
 1	1.62	动作的态	用动态助词“了1”表示		完成态	"你学了多少个汉字？
-我买了一些苹果。"		
+我买了一些苹果。"		"How many Chinese characters have you learned?
+I bought some apples."
 1	1.63	动作的态	用语气助词“了2”表示		变化态	"八点了，起床吧。
-她病了，在家休息呢。"		
-1	1.64	动作的态	……在/正在+动词		进行态	同学们在/正在上课。		
-1	1.65	动作的态	……在/正在+动词……+呢		进行态	王老师在/正在打电话呢。		
-1	1.66	动作的态	……呢		进行态	我没看电视，学习呢。		
+她病了，在家休息呢。"		"It's eight o'clock; get up.
+She's sick and resting at home."
+1	1.64	动作的态	……在/正在+动词		进行态	同学们在/正在上课。		The classmates are having class right now.
+1	1.65	动作的态	……在/正在+动词……+呢		进行态	王老师在/正在打电话呢。		Teacher Wang is on the phone right now.
+1	1.66	动作的态	……呢		进行态	我没看电视，学习呢。		I'm not watching TV; I'm studying.
 1	1.67	特殊表达法	钱数表示法		数的表达法	"这本书二十四块（钱）。
-包子三块（钱）一个。"		
+包子三块（钱）一个。"		"This book costs twenty-four yuan.
+Steamed buns are three yuan each."
 1	1.68	特殊表达法	序数表达法1：第+数词		数的表达法	"今天我们学习第六课。
-第一本是我的书，第二本是她的书。"		
+第一本是我的书，第二本是她的书。"		"Today we are studying Lesson 6.
+The first one is my book, and the second one is her book."
 1	1.69	特殊表达法	年、月、日、星期表示法		时间表示法	"2022年2月4日
 九月十五号、五月一日
-星期一、星期二、星期三、星期四、星期五、星期六、星期日/星期天"		
-1	1.70	特殊表达法	钟点表示法		时间表示法	两点、七点零五、九点二十（分）、十点半		
+星期一、星期二、星期三、星期四、星期五、星期六、星期日/星期天"		"February 4, 2022
+September 15, May 1
+Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday"
+1	1.70	特殊表达法	钟点表示法		时间表示法	两点、七点零五、九点二十（分）、十点半		2:00, 7:05, 9:20, 10:30
 2	2.01	语素	面		后缀	"我想坐在教室前面。
 你的书包里面有什么？
-学校后面有一家超市。"		
+学校后面有一家超市。"		"I want to sit in the front of the classroom.
+What is inside your schoolbag?
+There is a supermarket behind the school."
 2	2.02	词类	左、右		名词 · 方位名词	"左边那件多少钱？
-你右边那个人是谁？"		
+你右边那个人是谁？"		"How much is the one on the left?
+Who is that person on your right?"
 2	2.03	词类	AA、A一A、A了A、ABAB		动词 · 动词重叠	"那本书能给我看看吗？
 请大家说一说自己的爱好。
 我尝了尝，觉得很好吃。
-喝杯茶，休息休息吧。"		
+喝杯茶，休息休息吧。"		"Can you let me take a look at that book?
+Everyone, please talk a bit about your hobbies.
+I tasted it and thought it was very delicious.
+Have a cup of tea and rest for a bit."
 2	2.04	词类	可能		动词 · 能愿动词	"她可能回家了。
-小猫可能在房间里。"		
+小猫可能在房间里。"		"She may have gone home.
+The kitten might be in the room."
 2	2.05	词类	帮忙、游泳、跳舞、跑步		动词 · 离合词	"你能帮我一个忙吗？
 晚上一起去游游泳，运动一下吧。
 星期六的晚上，我喜欢和朋友们一起唱唱歌，跳跳舞。
-有时间你可以去外面跑跑步。"		
+有时间你可以去外面跑跑步。"		"Can you do me a favor?
+Let's go swim and get some exercise together tonight.
+On Saturday nights, I like to sing and dance with my friends.
+When you have time, you can go outside for a jog."
 2	2.06	词类	为什么		代词 · 疑问代词	"他昨天为什么没来上课？
-你为什么想学中文？"		
-2	2.07	词类	自己		代词 · 人称代词	下午我有事，你自己去，可以吗？		
+你为什么想学中文？"		"Why didn't he come to class yesterday?
+Why do you want to learn Chinese?"
+2	2.07	词类	自己		代词 · 人称代词	下午我有事，你自己去，可以吗？		I have something to do this afternoon; is it okay if you go by yourself?
 2	2.08	词类	那么、那样、这么、这样、每		代词 · 指示代词	"他为什么学得那么好？
 那样的事情经常有。
 这么多人，我们明天再来吧。
 这个字这样写，对吗？
-你每天怎么去学校？"		
+你每天怎么去学校？"		"Why does he learn so well?
+That kind of thing happens often.
+There are so many people; let's come back tomorrow.
+Is this character written like this?
+How do you go to school every day?"
 2	2.09	词类	AA、AABB		形容词 · 形容词重叠	"她高高的个子，大大的眼睛，非常漂亮。
-大家高高兴兴地回家了。"		
-2	2.10	词类	万、好多、多		数词	两万三千、五万零八百、好多东西、好多人、二十多年、五十多人		
-2	2.11	词类	专用名量词：条、位、间、名		量词 · 名量词	一条裤子、一位老师、一间教室、一名学生		
-2	2.12	词类	借用名量词：包		量词 · 名量词	一包衣服、一包书		
-2	2.13	词类	次		量词 · 动量词	去一次、看一次		
+大家高高兴兴地回家了。"		"She is tall with big eyes, very pretty.
+Everyone happily went home."
+2	2.10	词类	万、好多、多		数词	两万三千、五万零八百、好多东西、好多人、二十多年、五十多人		twenty-three thousand, fifty thousand eight hundred, a lot of things, many people, over twenty years, more than fifty people
+2	2.11	词类	专用名量词：条、位、间、名		量词 · 名量词	一条裤子、一位老师、一间教室、一名学生		a pair of pants, a teacher, a classroom, a student
+2	2.12	词类	借用名量词：包		量词 · 名量词	一包衣服、一包书		a bag of clothes, a pack of books
+2	2.13	词类	次		量词 · 动量词	去一次、看一次		go once, watch/look once
 2	2.14	词类	多、好、最		副词 · 程度副词	"这只小狗多可爱啊！
 这个教室好大啊！
-我最喜欢打篮球。"		
+我最喜欢打篮球。"		"How cute this puppy is!
+This classroom is so big!
+I like playing basketball the most."
 2	2.15	词类	一起		副词 · 范围副词	"晚上我们一起吃饭吧。
-一起去看电影，怎么样？"		
+一起去看电影，怎么样？"		"Let's have dinner together tonight.
+How about going to see a movie together?"
 2	2.16	词类	还2、已经、有时（候）、快、快要、正		副词 · 时间副词	"他还没有起床呢。
 张老师已经下班了。
 我有时（候）去超市买东西。
 下雨了，快回家吧。
 新年快要到了。
-我出来的时候，他正睡觉呢。"		
+我出来的时候，他正睡觉呢。"		"He hasn't gotten up yet.
+Teacher Zhang has already gotten off work.
+I sometimes go to the supermarket to buy things.
+It's raining; hurry and go home.
+The New Year is almost here.
+When I came out, he was right in the middle of sleeping."
 2	2.17	词类	常、经常		副词 · 频率副词	"我不常坐地铁。
-你经常上网买东西吗？"		
+你经常上网买东西吗？"		"I don't often take the subway.
+Do you frequently shop online?"
 2	2.18	词类	别		副词 · 否定副词	"下雨了，别出去了。
-别忘了，明天有考试。"		
+别忘了，明天有考试。"		"It's raining; don't go out.
+Don't forget, there's an exam tomorrow."
 2	2.19	词类	再2、就1		副词 · 关联副词	"我先休息一会儿再工作。
 你洗完手再吃水果。
 因为身体不舒服，我就没去上课。
-他一到北京就去了长城。"		
+他一到北京就去了长城。"		"I'll rest for a while first before working.
+Wash your hands before eating fruit.
+Because I wasn't feeling well, I didn't go to class.
+As soon as he arrived in Beijing, he went to the Great Wall."
 2	2.20	词类	都2、就2、还是1		副词 · 语气副词	"都十二点了，快睡觉吧。
 车站就在那个饭馆旁边。
 就买这件白色的吧。
-外边很冷，还是多穿一点儿吧。"		
+外边很冷，还是多穿一点儿吧。"		"It's already twelve o'clock; hurry up and go to sleep.
+The station is right next to that restaurant.
+Let's just buy this white one.
+It's very cold outside; you'd better wear a bit more."
 2	2.21	词类	从1		介词 · 引出时间、处所	"我们从八点到十二点上课。
-你从哪儿来？"		
+你从哪儿来？"		"We have class from eight o'clock to twelve o'clock.
+Where are you from?"
 2	2.22	词类	往		介词 · 引出方向、路径	"你从这儿往前走。
-从这儿往下看，真漂亮啊！"		
+从这儿往下看，真漂亮啊！"		"Walk forward from here.
+Looking down from here, it's really beautiful!"
 2	2.23	词类	从2		介词 · 引出方向、路径	"这路公交车不从学校门口过。
-前门没开，咱们从后门进去吧。"		
+前门没开，咱们从后门进去吧。"		"This bus route doesn't pass by the school gate.
+The front door isn't open; let's go in through the back door."
 2	2.24	词类	给		介词 · 引出对象	"我经常给爸爸妈妈打电话。
-我给老师买了一杯咖啡。"		
+我给老师买了一杯咖啡。"		"I often call my mom and dad.
+I bought a cup of coffee for the teacher."
 2	2.25	词类	比		介词 · 引出对象	"今天比昨天热。
-我觉得红色的比黑色的好看。"		
+我觉得红色的比黑色的好看。"		"Today is hotter than yesterday.
+I think the red one looks better than the black one."
 2	2.26	词类	跟1		介词 · 引出对象	"跟我说说你的爱好吧。
-我跟他见过一次。"		
-2	2.27	词类	因为1		介词 · 引出原因	因为中国电影，我开始学习中文。		
+我跟他见过一次。"		"Tell me about your hobbies.
+I have met him once."
+2	2.27	词类	因为1		介词 · 引出原因	因为中国电影，我开始学习中文。		Because of Chinese movies, I started learning Chinese.
 2	2.28	词类	跟2		连词 · 连接词或短语	"爸爸跟妈妈都不在家。
-我跟哥哥都在中国上学。"		
+我跟哥哥都在中国上学。"		"Neither Dad nor Mom is at home.
+My older brother and I both go to school in China."
 2	2.29	词类	但、但是、那、虽然、还是2、因为2、所以		连词 · 连接分句或者句子	"这家饭馆的菜很好吃，但/但是有点儿贵。
 你不舒服，那就别去了。
 手机虽然不大，但/但是能帮我们做很多事。
 你想喝茶还是喝咖啡？
-因为我最近每天看手机，所以眼睛有点儿不舒服。"		
+因为我最近每天看手机，所以眼睛有点儿不舒服。"		"The food at this restaurant is delicious, but a little expensive.
+If you're not feeling well, then don't go.
+Although a mobile phone isn't big, it can help us do many things.
+Would you like to drink tea or coffee?
+Because I've been looking at my phone every day lately, my eyes feel a little uncomfortable."
 2	2.30	词类	得、地		助词 · 结构助词	"他汉语说得很好。
-大家正在高兴地唱歌。"		
+大家正在高兴地唱歌。"		"He speaks Chinese very well.
+Everyone is happily singing."
 2	2.31	词类	过		助词 · 动态助词	"你学过中文吗？
-我没去过北京。"		
+我没去过北京。"		"Have you ever studied Chinese?
+I have never been to Beijing."
 2	2.32	词类	着		助词 · 动态助词	"他穿着一条黑色的裤子。
 教室的门开着。
-他们唱着歌，跳着舞，非常高兴。"		
+他们唱着歌，跳着舞，非常高兴。"		"He is wearing a pair of black pants.
+The classroom door is open.
+They are singing and dancing, very happy."
 2	2.33	词类	呢4、吧2、的2、啊1		助词 · 语气助词	"她怎么不在家呢？
 明天你想去哪儿呢？
 这是你的手机吧？
@@ -290,42 +471,68 @@ B：我的手机在房间里。"
 我们是在北京认识的。
 他们是坐飞机去上海的。
 今天的晚饭是我做的。
-你汉语说得真好啊！"		
-2	2.34	短语	动补短语1		结构类型 · 基本结构类型	听懂、回去、跑得很快、等一下		
-2	2.35	短语	“的”字短语		结构类型 · 其他结构类型	老师的、白色的、便宜的、妈妈做的		
-2	2.36	短语	连谓短语		结构类型 · 其他结构类型	来上课、去上海旅游、坐地铁去学校		
-2	2.37	短语	兼语短语		结构类型 · 其他结构类型	请他来、叫朋友帮忙、让妈妈洗衣服		
-2	2.38	短语	名词性短语		功能类型 · 名词性短语	新电脑、老师的书、火车票、一个男孩、两条、这间		
-2	2.39	短语	动词性短语		功能类型 · 动词性短语	写汉字、听懂、回去、经常上网、可以进去		
-2	2.40	短语	形容词性短语		功能类型 · 形容词性短语	很累、非常忙、慢一点儿		
+你汉语说得真好啊！"		"Why isn't she at home?
+Where do you want to go tomorrow?
+This is your phone, right?
+It's so late; the supermarket must have closed already, right?
+I came to China in September last year.
+We met in Beijing.
+They went to Shanghai by plane.
+Tonight's dinner was made by me.
+You speak Chinese so well!"
+2	2.34	短语	动补短语1		结构类型 · 基本结构类型	听懂、回去、跑得很快、等一下		understand by listening, go back, run very fast, wait a moment
+2	2.35	短语	“的”字短语		结构类型 · 其他结构类型	老师的、白色的、便宜的、妈妈做的		the teacher's, the white one, the cheap one, the one Mom made
+2	2.36	短语	连谓短语		结构类型 · 其他结构类型	来上课、去上海旅游、坐地铁去学校		come to attend class, go to Shanghai to travel, take the subway to school
+2	2.37	短语	兼语短语		结构类型 · 其他结构类型	请他来、叫朋友帮忙、让妈妈洗衣服		invite him to come, ask a friend to help, let Mom wash the clothes
+2	2.38	短语	名词性短语		功能类型 · 名词性短语	新电脑、老师的书、火车票、一个男孩、两条、这间		new computer, the teacher's book, train ticket, a boy, two (long/narrow items), this (room)
+2	2.39	短语	动词性短语		功能类型 · 动词性短语	写汉字、听懂、回去、经常上网、可以进去		write Chinese characters, understand by listening, go back, frequently go online, can go in
+2	2.40	短语	形容词性短语		功能类型 · 形容词性短语	很累、非常忙、慢一点儿		very tired, very busy, a bit slower
 2	2.41	短语	什么的		固定短语 · 其他	"他喜欢唱歌、跳舞什么的。
-足球、篮球什么的，我都喜欢。"		
+足球、篮球什么的，我都喜欢。"		"He likes singing, dancing, and things like that.
+Soccer, basketball, and so on—I like them all."
 2	2.42	固定格式	还是……吧		固定格式	"这些菜我都没吃过，还是你点吧。
-你还是去医院看看吧。"		
+你还是去医院看看吧。"		"I haven't eaten any of these dishes; you'd better order.
+You'd better go to the hospital to get checked."
 2	2.43	固定格式	要/快要/就要……了		固定格式	"电影要开始了。
 我们快要开学了。
-下星期就要考试了。"		
+下星期就要考试了。"		"The movie is about to start.
+Our school term is about to start.
+The exam is coming up next week."
 2	2.44	固定格式	都……了		固定格式	"都这么晚了，你怎么还不睡觉？
-都十一点了，别看电视了。"		
+都十一点了，别看电视了。"		"It's already so late; why aren't you sleeping yet?
+It's already eleven o'clock; stop watching TV."
 2	2.45	句子成分	受事主语		主语	"水果都吃完了。                                               
-那本书我看过了。"		
+那本书我看过了。"		"The fruit has all been eaten.
+I have read that book."
 2	2.46	句子成分	名词性短语作谓语		谓语	"她高个子、大眼睛，很漂亮。
-王老师上海人，四十多岁。"		
+王老师上海人，四十多岁。"		"She is tall with big eyes, very pretty.
+Teacher Wang is from Shanghai and is over forty years old."
 2	2.47	句子成分	动词或动词性短语、主谓短语作定语		定语	"那个唱歌的女孩儿是谁？
 这就是儿子我学习汉语的学校。
-我还不知道电影开始的时间。"		
+我还不知道电影开始的时间。"		"Who is that girl who is singing?
+This is the school where my son studies Chinese.
+I don't know yet what time the movie starts."
 2	2.48	句子成分	动词+错/懂/好/会/完		补语 · 结果补语1	"这个字你写错了。
 老师的话你听懂了吗？
 衣服已经洗好了。
 我学会游泳了。
-题太多了，我没做完。"		
+题太多了，我没做完。"		"You wrote this character wrong.
+Did you understand what the teacher said?
+The clothes have already been washed.
+I have learned how to swim.
+There were too many questions; I didn't finish them."
 2	2.49	句子成分	简单趋向补语的趋向意义用法：动词+来/去		补语 · 趋向补语1	"你上来吧，我在楼上等你。
-太晚了，你快回去吧。"		
+太晚了，你快回去吧。"		"Come on up; I'm waiting for you upstairs.
+It's too late; hurry up and go back."
 2	2.50	句子成分	简单趋向补语的趋向意义用法：动词+上/下/进/出/过/回		补语 · 趋向补语1	"飞机飞上天了。
 弟弟跑下楼了。
 老师走进办公室了。
 他从包里拿出一本书。
-我们一起走回学校吧。"		
+我们一起走回学校吧。"		"The plane flew up into the sky.
+My younger brother ran downstairs.
+The teacher walked into the office.
+He took a book out of his bag.
+Let's walk back to school together."
 2	2.51	句子成分	复合趋向补语的趋向意义用法：动词+出来/出去/过来/过去/回来/回去/进来/进去/起来/上来/上去/下来/下去		补语 · 趋向补语1	"车开过来了，大家快上车。
 她在那边等着呢，咱们走过去吧。
 他从书包里拿出来一本中文书。
@@ -336,76 +543,125 @@ B：我的手机在房间里。"
 他们怎么还没有走上来？
 你在楼上等我，我给你送上去。
 他们从山上走下来了。
-这些东西你帮我拿下去吧。"		
+这些东西你帮我拿下去吧。"		"The bus is coming over; everyone, hurry and get on.
+She is waiting over there; let's walk over.
+He took a Chinese book out of his schoolbag.
+Mom bought some fruit back from the supermarket.
+Teacher Wang walked into the classroom.
+Can our car drive into the school?
+Can you stand up?
+Why haven't they walked up here yet?
+Wait for me upstairs; I'll bring it up to you.
+They walked down from the mountain.
+Please help me carry these things downstairs."
 2	2.52	句子成分	动词+得+形容词性短语		补语 · 状态补语1	"大家玩儿得很高兴。
-他篮球打得很好。"		
+他篮球打得很好。"		"Everyone had a great time playing.
+He plays basketball very well."
 2	2.53	句子成分	表示动作持续的时间		补语 · 数量补语2	"我学了两年中文了。
 我等了她一个多小时。
-他们昨天看了一晚上的电视。"		
+他们昨天看了一晚上的电视。"		"I have studied Chinese for two years.
+I waited for her for over an hour.
+They watched TV for a whole evening yesterday."
 2	2.54	句子成分	形容词+数量补语		补语 · 数量补语2	"坐地铁比坐公交车快一些。
-我哥哥比我大两岁。"		
+我哥哥比我大两岁。"		"Taking the subway is a bit faster than taking the bus.
+My older brother is two years older than me."
 2	2.55	句子的类型	主谓句4：主谓谓语句		句型 · 单句	"她个子很高。
-这件事我知道。"		
+这件事我知道。"		"She is very tall.
+I know about this matter."
 2	2.56	句子的类型	用“还是”连接的选择问句		句类 · 疑问句	"是我自己去，还是你跟我一起去？
-你喜欢打篮球，还是喜欢踢足球？"		
+你喜欢打篮球，还是喜欢踢足球？"		"Should I go by myself, or are you going with me?
+Do you like playing basketball or playing soccer?"
 2	2.57	句子的类型	用“别”的祈使句		句类 · 祈使句	"下雨了，别出去了。
-别忘了，明天有考试。"		
+别忘了，明天有考试。"		"It's raining; don't go out.
+Don't forget, there's an exam tomorrow."
 2	2.58	句子的类型	表示说明或特征		特殊句式 · “是”字句2	"那件衣服是新的。
-这个手机是坏的，不能用。"		
+这个手机是坏的，不能用。"		"That piece of clothing is new.
+This phone is broken and cannot be used."
 2	2.59	句子的类型	表示达到		特殊句式 · “有”字句2	"王老师有三十岁吗？
-这些水果有一百块钱吗？"		
+这些水果有一百块钱吗？"		"Is Teacher Wang thirty years old?
+Do these fruits cost a hundred yuan?"
 2	2.60	句子的类型	处所+动词+着(+数量短语)+名词		特殊句式 · 存现句2	"门口站着一个人。
-教室里坐着十几个学生。"		
+教室里坐着十几个学生。"		"There is a person standing at the doorway.
+There are a dozen or so students sitting in the classroom."
 2	2.61	句子的类型	A比B+形容词		特殊句式 · 比较句1	"姐姐比我高。
-公交车比地铁便宜。"		
+公交车比地铁便宜。"		"My older sister is taller than me.
+Buses are cheaper than the subway."
 2	2.62	句子的类型	A比B+形容词+数量补语/程度补语		特殊句式 · 比较句1	"哥哥比我大两岁。
 咖啡比奶茶贵一点儿。
 今天比昨天冷多了。
-姐姐的个子比妹妹高得多。"		
+姐姐的个子比妹妹高得多。"		"My older brother is two years older than me.
+Coffee is a little more expensive than milk tea.
+Today is much colder than yesterday.
+The older sister is much taller than the younger sister."
 2	2.63	句子的类型	A有/没有B（+这么/那么）+形容词		特殊句式 · 比较句1	"你有他高吗？
 今天没有昨天（那么）冷。
-我的汉语没有你（这么）好。"		
+我的汉语没有你（这么）好。"		"Are you as tall as him?
+Today is not as cold as yesterday.
+My Chinese is not as good as yours."
 2	2.64	句子的类型	A比B+动词+得+形容词/A+动词+得+比+B+形容词		特殊句式 · 比较句1	"她比我说得好。
-我跑得比弟弟快。"		
+我跑得比弟弟快。"		"She speaks better than I do.
+I run faster than my younger brother."
 2	2.65	句子的类型	强调时间、地点、方式、动作者		特殊句式 · “是……的”句1	"我是去年九月来中国的。
 我们是在北京认识的。
 他们是坐飞机去上海的。
-今天的晚饭是我做的。"		
+今天的晚饭是我做的。"		"I came to China in September last year.
+We met in Beijing.
+They went to Shanghai by plane.
+Tonight's dinner was made by me."
 2	2.66	句子的类型	表使令：主语+请/叫/让……+宾语1+动词+宾语2		特殊句式 · 兼语句1	"妈妈叫我去超市买水果。
 我想请老师教我中文。
-老师让我们介绍一下自己的爱好。"		
+老师让我们介绍一下自己的爱好。"		"Mom asked me to go to the supermarket to buy fruit.
+I want to ask the teacher to teach me Chinese.
+The teacher had us introduce our own hobbies."
 2	2.67	句子的类型	主语+动词+给+宾语1+宾语2		特殊句式 · 双宾语句2	"爸爸送给我一个新手机。
-他卖给我一本中文书。"		
+他卖给我一本中文书。"		"Dad gave me a new phone.
+He sold me a Chinese book."
 2	2.68	句子的类型	（是）……，还是……		复句 · 选择复句	"你（是）喝茶，还是喝咖啡？
-你（是）喜欢白色的，还是黑色的？"		
+你（是）喜欢白色的，还是黑色的？"		"Do you drink tea or coffee?
+Do you like the white one or the black one?"
 2	2.69	句子的类型	虽然……，但是……		复句 · 转折复句	"虽然学习的时间不长，但是他汉语说得很好。
-学汉语虽然难，但是很有意思。"		
+学汉语虽然难，但是很有意思。"		"Although he hasn't studied for long, he speaks Chinese very well.
+Although learning Chinese is difficult, it is very interesting."
 2	2.70	句子的类型	因为……，所以……		复句 · 因果复句	"因为机票太贵了，所以我准备坐火车去。
-因为我爸爸在中国工作，所以我来这儿学习中文。"		
+因为我爸爸在中国工作，所以我来这儿学习中文。"		"Because plane tickets are too expensive, I plan to go by train.
+Because my dad works in China, I came here to study Chinese."
 2	2.71	句子的类型	一……就……		复句 · 紧缩复句	"他一下课就去打篮球了。
-我一到商场就想买东西。"		
+我一到商场就想买东西。"		"As soon as class ended, he went to play basketball.
+As soon as I arrive at the mall, I want to buy things."
 2	2.72	动作的态	动词+着：表示状态的持续		持续态	"门开着，你进去吧。
-别站着，快请坐。"		
+别站着，快请坐。"		"The door is open; go on in.
+Don't stand there; please have a seat."
 2	2.73	动作的态	动词+着：表示动作的持续		持续态	"他们正吃着饭呢。
-教室里正上着课呢。"		
+教室里正上着课呢。"		"They are eating right now.
+Class is currently in session in the classroom."
 2	2.74	动作的态	用动态助词“过”表示		经历态	"你学过中文吗？
-我没去过北京。"		
+我没去过北京。"		"Have you ever studied Chinese?
+I have never been to Beijing."
 2	2.75	特殊表达法	序数表示法2：数词+量词		数的表达法	"我的房间在三楼。
-你可以坐304路公交车。"		
+你可以坐304路公交车。"		"My room is on the third floor.
+You can take Bus No. 304."
 2	2.76	特殊表达法	概数表达法1：用“几”表示概数		数的表达法	"这几件衣服你帮我洗一下。
-我们学校有几百名外国学生。"		
+我们学校有几百名外国学生。"		"Please help me wash these few pieces of clothing.
+Our school has several hundred foreign students."
 2	2.77	特殊表达法	概数表达法1：数词+多+量词		数的表达法	"教室里有二十多个学生。
-那个手机五千多块钱。"		
+那个手机五千多块钱。"		"There are over twenty students in the classroom.
+That phone costs over five thousand yuan."
 2	2.78	特殊表达法	概数表达法1：数词+量词+多		数的表达法	"我来中国已经三年多了。
-王老师的儿子今年六岁多了。"		
-3	3.01	语素	老—		前缀	这家饭店的经理老李是我的朋友。		
+王老师的儿子今年六岁多了。"		"I have been in China for over three years already.
+Teacher Wang's son is over six years old this year."
+3	3.01	语素	老—		前缀	这家饭店的经理老李是我的朋友。		Old Li, the manager of this restaurant, is my friend.
 3	3.02	语素	—家、—子、—员		后缀	"你听说过这个画家吗？
 屋子有点儿小，可是很干净。
-她以前是一名羽毛球运动员。"		
+她以前是一名羽毛球运动员。"		"Have you heard of this painter?
+The room is a bit small, but very clean.
+She used to be a badminton player."
 3	3.03	词类	东、南、西、北、北方、东方、南方、西方、中间		名词 · 方位名词	"我听说北方的冬天很冷。
 中国的北方和南方我都去过。
 你们两个人中间的那个人是谁？
-东方人和西方人的生活习惯不太一样。"		
+东方人和西方人的生活习惯不太一样。"		"I've heard that winter in the north is very cold.
+I have been to both northern and southern China.
+Who is the person between the two of you?
+The living habits of Easterners and Westerners are somewhat different."
 3	3.04	词类	需要、该、应该、愿意、得		动词 · 能愿动词	"从这儿过去，大概需要多长时间？
 医生说我感冒了，需要吃药。
 已经十一点了，你该睡觉了。
@@ -415,34 +671,63 @@ B：我的手机在房间里。"
 你愿意帮我学习汉语吗？
 我很愿意参加这次汉语比赛。
 要上课了，咱们得快点儿走。
-我明天有考试，今天得认真复习。"		
+我明天有考试，今天得认真复习。"		"Roughly how long does it take to get there from here?
+The doctor said I have a cold and need to take medicine.
+It's already eleven o'clock; you should go to sleep.
+You've been studying all day; you ought to get some rest.
+We should practice speaking Chinese more.
+I want to go to the zoo; how should I take the bus/train?
+Are you willing to help me learn Chinese?
+I'm very willing to participate in this Chinese competition.
+Class is about to start; we have to walk faster.
+I have an exam tomorrow, so I have to review carefully today."
 3	3.05	词类	动宾式离合词：放假、见面、结婚、洗澡		动词 · 离合词	"我放了假就准备去旅游。
 我们已经很长时间没见过面了。
 结了婚以后，你还打算工作吗？
-你先去洗个澡，休息一会儿。"		
+你先去洗个澡，休息一会儿。"		"As soon as I'm on holiday, I plan to go traveling.
+We haven't seen each other for a very long time.
+After getting married, do you still plan to work?
+Go take a shower first and rest for a while."
 3	3.06	词类	动补式离合词：打开、看见、离开、完成、分开		动词 · 离合词	"我打不开这瓶水，你能帮帮我吗？
 黑板上的字你看得见吗？
 他已经离不开这个地方了。
 今天的作业我可能完不成了。
-我的中文越来越好，跟老师的帮助是分不开的。"		
+我的中文越来越好，跟老师的帮助是分不开的。"		"I can't open this bottle of water; could you help me?
+Can you see the characters on the blackboard?
+He can no longer leave this place.
+I might not be able to finish today's homework.
+My Chinese is getting better and better, which is inseparable from my teacher's help."
 3	3.07	词类	怎样		代词 · 疑问代词	"怎样才能学好中文呢？
-他是怎样一个人？"		
+他是怎样一个人？"		"How can one learn Chinese well?
+What kind of person is he?"
 3	3.08	词类	疑问代词的非疑问用法：任指用法：①疑问代词+都…… ②疑问代词+疑问代词		代词 · 疑问代词	"这次旅行谁都可以参加。
 我最近感冒了，哪儿都没去。
 谁感兴趣谁就去参加。
-你想吃什么就点什么吧。"		
+你想吃什么就点什么吧。"		"Anyone can join this trip.
+I've had a cold lately and haven't gone anywhere.
+Whoever is interested can participate.
+Order whatever you want to eat."
 3	3.09	词类	疑问代词的非疑问用法：不定指用法		代词 · 疑问代词	"我好像在哪儿见过她。
 你先吃点儿什么再走吧。
 我下周搬家，想请谁来帮帮忙。
-咱们哪天一起去踢足球吧。"		
+咱们哪天一起去踢足球吧。"		"I seem to have seen her somewhere before.
+Eat something first before you leave.
+I'm moving next week and want to ask someone to come help.
+Let's go play soccer together someday."
 3	3.10	词类	别人、咱们		代词 · 人称代词	"我不太清楚，你问问别人吧。
 别人能学好，我也一定能学好。
 咱们明天一起去动物园，怎么样？
-要迟到了，咱们快走吧。"		
+要迟到了，咱们快走吧。"		"I'm not very sure; ask someone else.
+If others can learn it well, I definitely can too.
+How about we go to the zoo together tomorrow?
+We're going to be late; let's hurry up."
 3	3.11	词类	别的、其他		代词 · 指示代词	"除了北京，你还去过别的城市吗？
 我喜欢学习别的国家的语言和文化。
 其他同学都回国了，只有我还在中国。
-除了看足球比赛，你还有其他爱好吗？"		
+除了看足球比赛，你还有其他爱好吗？"		"Besides Beijing, have you been to any other cities?
+I like learning the languages and cultures of other countries.
+All the other classmates have returned to their home countries; only I am still in China.
+Besides watching soccer matches, do you have any other hobbies?"
 3	3.12	词类	专用名量词：把、双、张、种、层、封、页、辆、节、所、班、段、头、句公斤、斤、角、毛、刻、米		量词 · 名量词	"下雨了，记得带一把伞。
 我在网上买了两双鞋。
 桌子上放着几张照片。
@@ -460,15 +745,37 @@ B：我的手机在房间里。"
 苹果多少钱一斤/公斤？
 这些一共八块五角（毛）钱。
 现在八点一刻。
-我哥哥身高一米八五。"		
+我哥哥身高一米八五。"		"It's raining; remember to bring an umbrella.
+I bought two pairs of shoes online.
+Several photos are lying on the table.
+How many kinds of fruit are there here?
+Our classroom is on the fourth floor.
+I want to write a letter to my parents.
+Please open your books to page five.
+That black bicycle is mine.
+I have one Chinese class every week.
+There are three universities in total in this city.
+Let's take the next subway train.
+Please write a paragraph using these words.
+Grandpa keeps over ten cows at home.
+What does this sentence mean?
+How much are apples per jin / kilogram?
+These cost eight yuan and five jiao (mao) in total.
+It is a quarter past eight now.
+My older brother is 1.85 meters tall."
 3	3.13	词类	借用名量词：碗、盘		量词 · 名量词	"我要一碗面条和一碗米饭。
-中午我在食堂吃了一盘饺子。"		
+中午我在食堂吃了一盘饺子。"		"I'd like a bowl of noodles and a bowl of rice.
+At noon, I ate a plate of dumplings in the cafeteria."
 3	3.14	词类	口、回、遍、声		量词 · 动量词	"他喝了一口茶，然后开始工作。
 我已经说过好几回了，但他还是不记得。
 对不起，我没听懂，请再说一遍。
-她跟我说了一声“谢谢”就走了。"		
+她跟我说了一声“谢谢”就走了。"		"He took a sip of tea and then started working.
+I've already said it several times, yet he still doesn't remember.
+Sorry, I didn't understand; please say it one more time.
+She said ""thank you"" to me and left."
 3	3.15	词类	个个、张张		量词 · 量词重叠	"这些苹果个个都很大。
-他画的画，张张都很漂亮。"		
+他画的画，张张都很漂亮。"		"Every single one of these apples is very big.
+Every painting he draws is very beautiful."
 3	3.16	词类	比较、还3、更、特别、挺、有些、越、极		副词 · 程度副词	"这本书的内容比较简单，我读得很快。
 外面太热了，屋子里还凉快一些。
 搬家以后，我们的生活更方便了。
@@ -477,7 +784,15 @@ B：我的手机在房间里。"
 孩子这么晚还没回来，妈妈心里有些着急。
 冬天快要到了，天气越来越冷了。
 我对中国历史极有兴趣。
-他工作特别忙，周末极少休息。"		
+他工作特别忙，周末极少休息。"		"The content of this book is fairly simple, so I read it very quickly.
+It's too hot outside; it's somewhat cooler inside the room.
+After moving, our life has become even more convenient.
+My younger brother especially likes watching soccer matches.
+Put on more clothes; it's quite cold outside.
+The child hasn't come back so late, so Mom feels somewhat worried.
+Winter is coming soon, and the weather is getting colder and colder.
+I am extremely interested in Chinese history.
+He is very busy with work and rarely rests on weekends."
 3	3.17	词类	就3、一块儿、一共、只、到处、只是		副词 · 范围副词	"我就要两斤苹果，不要别的。
 办公室里就张老师一个人。
 你跟我一块儿去图书馆，好吗？
@@ -487,7 +802,16 @@ B：我的手机在房间里。"
 我只有一个哥哥，没有弟弟妹妹。
 她只说了自己的名字，没说别的。
 公园里到处都是锻炼身体的老人。
-她只是笑了笑，一句话也没说。"		
+她只是笑了笑，一句话也没说。"		"I only want two jin of apples, nothing else.
+Teacher Zhang is the only person in the office.
+Will you go to the library with me?
+We often play soccer together.
+How many international students are there in your class altogether?
+How much are these fruits in total?
+I only have one older brother, and no younger brothers or sisters.
+She only said her own name and nothing else.
+There are elderly people exercising everywhere in the park.
+She just smiled and didn't say a single word."
 3	3.18	词类	才1、马上、先、一会儿、刚、刚刚、一直		副词 · 时间副词	"他才到家，还没有吃饭呢。
 我才搬来北京，还不太习惯这里的生活
 请等一下，我马上来。
@@ -500,13 +824,29 @@ B：我的手机在房间里。"
 刚刚还是晴天，怎么突然下雨了？
 他不在，刚刚出去。
 我一直都住在北京。
-别出去了，外面一直在下雨。"		
+别出去了，外面一直在下雨。"		"He just got home and hasn't eaten yet.
+I just moved to Beijing and am not quite used to life here yet.
+Please wait a moment; I'll be right there.
+After answering the phone, she immediately ran out.
+You go ahead first; I still have work to do.
+I want to take a shower first and then do my homework.
+The weather has been changing rapidly lately—cloudy one moment, sunny the next.
+He just started learning Chinese, so he doesn't speak very well yet.
+The newspaper was just delivered this morning.
+It was sunny just a moment ago; why did it suddenly start raining?
+He's not here; he just went out.
+I have lived in Beijing all along.
+Don't go out; it has been raining continuously outside."
 3	3.19	词类	总、总是、又、常常		副词 · 频率副词	"一到冬天，孩子就总生病。
 上学的时候，我总是让爸爸开车送我。
 那个电影太有意思了，我昨天又看了一遍。
-下课以后，我常常去体育馆打篮球。"		
+下课以后，我常常去体育馆打篮球。"		"As soon as winter comes, the child always gets sick.
+When going to school, I always have my dad drive me.
+That movie was so interesting that I watched it again yesterday.
+After class, I often go to the gymnasium to play basketball."
 3	3.20	词类	一边		副词 · 关联副词	"孩子们高兴地一边唱歌一边跳舞。
-我想找一个工作，一边工作一边学习。"		
+我想找一个工作，一边工作一边学习。"		"The children happily sang and danced at the same time.
+I want to find a job so I can work and study at the same time."
 3	3.21	词类	大概、必须、差不多、一定、好像、几乎		副词 · 情态副词	"他大概已经回家了。
 你们学校大概有多少留学生？
 我必须做完才能下班。
@@ -518,7 +858,18 @@ B：我的手机在房间里。"
 她好像没有明白我的意思。
 我好像在哪里见过她。
 他几乎每天都去图书馆学习。
-他太忙了，几乎没有时间休息。"		
+他太忙了，几乎没有时间休息。"		"He has probably already gone home.
+Roughly how many international students are there at your school?
+I must finish this before getting off work.
+The teacher requires that we review every day.
+I have been studying Chinese for almost three years.
+I am about the same height as my older brother.
+Don't worry, I definitely won't be late.
+I might not have time tomorrow.
+She doesn't seem to have understood what I meant.
+I seem to have seen her somewhere before.
+He goes to the library to study almost every day.
+He is so busy that he has almost no time to rest."
 3	3.22	词类	当然、其实、终于、才2、才3、就4		副词 · 语气副词	"我当然愿意帮助你。
 当然没问题，欢迎你参加。
 这个问题其实不难。
@@ -528,180 +879,287 @@ B：我的手机在房间里。"
 课文有点儿难，我读了三遍才2明白。
 这些旧书才3卖了二十多块钱。
 她今天六点半就起床了。
-这个句子不难，我听一遍就懂了。"		
+这个句子不难，我听一遍就懂了。"		"Of course I'm willing to help you.
+Of course, no problem—you're welcome to join.
+This question is actually not difficult.
+I thought he had gone back to his country, but actually he has been in China all along.
+After more than a year of hard work, the project is finally finished.
+The exams are finally all over; I'm so happy.
+The text is a bit difficult; I didn't understand it until I read it three times.
+These old books only sold for a little over twenty yuan.
+She got up as early as six-thirty today.
+This sentence isn't hard; I understood it after hearing it just once."
 3	3.23	词类	不必、不用		副词 · 否定副词	"你可以用手机买票，不必去车站，非常方便。
-不用担心，我们帮你一起准备。"		
+不用担心，我们帮你一起准备。"		"You can buy tickets on your phone without having to go to the station—it's very convenient.
+No need to worry; we'll help you prepare together."
 3	3.24	词类	为1、向1、关于		介词 · 引出对象	"生日快乐，这是我为你做的蛋糕。
 大家为这次比赛做了很多准备。
 如果你不能去上课，应该向老师请假。
 老师让我们向她学习。
 关于这个问题，我们还需要认真讨论。
-关于比赛的时间，我明天一定告诉大家。"		
+关于比赛的时间，我明天一定告诉大家。"		"Happy birthday! This is a cake I made for you.
+Everyone has made a lot of preparations for this competition.
+If you can't attend class, you should ask the teacher for leave.
+The teacher asked us to learn from her.
+Regarding this issue, we still need to discuss it carefully.
+Regarding the time of the competition, I will definitely tell everyone tomorrow."
 3	3.25	词类	向2		介词 · 引出方向、路径	"他向门口走去，好像准备离开。
-老师让大家看向前边。"		
+老师让大家看向前边。"		"He walked toward the door, looking as if he were about to leave.
+The teacher asked everyone to look toward the front."
 3	3.26	词类	为了、为2		介词 · 引出目的、原因	"为了身体健康，我们应该坚持锻炼。
 妈妈经常为了工作睡得很晚。
 大家都为我的好成绩感到高兴。
-同学们都在为下个星期的考试做准备。"		
+同学们都在为下个星期的考试做准备。"		"For the sake of our health, we should keep exercising.
+Mom often stays up very late because of work.
+Everyone is happy about my good grades.
+The students are all preparing for next week's exam."
 3	3.27	词类	把、被		介词 · 引出施事、受事	"你把箱子放在这儿吧。
-我的自行车被朋友借走了。"		
+我的自行车被朋友借走了。"		"Put the suitcase here.
+My bicycle was borrowed by a friend."
 3	3.28	词类	根据		介词 · 引出凭借、依据	"大家可以根据兴趣选择自己喜欢的运动。
-根据要求，我们必须参加明天的会议。"		
+根据要求，我们必须参加明天的会议。"		"Everyone can choose the sport they like based on their own interests.
+According to the requirements, we must attend tomorrow's meeting."
 3	3.29	词类	或、或者		连词 · 连接词或者短语	"我喝茶或/或者咖啡都可以。
-我们可以打车或/或者坐地铁去。"		
+我们可以打车或/或者坐地铁去。"		"I'm fine with either tea or coffee.
+We can go by taxi or by subway."
 3	3.30	词类	只有、只要、不但、而且、如果、可1、可是、然后		连词 · 连接分句或句子	"只有大家一起想办法，才能解决这个问题。
 只要你想学，就一定能学好。
 我不但学习了中文，而且认识了很多新朋友。
 如果你有时间，我想请你参加我的生日晚会。
 她特别想来中国看看，可一直没有合适的机会。
 我很早就到了机场，可是没想到飞机晚点了。
-你先去那边买票，然后过来找我。"		
+你先去那边买票，然后过来找我。"		"Only if everyone thinks of a way together can we solve this problem.
+As long as you want to learn, you can definitely learn it well.
+I not only learned Chinese, but also made many new friends.
+If you have time, I'd like to invite you to my birthday party.
+She really wants to come visit China, but she has never had a suitable opportunity.
+I arrived at the airport very early, but I didn't expect the flight to be delayed.
+Go buy tickets over there first, and then come find me."
 3	3.31	词类	的话		助词 · 其他助词	"你喜欢的话，就送给你吧。
-如果明天下雨的话，我们就不去爬山了。"		
-3	3.32	短语	同位短语		结构类型 · 其他结构类型	首都北京、她一个人、我们学生		
-3	3.33	短语	动补短语2		结构类型 · 其他结构类型	漂亮极了、累坏了、看不懂、写得完		
+如果明天下雨的话，我们就不去爬山了。"		"If you like it, I'll give it to you.
+If it rains tomorrow, we won't go hiking."
+3	3.32	短语	同位短语		结构类型 · 其他结构类型	首都北京、她一个人、我们学生		the capital Beijing, she alone, we students
+3	3.33	短语	动补短语2		结构类型 · 其他结构类型	漂亮极了、累坏了、看不懂、写得完		extremely pretty, exhausted, unable to understand (by reading/looking), able to finish writing
 3	3.34	短语	数量重叠：数词+量词+数词+量词		结构类型 · 其他结构类型	"工作要一步一步地做。
-老师一句一句地教我们读课文。"		
+老师一句一句地教我们读课文。"		"Work must be done step by step.
+The teacher teaches us to read the text sentence by sentence."
 3	3.35	短语	不A 不 B		固定短语 · 四字格	"这件衣服不大不小，特别合适。
-最近天气不冷不热，很舒服。"		
+最近天气不冷不热，很舒服。"		"This piece of clothing is neither too big nor too small; it fits perfectly.
+The weather lately is neither cold nor hot—very comfortable."
 3	3.36	短语	不一会儿		固定短语 · 其他	"不一会儿，张校长就来了。
-时间不一会儿就过去了。"		
+时间不一会儿就过去了。"		"Before long, Principal Zhang arrived.
+Time passed in no time."
 3	3.37	短语	看来		固定短语 · 其他	"电梯坏了，看来咱们只能走楼梯了。
-这么晚了，看来他今天不会来了。"		
+这么晚了，看来他今天不会来了。"		"The elevator is broken; it looks like we can only take the stairs.
+It's so late; it seems he won't be coming today."
 3	3.38	短语	在……看来		固定短语 · 其他	"在同事们看来，她对工作非常认真。
-在我看来，坚持读书是一种很好的习惯。"		
+在我看来，坚持读书是一种很好的习惯。"		"In her colleagues' eyes, she is very serious about her work.
+In my opinion, keeping up with reading is a very good habit."
 3	3.39	短语	越来越		固定短语 · 其他	"听说学习中文的年轻人越来越多。
-我越来越习惯这里的生活了。"		
+我越来越习惯这里的生活了。"		"I heard that more and more young people are learning Chinese.
+I'm getting more and more used to life here."
 3	3.40	短语	看起来		固定短语 · 其他	"这些菜看起来都很好吃。
-那个新来的老师看起来很年轻。"		
+那个新来的老师看起来很年轻。"		"These dishes all look very delicious.
+That newly arrived teacher looks very young."
 3	3.41	短语	看上去		固定短语 · 其他	"这道题看上去很难，其实很简单。
-她看上去不像五十多岁的人。"		
+她看上去不像五十多岁的人。"		"This problem looks difficult, but it's actually very simple.
+She doesn't look like someone in her fifties."
 3	3.42	短语	一般来说		固定短语 · 其他	"一般来说，早上锻炼身体比较好。
-一般来说，学习外语需要多练习。"		
+一般来说，学习外语需要多练习。"		"Generally speaking, it's better to exercise in the morning.
+Generally speaking, learning a foreign language requires lots of practice."
 3	3.43	短语	不怎么样		固定短语 · 其他	"我觉得这些照片照得不怎么样。
-虽然考试前我复习了很长时间，但是成绩不怎么样。"		
+虽然考试前我复习了很长时间，但是成绩不怎么样。"		"I don't think these photos turned out very well.
+Although I reviewed for a long time before the exam, my score wasn't very good."
 3	3.44	固定格式	除了 ……（以外），……还/也/都……		固定格式	"除了看新闻（以外），人们还/也可以在网上看电影、买东西。
-除了北京（以外），别的城市我都没去过。"		
+除了北京（以外），别的城市我都没去过。"		"Besides reading the news, people can also watch movies and shop online.
+Except for Beijing, I haven't been to any other cities."
 3	3.45	固定格式	从……起		固定格式	"从那天起，我们就变成了好朋友。
-从现在起，我一定要努力学习。"		
+从现在起，我一定要努力学习。"		"Starting from that day, we became good friends.
+Starting from now, I must study hard."
 3	3.46	固定格式	对……来说		固定格式	"对他来说，这个机会非常重要。
-对我来说，学习汉语很有意思。"		
+对我来说，学习汉语很有意思。"		"For him, this opportunity is very important.
+For me, learning Chinese is very interesting."
 3	3.47	固定格式	一……也/都+不/没……		固定格式	"来中国以前，我一句汉语也不会说。
-你说的这些地方我一个都没去过。"		
+你说的这些地方我一个都没去过。"		"Before coming to China, I couldn't speak a single sentence of Chinese.
+I haven't been to a single one of the places you mentioned."
 3	3.48	固定格式	一点儿也不		固定格式	"快要考试了，你怎么一点儿也不着急？
-今天天气很好，一点儿也不冷。"		
+今天天气很好，一点儿也不冷。"		"The exam is coming soon; why aren't you worried at all?
+The weather is great today—not cold at all."
 3	3.49	固定格式	越……越……		固定格式	"我想认识中国朋友，越多越好。
-医生让我多休息，休息得越多，好得越快。"		
+医生让我多休息，休息得越多，好得越快。"		"I want to make Chinese friends—the more, the better.
+The doctor told me to rest more: the more I rest, the faster I'll recover."
 3	3.50	固定格式	（在）……以前/以后/前/后		固定格式	"考试以前，你一定要认真复习。
 来到中国以后，我慢慢习惯了这里的生活。
 睡觉前别忘记吃药。
 放学后，我要参加留学生篮球比赛。
-在离开中国以前，我一定要去长城看看。"		
+在离开中国以前，我一定要去长城看看。"		"Before the exam, you must review carefully.
+After coming to China, I gradually got used to life here.
+Don't forget to take your medicine before going to sleep.
+After school, I'm going to participate in the international students' basketball game.
+Before leaving China, I must go visit the Great Wall."
 3	3.51	固定格式	X什么(啊)		固定格式	"难过什么啊，你的成绩不是挺好的吗？
-方便什么啊，附近一个超市都没有。"		
+方便什么啊，附近一个超市都没有。"		"What's there to be sad about? Aren't your grades pretty good?
+What's so convenient about it? There isn't even a single supermarket nearby."
 3	3.52	固定格式	该……了		固定格式	"八点了，该上课了。
-下周要考试，我该复习了。"		
+下周要考试，我该复习了。"		"It's eight o'clock; it's time for class.
+There's an exam next week; it's time for me to review."
 3	3.53	固定格式	在……上/下/中		固定格式	"在学习上，老师和同学给了我许多帮助。
 在父母的影响下，我从小就对中文很感兴趣。
-在这次比赛中，我认识了一些新朋友。"		
+在这次比赛中，我认识了一些新朋友。"		"In my studies, teachers and classmates have given me a lot of help.
+Under my parents' influence, I have been very interested in Chinese since childhood.
+During this competition, I met some new friends."
 3	3.54	句子成分	动词或动词性短语、形容词或形容词性短语作主语		主语	"哭没有用。
 多穿一点儿比较好。
-太胖了不好，太瘦了也不好。"		
+太胖了不好，太瘦了也不好。"		"Crying is useless.
+Wearing a bit more is better.
+Being too fat isn't good, and being too thin isn't good either."
 3	3.55	句子成分	主谓短语作主语		主语	"你来也可以。
-身体健康最重要。"		
+身体健康最重要。"		"It's fine if you come too.
+Good health is the most important thing."
 3	3.56	句子成分	多项定语		定语	"我昨天新买的那条黑色的裤子你放在哪儿了？                 
-前面那个穿着蓝衬衫的短头发高个子的老人就是我的中文老师。"		
+前面那个穿着蓝衬衫的短头发高个子的老人就是我的中文老师。"		"Where did you put that pair of black pants I just bought yesterday?
+That tall, short-haired elderly man wearing a blue shirt up ahead is my Chinese teacher."
 3	3.57	句子成分	动词+到/住/走/上		补语 · 结果补语2	"火车票你买到了没有？
 老师说的话我都记住了。
 我的自行车让朋友骑走了。
-下班的时候，别忘了关上电脑。"		
+下班的时候，别忘了关上电脑。"		"Did you manage to buy the train tickets?
+I remembered everything the teacher said.
+My bicycle was ridden away by a friend.
+When getting off work, don't forget to turn off the computer."
 3	3.58	句子成分	趋向补语的引申用法：表示结果意义：动词+出/起/下		补语 · 趋向补语2	"我们终于想出了一个好办法。               
 你想起她的名字了没有？                
-请在这儿写下您的电话。"		
+请在这儿写下您的电话。"		"We finally came up with a good solution.
+Have you recalled her name?
+Please write down your phone number here."
 3	3.59	句子成分	趋向补语的引申用法：表示动作行为的开始：动词+上/起来		补语 · 趋向补语2	"饿了一天，我们终于吃上饭了。
 儿子刚到家就玩上了电脑游戏。
 他们一见面就聊起来了。
-妈妈一出门，孩子就哭起来了。"		
+妈妈一出门，孩子就哭起来了。"		"After being hungry all day, we finally got to eat.
+As soon as my son got home, he started playing computer games.
+As soon as they met, they started chatting.
+As soon as Mom stepped out the door, the child started crying."
 3	3.60	句子成分	趋向补语的引申用法：表示动作行为的持续：动词+下去/下来		补语 · 趋向补语2	"虽然学习汉语不容易，但是我一定会坚持下去。
 在老师的帮助下，我一定可以学下去。
 在过去的一年里，我把每天练习汉字的习惯坚持下来了。
-这三天玩下来太累了，我得好好休息休息。"		
+这三天玩下来太累了，我得好好休息休息。"		"Although learning Chinese is not easy, I will definitely keep going.
+With the teacher's help, I can definitely continue studying.
+Over the past year, I have kept up the habit of practicing Chinese characters every day.
+After three days of going out and having fun, I'm exhausted and need to get some good rest."
 3	3.61	句子成分	动词+得/不+动词/形容词		补语 · 可能补语1	"老师说的话你听得懂吗？
-黑板上的字太小，我看不清楚。"		
+黑板上的字太小，我看不清楚。"		"Can you understand what the teacher says?
+The characters on the blackboard are too small; I can't see them clearly."
 3	3.62	句子成分	形容词+得很		补语 · 程度补语1	"这里的环境好得很。
-这儿从早到晚都有风，凉快得很。"		
+这儿从早到晚都有风，凉快得很。"		"The environment here is really great.
+There's a breeze here from morning till night; it's awfully cool."
 3	3.63	句子成分	形容词/动词+极了/坏了		补语 · 程度补语1	"看见考试成绩的时候，我高兴极了。
-爬山回来，大家都累坏了。"		
+爬山回来，大家都累坏了。"		"When I saw my exam results, I was extremely happy.
+Coming back from hiking, everyone was completely exhausted."
 3	3.64	句子成分	表示动作结束到某个时间点的间隔时间		补语 · 数量补语3	"开学已经两个星期了。
-这件事已经过去五年了。"		
+这件事已经过去五年了。"		"It has already been two weeks since school started.
+Five years have already passed since that happened."
 3	3.65	句子的类型	“怎样+动词”的特指问句		句类 · 疑问句	"怎样才能学好汉语呢？
-中国人是怎样过新年的？"		
+中国人是怎样过新年的？"		"How can one learn Chinese well?
+How do Chinese people celebrate the New Year?"
 3	3.66	句子的类型	用反问句表示强调：不是……吗？		句类 · 反问句1	"你不是写完作业了吗？
-考试不是下个星期一吗？"		
+考试不是下个星期一吗？"		"Didn't you already finish your homework?
+Isn't the exam next Monday?"
 3	3.67	句子的类型	主语+把+宾语+动词+在/到+处所		特殊句型 · “把”字句1	"你把箱子放在这儿吧。
-我们把桌子搬到教室外边了。"		
+我们把桌子搬到教室外边了。"		"Put the suitcase here.
+We moved the desk outside the classroom."
 3	3.68	句子的类型	主语+把+宾语1+动词（+给）+宾语2		特殊句型 · “把”字句1	"我们把礼物送给老师了。
-他把那本书借给我了。"		
+他把那本书借给我了。"		"We gave the gift to the teacher.
+He lent that book to me."
 3	3.69	句子的类型	主语+把+宾语+动词+结果补语/趋向补语/状态补语		特殊句型 · “把”字句1	"我已经把晚饭准备好了。
 咱们把这些桌子搬进去吧。
-妈妈把衣服洗得干干净净。"		
+妈妈把衣服洗得干干净净。"		"I have already prepared dinner.
+Let's carry these desks inside.
+Mom washed the clothes spotless."
 3	3.70	句子的类型	主语+被+宾语+动词+其他成分		特殊句型 · 被动句1	"我的词典被朋友借走了。
-冰箱里的水果被谁吃了？"		
+冰箱里的水果被谁吃了？"		"My dictionary was borrowed by a friend.
+Who ate the fruit in the refrigerator?"
 3	3.71	句子的类型	主语+被+动词+其他成分		特殊句型 · 被动句1	"桌子上的作业被拿走了。
-病人已经被送到医院了。"		
+病人已经被送到医院了。"		"The homework on the desk was taken away.
+The patient has already been sent to the hospital."
 3	3.72	句子的类型	“着”表示动作的伴随：动词1+着+动词2		特殊句型 · 连动句2	"老师总是笑着回答大家的问题。
-我喜欢听着音乐做运动。"		
+我喜欢听着音乐做运动。"		"The teacher always answers everyone's questions with a smile.
+I like listening to music while exercising."
 3	3.73	句子的类型	A比B+更/还+形容词		特殊句型 · 比较句2	"她的汉语比我更好。
-今天比昨天还冷。"		
+今天比昨天还冷。"		"Her Chinese is even better than mine.
+Today is even colder than yesterday."
 3	3.74	句子的类型	A跟B一样		特殊句型 · 比较句2	"我的爱好跟他一样。
-他买的新手机跟我的一样。"		
+他买的新手机跟我的一样。"		"My hobbies are the same as his.
+The new phone he bought is the same as mine."
 3	3.75	句子的类型	A跟B一样+形容词		特殊句型 · 比较句2	"坐地铁跟坐公交车一样方便。
-这个房间跟那个房间一样大。"		
+这个房间跟那个房间一样大。"		"Taking the subway is just as convenient as taking the bus.
+This room is just as big as that room."
 3	3.76	句子的类型	A不比B+形容词		特殊句型 · 比较句2	"这张画不比那张好看。
-我的汉语水平不比他高。"		
+我的汉语水平不比他高。"		"This painting is no nicer than that one.
+My Chinese level is no higher than his."
 3	3.77	句子的类型	A比B+多/少/早/晚+动词+数量短语		特殊句型 · 比较句2	"我比他早到十分钟。
-哥哥比弟弟多吃了三个饺子。"		
+哥哥比弟弟多吃了三个饺子。"		"I arrived ten minutes earlier than him.
+The older brother ate three more dumplings than the younger brother."
 3	3.78	句子的类型	表示出现：处所词+动词+趋向补语/结果补语+动态助词（了）+数量短语+人/物		特殊句型 · 存现句3	"前边开过来一辆出租车。   
 楼上搬来了一家人。
-校门外走进来几个学生。"		
+校门外走进来几个学生。"		"A taxi drove over from up ahead.
+A family moved in upstairs.
+Several students walked in from outside the school gate."
 3	3.79	句子的类型	表示消失：处所词+动词+结果补语+动态助词（了）+数量短语+人/物		特殊句型 · 存现句3	"树上飞走了三只小鸟。                    
-他家里跑丢了一只羊。"		
+他家里跑丢了一只羊。"		"Three little birds flew away from the tree.
+A sheep ran off and got lost from his family's home."
 3	3.80	句子的类型	强调说话人的看法或态度		特殊句型 · “是……的”句2	"这个问题其实是很简单的。
-多写多练对学习汉字是很有帮助的。"		
+多写多练对学习汉字是很有帮助的。"		"This question is actually very simple.
+Writing and practicing more is very helpful for learning Chinese characters."
 3	3.81	句子的类型	主语+动词+宾语+动词+补语		特殊句型 · 重动句	"我们昨天打篮球打了一个下午。
-你今天上课上得怎么样？"		
+你今天上课上得怎么样？"		"We played basketball for a whole afternoon yesterday.
+How did your classes go today?"
 3	3.82	句子的类型	先……，再/然后……		复句 · 承接复句	"你先去买门票，再来这里找我。
-我想先吃饭，然后回房间休息。"		
+我想先吃饭，然后回房间休息。"		"Go buy the admission tickets first, then come find me here.
+I want to eat first, and then go back to my room to rest."
 3	3.83	句子的类型	或者……，或者……		复句 · 选择复句	"每周末，我们或者踢足球，或者打篮球。
-春节的时候，人们或者回家过节，或者出门旅游。"		
+春节的时候，人们或者回家过节，或者出门旅游。"		"Every weekend, we either play soccer or play basketball.
+During the Spring Festival, people either go home for the holiday or go traveling."
 3	3.84	句子的类型	一会儿……，一会儿……		复句 · 并列复句	"他一会儿进来，一会儿出去，忙得很。
-最近的天气一会儿冷，一会儿热。"		
+最近的天气一会儿冷，一会儿热。"		"He's coming in one moment and going out the next—very busy.
+The weather lately is cold one moment and hot the next."
 3	3.85	句子的类型	又……，又……		复句 · 并列复句	"这件衣服又便宜又好看。
-那个又高又漂亮的女孩儿是谁？"		
+那个又高又漂亮的女孩儿是谁？"		"This piece of clothing is both cheap and nice-looking.
+Who is that tall and pretty girl?"
 3	3.86	句子的类型	一边……，一边……		复句 · 并列复句	"他一边工作，一边学习中文。
-我喜欢一边跑步，一边听音乐。"		
+我喜欢一边跑步，一边听音乐。"		"He works while studying Chinese.
+I like listening to music while jogging."
 3	3.87	句子的类型	不但……，而且……		复句 · 递进复句	"不但我学习中文，而且我的弟弟也学习中文。
-我哥哥不但会打篮球，而且打得很好。"		
+我哥哥不但会打篮球，而且打得很好。"		"Not only do I study Chinese, my younger brother studies Chinese too.
+My older brother not only knows how to play basketball, he also plays very well."
 3	3.88	句子的类型	虽然……，可是……		复句 · 转折复句	"房间虽然不大，可是很干净。
-虽然天气很冷，可是他还是坚持每天锻炼。"		
+虽然天气很冷，可是他还是坚持每天锻炼。"		"Although the room isn't big, it's very clean.
+Although the weather is very cold, he still keeps exercising every day."
 3	3.89	句子的类型	如果……，就……		复句 · 假设复句	"如果明天不下雨，我们就去爬山。
-如果你需要帮忙，就给我打电话。"		
+如果你需要帮忙，就给我打电话。"		"If it doesn't rain tomorrow, we'll go hiking.
+If you need help, just give me a call."
 3	3.90	句子的类型	……的话，就……		复句 · 假设复句	"你有时间的话，就一起去吧。
-你觉得满意的话，咱们就买。"		
+你觉得满意的话，咱们就买。"		"If you have time, come along with us.
+If you're satisfied with it, let's buy it."
 3	3.91	句子的类型	只有……，才……		复句 · 条件复句	"只有努力学习，才能得到好成绩。
-只有多听、多说、多看，你的中文水平才能提高。"		
+只有多听、多说、多看，你的中文水平才能提高。"		"Only by studying hard can you get good grades.
+Only by listening more, speaking more, and reading more can your Chinese improve."
 3	3.92	句子的类型	只要……，就……		复句 · 条件复句	"只要你坚持学习，就一定能学好。
-只要你同意，我们就这么决定了。"		
+只要你同意，我们就这么决定了。"		"As long as you keep studying, you will definitely learn it well.
+As long as you agree, we'll decide on this."
 3	3.93	句子的类型	为了……，……		复句 · 目的复句	"为了考上大学，她每天努力学习。
-为了早点儿到家，我打算坐飞机。"		
+为了早点儿到家，我打算坐飞机。"		"In order to get into university, she studies hard every day.
+In order to get home a bit earlier, I plan to take a plane."
 3	3.94	句子的类型	……了……（就）……		复句 · 紧缩复句	"他吃了药就好多了。
-我打算下了课就去图书馆。"		
+我打算下了课就去图书馆。"		"He felt much better once he took the medicine.
+I plan to go to the library as soon as class is over."
 3	3.95	特殊表达法	概数表达法2：用“大概”表示概数		数的表达法	"你大概多长时间能到？
-这些水果大概五十块钱。"		
+这些水果大概五十块钱。"		"About how long will it take you to arrive?
+These fruits cost about fifty yuan."
 3	3.96	特殊表达法	概数表达法2：相邻数词连用表示概数		数的表达法	"教室里来了七八个学生。
-从我家到学校，走路需要十五六分钟。"		
+从我家到学校，走路需要十五六分钟。"		"Seven or eight students came into the classroom.
+Walking from my home to school takes fifteen or sixteen minutes."
 4	4.01	词类	敢		动词 · 能愿动词	"我刚学会开车，不敢开得很快。
-你敢不敢跟我比一比，谁的力气大？"		
+你敢不敢跟我比一比，谁的力气大？"		"I just learned how to drive, so I don't dare drive very fast.
+Do you dare compete with me to see who is stronger?"
 4	4.02	词类	各、各位、各种、任何、此		代词 · 指示代词	"对于这个问题，同学们各有各的看法。
 节日期间，各地举行了丰富的庆祝活动。
 各位同学，请大家安静一下。
@@ -711,7 +1169,16 @@ B：我的手机在房间里。"
 你遇到任何困难都可以联系我。
 在中国，几乎任何一家商店都可以使用手机支付。
 此处不能扔垃圾，请扔到垃圾桶里。
-对于此事，你的父母有什么意见？"		
+对于此事，你的父母有什么意见？"		"Regarding this issue, each of the students has their own opinion.
+During the festival, rich celebratory activities were held in various places.
+Everyone, please quiet down for a moment.
+Everyone is welcome to sign up for this sports meet.
+All kinds of flowers have bloomed in the south, while the north is still relatively cold.
+Shopping malls and supermarkets always attract customers through various means.
+You can contact me if you encounter any difficulties.
+In China, almost any shop accepts mobile payments.
+No littering here; please throw trash into the trash bin.
+What do your parents think about this matter?"
 4	4.03	词类	专用名量词：打、袋、棵、台、幅		量词 · 名量词	"昨晚老张买了一打啤酒。
 我买了一打鸡蛋，准备做蛋糕。
 我这儿有一袋方便面，你要不要吃？
@@ -721,7 +1188,16 @@ B：我的手机在房间里。"
 这台空调太旧了，没办法修。
 搬家时，我把家里那台冰箱卖了。
 您能介绍一下这幅画吗？
-张老师，我想请您给我写一幅字。"		
+张老师，我想请您给我写一幅字。"		"Last night, Lao Zhang bought a dozen beers.
+I bought a dozen eggs to make a cake.
+I have a bag of instant noodles here; do you want to eat it?
+Mom bought several bags of fruit back from the market.
+There are two apple trees planted in our courtyard.
+The kitten climbed up a big tree by the roadside.
+This air conditioner is too old; there's no way to fix it.
+When moving house, I sold that refrigerator we had at home.
+Could you introduce this painting?
+Teacher Zhang, I would like to ask you to write a piece of calligraphy for me."
 4	4.04	词类	借用名量词：脸、手、盒、屋子、桌子		量词 · 名量词	"她拿着礼物，一脸兴奋地跑了进来。
 小明见到了自己喜欢的作家，满脸高兴。
 我不知道从哪儿弄了一手油。
@@ -731,13 +1207,27 @@ B：我的手机在房间里。"
 我非常喜欢读书，家里有一屋子的书。
 我有一屋子的衣服，你随便选。
 听到这个消息，一桌子的人都很开心。
-我每次回家，父母都会准备一桌子饭菜。"		
+我每次回家，父母都会准备一桌子饭菜。"		"Holding the gift, she ran in with a face full of excitement.
+Xiaoming met his favorite writer and beamed with joy.
+I don't know where I got oil all over my hands.
+He has practiced calligraphy since childhood and writes a fine hand.
+I bought a box of chocolates back from abroad.
+The teacher asked us to prepare a box of paintbrushes.
+I love reading very much and have a whole room full of books at home.
+I have a whole room full of clothes; pick whatever you like.
+Upon hearing this news, the whole table of people was very happy.
+Every time I go home, my parents prepare a whole table of food."
 4	4.05	词类	场、顿、趟		量词 · 动量词	"大卫参加了一场文化活动，体验了美食和音乐。
 同学们都想在中国观看一场京剧演出。
 周末咱们去饭馆好好吃一顿，怎么样？
 中秋节我们一起吃了一顿饭。
 我假期打算回一趟家，看看父母。
-我刚才去了一趟办公室，没看见王老师。"		
+我刚才去了一趟办公室，没看见王老师。"		"David participated in a cultural event and experienced the food and music.
+All the students want to watch a Peking Opera performance in China.
+How about we go to a restaurant for a nice meal this weekend?
+We had a meal together on the Mid-Autumn Festival.
+I plan to make a trip back home during the vacation to visit my parents.
+I just made a trip to the office, and I didn't see Teacher Wang."
 4	4.06	词类	十分、更加、稍、稍微、尤其、多么		副词 · 程度副词	"她十分激动地对我们表示感谢。
 那位导游对游客十分热情。
 随着互联网的发展，网上购物变得更加方便了。
@@ -749,7 +1239,18 @@ B：我的手机在房间里。"
 人与人之间，尤其是父母和孩子之间，相互理解是很重要的。
 刚开始，我对这里的生活很不适应，尤其不习惯吃中国菜。
 你听，她唱得多么好听啊！
-成为母亲以后，我才明白教育孩子有多么不容易。"		
+成为母亲以后，我才明白教育孩子有多么不容易。"		"She expressed her gratitude to us very excitedly.
+That tour guide is very enthusiastic toward the tourists.
+With the development of the internet, online shopping has become even more convenient.
+After finishing this book, he became even more interested in Chinese history.
+Please wait a moment here; Manager Wang will arrive right away.
+Regarding this word, the explanations in the two dictionaries differ slightly.
+If the color of the skirt were a little lighter, it would be even better.
+Could you write the characters slightly larger?
+Between people, especially between parents and children, mutual understanding is very important.
+At first, I was very unaccustomed to life here, especially not used to eating Chinese food.
+Listen, how beautifully she sings!
+Only after becoming a mother did I understand how difficult it is to raise a child."
 4	4.07	词类	共、全、光、仅、仅仅、至少		副词 · 范围副词	"上一年大学，学费和生活费共需多少钱？
 中国人习惯一家人共吃一桌菜。
 昨天学习的生词和语法我已经全记住了。
@@ -761,7 +1262,18 @@ B：我的手机在房间里。"
 她仅仅去过一次，就深深地爱上了那里。
 你想学好中文，仅仅有想法是不够的，必须努力学习。
 你们两个人一起去，遇到问题至少能商量一下。
-那里的景点很多，都参观完至少要三天的时间。"		
+那里的景点很多，都参观完至少要三天的时间。"		"How much do tuition and living expenses cost altogether for one year of university?
+Chinese people are used to the whole family eating together from one table of dishes.
+I have already memorized all the new words and grammar we learned yesterday.
+All the students in the class signed up for this sports meet.
+He spent an entire day cleaning just this one classroom.
+You can't only practice speaking and not practice Chinese characters; that way your Chinese level will be hard to improve.
+This park is not open on weekdays; it is only open on weekends.
+He finished all the high school courses in just over a year.
+She only went there once and fell deeply in love with the place.
+If you want to learn Chinese well, merely having the idea is not enough; you must study hard.
+With the two of you going together, if you run into a problem, at least you can discuss it.
+There are many scenic spots there; it takes at least three days to visit them all."
 4	4.08	词类	按时、从来、赶紧、赶快、已、忽然、将、将要、从、本来		副词 · 时间副词	"时间很紧张，但我们必须按时完成任务。
 医生让我回家按时吃药，多喝热水。
 我从来没有离开过家乡，父母不放心我一个人出国留学。
@@ -781,7 +1293,26 @@ B：我的手机在房间里。"
 我从没有听说过这个消息。
 父母总是鼓励我，从不批评我。
 我本来计划学习一年中文就回国工作，现在我想继续学下去。
-我本来以为父母会反对我留在中国，没想到他们竟然这么支持。"		
+我本来以为父母会反对我留在中国，没想到他们竟然这么支持。"		"Time is very tight, but we must complete the task on time.
+The doctor told me to go home, take my medicine on time, and drink plenty of hot water.
+I have never left my hometown, so my parents are worried about me studying abroad alone.
+I often eat dumplings, yet I have never known how dumplings are made.
+Seeing us, the waiter hurried over and warmly said, ""Welcome.""
+The scenery here is so beautiful; I have to hurry and take a few photos.
+Let's hurry forward; everyone is waiting ahead.
+Call a taxi right away and leave immediately.
+By October this year, the company's revenue had already exceeded last year's.
+His father is already over fifty years old, and his two older sisters are also already married.
+Looking at my son studying hard, I suddenly felt that he had grown up.
+Suddenly, I heard a voice say, ""Young man, wait a moment.""
+As soon as the competition ended, he told his parents the news that he had won an award.
+If a child learns knowledge they are interested in, their abilities will develop even better.
+According to the plan, the company is going to launch a new product next week.
+The school is soon going to arrange for us to conduct research in the south.
+I have never heard this news.
+My parents always encourage me and never criticize me.
+I originally planned to study Chinese for one year and then return home to work, but now I want to keep studying.
+I originally thought my parents would oppose me staying in China, but I didn't expect them to be so supportive."
 4	4.09	词类	重新、往往、偶尔、再次、老		副词 · 频率副词	"我们需要重新安排会议时间。
 这个问题，您能不能重新考虑一下？
 其实，一些看起来很小的事情往往会影响人的一生。
@@ -791,19 +1322,37 @@ B：我的手机在房间里。"
 老师再次提醒同学们考试以前一定要认真复习。
 再次回到童年时生活的地方，我感到既熟悉又感动。
 他老说要跟同学们多交流，可是从来不参加班级活动。
-大家的工作都很忙，你老想让别人照顾你，是不可能的。"		
+大家的工作都很忙，你老想让别人照顾你，是不可能的。"		"We need to reschedule the meeting time.
+Could you reconsider this issue?
+Actually, some seemingly small things often affect a person's whole life.
+These two words have similar meanings; if you don't know the difference between them, you often tend to misuse them.
+He is very busy with work on weekdays; after getting home he reads, surfs the internet, occasionally exercises a bit, and then goes to sleep.
+We occasionally go out to have fun together—sometimes watching movies, sometimes playing soccer.
+The teacher reminded the students once again to review carefully before the exam.
+Returning once again to the place where I lived in childhood, I felt both familiar and moved.
+He always says he wants to communicate more with his classmates, yet he never participates in class activities.
+Everyone is very busy with work; it's impossible for you to always expect others to take care of you."
 4	4.10	词类	故意、互相、相互		副词 · 方式副词	"真对不起，我不是故意的，你千万别生气。
 他故意提高声音，好让大家都能听见。
 我想练习中文，咱们互相学习，互相帮助，怎么样？
 大家都是同学，应该互相关心，互相照顾。
 国家之间应该相互尊重，相互交流，共同发展。
-随着信息技术的发展，不同语言的相互影响越来越普遍。"		
+随着信息技术的发展，不同语言的相互影响越来越普遍。"		"I'm really sorry, I didn't do it on purpose; please don't be angry.
+He deliberately raised his voice so that everyone could hear.
+I want to practice Chinese—how about we learn from each other and help each other?
+We are all classmates, so we should care for each other and look after each other.
+Countries should respect each other, communicate with each other, and develop together.
+With the development of information technology, the mutual influence among different languages is becoming increasingly common."
 4	4.11	词类	却		副词 · 关联副词	"有些打折的商品尽管便宜，质量却不能让人满意。
-她长得很像她的姐姐，但两个人的性格却完全不同。"		
+她长得很像她的姐姐，但两个人的性格却完全不同。"		"Although some discounted goods are cheap, their quality is not satisfactory.
+She looks very much like her older sister, yet the two of them have completely different personalities."
 4	4.12	词类	也许、恐怕		副词 · 情态副词	"你可以加一点儿糖，味道也许不错。
 现在不愿意花时间练习写汉字，你将来也许会后悔的。
 我感觉头疼，还有点儿咳嗽，恐怕是感冒了。
-年底是公司最忙的时候，你想休假恐怕不行。"		
+年底是公司最忙的时候，你想休假恐怕不行。"		"You can add a little sugar; it might taste pretty good.
+If you're unwilling to spend time practicing writing Chinese characters now, you may regret it in the future.
+I have a headache and a slight cough; I'm afraid I've caught a cold.
+The end of the year is the busiest time for the company, so I'm afraid it won't work if you want to take leave."
 4	4.13	词类	才4、就5、并1、还4、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿		副词 · 语气副词	"昨天那场比赛才精彩呢！
 他总是迟到，我才不相信他今天能准时来。
 我就知道他肯定会答应的。
@@ -829,7 +1378,32 @@ B：我的手机在房间里。"
 电梯坏了，我们只好走楼梯上去。
 因为没买到火车票，我假期只好留在学校。
 出门的时候太着急，我差（一）点儿忘带手机。
-我早上七点半才起床，差（一）点儿没迟到。"		
+我早上七点半才起床，差（一）点儿没迟到。"		"Yesterday's match was really exciting!
+He is always late; I certainly don't believe he can arrive on time today.
+I just knew he would definitely agree.
+I just don't believe I can't get into university.
+She doesn't believe what I said at all.
+I thought the exam was very easy, but actually it wasn't that easy.
+I didn't expect his Chinese to be quite good.
+Lao Zhang is really capable, solving the problem so quickly.
+He unexpectedly finished such a complex job in such a short time—that's amazing.
+Yesterday the weather was still very warm; I didn't expect it would actually snow today.
+I still have some doubts about whether he really likes me or not.
+I really want to know how Chinese characters actually came into being.
+I happen to be free tomorrow afternoon, so I can help you move.
+I borrowed a book last month, and today is exactly one month; please help me return it.
+Tomorrow is the last day—do you actually want to sign up or not?
+Did you watch yesterday's match? Did their team end up winning or not?
+Don't you know that you need to bring your passport to take a plane?
+Don't you think online shopping is more convenient?
+Write the address down here, and be sure not to write it wrong.
+There are lots of people and cars on the road; you must be careful when riding a bike.
+Last night's Peking Opera performance was indeed wonderful.
+Compared with the past, huge changes have indeed taken place here.
+The elevator is broken, so we have no choice but to take the stairs up.
+Because I didn't manage to buy a train ticket, I had no choice but to stay at school during the vacation.
+I was in such a rush when leaving the house that I almost forgot to bring my phone.
+I didn't get up until 7:30 this morning and almost was late."
 4	4.14	词类	自、当、由1、随着、等1		介词 · 引出时间、处所	"自1978年以来，中国发生了很大的变化。
 我们自北京出发，开车往南走，来到了上海。
 当遇到困难时，先冷静地想一想。
@@ -839,31 +1413,59 @@ B：我的手机在房间里。"
 随着生活水平的提高，人们对食品健康的要求越来越高。
 随着春天的到来，天气一天比一天暖和了。
 等我写完作业，咱们一起去踢足球。
-等我们赶到车站，火车已经开走了。"		
+等我们赶到车站，火车已经开走了。"		"Since 1978, great changes have taken place in China.
+We set off from Beijing, drove south, and arrived in Shanghai.
+When encountering difficulties, first think calmly.
+When they heard the news about the vacation, all the students were very happy.
+Dear passengers, the flight from Beijing to Shanghai is about to take off.
+The school decided to add one Chinese class per week starting from next month.
+As living standards improve, people's requirements for food health are getting higher and higher.
+With the arrival of spring, the weather is getting warmer day by day.
+When I finish my homework, let's go play soccer together.
+By the time we hurried to the station, the train had already left."
 4	4.15	词类	将、由2、叫、让		介词 · 引出施事、受事	"离开教室时，请将垃圾带走，并将门窗关好。
 根据规定，禁止将食物带入图书馆。
 这些商品的质量问题应该由工厂负责。
 我只是提供一些建议，到底怎么做由你决定。
 我刚才放在桌上的那些文件叫谁拿走了？
-我本来想去图书馆借书，可是学生证让我弄丢了。"		
+我本来想去图书馆借书，可是学生证让我弄丢了。"		"When leaving the classroom, please take your trash away and close the doors and windows properly.
+According to the regulations, bringing food into the library is prohibited.
+The factory should be responsible for the quality problems of these goods.
+I'm only offering some suggestions; how to proceed is up to you to decide.
+Who took those documents I just put on the desk?
+I originally wanted to go to the library to borrow books, but my student ID was lost by me."
 4	4.16	词类	由于1		介词 · 引出原因	"由于上次失败的经历，她对自己失去了信心。
-由于工作的原因，我一年内搬了好几次家。"		
+由于工作的原因，我一年内搬了好几次家。"		"Due to the experience of failing last time, she lost confidence in herself.
+Due to work reasons, I moved several times within a year."
 4	4.17	词类	对于、与1		介词 · 引出对象	"对于任何一种语言，文字的出现都是十分重要的。
 对于学习成绩优秀的同学，学校每年都会提供奖学金。
 你放心，我们会与你共同解决这个问题。
-这件事我没与任何人交流过。"		
+这件事我没与任何人交流过。"		"For any language, the emergence of writing is very important.
+For students with excellent academic performance, the school provides scholarships every year.
+Don't worry, we will solve this problem together with you.
+I haven't discussed this matter with anyone."
 4	4.18	词类	作为、按、按照		介词 · 引出凭借、依据	"作为生活在中国的外国人，我很想了解中国人的生活习惯。
 作为首都，北京的发展比一般的城市更快，工作机会更多。
 你应该按医生说的方法坚持锻炼。
 这里租房子比较方便，房租可以按月付，也可以按天付。
 按照北方人的习惯，过年一般要吃饺子。
-我们已经按照计划完成了全部工作。"		
+我们已经按照计划完成了全部工作。"		"As a foreigner living in China, I really want to understand Chinese people's living habits.
+As the capital, Beijing develops faster than ordinary cities and has more job opportunities.
+You should persist in exercising according to the method the doctor told you.
+Renting an apartment here is quite convenient; rent can be paid by the month or by the day.
+According to northern customs, people generally eat dumplings during the New Year.
+We have already completed all the work according to plan."
 4	4.19	词类	并2、而1、与2		连词 · 连接词或词组	"学校同意并支持学生们的想法。
 公司讨论并通过了这项计划。
 这里的人民热情而友好。
 她工作起来积极而努力。
 学校与家庭对孩子的影响同样重要。
-课程目标是帮助学生提高阅读能力与听说能力。"		
+课程目标是帮助学生提高阅读能力与听说能力。"		"The school agrees with and supports the students' ideas.
+The company discussed and approved this plan.
+The people here are warm and friendly.
+She works actively and diligently.
+School and family have an equally important influence on children.
+The course objective is to help students improve their reading skills and listening and speaking skills."
 4	4.20	词类	此外、而2、既然、甚至、不过、并且		连词 · 连接分句或句子	"我每天要上两节中文课，此外一周还要参加一次文化活动。
 我来中国是想提高自己的汉语水平，此外还想学习中国文化。
 冬天的时候，北方下雪比较多，而南方下雪比较少。
@@ -875,7 +1477,18 @@ B：我的手机在房间里。"
 我姐姐还没有结婚，不过已经有男朋友了。
 那家公司的地址我也不知道，不过我可以上网帮你查查。
 从那天开始，我就跟着老师学习中国功夫，并且一直坚持到现在。
-她打算在中国学习中文，并且还想申请读研究生。"		
+她打算在中国学习中文，并且还想申请读研究生。"		"I have to take two Chinese classes every day; in addition, I participate in a cultural activity once a week.
+I came to China to improve my Chinese proficiency; besides, I also want to learn about Chinese culture.
+In winter, it snows quite a lot in the north, whereas it snows relatively little in the south.
+The two brothers have completely different personalities: the older brother likes liveliness, while the younger brother likes quietness.
+You're right—since we've come to China, we should learn some Chinese culture.
+Since you've decided to apply for that job, you should prepare carefully for the interview.
+Before the event even started, the classroom was already packed with people, and some were even standing in the back.
+He has been very busy with work lately, sometimes not even having time to eat.
+My older sister isn't married yet, but she already has a boyfriend.
+I don't know that company's address either, but I can look it up online for you.
+From that day on, I started learning Chinese kung fu from the teacher and have kept at it ever since.
+She plans to study Chinese in China, and moreover she wants to apply for graduate school."
 4	4.21	词类	不光、不仅、另外、要是、因此、由于2、加上		连词 · 连接分句或句子	"我不光要学习中文，还要学习中国的历史和文化。
 学校周围不光环境好，交通也很方便。
 我弟弟不仅学习成绩好，而且性格也很好。
@@ -889,7 +1502,20 @@ B：我的手机在房间里。"
 由于去晚了，前面没有座位了，我只好坐在最后一排。
 由于天气原因，我们的航班被取消了。
 我爸爸平时工作很忙，加上经常出差，有时候一周也见不到他。
-景区实在太大了，加上天气这么热，走了半天，我们又累又渴。"		
+景区实在太大了，加上天气这么热，走了半天，我们又累又渴。"		"Not only do I want to study Chinese, I also want to study Chinese history and culture.
+Around the school, not only is the environment nice, transportation is also very convenient.
+My younger brother not only gets good grades, but also has a great personality.
+Traveling by bicycle is not only cheap, it also lets you exercise.
+I majored in advertising at university; in addition, I have three years of work experience.
+These products are of good quality; besides, the price is also relatively cheap.
+If you are satisfied with it too, let's buy it.
+If the weather is bad, tomorrow's event will be canceled.
+More and more people are buying cars; therefore, traffic jams have become a major urban transportation problem.
+She has lived in China, so she has some understanding of Chinese culture.
+Because I arrived late, there were no seats in the front, so I had to sit in the last row.
+Because of the weather, our flight was canceled.
+My dad is usually very busy with work, plus he often goes on business trips, so sometimes I don't even see him for a week.
+The scenic area is really too big, plus the weather is so hot; after walking for half a day, we were both tired and thirsty."
 4	4.22	词类	等2、者、之、就是		助词 · 其他助词	"我会说英语、汉语、法语等很多种语言。
 你最好提前上网了解一下那里的天气、交通、景点等方面的信息。
 根据学校的规定，迟到十分钟以上者不允许参加考试。
@@ -897,182 +1523,289 @@ B：我的手机在房间里。"
 其实，来中国留学一开始并不在我的计划之内。
 我希望在提高中文水平的基础之上，能够学习一些专业知识。
 我们明天一定完成任务，您放心就是了。
-我开车去学校接你，你在门口等我就是了。"		
+我开车去学校接你，你在门口等我就是了。"		"I can speak many languages, such as English, Chinese, French, and so on.
+You'd better go online in advance to learn about the weather, transportation, attractions, and other information there.
+According to school regulations, those who are more than ten minutes late are not allowed to take the exam.
+Those applying to attend the conference, please send your personal information to this email address.
+Actually, coming to China to study abroad was not in my plans at first.
+I hope that on the basis of improving my Chinese level, I can learn some specialized knowledge.
+We will definitely finish the task tomorrow; just rest assured.
+I'll drive to the school to pick you up; just wait for me at the gate."
 4	4.23	词类	啊、嗯		叹词	"啊，原来是这么一回事！                                          
 啊，这么多人排队！
 A：八点出发来得及吗？
-B：嗯，应该来得及。"		
+B：嗯，应该来得及。"		"Ah, so that's what happened!
+Oh, so many people are waiting in line!
+A: Will we make it in time if we leave at eight?
+B: Yeah, we should make it."
 4	4.24	短语	数词+形容词+量词		结构类型	"奶奶把一小盒巧克力装进了孙子的书包里。
-回国前，我给父母买了两大包中国茶作为礼物。"		
+回国前，我给父母买了两大包中国茶作为礼物。"		"Grandma put a small box of chocolates into her grandson's schoolbag.
+Before returning home, I bought two big bags of Chinese tea as gifts for my parents."
 4	4.25	短语	一A一B		固定短语 · 四字格	"她说话的声音不大，但是一字一句说得很清楚。
-这会儿路上堵车，一来一回至少需要两个小时。"		
+这会儿路上堵车，一来一回至少需要两个小时。"		"Her speaking voice isn't loud, but she speaks every single word and sentence very clearly.
+There's a traffic jam right now; a round trip will take at least two hours."
 4	4.26	短语	无A无B		固定短语 · 四字格	"我无儿无女，一人吃饱全家不饿。
-母亲无日无夜地照顾着生病的孩子。"		
+母亲无日无夜地照顾着生病的孩子。"		"I have neither sons nor daughters; when I'm fed, the whole family is fed.
+The mother took care of her sick child day and night."
 4	4.27	短语	有A有B		固定短语 · 四字格	"下课了，同学们有说有笑地走出了教室。
-这部作品的每个人物都写得有血有肉。"		
+这部作品的每个人物都写得有血有肉。"		"Class was over, and the students walked out of the classroom talking and laughing.
+Every character in this work is written vividly and lifelike."
 4	4.28	短语	来得及/来不及		固定短语 · 其他	"我这两天很忙，没来得及考虑这个问题。                                   
 我想参加明天的比赛，现在报名来得及吗？
 我发现这个问题时已经太晚了，来不及做出任何改变。
-飞机就要起飞了，你得快一点儿，否则就来不及了。"		
+飞机就要起飞了，你得快一点儿，否则就来不及了。"		"I've been very busy these past two days and haven't had time to think about this issue.
+I want to join tomorrow's competition; is there still time to sign up now?
+It was already too late when I discovered this problem; there wasn't enough time to make any changes.
+The plane is about to take off; you have to hurry up, otherwise you'll be too late."
 4	4.29	短语	有的是		固定短语 · 其他	"一次失败并不可怕，以后有的是机会。
-这种水果我的家乡有的是。"		
+这种水果我的家乡有的是。"		"Failing once isn't scary at all; there will be plenty of opportunities in the future.
+There is plenty of this kind of fruit in my hometown."
 4	4.30	短语	说不定		固定短语 · 其他	"客人来不来还说不定。
-说不定路上堵车，再等一会儿吧。"		
+说不定路上堵车，再等一会儿吧。"		"It's still uncertain whether the guests will come or not.
+Maybe there's a traffic jam on the road; let's wait a little longer."
 4	4.31	短语	不怎么		固定短语 · 其他	"她从来都不怎么关心别人的看法。
-从检查结果来看，他受的伤不怎么严重。"		
+从检查结果来看，他受的伤不怎么严重。"		"She has never cared much about other people's opinions.
+Judging from the examination results, his injury is not very serious."
 4	4.32	短语	就是说/这就是说		固定短语 · 其他	"他们没有直接拒绝你，而是让你回来等消息，就是说，你还有机会，千万不要放弃。
-他总是为自己的错误找各种原因，这就是说，他是一个不愿意负责任的人。"		
+他总是为自己的错误找各种原因，这就是说，他是一个不愿意负责任的人。"		"They didn't reject you outright, but instead asked you to come back and wait for news—that is to say, you still have a chance, so don't give up.
+He is always making up all kinds of excuses for his mistakes; that is to say, he is a person who is unwilling to take responsibility."
 4	4.33	固定格式	一+量词+比+一+量词		固定格式	"他的表演一次比一次精彩。
-最近天气一天比一天暖和。"		
+最近天气一天比一天暖和。"		"His performances are getting more wonderful each time.
+Lately the weather has been getting warmer day by day."
 4	4.34	固定格式	在……方面		固定格式	"在教育孩子方面，张老师有丰富的经验。
-在生活方面，他还不太习惯。"		
+在生活方面，他还不太习惯。"		"In terms of educating children, Teacher Zhang has rich experience.
+In terms of daily life, he is still not quite used to it."
 4	4.35	固定格式	够……的		固定格式	"这个房间真够大的，估计能住七八个人。
-你男朋友真够浪漫的，每天都给你送一枝花。"		
+你男朋友真够浪漫的，每天都给你送一枝花。"		"This room is really big enough—it could probably fit seven or eight people.
+Your boyfriend is really romantic, giving you a flower every day."
 4	4.36	固定格式	拿……来说		固定格式	"中国各地的生活习惯各不相同，拿吃饭来说，南方人一般喜欢吃米饭，而北方人爱吃面条、馒头等面食。
-科技改变了人类的生活，拿交通来说，高铁的出现使人们的日常出行更快、更方便了。"		
+科技改变了人类的生活，拿交通来说，高铁的出现使人们的日常出行更快、更方便了。"		"Living habits vary across different parts of China; take eating for example—southerners generally like to eat rice, while northerners love to eat noodles, steamed buns, and other wheat-based foods.
+Technology has changed human life; take transportation for example—the emergence of high-speed rail has made people's daily travel faster and more convenient."
 4	4.37	固定格式	再也不/没……		固定格式	"我保证今后再也不迟到了。
-大学毕业以后，我再也没见过他。"		
+大学毕业以后，我再也没见过他。"		"I promise I will never be late again from now on.
+After graduating from university, I never saw him again."
 4	4.38	固定格式	怎么都/也+不/没……		固定格式	"他们跑了好几家医院，怎么也没查出孩子生病的原因。
-尽管每天细心照顾，可阳台上的花怎么都不开。"		
+尽管每天细心照顾，可阳台上的花怎么都不开。"		"They went to several hospitals, but no matter what they couldn't find out the cause of the child's illness.
+Despite being carefully tended every day, the flowers on the balcony just wouldn't bloom."
 4	4.39	固定格式	为了……而……		固定格式	"为了梦想而努力的人值得我们学习。
-我们减少使用塑料袋，是为了保护环境而改变习惯。"		
+我们减少使用塑料袋，是为了保护环境而改变习惯。"		"People who work hard for their dreams are worthy of our admiration and emulation.
+We reduce our use of plastic bags in order to change our habits for the sake of protecting the environment."
 4	4.40	固定格式	动词+一X是一X		固定格式	"虽然日子过得很难，但也不能过一天是一天。
-要学的内容实在太多了，学一点儿是一点儿吧。"		
+要学的内容实在太多了，学一点儿是一点儿吧。"		"Although life is hard, you still can't just drift along taking it one day at a time.
+There is really too much content to learn; let's just learn as much as we can, bit by bit."
 4	4.41	固定格式	（没）有什么（好）X的		固定格式	"想好了就直接做，有什么好害怕的。
-只是一次考试没考好，没有什么好难过的。"		
+只是一次考试没考好，没有什么好难过的。"		"Once you've thought it through, just do it—what is there to be afraid of?
+It's just one exam you didn't do well on; there's nothing to be sad about."
 4	4.42	固定格式	X是X，Y是Y		固定格式	"他是他，我是我，我们的意见不一样。
-工作是工作，家庭是家庭，不要用工作的方式解决家里的问题。"		
+工作是工作，家庭是家庭，不要用工作的方式解决家里的问题。"		"He is he, and I am I; our opinions are different.
+Work is work, and family is family; don't use work methods to solve problems at home."
 4	4.43	固定格式	X也得X，不X也得X		固定格式	"这场会议很重要，你去也得去，不去也得去。
-结果改变不了了，你接受也得接受，不接受也得接受。"		
+结果改变不了了，你接受也得接受，不接受也得接受。"		"This meeting is very important; you have to go whether you want to or not.
+The outcome cannot be changed; you have to accept it whether you like it or not."
 4	4.44	固定格式	X就是了		固定格式	"别浪费时间了，有什么想法说就是了。
-你不要生气，下次別答应他就是了。"		
+你不要生气，下次別答应他就是了。"		"Stop wasting time; if you have any ideas, just say them.
+Don't be angry; next time just don't agree to his request."
 4	4.45	固定格式	还X呢		固定格式	"还国际公司呢，服务质量这么差。
-还中文专业的呢，中文说得还不如我。"		
+还中文专业的呢，中文说得还不如我。"		"Some international company—the service quality is so bad.
+And you call yourself a Chinese major—you don't even speak Chinese as well as I do."
 4	4.46	固定格式	你X你的吧		固定格式	"我不饿，你吃你的吧，不用等我。
-没有什么重要的事，你忙你的吧。"		
+没有什么重要的事，你忙你的吧。"		"I'm not hungry; go ahead and eat, don't wait for me.
+It's nothing important; go ahead with what you're busy doing."
 4	4.47	固定格式	让/叫你X你就X		固定格式	"老师让你多练你就多练，肯定没坏处。
-叫你拿着你就拿着，不用跟我客气。"		
+叫你拿着你就拿着，不用跟我客气。"		"If the teacher tells you to practice more, just practice more; it definitely won't hurt.
+When I tell you to take it, just take it; no need to stand on ceremony with me."
 4	4.48	固定格式	说什么/怎么（着）也得X		固定格式	"他受伤了，我说什么也得去看看他。
 快要迟到了，说什么也得走了。
-这么有用的技术，我怎么（着）也得学。"		
+这么有用的技术，我怎么（着）也得学。"		"He's injured; no matter what, I have to go visit him.
+We're about to be late; no matter what, we have to leave now.
+Such a useful skill—no matter what, I have to learn it."
 4	4.49	固定格式	X就X（点儿）吧		固定格式	"买就买（点儿）吧，也不太贵。
-慢就慢（点儿）吧，能做完就行。"		
+慢就慢（点儿）吧，能做完就行。"		"Go ahead and buy a bit then; it's not too expensive anyway.
+If it's a bit slow, so be it, as long as we can finish it."
 4	4.50	固定格式	X是X		固定格式	"我们讨论是讨论了，可是大家各有各的想法。
-留学生活累是累，不过我们学到了很多知识。"		
+留学生活累是累，不过我们学到了很多知识。"		"We did discuss it, but everyone has their own ideas.
+Life studying abroad is admittedly tiring, but we've learned a lot of knowledge."
 4	4.51	句子成分	形容词/心理动词+死了/厉害		程度补语2	"面试的时候，我心里紧张死了。
 不知道从哪儿来的声音，吵死了。
 吃完冰激凌，我突然牙疼得厉害。
-我们这儿有个同学病得很厉害，请你们赶快来看看。"		
+我们这儿有个同学病得很厉害，请你们赶快来看看。"		"During the interview, I was nervous to death.
+I don't know where that noise is coming from—it's terribly loud.
+After eating ice cream, my tooth suddenly started aching terribly.
+A classmate of ours here is very sick; please come and take a look right away."
 4	4.52	句子成分	动词+得/不+了		可能补语2	"你点了这么多菜，咱们两个人吃得了吗？
 我帮你一起做，下班之前肯定完成得了。
 行李太重了，我一个人拿不了。
-明天的比赛他参加不了。"		
+明天的比赛他参加不了。"		"You ordered so many dishes—can the two of us finish them?
+I'll help you do it together; we can definitely finish it before getting off work.
+The luggage is too heavy; I can't carry it by myself.
+He won't be able to participate in tomorrow's competition."
 4	4.53	句子的类型	难道……吗？		句类 · 反问句2	"作为学生，难道学习不是最重要的事情吗？
-工作出了问题，你难道不应该负责吗？"		
+工作出了问题，你难道不应该负责吗？"		"As a student, isn't studying the most important thing?
+Something went wrong at work—shouldn't you take responsibility?"
 4	4.54	句子的类型	由疑问代词构成的反问句		句类 · 反问句2	"这么有名的作家，谁不认识他？
 他去哪儿从来不说，我怎么会知道呢？
-事情这么多，我哪儿有时间出去旅游啊？"		
+事情这么多，我哪儿有时间出去旅游啊？"		"Such a famous writer—who doesn't know him?
+He never says where he goes; how would I know?
+There's so much to do—where would I find the time to go traveling?"
 4	4.55	句子的类型	主语+把+宾语+动词（+一/了）+动词		特殊句型 · “把”字句2	"你再把那件衣服洗一洗。
 你把窗户擦一擦，我把地板扫一扫
-他把钱算了算，又取了一点儿出来。"		
+他把钱算了算，又取了一点儿出来。"		"Give that piece of clothing another wash.
+You wipe the windows, and I'll sweep the floor.
+He counted the money and took a little more out."
 4	4.56	句子的类型	主语+把+宾语+动词+了		特殊句型 · “把”字句2	"我把银行卡密码忘了。
-他把新买的手机丢了。"		
+他把新买的手机丢了。"		"I forgot my bank card PIN.
+He lost his newly bought mobile phone."
 4	4.57	句子的类型	主语+把+宾语+动词+动量补语/时量补语		特殊句型 · “把”字句2	"因为不收拾房间，妈妈把他批评了一顿。
 同学们把课文读了两遍。
-他把这个问题认真地考虑了好几天。"		
+他把这个问题认真地考虑了好几天。"		"Because he didn't tidy up his room, Mom gave him a scolding.
+The students read the text through twice.
+He thought carefully about this problem for several days."
 4	4.58	句子的类型	主语+把+宾语+状语+动词		特殊句型 · “把”字句2	"你别把垃圾往地上扔。
-请大家把说明书认真读一读。"		
+请大家把说明书认真读一读。"		"Don't throw trash onto the ground.
+Everyone, please read the instructions carefully."
 4	4.59	句子的类型	主语+叫/让+宾语+动词+其他成分		特殊句型 · 被动句2	"我的自行车让朋友借去了。
-相机叫谁拿走了？"		
+相机叫谁拿走了？"		"My bicycle was borrowed by a friend.
+Who took the camera away?"
 4	4.60	句子的类型	表爱憎义：主语+表扬/批评+宾语1+动词+宾语2		特殊句型 · 兼语句2	"老师表扬我取得了好成绩。
 警察表扬那个小伙子帮助了别人。
 妈妈总是批评我不收拾房间。
-经理批评我没带会议资料。"		
+经理批评我没带会议资料。"		"The teacher praised me for getting good grades.
+The police praised that young man for helping others.
+Mom always criticizes me for not tidying up my room.
+The manager criticized me for not bringing the meeting materials."
 4	4.61	句子的类型	表称谓或认定义：主语+收/选+宾语1+做/当/为+宾语2		特殊句型 · 兼语句2	"同学们选我做小组长。
 大家想选他当队长。
-张教授同意收我为学生。"		
+张教授同意收我为学生。"		"The classmates elected me as group leader.
+Everyone wants to elect him as team captain.
+Professor Zhang agreed to take me on as a student."
 4	4.62	句子的类型	表致使：主语+使/让+人称代词+动词短语		特殊句型 · 兼语句2	"这件事使我改变了对她的印象。
-那些美好的回忆让我永远难忘。"		
+那些美好的回忆让我永远难忘。"		"This incident made me change my impression of her.
+Those wonderful memories will stay unforgettable for me forever."
 4	4.63	句子的类型	A不如B（+形容词）		特殊句型 · 比较句3	"现在堵车，打车不如坐地铁快。
-我觉得玩游戏不如看小说有意思。"		
+我觉得玩游戏不如看小说有意思。"		"There's a traffic jam right now; taking a taxi isn't as fast as taking the subway.
+I think playing games isn't as interesting as reading novels."
 4	4.64	句子的类型	跟……相比		特殊句型 · 比较句3	"跟线下购物相比，上网买东西更符合年轻人的习惯。
-跟其他公司相比，我们的产品不但便宜，而且服务也好。"		
+跟其他公司相比，我们的产品不但便宜，而且服务也好。"		"Compared with offline shopping, buying things online better fits young people's habits.
+Compared with other companies, our products are not only cheaper, our service is also better."
 4	4.65	句子的类型	用双重否定表示强调		特殊句型 · 双重否定句	"没有学生不喜欢放假。
-这么重要的内容老师不可能没讲过。"		
+这么重要的内容老师不可能没讲过。"		"There is no student who doesn't like vacations.
+It's impossible that the teacher didn't cover such important content."
 4	4.66	句子的类型	不是……，而是……		复句 · 并列复句	"他不是不想帮忙，而是确实没时间。
-我不是不爱喝咖啡，而是担心晚上睡不着。"		
+我不是不爱喝咖啡，而是担心晚上睡不着。"		"It's not that he doesn't want to help, it's that he really doesn't have time.
+It's not that I don't like drinking coffee, it's that I'm worried I won't be able to sleep at night."
 4	4.67	句子的类型	既……，又/也……		复句 · 并列复句	"这个牌子的奶茶既好喝，又健康。
-我每天骑自行车上学，这样既能锻炼身体，也对环境保护有帮助。"		
+我每天骑自行车上学，这样既能锻炼身体，也对环境保护有帮助。"		"This brand of milk tea is both delicious and healthy.
+I ride a bike to school every day; this way I can both exercise and help protect the environment."
 4	4.68	句子的类型	一方面……，另一方面……		复句 · 并列复句	"参加文化活动一方面可以增长知识，另一方面可以认识新的朋友。
-想要解决大城市堵车的问题，一方面要提高公共交通服务质量，另一方面要让人们养成绿色出行的习惯。"		
+想要解决大城市堵车的问题，一方面要提高公共交通服务质量，另一方面要让人们养成绿色出行的习惯。"		"Participating in cultural activities can, on the one hand, increase your knowledge, and on the other hand, let you meet new friends.
+To solve the traffic jam problem in big cities, on the one hand we need to improve the quality of public transportation services, and on the other hand we need to help people develop the habit of green travel."
 4	4.69	句子的类型	首先……，其次……		复句 · 承接复句	"选择职业的时候，应该首先了解自己的性格、能力，其次再考虑工资、收入等方面的问题。
-我学汉语首先是因为对中国文化感兴趣，其次是为了获得更多的工作机会。"		
+我学汉语首先是因为对中国文化感兴趣，其次是为了获得更多的工作机会。"		"When choosing a career, you should first understand your own personality and abilities, and second consider issues such as salary and income.
+I study Chinese first because I'm interested in Chinese culture, and second in order to gain more job opportunities."
 4	4.70	句子的类型	首先……，然后……		复句 · 承接复句	"首先要找到一个合适的目标，然后坚持学习，这样才能学好中文。
-校长首先对同学们表示欢迎，然后介绍了学校的一些基本情况。"		
+校长首先对同学们表示欢迎，然后介绍了学校的一些基本情况。"		"First you must find a suitable goal, and then persist in studying; only this way can you learn Chinese well.
+The principal first welcomed the students, and then introduced some basic information about the school."
 4	4.71	句子的类型	……，于是……		复句 · 承接复句	"人们喜欢一边喝咖啡，一边聊天儿，于是城市里的咖啡馆越来越多。
-大家不断地鼓励我，于是我决定报名参加这个比赛。"		
+大家不断地鼓励我，于是我决定报名参加这个比赛。"		"People like to chat while drinking coffee, so there are more and more cafés in the city.
+Everyone kept encouraging me, so I decided to sign up for this competition."
 4	4.72	句子的类型	……,甚至……		复句 · 递进复句	"为了锻炼身体，我一有空就去健身房，甚至专门请了一个健身教练。
-收到大学的入学通知，我高兴极了，甚至觉得自己是世界上最幸福的人。"		
+收到大学的入学通知，我高兴极了，甚至觉得自己是世界上最幸福的人。"		"In order to work out, I go to the gym whenever I'm free, and I even hired a personal fitness trainer.
+Upon receiving the university admission notice, I was overjoyed and even felt like the happiest person in the world."
 4	4.73	句子的类型	不仅/不光……，还/而且……		复句 · 递进复句	"我们学习生词，不仅要理解词语的意思，而且应该知道怎么使用。
-这里不光有美丽的风景，还有各种少见的动物、植物。"		
+这里不光有美丽的风景，还有各种少见的动物、植物。"		"When we learn new words, we must not only understand their meanings, but also know how to use them.
+Here there is not only beautiful scenery, but also all kinds of rare animals and plants."
 4	4.74	句子的类型	……，并且……		复句 · 递进复句	"经过四年的努力，他终于顺利毕业，并且有了一家自己的公司。
-随着经济的发展，人们的生活水平提高了，并且对健康和生活质量的要求也越来越高。"		
+随着经济的发展，人们的生活水平提高了，并且对健康和生活质量的要求也越来越高。"		"After four years of hard work, he finally graduated smoothly and even started a company of his own.
+With economic development, people's living standards have improved, and moreover their requirements for health and quality of life have become higher and higher."
 4	4.75	句子的类型	连……也/都……，……更……		复句 · 递进复句	"我有时候连老师说的话也听不懂，听广播就更难了。
-受伤以后，他连走路都困难，踢足球更不可能了。"		
+受伤以后，他连走路都困难，踢足球更不可能了。"		"Sometimes I can't even understand what the teacher says, so listening to the radio is even harder.
+After getting injured, he even has difficulty walking, let alone playing soccer."
 4	4.76	句子的类型	不是……，就是……		复句 · 选择复句	"毕业以后，同学们不是留在中国继续学习，就是回国工作。
-周末他不是在游泳馆游泳，就是在篮球场打篮球。"		
+周末他不是在游泳馆游泳，就是在篮球场打篮球。"		"After graduation, the students either stay in China to continue studying or return home to work.
+On weekends, he is either swimming at the natatorium or playing basketball on the basketball court."
 4	4.77	句子的类型	尽管……，但是/可是……		复句 · 转折复句	"尽管收入不高，但是我对这份工作很满意。
-尽管已经很晚了，可是她仍然在学习。"		
+尽管已经很晚了，可是她仍然在学习。"		"Although the income isn't high, I am very satisfied with this job.
+Although it is already very late, she is still studying."
 4	4.78	句子的类型	……，然而……		复句 · 转折复句	"我知道那部电影很有意思，然而太忙了，一直没时间看。
-她以为能轻松通过考试，然而成绩却不太好。"		
+她以为能轻松通过考试，然而成绩却不太好。"		"I know that movie is very interesting; however, I've been too busy and haven't had time to watch it.
+She thought she could easily pass the exam; however, her score wasn't very good."
 4	4.79	句子的类型	……，不过……		复句 · 转折复句	"我很想参加你的生日晚会，不过我明天有考试，得好好复习。
-他只学了三个月中文，不过已经说得不错了。"		
+他只学了三个月中文，不过已经说得不错了。"		"I really want to attend your birthday party, but I have an exam tomorrow and need to review carefully.
+He has only studied Chinese for three months, but he already speaks quite well."
 4	4.80	句子的类型	……X是X，就是/不过……		复句 · 转折复句	"这些衣服便宜是便宜，就是感觉质量不太好。
-小张这个人聪明是聪明，不过有时候比较懒。"		
+小张这个人聪明是聪明，不过有时候比较懒。"		"These clothes are cheap enough, it's just that the quality doesn't feel very good.
+Xiao Zhang is smart enough, though sometimes he's a bit lazy."
 4	4.81	句子的类型	……，否则……		复句 · 假设复句	"你下了飞机记得给妈妈打个电话，否则她会一直担心你。
-课后一定要经常复习，否则很快就会忘记。"		
+课后一定要经常复习，否则很快就会忘记。"		"Remember to call Mom after you get off the plane, otherwise she'll keep worrying about you.
+You must review regularly after class, otherwise you will forget very quickly."
 4	4.82	句子的类型	要是……，就……		复句 · 假设复句	"你要是想取得成功，就必须坚持到底。
-要是人人都能节约用水，地球的环境就能得到更好的保护。"		
+要是人人都能节约用水，地球的环境就能得到更好的保护。"		"If you want to achieve success, you must persevere to the end.
+If everyone can conserve water, the Earth's environment can be better protected."
 4	4.83	句子的类型	要是……，（就）……，否则……		复句 · 假设复句	"要是你打算假期去旅游，就提前上网订票，否则到时候就买不到了。
-要是你不常穿，最好就不要买，否则买了也是浪费。"		
+要是你不常穿，最好就不要买，否则买了也是浪费。"		"If you plan to travel during the vacation, book your tickets online in advance, otherwise you won't be able to get them when the time comes.
+If you don't wear it often, it's best not to buy it, otherwise buying it will just be a waste."
 4	4.84	句子的类型	不管……，都/也……		复句 · 条件复句	"不管在什么地方，说话、办事都要有礼貌。
-不管别人怎么说，我也不会改变主意。"		
+不管别人怎么说，我也不会改变主意。"		"No matter where you are, you should be polite in speaking and handling matters.
+No matter what others say, I won't change my mind."
 4	4.85	句子的类型	无论……，都/也……		复句 · 条件复句	"无论在多么紧张的情况下，他都表现得非常冷静。
-无论遇到多大的困难，我们也不应该随便放弃。"		
+无论遇到多大的困难，我们也不应该随便放弃。"		"No matter how tense the situation is, he always appears very calm.
+No matter how great the difficulties we encounter, we should not give up lightly."
 4	4.86	句子的类型	既然……，就……		复句 · 因果复句	"既然你这么喜欢小孩儿，毕业以后就当老师吧。
-既然来了，就进屋喝杯茶吧。"		
+既然来了，就进屋喝杯茶吧。"		"Since you like children so much, become a teacher after graduation.
+Since you're already here, come inside and have a cup of tea."
 4	4.87	句子的类型	（由于）……，因此……		复句 · 因果复句	"由于您没带护照，因此不能办理银行卡。
-我对京剧很感兴趣，因此报名参加了这次活动。"		
+我对京剧很感兴趣，因此报名参加了这次活动。"		"Because you didn't bring your passport, you therefore cannot open a bank card.
+I am very interested in Peking Opera, so I signed up for this event."
 4	4.88	句子的类型	……，好……		复句 · 目的复句	"我每天都给父母打电话，好让他们放心。
-我们应该多鼓励他，好让他有信心。"		
+我们应该多鼓励他，好让他有信心。"		"I call my parents every day so that they can rest assured.
+We should encourage him more so that he will have confidence."
 4	4.89	句子的类型	即使……，也……		复句 · 让步复句	"你即使干到明天早上，恐怕也干不完。
-即使工作再忙，也要常回家看看父母。"		
+即使工作再忙，也要常回家看看父母。"		"Even if you work until tomorrow morning, I'm afraid you still won't finish.
+Even if work is busy, you should still go home often to visit your parents."
 4	4.90	句子的类型	就是……，也……		复句 · 让步复句	"我今天晚上就是不睡觉，也必须解决这个问题。
-你就是不同意，我也不会改变自己的决定。"		
+你就是不同意，我也不会改变自己的决定。"		"Even if I don't sleep tonight, I must solve this problem.
+Even if you don't agree, I won't change my decision."
 4	4.91	句子的类型	无标记		复句 · 紧缩复句	"你着急你先走吧。
 站得高看得远。
-他同意我不同意。"		
+他同意我不同意。"		"If you're in a hurry, go ahead first.
+Stand higher and you'll see farther.
+He agrees, I don't."
 4	4.92	句子的类型	不……也……		复句 · 紧缩复句	"今晚我不睡觉也要把作业写完。
-你不喜欢做也得做。"		
+你不喜欢做也得做。"		"Even if I don't sleep tonight, I'll finish my homework.
+Even if you don't like doing it, you still have to do it."
 4	4.93	特殊表达法	概数表示法3：数词+来+量词		数的表示法	"我们的宿舍楼有三百来间房。
 书架上放着一百来本书。
-这条大鱼估计有十来斤重。"		
+这条大鱼估计有十来斤重。"		"Our dormitory building has around three hundred rooms.
+There are about a hundred books on the bookshelf.
+This big fish is estimated to weigh around ten jin (about 5 kg)."
 4	4.94	特殊表达法	用“大约、左右、前后”表示概数		数的表示法	"客人大约下午两点到公司参观。
 我的中文老师四十岁左右。
-春节前后，很多商场有打折活动。"		
+春节前后，很多商场有打折活动。"		"The guests will arrive at the company for a visit at around 2 p.m.
+My Chinese teacher is around forty years old.
+Around the Spring Festival, many shopping malls have discount sales."
 4	4.95	特殊表达法	小数、分数、百分数、倍数的表示法		数的表示法	"零点五、三分之一、百分之二十、两倍
 老师听写了二十个汉字，每个汉字零点五分，一共十分。
 我们班有三分之一的同学没去过长城。
 跟去年相比，今年游客的数量减少了百分之二十。
-我的收入比去年提高了两倍。"		
+我的收入比去年提高了两倍。"		"0.5, one-third, 20 percent, twice (two times)
+The teacher dictated twenty Chinese characters; each character is worth 0.5 points, for a total of ten points.
+One-third of the students in our class have never been to the Great Wall.
+Compared with last year, the number of tourists this year decreased by 20 percent.
+My income has increased by two times compared to last year."
 5	5.01	语素	—头		后缀	"那块石头上刻着一些汉字。
-那本书里头是不是有一封信？"		
+那本书里头是不是有一封信？"		"Some Chinese characters are carved on that stone.
+Is there a letter inside that book?"
 5	5.02	词类	彼此、如此、本		代词 · 指示代词	"在日常交流中，我们应该尊重彼此。
 他们已经认识很久了，对彼此的习惯非常了解。
 这里的夏天异常炎热，年年如此。
 很多人都没有想到乡村的变化如此巨大。
 本规定自明日起正式实施。
-本次列车开往北京西站。"		
+本次列车开往北京西站。"		"In daily communication, we should respect each other.
+They have known each other for a long time and are very familiar with each other's habits.
+Summers here are unusually hot, and it is like this every year.
+Many people never expected the changes in the countryside to be so huge.
+This regulation officially takes effect starting tomorrow.
+This train is bound for Beijing West Railway Station."
 5	5.03	词类	册、朵、届、颗、匹、行、架、群、支、根、批、束、副、集、周		量词 · 名量词	"这册历史书讲述了古代中国的发展过程。
 第一次见面时他送给了我一朵玫瑰花。
 这届会议讨论了许多重要的话题。
@@ -1087,8 +1820,22 @@ B：嗯，应该来得及。"
 为了表示对朋友的欢迎，他特意买了一束花。
 选来选去还是这副手套戴着最舒服。
 别看书了，打开电视，看两集电视剧吧。
-地球绕太阳一周需要一年。"		
-5	5.04	词类	眼		量词 · 动量词	新娘看了一眼新郎，害羞得低下了头。		
+地球绕太阳一周需要一年。"		"This volume of history tells the story of ancient China's development.
+When we met for the first time, he gave me a rose.
+This session of the conference discussed many important topics.
+Few stars can be seen in the city's night sky.
+That horse ran exceptionally fast and won this race.
+She wrote her name on the last line of the form.
+That airplane flew in the sky for a long time and finally landed safely.
+A group of adorable children is performing a show on stage.
+This team is very outstanding and has won the championship for several consecutive years.
+He accidentally dropped a chopstick on the floor.
+Manager Wang is training this batch of new employees.
+To express his welcome to his friend, he specially bought a bouquet of flowers.
+After choosing back and forth, this pair of gloves is still the most comfortable to wear.
+Stop reading, turn on the TV, and watch two episodes of the TV drama.
+It takes one year for the Earth to orbit the Sun once."
+5	5.04	词类	眼		量词 · 动量词	新娘看了一眼新郎，害羞得低下了头。		The bride glanced at the groom and lowered her head shyly.
 5	5.05	词类	过于、相当、较1、可2、格外、极其		副词 · 程度副词	"他在面试时过于紧张，连话都说不清楚了。
 过于追求完美反而会让人总是对现状不满意。
 这次考试的题目相当难，很多同学都没有及格。
@@ -1100,7 +1847,18 @@ B：嗯，应该来得及。"
 这家餐厅的服务态度格外热情，常常需要提前预约。
 国庆假期的景区格外热闹，到处都是外地来的游客。
 那天的天气极其恶劣，我们不得不取消旅行计划。
-这次旅行给我留下了极其深刻的印象，尤其是当地的美食和历史。"		
+这次旅行给我留下了极其深刻的印象，尤其是当地的美食和历史。"		"He was overly nervous during the interview and couldn't even speak clearly.
+Excessively pursuing perfection will instead make people constantly dissatisfied with the status quo.
+The questions on this exam were quite difficult, and many students didn't pass.
+His Chinese proficiency is quite good; he can converse fluently with Chinese people.
+How can one improve their Chinese proficiency relatively quickly in a short period of time?
+Young people have a relatively strong ability to learn new things and can quickly adapt to new environments.
+The new product launched by that company this year is really popular.
+This movie is really wonderful; you definitely can't miss it!
+The service attitude at this restaurant is especially warm, and reservations often need to be made in advance.
+The scenic area is especially lively during the National Day holiday, with tourists from out of town everywhere.
+The weather that day was extremely harsh, and we had to cancel our travel plans.
+This trip left an extremely deep impression on me, especially the local food and history."
 5	5.06	词类	时刻、曾经、立刻、连忙、始终、早已、即将、急忙、渐渐、尽快、早晚		副词 · 时间副词	"父母要时刻关心孩子的心理健康。
 他提醒我旅行时一定要时刻注意自己的护照和钱包。
 她曾经当过导游，在设计旅行线路方面很有经验。
@@ -1122,25 +1880,60 @@ B：嗯，应该来得及。"
 如果您有任何问题，请尽快联系我。
 医生建议他尽快接受手术治疗。
 他们再这样一直吵下去，早晚会离婚的。
-父母应该明白，孩子早晚是要独立生活的。"		
+父母应该明白，孩子早晚是要独立生活的。"		"Parents should always care about their children's mental health.
+He reminded me to always keep an eye on my passport and wallet when traveling.
+She once worked as a tour guide and is very experienced in designing travel itineraries.
+Principal Wang visited our school last year.
+To welcome the guests, he immediately went home to prepare dinner as soon as he got off work.
+As soon as Professor Zhang finished speaking, the students immediately began writing earnestly.
+Mom promptly checked whether the child who fell was injured.
+He hastily explained to the traffic police officer that he had not violated traffic rules intentionally.
+Over the past year, sales of this set of textbooks have consistently maintained growth.
+No matter what, relatives and friends are always your support.
+The countryside here achieved modernization long ago and is no longer what it used to be.
+Scientists long ago developed medicine to treat this disease.
+Tomorrow the company is about to hold a new product launch event; everyone is welcome to attend!
+Their wedding is about to be held next month.
+Upon hearing the news, she hurriedly packed her luggage and rushed to the airport.
+After the car accident happened, he hurriedly called for an ambulance.
+Computer technology has gradually become a key technology across all industries.
+As soon as spring arrives, temperatures begin to rise gradually.
+If you have any questions, please contact me as soon as possible.
+The doctor advised him to undergo surgery as soon as possible.
+If they keep arguing like this, they will get divorced sooner or later.
+Parents should understand that children will have to live independently sooner or later."
 5	5.07	词类	老是、通常、时常		副词 · 频率副词	"他最近老是熬夜，所以脸色很不好。
 你出门老是忘记带钥匙，这个坏习惯一定要改！
 旅行社通常在寒暑假生意更好。
 中国的大学通常会为学生提供更换专业的机会。
 他时常下班后去公园散步，顺便放松一下心情。
-夫妻二人的工作都很忙，所以时常没有人做家务。"		
+夫妻二人的工作都很忙，所以时常没有人做家务。"		"He has been staying up late all the time lately, so he looks very pale.
+You always forget to bring your keys when going out; you must break this bad habit!
+Travel agencies usually do better business during winter and summer vacations.
+Universities in China usually provide students with opportunities to change majors.
+He often goes for a walk in the park after work to relax a bit.
+Both husband and wife are very busy with work, so there is often no one to do the housework."
 5	5.08	词类	尽量、亲自		副词 · 方式副词	"冬天尽量少吃雪糕，容易着凉。
 请大家尽量在本周五提交论文。
 公司老板亲自参与了新产品的设计与开发。
-这些点心是我亲自为你做的。"		
+这些点心是我亲自为你做的。"		"Try to eat as little ice cream as possible in winter, as it's easy to catch a cold.
+Please try your best to submit your papers by this Friday.
+The company boss personally participated in the design and development of the new product.
+I made these pastries for you myself."
 5	5.09	词类	便、一旦		副词 · 关联副词	"会议一结束，我便赶回公司了。
 这个学生很聪明，一教便懂。
 一旦确定了目标，就不要放弃。
-这次机会非常难得，一旦错过了，你会后悔的。"		
+这次机会非常难得，一旦错过了，你会后悔的。"		"As soon as the meeting ended, I hurried back to the company.
+This student is very smart and understands as soon as he is taught.
+Once you have set a goal, don't give up.
+This opportunity is very rare; once you miss it, you will regret it."
 5	5.10	词类	似乎、仿佛		副词 · 情态副词	"他似乎在犹豫要不要接受这份新工作。
 这家便利店似乎两周前就关门了。
 我们仿佛在哪儿见过似的。
-他俩见面不打招呼，仿佛谁也不认识谁。"		
+他俩见面不打招呼，仿佛谁也不认识谁。"		"He seems to be hesitating about whether to accept this new job.
+This convenience store seems to have closed two weeks ago.
+It seems as if we have met somewhere before.
+The two of them don't greet each other when they meet, as if they don't know each other at all."
 5	5.11	词类	毕竟、居然、反正、根本、果然、简直、绝对、的确、反而、白、刚好、可3		副词 · 语气副词	"毕竟他刚来公司一个月，还需要时间适应。
 他毕竟是个孩子，有些错误可以被原谅。
 昨天我才发现新来的同事居然是我的邻居。
@@ -1164,30 +1957,69 @@ B：嗯，应该来得及。"
 今天刚好有空儿，咱们去爬山吧。
 我们去找他玩的时候，他刚好做完作业。
 这么难得的机会，你可不能错过啊！
-下周就要比赛了，咱们可得抓紧时间训练。"		
+下周就要比赛了，咱们可得抓紧时间训练。"		"After all, he has only been at the company for a month and still needs time to adjust.
+He is a child after all, so some mistakes can be forgiven.
+Yesterday I just discovered that the new colleague is unexpectedly my neighbor.
+On such a cold day, he surprisingly didn't wear a coat.
+Go if you want to; anyway, I'm definitely not going.
+Anyway, I've already resigned, so I'm not going to work overtime tonight.
+You don't need to persuade him anymore; he won't listen at all.
+I think there is simply no need to pursue perfection; perfect people and things do not exist in the world.
+Just as expected, she chose her favorite major, literature.
+Just as expected, he didn't give up and persisted to finish the race.
+This is simply a joke!
+The bamboo in the painting looks practically real.
+High technology will definitely become an important factor in the development of all industries.
+Old Zhang is an absolutely reliable person.
+In recent years, the urban-rural gap has indeed narrowed considerably.
+I was indeed late for work today because there was a traffic accident on the road.
+Apologizing will not harm a company's image; on the contrary, it can win consumers' trust.
+After retiring, my mom actually became even busier.
+Don't waste your effort in vain; the outcome can no longer be changed.
+Mom's words were said in vain; the child didn't listen.
+I happen to be free today—let's go hiking.
+When we went to hang out with him, he had just finished his homework.
+You really can't miss such a rare opportunity!
+The competition is next week; we really must make the most of our time to train."
 5	5.12	词类	自从		介词 · 引出时间、处所	"自从和丈夫离了婚，她一个人去了很多地方旅行。
-自从进入大学，每次与就业有关的讲座他都会参加。"		
+自从进入大学，每次与就业有关的讲座他都会参加。"		"Since divorcing her husband, she has traveled alone to many places.
+Since entering university, he has attended every lecture related to employment."
 5	5.13	词类	朝、沿（着）		介词 · 引出方向、路径	"沿着这条路朝东走就是我们今晚要住的酒店。
 冬天许多鸟都会朝南方温暖的地方飞去。
 沿着这条高速公路一直开，就能到达那座城市。
 老人沿着墙边种了很多花。
-你沿着这个思路进行下去，就能找到解决问题的方法。"		
+你沿着这个思路进行下去，就能找到解决问题的方法。"		"Walk east along this road and you'll reach the hotel we're staying at tonight.
+In winter, many birds fly toward the warm south.
+Keep driving straight along this highway and you will reach that city.
+The old man planted many flowers along the wall.
+If you continue along this line of thinking, you'll find a way to solve the problem."
 5	5.14	词类	替、同1、较2		介词 · 引出对象	"希望这次采访能替我们宣传一下公司的新产品。
 我出差期间，同事替我照顾我的宠物。
 汉语同其他语言一样，有很多独特的表达方式。
 这件事我得同父母谈谈，看看他们同意不同意。
 今年的放假时间较去年稍有变化。
-本月产品销量较上月增长百分之十五。"		
+本月产品销量较上月增长百分之十五。"		"I hope this interview can help publicize our company's new product for us.
+While I was on a business trip, my colleague took care of my pet for me.
+Like other languages, Chinese has many unique ways of expression.
+I have to talk this over with my parents and see if they agree.
+This year's holiday schedule has changed slightly compared with last year.
+Product sales this month increased by 15 percent compared with last month."
 5	5.15	词类	凭		介词 · 引出凭借、依据	"她凭这部电影成为了今年的最佳导演。
-凭这张票，你可以免费参观这场展览。"		
+凭这张票，你可以免费参观这场展览。"		"She became this year's Best Director on the strength of this film.
+With this ticket, you can visit this exhibition for free."
 5	5.16	词类	据		介词 · 引出凭借、依据	"据我们掌握的数据，这个地区的石油资源十分丰富。
-据我观察，这个问题不难解决。"		
+据我观察，这个问题不难解决。"		"According to the data we have, oil resources in this region are very abundant.
+From my observation, this problem is not difficult to solve."
 5	5.17	词类	依据		介词 · 引出凭借、依据	"法律的修改应当依据社会现实。
-企业要依据消费者的需求研发新产品。"		
+企业要依据消费者的需求研发新产品。"		"Revisions to the law should be based on social reality.
+Enterprises should develop new products based on consumer demand."
 5	5.18	词类	以及、同2		连词 · 连接词或词组	"他负责项目的设计、执行以及最终的总结工作。
 我对这本书的内容以及作者还不太了解，你能介绍一下吗？
 你同新来的同事一起去吧，顺便给他介绍一下公司的情况。
-这项比赛要求孩子同家长一起参加。"		
+这项比赛要求孩子同家长一起参加。"		"He is responsible for the project's design, execution, and final summary.
+I don't know much about this book's content or its author yet; could you introduce them?
+Go together with the new colleague, and take the opportunity to introduce him to the company's situation.
+This competition requires children to participate together with their parents."
 5	5.19	词类	从而、可见、假如、总之		连词 · 连接分句或句子	"学校更新了教学设备，从而为学生提供了更好的学习环境。
 这次合作让我们加深了对彼此的了解，从而建立了深厚的友谊。
 他每天都工作到很晚，可见他十分热爱这份工作。
@@ -1195,152 +2027,246 @@ B：嗯，应该来得及。"
 假如让我重新选择，我还是会选择医学专业。
 假如你有机会出国旅行，你最想去哪个国家？
 一个人在国外生活，要自己照顾自己，还要学习当地的语言和文化，总之，挺不容易的。
-你同意也好，不同意也好，总之，我一定要去北京。"		
+你同意也好，不同意也好，总之，我一定要去北京。"		"The school upgraded its teaching equipment, thereby providing students with a better learning environment.
+This collaboration deepened our understanding of each other, thereby establishing a profound friendship.
+He works very late every day; it is clear that he loves this job very much.
+His speech received warm applause; it is evident that everyone strongly supports his viewpoint.
+If I were given a chance to choose again, I would still choose medicine.
+If you had the chance to travel abroad, which country would you most want to visit?
+Living abroad alone, you have to take care of yourself and learn the local language and culture; in short, it's not easy.
+Whether you agree or not, in short, I am definitely going to Beijing."
 5	5.20	词类	似的		助词 · 其他助词	"她笑得像个孩子似的。
-他们讨论得很激烈，像是要吵起来似的。"		
+他们讨论得很激烈，像是要吵起来似的。"		"She smiled like a child.
+They were arguing so intensely, as if they were about to start a fight."
 5	5.21	短语	A来A去		固定短语 · 四字格	"我们争来争去，还是没找到最佳方案。
 他工作很忙，经常在国内外飞来飞去。
-我想来想去，决定先不告诉她这个坏消息。"		
+我想来想去，决定先不告诉她这个坏消息。"		"We argued back and forth, yet still couldn't find the best solution.
+He is very busy with work and frequently flies back and forth domestically and internationally.
+I thought it over and over and decided not to tell her the bad news for now."
 5	5.22	短语	A着A着		固定短语 · 四字格	"我今天太困了，写着写着作业就睡着了。
-他走着走着，突然发现自己迷路了。"		
+他走着走着，突然发现自己迷路了。"		"I was so sleepy today that I fell asleep while doing my homework.
+As he was walking along, he suddenly realized he was lost."
 5	5.23	短语	没A没B		固定短语 · 四字格	"你这样没日没夜地工作，身体早晚会出问题的。
-这孩子说话没大没小，父母必须要好好教育。"		
+这孩子说话没大没小，父母必须要好好教育。"		"If you work day and night like this, your health will run into trouble sooner or later.
+This child speaks disrespectfully to elders; the parents must discipline him properly."
 5	5.24	短语	说A就A		固定短语 · 四字格	"越来越多的年轻人选择说走就走的旅行。
-他总是说干就干，从不浪费时间。"		
+他总是说干就干，从不浪费时间。"		"More and more young people are choosing spontaneous trips.
+He always acts as soon as he decides, never wasting time."
 5	5.25	短语	不得了		固定短语 · 其他	"他最近的表现好得不得了，老师都说他进步很大。
-不得了了，厨房着火了！"		
+不得了了，厨房着火了！"		"His recent performance has been extraordinarily good; even the teacher says he has made great progress.
+Oh no, the kitchen is on fire!"
 5	5.26	短语	用不着		固定短语 · 其他	"这点儿小病，用不着去医院。
 这件事用不着大家都来帮忙，我自己就能完成。
-我们还有时间，你现在用不着着急。"		
+我们还有时间，你现在用不着着急。"		"There's no need to go to the hospital for such a minor illness.
+There's no need for everyone to come help with this; I can finish it myself.
+We still have time; there's no need for you to rush right now."
 5	5.27	固定格式	从……来看		固定格式	"从这次的考试成绩来看，大家都付出了很多努力。
-从长远来看，掌握一门外语对个人发展很有帮助。"		
+从长远来看，掌握一门外语对个人发展很有帮助。"		"Judging from the exam results this time, everyone put in a lot of effort.
+In the long run, mastering a foreign language is very helpful for personal development."
 5	5.28	固定格式	A的A，B的B		固定格式	"这些汉字写得大的大、小的小，一点儿也不整齐。
-广场上孩子们跑的跑，跳的跳，热闹极了。"		
+广场上孩子们跑的跑，跳的跳，热闹极了。"		"These Chinese characters are written some big and some small, not neat at all.
+On the square, some children are running and some are jumping; it's extremely lively."
 5	5.29	固定格式	（自）……以来		固定格式	"自改革开放以来，中国社会发生了巨大的改变。
-外公去世以来，我时常梦到他。"		
+外公去世以来，我时常梦到他。"		"Since the Reform and Opening-up, Chinese society has undergone tremendous changes.
+Since my maternal grandfather passed away, I have often dreamed of him."
 5	5.30	固定格式	由……组成		固定格式	"本课程由理论学习和实践操作两部分内容组成。
-项目团队由三位工程师组成。"		
+项目团队由三位工程师组成。"		"This course consists of two parts: theoretical study and practical operation.
+The project team consists of three engineers."
 5	5.31	固定格式	X也不是，Y也不是		固定格式	"马上就要面试了，他紧张得坐也不是，站也不是。
-公司已经三个月没有发工资了，他走也不是，留也不是，不知道怎么办好。"		
+公司已经三个月没有发工资了，他走也不是，留也不是，不知道怎么办好。"		"The interview was about to start, and he was so nervous that neither sitting nor standing felt right.
+The company hasn't paid salaries for three months; he doesn't know whether to leave or stay, completely at a loss."
 5	5.32	固定格式	X也X不得，Y也Y不得		固定格式	"对这个孩子他实在没办法，打也打不得，说也说不得。
-听到消息后，她哭也哭不得，笑也笑不得。"		
+听到消息后，她哭也哭不得，笑也笑不得。"		"He really doesn't know what to do with this child—he can neither hit him nor scold him.
+Upon hearing the news, she didn't know whether to cry or laugh."
 5	5.33	固定格式	X是它，Y也是它		固定格式	"好是它，坏也是它，你没有别的选择。
-成功是它，失败也是它，这个决定我绝对不后悔。"		
+成功是它，失败也是它，这个决定我绝对不后悔。"		"For better or worse, this is it—you have no other choice.
+Whether it succeeds or fails, I'm sticking with it and will never regret this decision."
 5	5.34	固定格式	X着也是X着		固定格式	"闲着也是闲着，明天我准备把车库打扫一遍。
-那辆旧车你很少开，放着也是放着，要不卖了吧。"		
+那辆旧车你很少开，放着也是放着，要不卖了吧。"		"I have nothing to do anyway, so tomorrow I plan to clean out the garage.
+You rarely drive that old car; it's just sitting there anyway—why not sell it?"
 5	5.35	固定格式	不管怎样说		固定格式	"不管怎么说，健康才是最重要的，要注意身体。
-不管怎么说，用打骂的方法教育孩子是不对的。"		
+不管怎么说，用打骂的方法教育孩子是不对的。"		"In any case, health is the most important thing, so take care of yourself.
+No matter what, educating children by beating and scolding them is wrong."
 5	5.36	固定格式	真有你/他/她的		固定格式	"真有你的，这么难的题目都做对了！
 真有他的，一个人爬上了这么高的山！
-真有她的，在这么吵的地方都能睡着！"		
+真有她的，在这么吵的地方都能睡着！"		"Good for you—you even got such a hard question right!
+He really is something—he climbed such a high mountain all by himself!
+Unbelievable—she can even fall asleep in such a noisy place!"
 5	5.37	固定格式	X什么X		固定格式	"吵什么吵，公共场所禁止大声说话！
-玩什么玩，作业还没写完呢！"		
+玩什么玩，作业还没写完呢！"		"What are you shouting for? Speaking loudly is prohibited in public places!
+What are you playing for? You haven't even finished your homework yet!"
 5	5.38	固定格式	什么X不X（的）		固定格式	"什么谢不谢的，我们之间不用这么客气。
-什么麻烦不麻烦的，朋友之间互相帮忙是应该的。"		
+什么麻烦不麻烦的，朋友之间互相帮忙是应该的。"		"Why all the thanks? There's no need to be so polite between us.
+What trouble? Helping each other out is what friends are supposed to do."
 5	5.39	固定格式	不X白不X		固定格式	"音乐会的门票是客户赠送的，咱们不听白不听。
-这件衣服难得打折，不买白不买。"		
+这件衣服难得打折，不买白不买。"		"The concert tickets were gifted by a client, so it'd be a waste not to go.
+This piece of clothing rarely goes on sale; it'd be a waste not to buy it."
 5	5.40	固定格式	X来X去，都是/就是……		固定格式	"听来听去，都是一些差不多的意见。
-大家商量来商量去，就是想不出什么好办法。"		
+大家商量来商量去，就是想不出什么好办法。"		"After listening over and over, they are all pretty much the same opinions.
+Everyone discussed it back and forth, yet still couldn't come up with any good solution."
 5	5.41	固定格式	动词+什么（就）是什么		固定格式	"孩子长大了，不像以前，父母说什么就是什么。
-工作要按照公司的规定执行，不能你想什么就是什么。"		
+工作要按照公司的规定执行，不能你想什么就是什么。"		"The child has grown up; unlike before, whatever the parents say no longer automatically goes.
+Work must be carried out according to company regulations; you can't just do whatever you feel like."
 5	5.42	句子成分	多项状语		状语	"他为了锻炼身体每天早上在公园里跑步。
-他昨天晚上一个人在图书馆认真地复习了三个小时。"		
+他昨天晚上一个人在图书馆认真地复习了三个小时。"		"He runs in the park every morning to exercise.
+Last night he studied diligently by himself in the library for three hours."
 5	5.43	句子成分	动词+得/不得		补语 · 可能补语2	"伤害人的玩笑可开不得。
 这院是出得还是出不得，得先问问医生的建议。
-写论文这件事情急不得，你得多看多想。"		
+写论文这件事情急不得，你得多看多想。"		"Jokes that hurt people must never be made.
+As for whether he can be discharged from the hospital or not, we have to ask the doctor's advice first.
+Writing a thesis cannot be rushed; you need to read more and think more."
 5	5.44	句子成分	形容词/心理动词+得+不得了		补语 · 程度补语2	"收到大学的录取通知书，她激动得不得了。
-听到父亲被送去急诊的消息，她担心得不得了。"		
+听到父亲被送去急诊的消息，她担心得不得了。"		"Upon receiving her university admission letter, she was thrilled beyond words.
+Upon hearing the news that her father had been sent to the emergency room, she was terribly worried."
 5	5.45	句子成分	趋向补语的引申用法：表示状态意义：动词/形容词+下来/下去/起来/过来/过去		补语 · 趋向补语3	"听着窗外的雨声，我的心慢慢地平静下来了。
 不知道是什么原因，他的声音渐渐低了下去。
 该睡觉了，快把你的玩具收拾起来。
 在医生们的努力下，病人终于醒过来了。
-经过一天的长途旅行，大家都很累，一上车就纷纷睡过去了。"		
+经过一天的长途旅行，大家都很累，一上车就纷纷睡过去了。"		"Listening to the sound of rain outside the window, my heart slowly calmed down.
+For some unknown reason, his voice gradually grew softer.
+It's time for bed; hurry up and put your toys away.
+Through the doctors' efforts, the patient finally came to.
+After a full day of long-distance travel, everyone was exhausted and fell asleep one after another as soon as they got on the bus."
 5	5.46	句子成分	动词/形容词+得+动词短语		补语 · 状态补语2	"孩子们玩儿得忘了时间，直到天黑才回家。
-面对自己喜欢的明星，他紧张得说不出话。"		
+面对自己喜欢的明星，他紧张得说不出话。"		"The children played so happily that they lost track of time and didn't go home until dark.
+Facing his favorite celebrity, he was so nervous that he couldn't speak."
 5	5.47	句子成分	动词/形容词+得+主谓短语		补语 · 状态补语2	"他跑得全身是汗，终于按时到了公司。
-天气热得大家都不想出门。"		
+天气热得大家都不想出门。"		"He ran until he was drenched in sweat and finally arrived at the company on time.
+The weather is so hot that no one wants to go out."
 5	5.48	句子成分	动词/形容词+得+固定短语		补语 · 状态补语2	"快上课了，他跑得上气不接下气。
-为了准备年夜饭，她累得满头大汗。"		
+为了准备年夜饭，她累得满头大汗。"		"Class was about to start, and he ran until he was completely out of breath.
+Preparing the New Year's Eve dinner left her tired and covered in sweat."
 5	5.49	句子的类型	表示存在、具有：主语+有+着+宾语		特殊句型 · “有”字句3	"尽管是兄弟，但是他们心里有着很深的矛盾。
-两国之间有着长期友好的关系。"		
+两国之间有着长期友好的关系。"		"Even though they are brothers, they harbor a deep conflict in their hearts.
+There is a long-standing friendly relationship between the two countries."
 5	5.50	句子的类型	表示附着：主语+动词+有+宾语		特殊句型 · “有”字句3	"门关着，墙上挂有“暂停营业”的牌子。
-这本书的第一页写有作者的名字。"		
+这本书的第一页写有作者的名字。"		"The door is closed, and a sign reading ""Temporarily Closed"" is hanging on the wall.
+The author's name is written on the first page of this book."
 5	5.51	句子的类型	主语+把+宾语+一+动词		特殊句型 · “把”字句3	"孩子把书包一扔，坐在地上哭了起来。
-经理把任务一说，员工们就开始干活了。"		
+经理把任务一说，员工们就开始干活了。"		"The child tossed his schoolbag aside, sat on the ground, and started crying.
+As soon as the manager stated the task, the employees started working."
 5	5.52	句子的类型	主语+把+宾语1+动词+宾语2		特殊句型 · “把”字句3	"他把存款都买车了。
-我把父母给的生活费借朋友了。"		
+我把父母给的生活费借朋友了。"		"He spent all his savings on buying a car.
+I lent the living expenses my parents gave me to a friend."
 5	5.53	句子的类型	前后两个动词性词语具有因果、转折、条件关系		特殊句型 · 连动句3	"她丈夫生病住院了。（因果）
 王经理开会忘了带会议资料。（转折）
-面对快速变化的形势，我们应该尽快制定方案应对风险。（条件）"		
+面对快速变化的形势，我们应该尽快制定方案应对风险。（条件）"		"Her husband fell ill and was hospitalized. (cause and effect)
+Manager Wang went to the meeting but forgot to bring the meeting materials. (contrast)
+Facing a rapidly changing situation, we should formulate a plan as soon as possible to deal with risks. (condition)"
 5	5.54	句子的类型	A+形容词+B+数量补语		特殊句型 · 比较句4	"他高我一头。
 姐姐重我两公斤。
-哥哥早我两年上学。"		
+哥哥早我两年上学。"		"He is a head taller than me.
+My older sister is two kilograms heavier than me.
+My older brother started school two years earlier than me."
 5	5.55	句子的类型	主语+被/叫/让+宾语+给+动词+其他成分		特殊句型 · 被动句3	"我新买的衣服被他给洗坏了。
 她的帽子叫风给吹跑了。
-对不起，这些资料让我给搞乱了。"		
+对不起，这些资料让我给搞乱了。"		"The new clothes I bought were ruined in the wash by him.
+Her hat was blown away by the wind.
+I'm sorry, these documents got messed up by me."
 5	5.56	句子的类型	……，便……		复句 · 承接复句	"领导还没讲完，他便提前离开了。
 他看我心情不好，便陪我聊了半天。
-我写完作业便和朋友一起出去玩儿了。"		
+我写完作业便和朋友一起出去玩儿了。"		"Before the leader finished speaking, he left early.
+Seeing that I was in a bad mood, he stayed and chatted with me for a long time.
+After finishing my homework, I went out to hang out with friends."
 5	5.57	句子的类型	或是……，或是……		复句 · 选择复句	"晚餐我或是吃面条儿，或是喝粥。
-假期他或是去海边度假，或是去爬山。"		
+假期他或是去海边度假，或是去爬山。"		"For dinner, I either eat noodles or drink porridge.
+During vacations, he either goes to the beach or goes hiking."
 5	5.58	句子的类型	一旦……，就……		复句 · 假设复句	"一旦养成坏习惯，就很难改变。
-孩子一旦发烧，就赶快送去医院。"		
+孩子一旦发烧，就赶快送去医院。"		"Once a bad habit is formed, it is very hard to change.
+Once a child develops a fever, take them to the hospital right away."
 5	5.59	句子的类型	假如……，（就）……		复句 · 假设复句	"假如他们也同意，我们就按照计划开展工作。
-假如有一天你当了校长，你会制定什么规则？"		
+假如有一天你当了校长，你会制定什么规则？"		"If they agree as well, we will carry out the work according to plan.
+If one day you became the principal, what rules would you make?"
 5	5.60	句子的类型	万一……，（就）……		复句 · 假设复句	"万一他不配合，我们就要想其他办法。
-万一失败了，你考虑过后果吗？"		
+万一失败了，你考虑过后果吗？"		"In case he doesn't cooperate, we will have to think of another way.
+In case it fails, have you considered the consequences?"
 5	5.61	句子的类型	……，要不然/不然……		复句 · 假设复句	"公司需要敢想敢干的年轻人，要不然就很难有发展。
-还好我反应快，不然孩子就摔倒了。"		
+还好我反应快，不然孩子就摔倒了。"		"The company needs young people who dare to think and act; otherwise, it will be hard to grow.
+Luckily I reacted fast; otherwise, the child would have fallen."
 5	5.62	句子的类型	……，因而……		复句 · 因果复句	"她上课坚持认真听讲，因而成绩始终非常优秀。
-我和他认识很多年了，因而很了解他的性格。"		
+我和他认识很多年了，因而很了解他的性格。"		"She consistently listens attentively in class, and consequently her grades have always been excellent.
+I have known him for many years, and therefore I understand his personality very well."
 5	5.63	句子的类型	……，可见……		复句 · 因果复句	"这个项目完成得如此顺利，可见团队的合作非常有效。
-他每天都在图书馆学习，可见他对考试非常重视。"		
+他每天都在图书馆学习，可见他对考试非常重视。"		"This project was completed so smoothly; it shows that the team's collaboration was very effective.
+He studies in the library every day; clearly, he takes the exam very seriously."
 5	5.64	句子的类型	哪怕……，也……		复句 · 让步复句	"哪怕时间再紧张，也要按时完成任务。
-哪怕租金继续提高，也仍然有很多人愿意住在这里。"		
+哪怕租金继续提高，也仍然有很多人愿意住在这里。"		"Even if time is tight, we must complete the task on schedule.
+Even if the rent continues to rise, there are still many people willing to live here."
 5	5.65	句子的类型	不但不/不但没有……，反而……		复句 · 递进复句	"他不但不改正错误，反而继续犯更大的错误。
 你这样做不但没有解决问题，反而增加了新问题。
-火不但没有灭，反而越来越大了。"		
+火不但没有灭，反而越来越大了。"		"Not only did he not correct his mistake, he went on to make an even bigger one.
+Doing it this way not only failed to solve the problem, it actually created new ones.
+Not only did the fire not go out, it grew bigger and bigger."
 5	5.66	句子的类型	不是……，还/还是……		复句 · 递进复句	"不是光有目标就可以，还要行动起来。
-这个问题不是我一个人就能解决的，还是需要大家积极配合。"		
+这个问题不是我一个人就能解决的，还是需要大家积极配合。"		"Having a goal alone isn't enough; you also have to take action.
+This problem isn't something I can solve alone; it still requires everyone's active cooperation."
 5	5.67	句子的类型	……，为的是……		复句 · 目的复句	"他每天早起锻炼，为的是保持健康。
-她每天都练习中文，为的是将来能够来中国留学。"		
+她每天都练习中文，为的是将来能够来中国留学。"		"He gets up early every day to exercise in order to stay healthy.
+She practices Chinese every day so that she can study abroad in China in the future."
 5	5.68	句子的类型	没有……就没有……		复句 · 紧缩复句	"没有老师的努力付出就没有我们今天的成绩。
-没有汗水就没有收获。"		
+没有汗水就没有收获。"		"Without the teachers' hard work and dedication, we wouldn't have our achievements today.
+Without sweat, there is no harvest."
 5	5.69	句子的类型	不……不……		复句 · 紧缩复句	"不尝不知道，这种水果的味道果然很独特。
-毛病虽然不大，但还是应该修理一下，不修不安全。"		
+毛病虽然不大，但还是应该修理一下，不修不安全。"		"You wouldn't know without tasting it—the flavor of this fruit really is unique.
+Although the defect isn't big, it should still be repaired; it's not safe if it isn't fixed."
 5	5.70	句子的类型	再……也……		复句 · 紧缩复句	"这首歌再听多少遍也不会烦。
-困难再大也要坚持下去。"		
+困难再大也要坚持下去。"		"No matter how many times I listen to this song, I never get tired of it.
+No matter how great the difficulties are, we must persevere."
 6	6.01	语素	超—、多—、反—、无—、亚—、准—		类前缀	"没想到他竟然超水平发挥，最终赢得了这场比赛。
 这位演员的表演总能展现出多层次的人物心理。
 父母过分关注孩子的一举一动，会对孩子的成长起到反作用。
 公司所有电脑系统都经过了严格的安全检查，确保无病毒运行。
 新开发的商业区已经成为了城市亚中心，发展潜力巨大。
-小张和女朋友小李已经订婚了，小李现在是张家的准媳妇。"		
+小张和女朋友小李已经订婚了，小李现在是张家的准媳妇。"		"Unexpectedly, he performed beyond his usual level and ultimately won the match.
+This actor's performance always brings out multi-layered character psychology.
+Parents paying excessive attention to their child's every move will have a counterproductive effect on the child's growth.
+All of the company's computer systems have undergone strict security checks to ensure virus-free operation.
+The newly developed commercial district has become an urban sub-center with huge development potential.
+Xiao Zhang and his girlfriend Xiao Li are already engaged; Xiao Li is now the Zhang family's prospective daughter-in-law."
 6	6.02	语素	—化、—式、—型、—性		类后缀	"随着科技的发展，人们迎来了数字化时代。
 本课程采用专题式的教学方法，每课介绍一个专题。
 这种鱼是观赏型的，很多人把它们当做宠物。
-这款产品具备很好的便捷性，使用十分方便。"		
+这款产品具备很好的便捷性，使用十分方便。"		"With the development of science and technology, people have entered the digital era.
+This course adopts a topic-based teaching method, with each lesson introducing one special topic.
+This kind of fish is ornamental, and many people keep them as pets.
+This product has great portability and is very convenient to use."
 6	6.03	词类	人家		代词 · 人称代词	"这是人家的东西，咱们不能随便拿。
-今天多亏了老张来帮忙，我们得好好感谢人家。"		
+今天多亏了老张来帮忙，我们得好好感谢人家。"		"This belongs to someone else; we can't just take it as we please.
+Thanks to Lao Zhang coming to help today, we really must thank him properly."
 6	6.04	词类	专用名量词：串、滴、枝、扇、卷1、卷2		量词 · 名量词	"这串项链是丈夫送给我的订婚礼物。
 你试试往碗里加几滴醋，说不定味道会更好。
 下班回家的路上，妈妈买了几枝玫瑰花。
 听了他的话，我心里就像打开了一扇窗，突然亮了。
 你把桌子上那卷胶带递给我一下。
-这套书分为上、中、下三卷。"		
-6	6.05	词类	番		量词 · 动量词	经过一番激烈的争论，我们最终达成了一致。		
+这套书分为上、中、下三卷。"		"This necklace was an engagement gift from my husband.
+Try adding a few drops of vinegar to the bowl; it might taste even better.
+On the way home from work, Mom bought a few stems of roses.
+After hearing his words, it felt as if a window had opened in my heart, and everything suddenly became bright.
+Could you hand me that roll of tape on the desk?
+This set of books is divided into three volumes: upper, middle, and lower."
+6	6.05	词类	番		量词 · 动量词	经过一番激烈的争论，我们最终达成了一致。		After a round of heated debate, we finally reached an agreement.
 6	6.06	词类	特、异常、较为		副词 · 程度副词	"听说我获得了奖学金，同学们都特羡慕。
 相声是一种幽默的艺术，特有意思。
 改进后的仪器操作异常便捷。
 今年夏天异常炎热。
 这本小说较为客观地反映了当时的社会现实。
-专家们一致认为这项研究的设计较为合理。"		
+专家们一致认为这项研究的设计较为合理。"		"Hearing that I won a scholarship, my classmates were all really envious.
+Crosstalk is a humorous art form and is really interesting.
+The improved instrument is extraordinarily convenient to operate.
+This summer is unusually hot.
+This novel reflects the social reality of that time relatively objectively.
+Experts unanimously agreed that the design of this study is relatively reasonable."
 6	6.07	词类	净、一同、大都		副词 · 范围副词	"我们净忙着说话，甚至忘了给客人倒茶。
 那位老师的书房里净是外文书。
 我明天在大厅等你，咱们一同出发。
 人们聚集在广场上，一同迎接新年的到来。
 公园里散步的老年人大都是附近的居民。
-假期时，这里的人们大都选择去海边度假。"		
+假期时，这里的人们大都选择去海边度假。"		"We were so busy talking that we even forgot to pour tea for the guests.
+That teacher's study is full of nothing but foreign-language books.
+I'll wait for you in the lobby tomorrow, and we'll set off together.
+People gathered in the square to welcome the arrival of the New Year together.
+The elderly people strolling in the park are mostly nearby residents.
+During the holidays, people here mostly choose to go to the seaside for vacation."
 6	6.08	词类	一时、不时、仍旧、依旧、一向		副词 · 时间副词	"他一时紧张，忘记要说什么了。
 面对眼前的比赛结果，人们一时难以接受。
 她不时看看手机，等待着朋友的消息。
@@ -1350,11 +2276,23 @@ B：嗯，应该来得及。"
 他们带着孩子又跑了几家医院，但依旧没有得到明确的诊断。
 二十多年过去了，她依旧那么美丽动人。
 作为老师，她一向严格要求自己的学生。
-他一向喜欢跟朋友开玩笑。"		
+他一向喜欢跟朋友开玩笑。"		"He got nervous for a moment and forgot what he was going to say.
+Faced with the match result before them, people found it hard to accept at first.
+She glanced at her phone from time to time, waiting for news from her friend.
+Bursts of laughter came from the next room from time to time.
+The experiment failed, but they did not give up and still persisted in carrying on.
+He practiced pronunciation very hard, yet he still didn't speak very accurately.
+They took their child to several more hospitals, but still didn't get a clear diagnosis.
+More than twenty years have passed, and she is still just as beautiful and charming.
+As a teacher, she has always held her students to strict standards.
+He has always liked joking around with his friends."
 6	6.09	词类	一再、再三		副词 · 频率副词	"出发前老师一再提醒大家带上护照，可我还是忘了。
 王经理一再强调这个项目对于公司至关重要。
 他再三考虑要不要放弃工作的机会。
-小张再三向领导解释他上班迟到的原因。"		
+小张再三向领导解释他上班迟到的原因。"		"Before departure, the teacher repeatedly reminded everyone to bring their passports, yet I still forgot.
+Manager Wang repeatedly emphasized that this project is crucial to the company.
+He thought over and over again about whether to give up the job opportunity.
+Xiao Zhang explained the reason for his being late to work to his supervisor over and over again."
 6	6.10	词类	不禁、赶忙、特地、特意、偷偷		副词 · 方式副词	"听到这可怕的消息，我的心不禁凉了。
 听完她的演讲，大家不禁鼓起掌来。
 上课铃一响，学生们就赶忙跑回了教室。
@@ -1364,9 +2302,19 @@ B：嗯，应该来得及。"
 这些书是我特意请朋友从国外买回来的。
 我特意为您准备了一份礼物，请您一定收下。
 小女孩偷偷把糖装进了口袋。
-他偷偷把那件事告诉了老师。"		
+他偷偷把那件事告诉了老师。"		"Hearing this terrible news, my heart couldn't help sinking.
+After listening to her speech, everyone couldn't help bursting into applause.
+As soon as the class bell rang, the students hurriedly ran back to the classroom.
+Hearing someone call for help, he hurriedly went over to assist.
+On the day I returned home, my friend specially drove me to the airport.
+To grasp the actual situation, the government specially organized a team of experts to conduct an investigation on site.
+I specially asked a friend to buy these books from abroad.
+I specially prepared a gift for you; please be sure to accept it.
+The little girl secretly put the candy into her pocket.
+He secretly told the teacher about that matter."
 6	6.11	词类	未必		副词 · 否定副词	"她最近工作很忙，未必有时间回老家。
-有钱就一定会幸福吗？那也未必。"		
+有钱就一定会幸福吗？那也未必。"		"She has been very busy with work lately and may not necessarily have time to go back to her hometown.
+Does having money necessarily bring happiness? Not necessarily."
 6	6.12	词类	恰好、倒是、干脆、明明、总算		副词 · 语气副词	"婚礼那天恰好是新娘的生日。
 下周六我恰好有时间，咱们可以一起去爬山。
 你计划得倒是很好，可是你能做到吗？
@@ -1376,84 +2324,135 @@ B：嗯，应该来得及。"
 你明明不胖，为什么总嫌自己胖呢？
 明明是他做错了事，凭什么让我向他道歉？
 我们在路边等了很久，总算有位好心的司机让我们搭车回到了学校。
-连着下了一周小雨，今天总算迎来了一个晴天。"		
+连着下了一周小雨，今天总算迎来了一个晴天。"		"The wedding day happened to be the bride's birthday.
+I happen to be free next Saturday; we can go hiking together.
+Your plan is certainly well made, but can you actually carry it out?
+The plot of this comic is average, though the drawing style is lively and interesting.
+Since neither side wants to cooperate, we might as well stop wasting time talking.
+You're so tired today—you might as well rest early and work tomorrow!
+You're obviously not fat, so why do you always complain that you are?
+It was plainly he who did something wrong; why should I be the one to apologize to him?
+We waited by the roadside for a long time, and at last a kind-hearted driver gave us a ride back to school.
+After a whole week of light rain, we finally have a sunny day today."
 6	6.13	词类	于		介词 · 引出时间、处所	"这所学校成立于1950年。
-他已于上月离京。"		
+他已于上月离京。"		"This school was founded in 1950.
+He already left Beijing last month."
 6	6.14	词类	至于		介词 · 引出对象	"刚来中国时，我既听不懂也说不清楚，至于写作和阅读，就更不行了。
-新产品已经开始生产了，至于销售时间和价格，现在还不能确定。"		
+新产品已经开始生产了，至于销售时间和价格，现在还不能确定。"		"When I first came to China, I could neither understand what I heard nor speak clearly; as for writing and reading, I was even worse.
+The new product has already gone into production; as for the launch date and price, they cannot be determined yet."
 6	6.15	词类	因		介词 · 引出目的、原因	"因天气原因，运动会延期至周六举行。
-他因迟到而错过了这次面试。"		
+他因迟到而错过了这次面试。"		"Due to weather conditions, the sports meet has been postponed until Saturday.
+He missed this interview because he was late."
 6	6.16	词类	除		介词 · 表示排除	"除特殊情况外，不得随意离开工作岗位。
-除申请表以外，申请人还应提交一份个人简历。"		
+除申请表以外，申请人还应提交一份个人简历。"		"Except under special circumstances, one may not leave one's work post without permission.
+In addition to the application form, applicants should also submit a personal resume."
 6	6.17	词类	不料		连词 · 连接分句或句子	"我本来打算在房间看书，不料突然停电了，我只好去图书馆。
-我以为两个孩子能一起好好玩儿，不料他俩刚一见面就吵起来了。"		
+我以为两个孩子能一起好好玩儿，不料他俩刚一见面就吵起来了。"		"I originally planned to read in my room, but unexpectedly the power went out, so I had to go to the library.
+I thought the two children would play nicely together, but unexpectedly they started arguing as soon as they met."
 6	6.18	词类	所		助词 · 结构助词	"这部电影是根据人们所熟悉的故事改编的。
-你所了解的情况只是一小部分。"		
+你所了解的情况只是一小部分。"		"This movie is adapted from a story familiar to people.
+The situation you know is only a small part of it."
 6	6.19	词类	啦、嘛		助词 · 语气助词	"我昨天就已经把作业交给老师啦！
 这些文件对于公司至关重要，你可千万别弄丢啦！
 我只是开个玩笑，你不要太认真嘛。
-要是觉得累了，就走慢一点儿嘛。"		
+要是觉得累了，就走慢一点儿嘛。"		"I already handed in my homework to the teacher yesterday!
+These documents are crucial to the company—whatever you do, don't lose them!
+I was just joking; don't take it so seriously.
+If you feel tired, just walk a little slower."
 6	6.20	词类	也好		助词 · 其他助词	"孩子们假期不回来也好，我可以好好休息休息了。
-手机也好，电脑也好，长时间使用都会造成眼睛疲劳。"		
+手机也好，电脑也好，长时间使用都会造成眼睛疲劳。"		"It's just as well that the kids aren't coming back for the holidays; I can get some good rest.
+Whether it's a phone or a computer, prolonged use will cause eye fatigue."
 6	6.21	短语	A这A那		固定短语 · 四字格	"小孩子总是喜欢拉着父母问这问那。
-既然决定了就大胆去做吧，不要总是想这想那。"		
+既然决定了就大胆去做吧，不要总是想这想那。"		"Little kids always like pulling on their parents and asking about this and that.
+Since you've made up your mind, go ahead and do it boldly; don't keep worrying about this and that."
 6	6.22	短语	左A右B		固定短语 · 四字格	"天还没亮，他就醒了，躺在床上左思右想，怎么也睡不着。
-她在商场里左挑右选，始终没买到一件满意的衣服。"		
+她在商场里左挑右选，始终没买到一件满意的衣服。"		"He woke up before dawn, lying in bed turning things over and over in his mind, unable to fall back asleep.
+She picked and chose left and right at the mall, yet still didn't buy a single piece of clothing she was satisfied with."
 6	6.23	短语	好（不）容易		固定短语 · 其他	"我好不容易才获得这次面试机会，一定不会轻易放弃。
-假期好不容易可以休息一下，你怎么还要去公司加班？"		
+假期好不容易可以休息一下，你怎么还要去公司加班？"		"It wasn't easy for me to get this interview opportunity, so I definitely won't give up lightly.
+It's finally a holiday when you can get some rest—why do you still have to go to the office to work overtime?"
 6	6.24	短语	那倒（也）是		固定短语 · 其他	"假如去那家公司工作能为你提供更多的发展空间，那倒也是个不错的选择。
-要是你能从失败中吸取教训，那倒也是件值得高兴的事。"		
+要是你能从失败中吸取教训，那倒也是件值得高兴的事。"		"If working at that company can offer you more room for growth, then that's actually a pretty good choice.
+If you can learn a lesson from failure, then that's actually something worth being glad about."
 6	6.25	短语	算了		固定短语 · 其他	"这些旧衣服扔掉算了，反正也不会再穿了。
-雪下得这么大，估计不会有客人来了，干脆早点儿关门算了。"		
+雪下得这么大，估计不会有客人来了，干脆早点儿关门算了。"		"Just throw these old clothes away; I won't wear them again anyway.
+It's snowing so heavily that probably no customers will come; we might as well close early."
 6	6.26	短语	得了		固定短语 · 其他	"得了，别再想了，结果不可能改变了。
-你这么喜欢这本书，干脆送给你得了。"		
+你这么喜欢这本书，干脆送给你得了。"		"Forget it, stop thinking about it; the outcome can't be changed.
+Since you like this book so much, I might as well just give it to you."
 6	6.27	固定格式	A一+量词，B一+量词		固定格式	"我们左一句、右一句地安慰，她才终于不哭了。
-大家你一言，我一语，很快就商量出了解决的办法。"		
+大家你一言，我一语，很快就商量出了解决的办法。"		"With us comforting her from all sides, one word after another, she finally stopped crying.
+Everyone chimed in with a remark here and a suggestion there, and we quickly came up with a solution."
 6	6.28	固定格式	东一A，西一A		固定格式	"房间里的衣服东一件，西一件，扔得哪儿都是。
-最近他东一本，西一本地看了不少书。"		
+最近他东一本，西一本地看了不少书。"		"The clothes in the room are thrown everywhere, one piece here and another there.
+Lately he has read quite a few books, picking up one here and another there."
 6	6.29	固定格式	到……为止		固定格式	"到目前为止，双方已经达成了初步的合作。
-他把产品设计改了很多遍，一直到客户满意为止。"		
+他把产品设计改了很多遍，一直到客户满意为止。"		"Up to now, both sides have reached a preliminary cooperation agreement.
+He revised the product design many times until the client was satisfied."
 6	6.30	固定格式	X到Y头上来了		固定格式	"我把你当作好朋友，没想到你竟然骗到我头上来了。
-问题不是我造成的，怎么怪到我头上来了？"		
+问题不是我造成的，怎么怪到我头上来了？"		"I treated you as a good friend; I never expected you'd actually pull a scam on me.
+I didn't cause the problem, so why am I being blamed for it?"
 6	6.31	固定格式	不X不……，一X……		固定格式	"不学不知道，一学才知道汉字如此有魅力。
-这茶不尝不知道，一尝就喜欢上了。"		
+这茶不尝不知道，一尝就喜欢上了。"		"You don't know until you study them; once you start learning, you realize how fascinating Chinese characters are.
+You won't know how good this tea is until you try it; once you taste it, you'll fall in love with it."
 6	6.32	固定格式	好你个X		固定格式	"好你个老张，原来是你在背后说我坏话！
-好你个骗子，赶紧把钱还给我，否则我就报警。"		
+好你个骗子，赶紧把钱还给我，否则我就报警。"		"Well, well, Lao Zhang—so it was you talking behind my back!
+You con artist! Give me my money back right now, or I'll call the police."
 6	6.33	固定格式	早（也）不X，晚（也）不X		固定格式	"早不来，晚不来，我正要出门你来了。
-早也不下雨，晚也不下雨，比赛刚一开始就下起来了。"		
+早也不下雨，晚也不下雨，比赛刚一开始就下起来了。"		"You didn't come earlier and you didn't come later—you had to show up right as I was about to head out.
+It didn't rain earlier and it didn't rain later—it started pouring the moment the match began."
 6	6.34	固定格式	看/瞧+把+宾语（施事）+X得		固定格式	"瞧把他兴奋得，简直像个孩子一样。
-看把你笑得，腰都直不起来了。"		
+看把你笑得，腰都直不起来了。"		"Look how excited he is—just like a little kid.
+Look at you laughing so hard you can't even straighten your back."
 6	6.35	固定格式	放着X不Y		固定格式	"你为什么放着自己的车不开，跑去借别人的车？
-他放着孩子不管，整天跑出去玩儿。"		
+他放着孩子不管，整天跑出去玩儿。"		"Why do you leave your own car unused and go borrow someone else's?
+He leaves his child unattended and runs off to have fun all day."
 6	6.36	固定格式	X了就X了，（没）有……		固定格式	"他已经是大人了，走了就走了，有什么好担心的？
-东西丢了就丢了，没有什么好可惜的。"		
+东西丢了就丢了，没有什么好可惜的。"		"He's already an adult—if he left, he left; what is there to worry about?
+If the thing is lost, it's lost; there's nothing to feel sorry about."
 6	6.37	固定格式	这/那也不X，那/这也不Y		固定格式	"这也不好吃，那也不好吃，你干脆饿着吧。
-那也不喜欢，这也不满意，你到底想找什么样的工作？"		
+那也不喜欢，这也不满意，你到底想找什么样的工作？"		"This doesn't taste good, and that doesn't taste good—you might as well just go hungry.
+You don't like that and you're not satisfied with this—what kind of job are you actually looking for?"
 6	6.38	固定格式	X归X，Y归Y		固定格式	"打归打，骂归骂，父母永远是最疼你的人。
-计划归计划，行动归行动，二者并不完全一样。"		
+计划归计划，行动归行动，二者并不完全一样。"		"Beating and scolding aside, your parents will always be the ones who love you most.
+Plans are plans, and actions are actions; the two are not completely the same."
 6	6.39	固定格式	看你X的/瞧他X的		固定格式	"我跟你开玩笑呢！看你吓的！
-不就是得了奖学金吗？瞧他得意的！"		
+不就是得了奖学金吗？瞧他得意的！"		"I'm just joking with you! Look how scared you got!
+It's just a scholarship—look how smug he is!"
 6	6.40	句子成分	动词/形容词+透+了		补语 · 程度补语3	"我恨透了那些不诚信的商家。
-大雨把他身上的衣服全都淋透了。"		
+大雨把他身上的衣服全都淋透了。"		"I thoroughly hate those dishonest merchants.
+The heavy rain soaked all the clothes on him through and through."
 6	6.41	句子的类型	主语（非生物体）+把+宾语+动词+其他成分		特殊句型 · “把”字句4	"阳光把大地染成了红色。
-音乐声把游客都吸引过去了。"		
+音乐声把游客都吸引过去了。"		"The sunlight dyed the earth red.
+The music attracted all the tourists over."
 6	6.42	句子的类型	主语+把+宾语（施事）+动词+其他成分		特殊句型 · “把”字句4	"孩子把妈妈气得睡不着觉。
-她讲述的故事把大家感动哭了。"		
+她讲述的故事把大家感动哭了。"		"The child made Mom so angry that she couldn't sleep.
+The story she told moved everyone to tears."
 6	6.43	句子的类型	一时……一时……		复句 · 并列复句	"最近产品价格不太稳定，一时上升一时下降。
-这段时间天气变化快，一时冷一时热。"		
+这段时间天气变化快，一时冷一时热。"		"Recently product prices have been unstable, rising one moment and falling the next.
+The weather has been changing rapidly lately, cold one moment and hot the next."
 6	6.44	句子的类型	要么……，要么……		复句 · 选择复句	"我平常要么点外卖，要么自己做，很少去食堂吃。
-那家饭馆的菜要么太咸，要么太辣，我都不爱吃。"		
+那家饭馆的菜要么太咸，要么太辣，我都不爱吃。"		"Usually I either order takeout or cook for myself, and rarely eat in the cafeteria.
+The dishes at that restaurant are either too salty or too spicy; I don't like any of them."
 6	6.45	句子的类型	虽……，但/可/却/也……		复句 · 转折复句	"比赛虽未取得胜利，但我们收获了宝贵的经验。
 这道题虽有难度，可做出来的同学不在少数。
 文章虽短，读后却使人充满力量。
-她心里虽不喜欢，也坚持来上班了。"		
+她心里虽不喜欢，也坚持来上班了。"		"Although we didn't win the match, we gained valuable experience.
+Although this problem is difficult, quite a few students solved it.
+Although the article is short, reading it fills one with strength.
+Although she didn't like it inside, she still kept coming to work."
 6	6.46	句子的类型	凡是……，都……		复句 · 条件复句	"凡是有机会，他都会积极争取。
-凡是错误的行为，我们都应该纠正。"		
+凡是错误的行为，我们都应该纠正。"		"Whenever there is an opportunity, he actively strives for it.
+Every wrong behavior should be corrected by us."
 6	6.47	句子的类型	除非……，才……		复句 · 条件复句	"除非你亲自邀请，他才有可能同意参加。
-除非是紧急情况，我才会向他求助。"		
+除非是紧急情况，我才会向他求助。"		"Only if you invite him in person is he likely to agree to attend.
+Only in an emergency will I turn to him for help."
 6	6.48	句子的类型	除非……，否则/不然……		复句 · 条件复句	"除非他承认错误并向我道歉，否则我不会原谅他。
-除非你说清楚是什么事情，不然我不可能同意帮忙。"		
+除非你说清楚是什么事情，不然我不可能同意帮忙。"		"Unless he admits his mistake and apologizes to me, I won't forgive him.
+Unless you make it clear what it's about, there's no way I'll agree to help."
 6	6.49	句子的类型	就算……，也……		复句 · 让步复句	"就算再累，我也要坚持完成任务。
-就算他做错了，你也要注意教育方法。"		
+就算他做错了，你也要注意教育方法。"		"Even if I'm exhausted, I will still persist in completing the task.
+Even if he did something wrong, you still need to pay attention to your method of disciplining him."
 6	6.50	句子的类型	……，以便……		复句 · 目的复句	"请留下您的联系方式，以便日后联系。
-当地政府计划调整地铁的发车时间，以便更多的乘客能够乘坐公共交通。"		
+当地政府计划调整地铁的发车时间，以便更多的乘客能够乘坐公共交通。"		"Please leave your contact information so that we can get in touch later.
+The local government plans to adjust the subway departure schedule so that more passengers can take public transportation."

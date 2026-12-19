@@ -120,13 +120,20 @@ Generate exactly ${count} original, natural everyday sentences for a learner pra
 - Type: ${grammar.lesson || "Grammar"}${meaningLine}${exampleLine}
 
 ## STRICT Rules
-1. STRICT GRAMMAR REQUIREMENT: EVERY single one of the ${count} Chinese sentences MUST explicitly and naturally use the target grammar pattern "${grammar.structure || grammar.meaning}". Do NOT omit it, swap it for an unrelated structure, or copy any reference example verbatim.
-2. STRICT VOCABULARY LEVEL LOCK (HSK ${lvl} OR LOWER):
+1. STRICT GRAMMAR REQUIREMENT: EVERY single one of the ${count} Chinese sentences MUST explicitly and naturally use the target grammar pattern "${grammar.structure || grammar.meaning}". Do NOT omit it or swap it for an unrelated structure.
+2. HIGH VARIETY — DO NOT ANCHOR TO THE REFERENCE EXAMPLES:
+   - Treat the reference example(s) ONLY as a guide to the grammar rule. Do NOT clone their sentence template, subjects, objects, verbs, locations, or topics with minor word swaps.
+   - Across the ${count} sentences, deliberately vary:
+     * Real-life scenarios & topics (e.g., home, work/school, travel/transit, shopping/dining, health/weather, hobbies/social plans)
+     * Subjects & perspectives (first person, second person, third person, plural/named people)
+     * Sentence functions where the grammar naturally allows (statements, questions, negations, polite suggestions, comparisons, past/present/future contexts)
+     * Lexical choices & sentence structures around the target grammar pattern
+3. STRICT VOCABULARY LEVEL LOCK (HSK ${lvl} OR LOWER):
    - EVERY word in EVERY Chinese sentence MUST belong to HSK ${lvl} or lower (plus the target grammar pattern itself, Chinese numerals, and simple everyday names like 小明, 小红, 小李, 王老师).
    - Do NOT use any HSK ${lvl + 1}+ vocabulary, idioms, or literary words.
    - Sample allowed words you may draw from: ${lexiconLine}
-3. Naturalness & Variety:
-   - Write crisp, idiomatic Mainland China Mandarin (6–24 characters per sentence) covering ${count} DIFFERENT everyday situations.
+4. Naturalness & Clarity:
+   - Write crisp, idiomatic Mainland China Mandarin (6–24 characters per sentence).
    - Make each English prompt unambiguous and natural so the learner can accurately translate it back into Chinese using the target grammar pattern.
    - Provide tone-marked pinyin for each Chinese sentence and a one-sentence English note explaining how the grammar pattern works in that sentence.
 
