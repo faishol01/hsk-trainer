@@ -468,6 +468,7 @@ def update_and_validate_grammar(
 def regenerate_all(
     *,
     data_dir: Path = ROOT / "data",
+    raw_dir: Path | None = None,
     words_input: Path | None = None,
     extra_words: Path | None = None,
     grammar_input: Path | None = None,
@@ -477,15 +478,19 @@ def regenerate_all(
     rebuild_sentences: bool = False,
 ) -> dict:
     data_dir.mkdir(parents=True, exist_ok=True)
-    target_words_tsv = data_dir / "hsk-1-4-words.tsv"
+    effective_raw_dir = raw_dir or (
+        data_dir / "raw" if (data_dir / "raw").exists() else data_dir
+    )
+    effective_raw_dir.mkdir(parents=True, exist_ok=True)
+    target_words_tsv = effective_raw_dir / "hsk-1-4-words.tsv"
     target_grammar_tsv = data_dir / "hsk-1-6-grammar.tsv"
     words_src = words_input or target_words_tsv
     grammar_src = grammar_input or target_grammar_tsv
-    sentences_src = sentences_input or (data_dir / "cmn_sen_db_2.tsv")
+    sentences_src = sentences_input or (effective_raw_dir / "cmn_sen_db_2.tsv")
     dict_src = dictionary_input or (
-        data_dir / "character-source/dictionary.jsonl"
-        if (data_dir / "character-source/dictionary.jsonl").exists()
-        else ROOT / "data/character-source/dictionary.jsonl"
+        effective_raw_dir / "character-source/dictionary.jsonl"
+        if (effective_raw_dir / "character-source/dictionary.jsonl").exists()
+        else ROOT / "data/raw/character-source/dictionary.jsonl"
     )
 
     # 1. Read & optionally merge extra word rows
@@ -522,8 +527,8 @@ def regenerate_all(
         encoding="utf-8",
     )
 
-    # 3. Rebuild word links TSV
-    links_count = write_word_links_tsv(vocab, data_dir / "hsk-1-4-word-links.tsv")
+    # 3. Rebuild word links TSV (offline/raw artifact)
+    links_count = write_word_links_tsv(vocab, effective_raw_dir / "hsk-1-4-word-links.tsv")
 
     # 4. Update sentence index & compact sentences-indexed.json
     idx_mjs_path = data_dir / "sentence-index.mjs"
@@ -576,6 +581,12 @@ def regenerate_all(
             keep_variants=False,
             min_words=2,
         )
+        # Keep offline/intermediate copies in raw_dir when separated from runtime data_dir
+        if effective_raw_dir.resolve() != data_dir.resolve():
+            for fname in ("character-relationships.json", "word-themes.tsv", "word-radicals.tsv"):
+                src_file = data_dir / fname
+                if src_file.exists():
+                    src_file.replace(effective_raw_dir / fname)
     finally:
         tmp_tsv.unlink(missing_ok=True)
 
@@ -606,7 +617,8 @@ def regenerate_all(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data-dir", type=Path, default=ROOT / "data", help="Output data directory.")
+    parser.add_argument("--data-dir", type=Path, default=ROOT / "data", help="Output runtime data directory.")
+    parser.add_argument("--raw-dir", type=Path, default=None, help="Raw source/offline data directory (default: <data-dir>/raw if present).")
     parser.add_argument("--words", type=Path, default=None, help="Replacement words TSV (5-col or 6-col).")
     parser.add_argument("--extra-words", type=Path, default=None, help="Additional words TSV to append and merge.")
     parser.add_argument("--grammar", type=Path, default=None, help="Replacement 9-column grammar TSV.")
@@ -622,6 +634,7 @@ def main() -> None:
 
     summary = regenerate_all(
         data_dir=args.data_dir,
+        raw_dir=args.raw_dir,
         words_input=args.words,
         extra_words=args.extra_words,
         grammar_input=args.grammar,

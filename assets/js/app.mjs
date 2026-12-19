@@ -169,6 +169,8 @@ export function startApp({
             "hsk-2": { background: "#e2edff", border: "#5989c9" },
             "hsk-3": { background: "#f3e3f5", border: "#ac78b4" },
             "hsk-4": { background: "#fff0de", border: "#d68c4b" },
+            "hsk-5": { background: "#fde4e8", border: "#c9465b" },
+            "hsk-6": { background: "#dcf2f5", border: "#1f7a8c" },
           };
           function levelColor(level) {
             let c = palette[level] || palette["hsk-1"];

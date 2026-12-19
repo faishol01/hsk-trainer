@@ -121,7 +121,7 @@ export function initSentenceExamples({
         }
       } catch (e) {}
       const sources = [
-        "./data/cmn_sen_db_2.tsv",
+        "./data/raw/cmn_sen_db_2.tsv",
         "https://raw.githubusercontent.com/krmanik/Chinese-Example-Sentences/main/Chinese%20Example%20Sentences/cmn_sen_db_2.tsv",
       ];
       for (const url of sources) {

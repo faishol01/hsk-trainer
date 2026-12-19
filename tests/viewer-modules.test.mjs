@@ -34,12 +34,12 @@ import '../assets/js/app.mjs';
 const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 
 test('modular extraction preserves vocabulary IDs, positions, and sentence references', () => {
-  assert.equal(data.length, 1993);
+  assert.equal(data.length, 5376);
   assert.equal(initialPositions.length, data.length);
   assert.equal(new Set(data.map(flashcardKey)).size, data.length);
-  assert.equal(hash(data), '04a151a91986d1dc711877570343b3ba49e35495d326873365c3772848c8d0ed');
-  assert.equal(hash(initialPositions), 'adb38bdb26bceaaa05c2461023abf5257986707550bce56a75df2e65cdb4a5c7');
-  assert.equal(hash(localSentenceData), '901052f4f55a5b1c49a59054c482e43d5a5db5c24a2ee91e876d09904b737b90');
+  assert.equal(hash(data), '490d463ce5b96e8b29d08acd69f68c0d04d42612cd989fb0e25297c4fc0607a2');
+  assert.equal(hash(initialPositions), '8aa8e38fc14744f321c3f5be17409c496be13ea227686c2769bed687b15b8c2c');
+  assert.equal(hash(localSentenceData), 'f422218c0e67269fda67ac9f1f23a7c00a4562fe6e0637af80824e92cecca807');
 });
 
 test('HTML loads external styles and scripts with relative paths for GitHub Pages', () => {
@@ -489,7 +489,7 @@ test('initQuiz lazily loads getSentenceCorpus inside quizNextQuestion when AI se
 test('optimized runtime JSON datasets (sentences-indexed, word-themes, word-radicals) and shared grammar cache are valid and compact', async () => {
   const sentencesJsonText = readFileSync(new URL('../data/sentences-indexed.json', import.meta.url), 'utf8');
   const sentencesRows = validateIndexedSentences(JSON.parse(sentencesJsonText), localSentenceData.byWord);
-  assert.equal(Object.keys(sentencesRows).length, 23772);
+  assert.equal(Object.keys(sentencesRows).length, 36536);
 
   const themesJson = JSON.parse(readFileSync(new URL('../data/word-themes.json', import.meta.url), 'utf8'));
   const radicalsJson = JSON.parse(readFileSync(new URL('../data/word-radicals.json', import.meta.url), 'utf8'));
@@ -534,7 +534,7 @@ test('optimized runtime JSON datasets (sentences-indexed, word-themes, word-radi
   const [g1, g2] = await Promise.all([loadGrammarEntries(mockFetcher), loadGrammarEntries(mockFetcher)]);
   assert.equal(fetchCount, 1);
   assert.equal(g1, g2);
-  assert.equal(g1.length, 692);
+  assert.equal(g1.length, 459);
 });
 
 test('Word Explorer filters network and word list by radical, theme, or word connection and populates all 3 categories in Word Detail', () => {

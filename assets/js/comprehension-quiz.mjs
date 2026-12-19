@@ -226,7 +226,7 @@ export function pickRandomComprehensionConfig({
   const questionsPerPassage = qChoices[Math.floor(rng() * qChoices.length)];
 
   // 4. Random targetWords (SRS-prioritized) & allowedWords sample from vocabulary.mjs
-  const cappedVocabLevel = Math.min(levelInfo.levelNum, 4);
+  const cappedVocabLevel = Math.min(levelInfo.levelNum, 6);
   const allowedLevelSet = new Set(
     Array.from({ length: cappedVocabLevel }, (_, i) => `hsk-${i + 1}`),
   );
@@ -270,7 +270,7 @@ export function pickRandomComprehensionConfig({
     48,
   );
   const allowedWordsText =
-    levelInfo.levelNum <= 4 && uniqueAllowed.length
+    levelInfo.levelNum <= 6 && uniqueAllowed.length
       ? uniqueAllowed.join(", ")
       : uniqueAllowed.length
         ? `(full New ${levelInfo.label} vocabulary; review words include: ${uniqueAllowed.slice(0, 24).join(", ")})`
@@ -1236,7 +1236,7 @@ export function extractPassagePracticedWords({
 } = {}) {
   if (!passageObj || !words.length) return [];
   const { levelNum } = normalizeHskLevelInfo(hskLevel);
-  const capped = Math.min(levelNum, 4);
+  const capped = Math.min(levelNum, 6);
   const wordLevels = Array.from({ length: capped }, (_, i) => `hsk-${i + 1}`);
   const combinedHanzi = [
     passageObj.passage || "",

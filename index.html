@@ -215,8 +215,8 @@
           <p id="grammar-pinyin" class="grammar-pinyin" lang="zh-Latn"></p>
           <p id="grammar-meaning"></p>
           <div class="grammar-example-box">
-            <h4>EXAMPLE</h4>
-            <p id="grammar-example" class="grammar-example" lang="zh-Hans"></p>
+            <h4>IMPLEMENTATION EXAMPLES</h4>
+            <div id="grammar-example" class="grammar-example" lang="zh-Hans"></div>
             <p
               id="grammar-example-pinyin"
               class="grammar-pinyin"
@@ -542,6 +542,20 @@
                 checked
               />
               HSK 4</label
+            ><label
+              ><input
+                class="hsk-filter"
+                type="checkbox"
+                value="hsk-5"
+              />
+              HSK 5</label
+            ><label
+              ><input
+                class="hsk-filter"
+                type="checkbox"
+                value="hsk-6"
+              />
+              HSK 6</label
             >
           </div>
           <div class="filter-toggles">
@@ -621,6 +635,8 @@
               <span class="legend-hsk-2">● HSK 2</span> &nbsp;
               <span class="legend-hsk-3">● HSK 3</span> &nbsp;
               <span class="legend-hsk-4">● HSK 4</span> &nbsp;
+              <span class="legend-hsk-5">● HSK 5</span> &nbsp;
+              <span class="legend-hsk-6">● HSK 6</span> &nbsp;
               <span class="legend-reading">◈ Different reading</span></span
             >
           </div>
@@ -725,6 +741,10 @@
             <label class="quiz-type-option">
               <input type="radio" name="quiz-type" value="comprehension" />
               <span>🎧 HSK comprehension</span>
+            </label>
+            <label class="quiz-type-option">
+              <input type="radio" name="quiz-type" value="grammar-learn" />
+              <span>📝 Learn grammar</span>
             </label>
           </div>
           <div id="quiz-choice-settings">
@@ -865,6 +885,20 @@
             </fieldset>
             <p class="quiz-meta">
               Practices HSK 1–6 grammar patterns offline. Unseen and missed patterns appear more often.
+            </p>
+          </div>
+          <div id="quiz-grammar-learn-settings" class="quiz-grammar-settings" hidden>
+            <fieldset class="quiz-levels quiz-grammar-levels">
+              <legend>HSK level</legend>
+              <label><input type="radio" name="grammar-learn-level" class="grammar-learn-level" value="1" checked /> HSK 1</label>
+              <label><input type="radio" name="grammar-learn-level" class="grammar-learn-level" value="2" /> HSK 2</label>
+              <label><input type="radio" name="grammar-learn-level" class="grammar-learn-level" value="3" /> HSK 3</label>
+              <label><input type="radio" name="grammar-learn-level" class="grammar-learn-level" value="4" /> HSK 4</label>
+              <label><input type="radio" name="grammar-learn-level" class="grammar-learn-level" value="5" /> HSK 5</label>
+              <label><input type="radio" name="grammar-learn-level" class="grammar-learn-level" value="6" /> HSK 6</label>
+            </fieldset>
+            <p class="quiz-meta">
+              Picks a prioritized grammar pattern (due → learned weakest-first → 5% new chance), generates 5 AI sentences strictly using that pattern and HSK level or lower words, and marks your Chinese translations with AI.
             </p>
           </div>
           <div id="quiz-translate-settings" class="quiz-translate-settings" hidden>
@@ -1032,6 +1066,20 @@
                 checked
               />
               HSK 4</label
+            ><label
+              ><input
+                type="checkbox"
+                class="quiz-level"
+                value="hsk-5"
+              />
+              HSK 5</label
+            ><label
+              ><input
+                type="checkbox"
+                class="quiz-level"
+                value="hsk-6"
+              />
+              HSK 6</label
             >
           </fieldset>
           <p class="quiz-meta">Choose one or more levels to practice.</p>
@@ -1090,6 +1138,14 @@
           <p id="comprehension-notice" class="quiz-translate-notice" role="status" hidden></p>
           <div id="comprehension-body" aria-live="polite"></div>
         </div>
+        <div id="quiz-grammar-learn" class="quiz-grammar-learn" hidden>
+          <div class="quiz-test-bar">
+            <span id="grammar-learn-progress" aria-live="polite"></span>
+            <button id="grammar-learn-settings" type="button">Change quiz settings</button>
+          </div>
+          <p id="grammar-learn-status" class="grammar-learn-status" role="status"></p>
+          <div id="grammar-learn-body" class="grammar-learn-body" aria-live="polite"></div>
+        </div>
         <p id="quiz-db-note" class="quiz-meta" role="status"></p>
       </div>
     </main>
@@ -1135,6 +1191,8 @@
                   <option value="hsk-2">HSK 2</option>
                   <option value="hsk-3">HSK 3</option>
                   <option value="hsk-4">HSK 4</option>
+                  <option value="hsk-5">HSK 5</option>
+                  <option value="hsk-6">HSK 6</option>
                 </select></label
               >
               <label
@@ -1309,6 +1367,14 @@
             <label
               ><input class="flashcard-level" type="checkbox" value="hsk-4" />
               HSK 4</label
+            >
+            <label
+              ><input class="flashcard-level" type="checkbox" value="hsk-5" />
+              HSK 5</label
+            >
+            <label
+              ><input class="flashcard-level" type="checkbox" value="hsk-6" />
+              HSK 6</label
             >
           </fieldset>
           <div class="flashcard-settings">

@@ -2,9 +2,11 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   PRIORITY_TIER,
+  NEW_WORD_CHANCE,
   classifyWordPriority,
   classifyGrammarPriority,
   orderByPriority,
+  orderVocabCandidates,
 } from "../assets/js/quiz-priority.mjs";
 import { flashcardKey } from "../assets/js/flashcard-model.mjs";
 import {
@@ -108,12 +110,16 @@ test("makeQuizEngine, makeGrammarQuizEngine, and pickSessionSpecs follow due/har
   ]);
 
   // First pick must be due/hard (id 3)
-  const q1 = engine.question("translation", [0, 1, 2, 3], -1, { flashcardMap, now: NOW });
+  const q1 = engine.question("translation", [0, 1, 2, 3], -1, { flashcardMap, now: NOW, rng: () => 0.5 });
   assert.equal(q1.id, 3, "due/hard word is picked first");
 
-  // Excluding id 3, next pick must be new (id 2) before easy (0, 1)
-  const q2 = engine.question("translation", [0, 1, 2, 3], 3, { flashcardMap, now: NOW });
-  assert.equal(q2.id, 2, "new word is picked before remembered/easy words");
+  // Excluding id 3, with rng >= 0.05 next pick must be a learned word (0 or 1) before new (2)
+  const q2 = engine.question("translation", [0, 1, 2, 3], 3, { flashcardMap, now: NOW, rng: () => 0.5 });
+  assert.ok(q2.id === 0 || q2.id === 1, "learned word is picked before new word when 5% roll does not trigger");
+
+  // With rng < 0.05, new word (id 2) is promoted to the front
+  const qNew = engine.question("translation", [0, 1, 2, 3], -1, { flashcardMap, now: NOW, rng: () => 0.01 });
+  assert.equal(qNew.id, 2, "new word is picked on the 5% chance roll");
 
   // Grammar engine & pickSessionSpecs
   const grammarEntries = [
@@ -160,4 +166,50 @@ test("filterWithCooldown excludes up to RECENT_COOLDOWN_WINDOW recent IDs and de
   const tinyPool = [0, 1, 2, 3];
   const filteredTiny = filterWithCooldown(tinyPool, 2, [2, 1, 0]);
   assert.deepEqual(filteredTiny, [0, 1, 3]);
+});
+
+test("orderVocabCandidates prioritizes due -> learned (sorted by quiz/flashcard result) with 5% new-word chance", () => {
+  assert.equal(NEW_WORD_CHANCE, 0.05);
+  const wDue = ["学习", "xuéxí", "v", "to study", "hsk-1"];
+  const wWeak = ["工作", "gōngzuò", "v", "to work", "hsk-1"];
+  const wMid = ["历史", "lìshǐ", "n", "history", "hsk-2"];
+  const wStrong = ["朋友", "péngyou", "n", "friend", "hsk-1"];
+  const wNew = ["苹果", "píngguǒ", "n", "apple", "hsk-1"];
+
+  const flashcardMap = new Map([
+    [flashcardKey(wDue), { key: flashcardKey(wDue), reviews: 2, dueAt: NOW - 1000, easeFactor: 2.5, lastResult: "remembered" }],
+    [flashcardKey(wWeak), { key: flashcardKey(wWeak), reviews: 4, dueAt: NOW + 4 * DAY, easeFactor: 1.9, lastResult: "hard" }],
+    [flashcardKey(wMid), { key: flashcardKey(wMid), reviews: 4, dueAt: NOW + 5 * DAY, easeFactor: 2.3, lastResult: "remembered" }],
+    [flashcardKey(wStrong), { key: flashcardKey(wStrong), reviews: 5, dueAt: NOW + 10 * DAY, easeFactor: 2.7, lastResult: "easy" }],
+  ]);
+  const wordProgressMap = new Map([
+    [flashcardKey(wWeak), { key: flashcardKey(wWeak), correct: 2, incorrect: 3, lastResult: "correct" }],
+    [flashcardKey(wMid), { key: flashcardKey(wMid), correct: 3, incorrect: 1, lastResult: "correct" }],
+    [flashcardKey(wStrong), { key: flashcardKey(wStrong), correct: 5, incorrect: 0, lastResult: "correct" }],
+  ]);
+
+  const pool = [wStrong, wNew, wMid, wDue, wWeak];
+  // Normal roll (rng >= 0.05): due -> weak -> mid -> strong -> new
+  const orderedNormal = orderVocabCandidates(pool, (w) => w, {
+    flashcardMap,
+    wordProgressMap,
+    now: NOW,
+    rng: () => 0.5,
+  });
+  assert.deepEqual(
+    orderedNormal.map((w) => w[0]),
+    ["学习", "工作", "历史", "朋友", "苹果"],
+  );
+
+  // 5% roll (rng < 0.05): new -> due -> weak -> mid -> strong
+  const orderedNew = orderVocabCandidates(pool, (w) => w, {
+    flashcardMap,
+    wordProgressMap,
+    now: NOW,
+    rng: () => 0.02,
+  });
+  assert.deepEqual(
+    orderedNew.map((w) => w[0]),
+    ["苹果", "学习", "工作", "历史", "朋友"],
+  );
 });

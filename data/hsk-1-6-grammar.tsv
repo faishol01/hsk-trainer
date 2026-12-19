@@ -1,693 +1,1459 @@
 HSK	Code	Lesson	Structure	Pinyin	English Equivalent	Example	Example Pinyin	Example Translation
-1	1.03.1	Lesson	什么	shénme	what	这是什么?	zhè shì shénme?	What is this?
-1	1.03.1	Lesson	什么 N	shénme N	what kind of N	那是什么书?	nàshi shénme shū?	What book is that?
-1	1.03.2	Lesson	不是	bùshì	not to be	我不是美国人。	wǒ bùshì Měiguórén。	I am not an American.
-1	1.03.2	Lesson	是	shì	to be	她是老师。	tā shì lǎoshī。	She is a teacher.
-1	1.03.3	Lesson	吗?	ma?	right?	你是老师吗?	nǐ shì lǎoshī ma?	You’re a teacher, right?
-1	1.04.1	Lesson	谁	shéi	who	她是谁?	tā shì shéi?	Who is she?
-1	1.04.1	Lesson	哪 M N	nǎ M N	which N	哪个人?	nǎ gèrén?	Which person?
-1	1.04.2	Lesson	(的)	( de)	’s	她是我 (的) 老师。	tā shì wǒ ( de) lǎoshī。	She is my teacher.
-1	1.04.3	Lesson	N 呢?	N ne?	what about N?	我是中国人,你呢?	wǒ shì Zhōngguórén, nǐ ne?	I am Chinese, what about you?
-1	1.05.1	Lesson	几 M N	jǐ M N	how many N	你有几个汉语老师?	nǐ yǒu jǐge Hànyǔ lǎoshī?	How many teachers do you have?
-1	1.05.2	Lesson	一~九十九	yī~ jiǔ shíjiǔ	1 ~ 99	九十一	jiǔ shí·yī	1 - 99
-1	1.05.3	Lesson	AGE 了	AGE le	became AGE	我40岁了。	wǒ40 suì le。	I’m 40 years old.
-1	1.05.4	Lesson	多大	duōdà	how old	你女儿多大了?	nǐ nǚ'ér duōdà le?	How old is your daughter?
-1	1.06.1	Lesson	会 V	huì V	know how to V	我会写。	wǒ huì xiě。	I know how to write.
-1	1.06.2	Lesson	很	hěn	very	我很好	wǒ hěn hǎo	I am good.
-1	1.06.3	Lesson	怎么 V	zěnme V	how to V	这个怎么读?	zhège zěnme dú?	How do you read this?
-1	1.07.1	Lesson	月、号/日、星期	yuè、 hào/ rì、 xīngqī	(telling dates)	九月二号/日星期四	Jiǔyuè èrhào/ rì Xīngqīsì	Wednesday September 2
-1	1.07.2	Lesson			(omitting 是)	我汉语老师33岁。	wǒ Hànyǔ lǎoshī33 suì。	My Chinese teacher is 33.
-1	1.07.3	Lesson	去 PLACE V	qù PLACE V	go to PLACE to do V	我去学校学习。	wǒ qù xuéxiào xuéxí。	I go to school to study.
-1	1.08.1	Lesson	想	xiǎng	to want	我想看书	wǒ xiǎng kànshū	I want to read books.
-1	1.08.2	Lesson	多少 N	duōshao N	how much N	你有多少汉语老师?	nǐ yǒu duōshao Hànyǔ lǎoshī?	How many Chinese teachers do you have?
-1	1.08.3	Lesson	个	gè	(measure word)	五个学生	wǔ gè xuésheng	5 students
-1	1.08.3	Lesson	口	kǒu	(measure word)	我家有五口人。	wǒ jiā yǒu wǔ kǒu rén。	There are 5 people in our family.
-1	1.08.4	Lesson	元/块	yuán/ kuài	(currency)	一元/块	yīyuán/ kuài	one yuan
-1	1.09.1	Lesson	在	zài	at	他在椅子下面	tā zài yǐzi xiàmian	He’s under the chair.
-1	1.09.2	Lesson	哪儿?	nǎr?	where	我的杯子在哪儿?	wǒ de bēizi zàinǎr?	Where is my cup?
-1	1.09.3	Lesson	在 PLACE V	zài PLACE V	V at PLACE	我在朋友家喝茶。	wǒ zài péngyou jiā hē chá。	I am having tea at my friend’s home.
-1	1.09.4	Lesson	Q 呢	Q ne	I wonder	他在哪儿呢?	tā zàinǎr ne?	Where is he, I wonder?
-1	1.09.4	Lesson	N 呢?	N ne?	where is N	我的杯子呢?	wǒ de bēizi ne?	Where is my cup?
-1	1.10.1	Lesson	PLACE 有 N	PLACE yǒu N	there is N at PLACE	椅子下面有一只小狗	yǐzi xiàmian yǒu yī zhǐ xiǎogǒu	There is a dog under the chair.
-1	1.10.1	Lesson	PLACE 没有 N	PLACE méiyǒu N	there isn’t N at PLACE	这儿没有人。	zhèr méiyǒu rén。	There isn’t anyone here.
-1	1.10.2	Lesson	和	hé	and	爸爸、妈妈和我	bàba、 māma hé wǒ	dad, mom and I
-1	1.10.3	Lesson	能	néng	can	我能坐这儿吗?。	wǒ néng zuò zhèr ma?。	Can I sit here?
-1	1.10.4	Lesson	请 V	qǐng V	please V	请坐。	qǐng zuò。	Please sit.
-1	1.11.1	Lesson	# 点 # 分	# diǎn # fēn	# hour # minute	十一点十分	shí yīdiǎn shífēn	11:10
-1	1.11.1	Lesson	上午/下午	shàngwǔ/ xiàwǔ	AM/PM	下午三点十分	xiàwǔ sān diǎn shífēn	3:10 PM
-1	1.11.2	Lesson	S TIME V	S TIME V	(time phrase)	妈妈六点做饭。	māma liù diǎn zuòfàn。	Mom cooks at six.
-1	1.11.2	Lesson	TIME S V	TIME S V	(time phrase)	七点我吃饭。	qī diǎn wǒ chīfàn。	I eat at seven.
-1	1.11.3	Lesson	TIME 前	TIME qián	before TIME	星期五前	Xīngqīwǔ qián	before Friday
-1	1.11.3	Lesson	DURATION 前	DURATION qián	DURATION ago	一个星期前	yī gè xīngqī qián	a week ago
-1	1.12.1	Lesson	N 怎么样?	N zěnmeyàng?	how is N?	你的汉语怎么样?	nǐ de Hànyǔ zěnmeyàng?	How is your Chinese?
-1	1.12.2	Lesson	(的)	( de)	(omission of 的)	我身体不太好。	wǒ shēntǐ bùtàihǎo。	My health isn’t very good.
-1	1.12.3	Lesson	太 A (了)	tài A ( le)	too A	天气太冷 (了)。	tiānqì tài lěng ( le)。	The weather’s too cold.
-1	1.12.3	Lesson	(不) 太 A	( bù) tài A	not too A	我身体不太好。	wǒ shēntǐ bùtàihǎo。	My health is not too good.
-1	1.12.4	Lesson	会 V	huì V	will V	你会回家吗?	nǐ huì huíjiā ma?	Will you come home?
-1	1.13.1	Lesson	喂	wèi	hello	喂,李老师在家吗?	wèi, lǐ lǎoshī zài jiā ma?	Hello, is Teacher Li home?
-1	1.13.2	Lesson	在 V (呢)	zài V ( ne)	V-ing	我在睡觉 (呢)。	wǒ zài shuìjiào ( ne)。	I’m sleeping.
-1	1.13.2	Lesson	没 在 V (呢)	méi zài V ( ne)	not V-ing	他们没在看电视 (呢)。	tāmen méi zài kàn diànshì ( ne)。	They’re not watching TV.
-1	1.13.3	Lesson	1 (yāo)	1 (yāo)	(1 in telephony)	138-0156-7749	138-0156-7749	1 reads as yāo.
-1	1.13.4	Lesson	V 吧。	V ba。	feel free to V	这儿没有人,坐吧。	zhèr méiyǒu rén, zuò ba。	Nobody’s here, (feel free to) sit.
-1	1.14.1	Lesson	V O 了	V O le	have V’ed O	他去学校了。	tā qù xuéxiào le。	He went to learn how to drive.
-1	1.14.1	Lesson	V 了 O	V le O	have V’ed O	我买了不少衣服。	wǒ mǎi le bùshǎo yīfu。	I bought a lot of clothes.
-1	1.14.1	Lesson	没 V O	méi V O	have not V’ed O	她没去商店。	tā méi qù shāngdiàn。	She didn’t go to the store.
-1	1.14.2	Lesson	TIME 后	TIME hòu	after TIME	五点后	wǔ diǎn hòu	after 5
-1	1.14.2	Lesson	DURATION 后	DURATION hòu	after DURATION	四十分钟后	sìshí fēnzhōng hòu	after 40 minutes
-1	1.14.3	Lesson	......啊	...... ā	(exclamation)	好啊。是啊。	hǎo ā。 shì ā。	Sure! Yeah!
-1	1.14.4	Lesson	都 N	dōu N	both Ns	我们都是中国人。	wǒmen dōu shì Zhōngguórén。	We both are Chinese.
-1	1.15.1	Lesson	S 是 MANNER V 的	S shì MANNER V de	it is MANNER that S V	我们是开⻋来的。	wǒmen shì kāichē lái de。	We drove here. (Lit. It is [by] driving that we came here.)
-1	1.15.2	Lesson	年	nián	year	二零一七年	èr líng yī qī nián	Year 2017
-2	2.01.1	Lesson	要	yào	want to, will	王芳要学英语。	wáng fāng yào xué Yīngyǔ。	Wang Fang wants to / will learn English.
-2	2.01.2	Lesson	最	zuì	the most	它的眼睛最漂亮。	tā de yǎnjing zuì piàoliang。	Its eyes are the prettiest.
-2	2.01.3	Lesson	几	jǐ	several	几本书	jǐ běn shū	several books
-2	2.01.3	Lesson	十几	shíjǐ	(any # from 11 to 19)	十几本书	shíjǐ běn shū	a dozen or more books
-2	2.01.3	Lesson	几十	jǐ shí	tens of	几十本书	jǐ shí běn shū	tens of people
-2	2.01.3	Lesson	# 几/多	# jǐ/ duō	over #	二十几本书/二十多本书	èrshí jǐ běn shū/ èrshíduō běn shū	twenty something books
-2	2.01.3	Lesson	# M 多 月/星期	# M duō yuè/ xīngqī	over # of months/ weeks	两个多月,三个多星期	liǎng gè duō yuè, sān gè duō xīngqī	over two months, over three weeks
-2	2.02.1	Lesson	V不V or A不A	V bùV or A bùA	(questions)	我去商店,你去不去?	wǒ qù shāngdiàn, nǐ qù bù qù?	I’m going to the shop, are you going?
-2	2.02.1	Lesson	是不是......?	shìbùshì......?	Is it true that...?	你是不是喜欢运动?	nǐ shìbùshì xǐhuan yùndòng?	Is it true that you like to exercise?
-2	2.02.2	Lesson	每 M N (都) V	měi M N ( dōu) V	every N V	你每个星期六(都)工作吗?	nǐ měi gè Xīngqīliù( dōu) gōngzuò ma?	Do you work every Saturday (without exception)?
-2	2.02.3	Lesson	多 A	duō A	how A	他多高?	tā duō gāo?	How tall is he?
-2	2.03.1	Lesson	的 (N)	de (N)	(omitting nouns after 的)	这个杯子是昨天买的(杯子)。	zhège bēizi shì zuótiān mǎi de( bēizi)。	This cup is the one (cup) that was bought yesterday.
-2	2.03.2	Lesson	一下	yīxià	once (quickly/easily)	你去给老师送一下报纸。	nǐ qù gěi lǎoshī sòng yīxià bàozhǐ。	Go and deliver the newspaper to your teacher.
-2	2.03.3	Lesson	真	zhēn	very, truly	牛奶真好喝啊!	niúnǎi zhēn hǎohē ā!	The milk is so tasty!
-2	2.04.1	Lesson	O 是 S V 的	O shì S V de	it’s S who V’ed O	这本书是我买的。	zhè běn shū shì wǒ mǎi de。	(It’s) I (who) bought the book.
-2	2.04.2	Lesson	......的时候	...... de shíhou	the time when ...	我18岁的时候来过北京。	wǒ18 suì de shíhou lái guò Běijīng。	I’ve come to Beijing when I was 18.
-2	2.04.3	Lesson	已经 V/A 了	yǐjīng V/A le	already V/A	我已经工作两年多了。	wǒ yǐjīng gōngzuò liǎng nián duō le。	I already worked for over two years.
-2	2.05.1	Lesson	就	jiù	just V then	你不想去,就在家休息吧。	nǐ bùxiǎng qù, jiù zài jiā xiūxi ba。	If you don't want to go, just rest at home then.
-2	2.05.2	Lesson	还 A	hái A	somewhat A	昨天的考试还好。	zuótiān de kǎoshì háihǎo。	Yesterday’s test was so-so (lit. somewhat OK).
-2	2.05.3	Lesson	有点儿 A	yǒudiǎnr A	a bit A	今天天气有点儿冷。	jīntiān tiānqì yǒudiǎnr lěng。	It's a bit cold today.
-2	2.06.1	Lesson	怎么	zěnme	how come	你怎么不高兴?	nǐ zěnme bù gāoxìng?	How come you’re unhappy?
-2	2.06.2	Lesson	N M M 都	N M M dōu	every N	同学个个都很高兴。	tóngxué gègè dōu hěn gāoxìng。	Every student is very happy.
-2	2.06.3	Lesson	因为......所以......	yīnwèi...... suǒyǐ......	because... so...	因为不好吃,所以我不吃。	yīnwèi bùhǎo chī, suǒyǐ wǒ bù chī。	Because it’s not tasty, so I won’t eat it.
-2	2.07.1	Lesson	还 V	hái V	still V-ing	八点了,他还在睡觉。	bā diǎn le, tā hái zài shuìjiào。	It’s 8, he’s still sleeping.
-2	2.07.1	Lesson	还没 V	hái méi V	still haven’t V’ed	你怎么还没吃饭?	nǐ zěnme hái méi chīfàn?	How come you still haven’t eaten?
-2	2.07.2	Lesson	TIME 就 V	TIME jiù V	V as early as TIME	同学们七点半就来教室了。	tóngxué men qī diǎn bàn jiù lái jiàoshì le。	The students got to the classroom as early as 7:30.
-2	2.07.3	Lesson	N1 离 N2 DISTANCE	N1 lí N2 DISTANCE	N1 is DISTANCE away from N2	学校离机场20多公里。	xuéxiào lí jīchǎng20 duō gōnglǐ。	The school is over 20 km away from the airport.
-2	2.07.4	Lesson	......呢!	...... ne!	(adding emphasis)	他还在学习呢!	tā hái zài xuéxí ne!	He is still studying!
-2	2.08.1	Lesson	......好吗?	...... hǎo ma?	...okay?	你明天下午给我打电话好吗?	nǐ míngtiān xiàwǔ gěi wǒ dǎdiànhuà hǎo ma?	Call me tomorrow afternoon, okay?
-2	2.08.2	Lesson	再 V	zài V	again	你再看一下这本书吧。	nǐ zài kàn yīxià zhè běn shū ba。	Take another look at this book.
-2	2.08.2	Lesson	再 V	zài V	then	让我想想再告诉你。	ràng wǒ xiǎng xiǎng zài gàosu nǐ。	Let me think about it, then I’ll let you know.
-2	2.08.2	Lesson	TIME 再 V	TIME zài V	V only until TIME	我明天再去。	wǒ míngtiān zài qù。	I’ll go (only until) tomorrow.
-2	2.08.3	Lesson	请/让/叫 O V	qǐng/ ràng/ jiào O V	invite/let/ask O to V	我请你吃饭。	wǒ qǐng nǐ chīfàn。	I’m inviting you to have a meal.
-2	2.08.4	Lesson	V V	V V	V for a bit	你看看这几件衣服。	nǐ kànkan zhè jǐ jiàn yīfu。	Take a look at these clothes.
-2	2.08.4	Lesson	V一V	V yīV	V for a bit	你看一看这几件衣服。	nǐ kànyīkàn zhè jǐ jiàn yīfu。	Take a look at these clothes.
-2	2.09.1	Lesson	V result	V result	(result complements)	我看到你的女朋友了。	wǒ kàn dào nǐ de nǚpéngyou le。	I saw your girlfriend.
-2	2.09.1	Lesson	没 V result	méi V result	(result complements)	我没看到你的女朋友。	wǒ méi kàn dào nǐ de nǚpéngyou。	I didn’t see your girlfriend.
-2	2.09.2	Lesson	从 N1 到 N2	cóng N1 dào N2	from N1 to N2	从老人到孩子都喜欢吃苹果。	cóng lǎorén dào háizi dōu xǐhuan chī píngguǒ。	From old to young, all like to eat apples.
-2	2.09.3	Lesson	第 # M N	dì # M N	#-th N	第四件事情还没做。	dì sì jiàn shìqing hái méi zuò。	We haven't done the fourth thing yet.
-2	2.10.1	Lesson	不要/别 V	bùyào/ bié V	don’t do V	不要/别玩儿手机!	bùyào/ bié wánr shǒujī!	Don’t play with your phone!
-2	2.10.1	Lesson	不要/别 V 了	bùyào/ bié V le	stop doing V	不要/别玩儿手机了!	bùyào/ bié wánr shǒujī le!	Stop playing with your phone!
-2	2.10.2	Lesson	对 N A	duì N A	Is A for N	学汉语对在中国工作有帮助。	xué Hànyǔ duì zài Zhōngguó gōngzuò yǒubāngzhù。	Learning Chinese is helpful for working in China.
-2	2.11.1	Lesson	S V 的 N	S V de N	the N which S V’ed	我妈妈做的饭非常好吃。	wǒ māma zuò de fàn fēicháng hǎochī。	The food that mom makes is very delicious.
-2	2.11.2	Lesson	N1 比 N2 A	N1 bǐ N2 A	N2 is more A than N1	哥哥比姐姐高。	gēge bǐ jiějie gāo。	My (older) brother is taller than my (older) sister.
-2	2.11.2	Lesson	N1 没有 N2 A	N1 méiyǒu N2 A	N2 is not as A than N1	哥哥没有姐姐高。	gēge méiyǒu jiějie gāo。	My (older) brother is not as tall as my (older) sister.
-2	2.11.3	Lesson	可能	kěnéng	probably	她可能不会唱歌。	tā kěnéng bùhuì chànggē。	Maybe she cannot sing.
-2	2.12.1	Lesson	V 得 A	V dé A	(using adverbs)	我跑得很快。	wǒ pǎo dehěn kuài。	I run very quickly.
-2	2.12.1	Lesson	V O V 得 A	V O V dé A	(using adverbs)	姐姐唱歌唱得很好。	jiějie chànggē chàng dehěn hǎo。	My (older) sister sings brilliantly.
-2	2.12.2	Lesson	V (O V) 得 比 N A	V (O V) dé bǐ N A	V (O) more A than N	他学(汉语学)得比我快。	tā xué( Hànyǔ xué) dé bǐ wǒ kuài。	He learns (Chinese) more quickly than I do.
-2	2.12.2	Lesson	比 N V (O V) 得 A	bǐ N V (O V) dé A	V (O) more A than N	他比我学(汉语学)得快。	tā bǐ wǒ xué( Hànyǔ xué) dé kuài。	He learns (Chinese) more quickly than I do.
-2	2.13.1	Lesson	V 着 O	V zhe O	V-ing O	他们穿着⻄服。	tāmen chuānzhuó xīfú。	They are wearing suites.
-2	2.13.1	Lesson	没 V 着 O	méi V zhe O	not V-ing O	他没拿着铅笔。	tā méi ná zhe qiānbǐ。	He’s not holding a pencil.
-2	2.13.2	Lesson	N 不是......吗?	N bùshì...... ma?	is N not...	你不是北京人吗?	nǐ bùshì Běijīngrén ma?	Aren’t you a Beijinger?
-2	2.13.3	Lesson	往 DIRECTION V	wǎng DIRECTION V	V toward DIRECTION	从这儿一直往东走。	cóng zhèr yīzhí wǎng dōng zǒu。	Walk straight toward the east from here.
-2	2.14.1	Lesson	V 过	V guò	V’ed before	我去过中国。	wǒ qù guò Zhōngguó。	I've been to China.
-2	2.14.1	Lesson	没有 V 过	méiyǒu V guò	haven’t V’ed	他们没有来过我家。	tāmen méiyǒu lái guò wǒ jiā。	They have never been to my place.
-2	2.14.2	Lesson	虽然......但是	suīrán...... dànshì	although...	虽然是晴天,但是还是很冷。	suīrán shì qíngtiān, dànshì háishi hěn lěng。	Even though it's sunny, it's still cold.
-2	2.14.3	Lesson	V 过 # 次 O	V guò # cì O	V’ed O # times	他们坐过三次⻜机。	tāmen zuò guò sāncì fēijī。	They have taken a plane three times.
-2	2.14.3	Lesson	V 过 PLACE # 次	V guò PLACE # cì	V’ed to PLACE # times	我们来过三次中国。	wǒmen lái guò sāncì Zhōngguó。	We have been to China three times.
-2	2.15.1	Lesson	TIME (就) 要 V 了	TIME ( jiù) yào V le	about to V in TIME	下个星期我们(就)要考试了。	xiàgèxīngqī wǒmen( jiù) yào kǎoshì le。	We are about to have an exam in just a week.
-2	2.15.2	Lesson	都 TIME/A/V 了	dōu TIME/A/V le	It’s already TIME, is already A, has already V’ed	都8点了,快点儿起床吧。	dōu8 diǎn le, kuàidiǎnr qǐchuáng ba。	It’s already 8, get up quick!
-3	3.01.1	Lesson	V 好	V hǎo	done V-ing	饭还没做好,请你等一会儿。	fàn hái méi zuò hǎo, qǐng nǐděng yīhuìr。	The food is not cooked yet, please wait awhile.
-3	3.01.2	Lesson	一 + M + N + 也/都+ 不 + V	yī + M + N + yě/ dōu + bù + V	not V even one N	我一个苹果也不吃。	wǒ yī gè píngguǒ yě bù chī。	I’m not eating any apples. (Lit. I don’t eat even one apple.)
-3	3.01.3	Lesson	那	nà	so then	你不去,那我也不去了。	nǐ bù qù, nà wǒ yě bù qù le。	[If] you don’t go, then I won’t go either.
-3	3.01.3	Lesson	那也	nà yě	but still	A: 我早就复习好了。B: 那也不能一直玩儿啊。	A: wǒ zǎojiù fùxí hǎole。B: nà yě bùnéng yīzhí wánr ā。	A: I’ve done my reviewed a long time ago already. B: But still [you] shouldn’t be playing all the time.
-3	3.02.1	Lesson	V1了就 V2	V1 le jiù V2	V2 as soon as V1	爸爸回来了我们就吃饭。	bàba huílai le wǒmen jiù chīfàn。	We’ll eat when dad comes back.
-3	3.02.2	Lesson	V 来/去	V lái/ qù	(complements of direction)	我们在楼上等你呢,你上来吧。	wǒmen zài lóushàng děng nǐ ne, nǐ shànglái ba。	We are upstairs waiting, please come up.
-3	3.02.2	Lesson	V somewhere 来/去	V somewhere lái/ qù	(complements of direction)	朋友回家去了。	péngyou huíjiā qù le。	[My] friend went back home.
-3	3.02.2	Lesson	V O 来/去	V O lái/ qù	(complements of direction)	明天要带作业来。	míngtiān yào dài zuòyè lái。	You need to bring [your] homework tomorrow.
-3	3.02.2	Lesson	V 来/去 O	V lái/ qù O	(complements of direction)	明天要带来作业。	míngtiān yào dàilái zuòyè。	Bring [your] homework tomorrow.
-3	3.02.3	Lesson	能......吗?	néng...... ma?	how can you...?	你不做作业,也不练习,能学好汉语吗?	nǐ bù zuò zuòyè, yě bù liànxí, néng xuéhǎo Hànyǔ ma?	You don't do [your] homework, don't practice, how can you [possibly] learn Chinese well?
-3	3.03.1	Lesson	N1 还是 N2 ?	N1 háishi N2 ?	N1 or N2 ?	你要喝咖啡还是喝茶?	nǐ yào hē kāfēi háishi hē chá?	Do you want coffee or tea?
-3	3.03.1	Lesson	N1 或者 N2	N1 huòzhě N2	either N1 or N21	天冷了或者工作累了的时候,喝杯热茶很舒服。	tiānlěng le huòzhě gōngzuò lèi le de shíhou, hē bēi rèchá hěn shūfu。	When the weather is cold or when you’re tired from work, it is very comfortable to drink a cup of hot tea.
-3	3.03.1	Lesson	N1 还是 N2	N1 háishi N2	N1 or N2 (in question- like clauses)	我还没想好去爬山还是去看电影。	wǒ hái méi xiǎng hǎoqù páshān háishi qù kàn diànyǐng。	I haven't decided whether to go hiking or to go to the movies.
-3	3.03.2	Lesson	PLACE + V + 着 + N	PLACE + V + zhe + N	There is N V’ed in PLACE.	桌子上放着一杯咖啡。	zhuōzi shàng fàng zhe yī bēi kāfēi。	There is a cup of coffee placed on the table.
-3	3.03.2	Lesson	PLACE + 没 + V +着 + N	PLACE + méi + V + zhe + N	There is not N V’ed in PLACE.	桌子上没放着咖啡。	zhuōzi shàng méi fàng zhe kāfēi。	There was no coffee placed on the table.
-3	3.03.3	Lesson	会 + V / A + (的)	huì + V / A + ( de)	will V, will be A	你穿得那么少,会感冒的。	nǐ chuān dé nàme shǎo, huì gǎnmào de。	You wear so little, you will catch a cold.
-3	3.04.1	Lesson	又......又......	yòu...... yòu......	not only... but also...	这个⻄瓜又大又甜。	zhège xīguā yòu dà yòu tián。	This watermelon is big and sweet.
-3	3.04.2	Lesson	V1 + 着 + V2	V1 + zhe + V2	V1-ing while V2-ing	弟弟吃着苹果写作业。	dìdi chī zhe píngguǒ xiě zuòyè。	The younger brother is doing homework while eating [an] apple.
-3	3.05.1	Lesson	A 了	A le	become A	昨天吃了感冒药,现在好一些了。	zuótiān chī le gǎnmàoyào, xiànzài hǎo yīxiē le。	I took flu medicine yesterday, and I’m better now.
-3	3.05.1	Lesson	V 了	V le	(didn’t V but) now V	现在我可以穿漂亮的裙子了。	xiànzài wǒ kěyǐ chuān piàoliang de qúnzi le。	Now I can wear a beautiful dress.
-3	3.05.2	Lesson	越来越 + A + (了)	yuèláiyuè + A + ( le)	more and more A	你最近越来越帅了。	nǐ zuìjìn yuèláiyuè shuài le。	You’re more and more handsome these days.
-3	3.06.1	Lesson	V + 得 + RESULT	V + dé + RESULT	can V to RESULT	我看得清楚那个汉字。	wǒ kàn dé qīngchu nàge hànzì。	I can see the Chinese character clearly.
-3	3.06.1	Lesson	V + 得 + DIRECTION	V + dé + DIRECTION	can V to DIRECTION	楼这么高,你上得来吗?	lóu zhème gāo, nǐ shàng dé lái ma?	The building is so high, are you able to come up?
-3	3.06.1	Lesson	V + 不 + result	V + bù + result	cannot V to RESULT	我找不到好饭馆。	wǒ zhǎobudào hǎo fànguǎn。	I can't seek out a good restaurant.
-3	3.06.1	Lesson	V + 不 + direction	V + bù + direction	cannot V to DIRECTION	楼太高了,我上不去。	lóu tài gāo le, wǒ shàng bù qù。	The building is too high, I can't go up.
-3	3.06.2	Lesson	N 呢?	N ne?	where is N?	你的书呢?	nǐ de shū ne?	Where is your book?
-3	3.06.3	Lesson	刚 V	gāng V	just V	儿子刚做完作业。	érzi gāng zuòwán zuòyè。	The son just finished his homework.
-3	3.06.3	Lesson	刚才	gāngcái	moments ago	刚才儿子在做作业。	gāngcái érzi zài zuò zuòyè。	My son is doing homework moments ago.
-3	3.07.1	Lesson	V + 了 + DURATION + O	V + le + DURATION + O	V’ed O for DURATION	我们坐了一个小时公共汽⻋。	wǒmen zuò le yī gè xiǎoshí gōnggòngqìchē。	We took a bus for an hour.
-3	3.07.1	Lesson	V + 了 + DURATION + O + 了	V + le + DURATION + O + le	have been V-ing O for DURATION	我学习了一年汉语了。	wǒ xuéxí le yī nián Hànyǔ le。	I have studied Chinese for a year.
-3	3.07.2	Lesson	对 N 感兴趣/有兴趣	duì N gǎnxìngqù/ yǒuxìngqù	interested in N	他们对中国电影感兴趣。	tāmen duì Zhōngguó diànyǐng gǎnxìngqù。	They are interested in Chinese movies.
-3	3.07.2	Lesson	对 N 没兴趣	duì N méi xìngqù	not interested in N	他们对中国电影没兴趣。	tāmen duì Zhōngguó diànyǐng méi xìngqù。	They are not interested in Chinese movies.
-3	3.07.3	Lesson	半	bàn	half hour	现在七点半。	xiànzài qī diǎn bàn。	It’s half past seven.
-3	3.07.3	Lesson	一刻	yī kè	quarter hour (when telling time)	现在七点一刻。	xiànzài qī diǎn yī kè。	Now it’s quarter past seven.
-3	3.07.3	Lesson	一刻钟	yī kè zhōng	quarter hour (duration)	你迟到了一刻钟。	nǐ chí dàoliǎo yī kè zhōng。	You are late for 15 minutes.
-3	3.07.3	Lesson	差 (chà)	chà (chà)	to (when telling time)	已经差一刻八点了!	yǐjīng chà yī kè bā diǎn le!	It’s already a quarter to eight!
-3	3.08.1	Lesson	再 V	zài V	again (later)	我明天还要再去看看。	wǒ míngtiān hái yào zài qù kànkan。	I will go see it again tomorrow.
-3	3.08.1	Lesson	又 V	yòu V	(did) again	你今天怎么又迟到了?	nǐ jīntiān zěnme yòu chí dàoliǎo?	Why are you late again today?
-3	3.08.2	Lesson	S + Q1 + 就 + Q2	S + Q1 + jiù + Q2	(S acts in a way so that the answer to Q1 is the same as the answer to Q2.)	我想喝什么就喝什么。	wǒ xiǎng hē shénme jiù hē shénme。	I drink whatever I want to drink.
-3	3.08.2	Lesson	S1 + Q + S2 + 就 + Q	S1 + Q + S2 + jiù + Q	(S2 acts in a way that the answer to Q is true for both S1 and S2.)	你喝什么我就喝什么。	nǐ hē shénme wǒ jiù hē shénme。	I drink whatever you drink.
-3	3.09.1	Lesson	越 V1/A1 越 V2/A2	yuè V1/A1 yuè V2/ A2	the more V1/A1 the more V2/A2	我们越聊越开心。	wǒmen yuè liáo yuè kāixīn。	The more we chat, the more joyous we are.
-3	3.09.2	Lesson	N1 跟 N2 一样	N1 gēn N2 yīyàng	N1 is like N2	你的眼睛跟大熊猫一样。	nǐ de yǎnjing gēn dàxióngmāo yīyàng。	Your eyes are like pandas’ [eyes].
-3	3.09.2	Lesson	N1 跟 N2 一样 A	N1 gēn N2 yīyàng A	N1 is as A as N2	儿子跟爸爸一样高。	érzi gēn bàba yīyàng gāo。	The son is as tall as his father.
-3	3.10.1	Lesson	没有 N (这么/那么) A	méiyǒu N ( zhème/ nàme) A	not as A as N	我的汉语没有他那么好。	wǒ de Hànyǔ méiyǒu tā nàme hǎo。	My Chinese is not as good as his.
-3	3.10.1	Lesson	A 一点儿/一些	A yīdiǎnr/ yīxiē	A little more A	大山比大卫矮一点儿。	Dàshān bǐ Dàwèi ǎi yīdiǎnr。	Dashan is a little shorter than David.
-3	3.10.1	Lesson	A 得多/多了	A dé duō/ duō le	much more A	今天的作业比昨天多得多。	jīntiān de zuòyè bǐ zuótiān duō dé duō。	Today's homework is much more than yesterday’s.
-3	3.10.2	Lesson	# #+1	# #+1	# or #+1	我每天学习一两个小时汉语。	wǒ měitiān xuéxí yī liǎng gè xiǎoshí Hànyǔ。	I study Chinese for one or two hours a day.
-3	3.11.1	Lesson	把 + O + V + 了	bǎ + O + V + le	V’ed the O	我把钱包忘了。	wǒ bǎ qiánbāo wàng le。	I forgot my/the wallet.
-3	3.11.1	Lesson	不要/别/没把 + O +V + 了	bùyào/ bié/ méi bǎ + O + V + le	don’t/don’t/haven’t V’ed the O	别把手机忘了。	bié bǎshǒu jī wàng le。	Don't forget your/the phone.
-3	3.11.2	Lesson	# 左右	# zuǒyòu	approximately #	周末我一般十点左右起床。	zhōumò wǒ yībān shí diǎn zuǒyòu qǐchuáng。	I usually get up at around 10 o'clock on weekends.
-3	3.12.1	Lesson	就 V/A	jiù V/A	just (better than expected)	坐⻜机一个小时就到了。	zuòfēijī yī gè xiǎoshí jiù dàoliǎo。	It takes only an hour to get there by plane.
-3	3.12.1	Lesson	才 V/A	cái V/A	just (worse than expected)	你怎么才来?	nǐ zěnme cái lái?	How come you only came just now? (Why are you so late?)
-3	3.12.2	Lesson	把 + O + V + 在/到 + PLACE	bǎ + O + V + zài/ dào + PLACE	V’d the O to PLACE	我把照片放在你包里了。	wǒ bǎ zhàopiàn fàng zài nǐ bāo lǐ le。	I put the photo in your bag.
-3	3.13.1	Lesson	V + motion V + 来/去	V + motion V + lái/ qù	(compound complements of direction)	明天我们一起把礼物送过去。	míngtiān wǒmen yīqǐ bǎ lǐwù sòng guòqu。	Let's send the gift over together tomorrow.
-3	3.13.2	Lesson	一边 + V1 + 一边 + V2	yībiān + V1 + yībiān + V2	V1 while V2	他一边唱歌一边跳舞。	tā yībiān chànggē yībiān tiàowǔ。	He sang while he danced.
-3	3.14.1	Lesson	把 + O + V + result	bǎ + O + V + result	V the O until RESULT	我把衣服洗干净了。	wǒ bǎ yīfu xǐ gānjìng le。	I washed my clothes clean.
-3	3.14.1	Lesson	把 + O + V + direction	bǎ + O + V + direction	V the O to DIRECTION	他把水果拿过来了。	tā bǎ shuǐguǒ ná guòlái le。	He took the fruit over.
-3	3.14.2	Lesson	先......再/又......然后......	xiān...... zài/ yòu...... ránhòu......	First, then, then, ...	我先坐了公共汽⻋,又坐了地铁,然后才到小刚家。	wǒ xiān zuò le gōnggòngqìchē, yòu zuò le dìtiě, ránhòu cái dào xiǎo gāng jiā。	I first took the bus, then took the subway, and then went to Xiaogang's house.
-3	3.15.1	Lesson	除了 N 以外	chúle N yǐwài	except N	除了这个汉字以外,别的我都认识。	chúle zhège hànzì yǐwài, biéde wǒ dōu rènshi。	Except for this Chinese character, I know everything else.
-3	3.15.1	Lesson	除了......(以外),还......	chúle......( yǐwài), hái......	not only..., but also...	上网除了看新闻(以外),还可以听音乐。	shàngwǎng chúle kàn xīnwén( yǐwài), hái kěyǐ tīng yīnyuè。	In addition to watching the news, you can listen to music too.
-3	3.15.2	Lesson	什么	shénme	any	周末你有什么打算吗?	zhōumò nǐ yǒu shénme dǎsuàn ma?	Do you have any plans for the weekend?
-3	3.15.3	Lesson	A 极了	A jíle	extremely A	今天天气冷极了。	jīntiān tiānqì lěng jíle。	The weather is extremely cold today.
-3	3.16.1	Lesson	如果......(的话),就......	rúguǒ......( dehuà), jiù......	if ..., then...	如果你太累的话,就休息一会儿。	rúguǒ nǐ tài lèi dehuà, jiù xiūxi yīhuìr。	If you are too tired, take a break.
-3	3.16.2	Lesson	A + 得 + CLAUSE	A + dé + CLAUSE	so A that + CLAUSE	儿子累得下了班就睡觉了。	érzi lèi dé xià le bān jiù shuìjiào le。	The son was so tired that he went to sleep as soon as he got off work.
-3	3.16.3	Lesson	A + A + 的	A + A + de	A (with characteristics)	她鼻子小小的,头发黑黑的。	tā bízi xiǎoxiǎo de, tóufa hēi hēi de。	Her nose is teeny tiny and her hair is black.
-3	3.17.1	Lesson	V + V	V + V	V for a bit	我带你去医院检查检查吧。	wǒ dài nǐ qù yīyuàn jiǎnchá jiǎnchá ba。	Let me take you to the hospital for to check up a bit.
-3	3.17.2	Lesson	Q + 都	Q + dōu	Q-ever	小刚什么都喜欢吃。	xiǎo gāng shénme dōu xǐhuan chī。	Xiao Gang likes to eat anything (lit. whatever).
-3	3.18.1	Lesson	只要......就......	zhǐyào...... jiù......	as long as	只要我有时间,就一定跟你去旅游。	zhǐyào wǒ yǒu shíjiān, jiù yīdìng gēn nǐ qù lǚyóu。	As long as I have time, I will definitely travel with you.
-3	3.18.2	Lesson	关于	guānyú	about	关于这件事,我们还没有决定呢。	guānyú zhè jiàn shì, wǒmen hái méiyǒu juédìng ne。	We have not decided on this matter yet.
-3	3.19.1	Lesson	V + 出来	V + chūlái	V and produce an outcome	这个字你能写出来吗?	zhège zì nǐ néng xiě chūlái ma?	Can you write (out) this word?
-3	3.19.1	Lesson	V + 出来	V + chūlái	V and recognize	你听出来了吗?这是谁的声音?	nǐ tīng chūlái le ma? zhè shì shéi de shēngyīn?	After listening, did you recognize [it]? Whose voice is this?
-3	3.19.1	Lesson	V + 下来	V + xiàlai	V down	我真希望时间能慢下来。	wǒ zhēn xīwàng shíjiān néng màn xiàlai。	I really hope that time can slow down.
-3	3.19.1	Lesson	想起来	xiǎngqilai	to recall	我想不起来他的名字了。	wǒ xiǎng bù qilai tā de míngzi le。	I can't think of (lit. think up) his name.
-3	3.19.1	Lesson	看起来/看上去	kànqǐlái/ kànshangqu	to seem	他看上去/看起来像40多岁。	tā kànshangqu/ kànqǐlái xiàng40 duō suì。	He looks like he is in his 40s.
-3	3.19.2	Lesson	使/叫/让 + O + A/V	shǐ/ jiào/ ràng + O + A/V	make O A/V	读书使/叫/让我快乐。	dúshū shǐ/ jiào/ ràng wǒ kuàilè。	Reading makes me happy.
-3	3.20.1	Lesson	O + 被/叫/让 + S + V	O + bèi/ jiào/ ràng + S + V	O is V’ed by S	我的照相机被/叫/让谁拿走了?	wǒ de zhàoxiàngjī bèi/ jiào/ ràng shéi názǒu le?	My camera was taken by who?
-3	3.20.1	Lesson	O + 不/没 + 被/叫/让+ S + V	O + bù/ méi + bèi/ jiào/ ràng + S + V	O is not V’ed by S	问题还没有被解决呢。	wèntí hái méiyǒu bèi jiějué ne。	The problem has not been solved yet.
-4	3.20.2	Lesson	只有......才......	zhǐyǒu...... cái......	only if	只有写完作业,才能看电视。	zhǐyǒu xiěwán zuòyè, cáinéng kàn diànshì。	You can watch TV only if you finish your homework.
-4	4.01.1	Lesson	不仅......也/还/而且......	bùjǐn...... yě/ hái/ érqiě......	Not only... but also...	我不仅看过《泰坦尼克号》,也看过《诺丁山》。	wǒ bùjǐn kàn guò《 Tàitǎnníkè Hào》, yě kàn guò《 nuò dīng shān》。	I have not only seen Titanic, but also Notting Hill.
-4	4.01.1	Lesson	不仅 S1......,S2也......	bùjǐn S1......,S2 yě......	Not only S1..., S2 also...	不仅⻢克看过《诺丁山》,我也看过《诺丁山》。	bùjǐn Mǎkè kàn guò《 nuò dīng shān》, wǒ yě kàn guò《 nuò dīng shān》。	Not only did Mark see Notting Hill, I also saw Notting Hill.
-4	4.01.2	Lesson	从来不 V	cóngláibù V	never V	我中午从来不睡觉。	wǒ zhōngwǔ cóngláibù shuìjiào。	I never sleep at noon.
-4	4.01.2	Lesson	从来没 V/A 过	cóngláiméi V/A guò	never have V’ed, never have been A	他爸爸妈妈从来没这么高兴过。	tā bàba māma cóngláiméi zhème gāoxìng guò。	His father and mother have never been so happy.
-4	4.01.3	Lesson	刚/刚刚 V	gāng/ gānggang V	just V’ed	我上个月刚结婚。	wǒ shànggèyuè gāng jiéhūn。	I just got married last month.
-4	4.01.3	Lesson	刚 + V + DURATION	gāng + V + DURATION	have V’ed for just DURATION	他刚来一个月。	tā gāng lái yī gè yuè。	He’s been [lit. come] here for just a month.
-4	4.01.3	Lesson	刚才	gāngcái	moments ago	刚才我收到了一封电子邮件。	gāngcái wǒ shōu dàoliǎo yī fēng diànzǐyóujiàn。	I just received an email.
-4	4.01.4	Lesson	即使......也......	jíshǐ...... yě......	even if..., still...	即使冬天很冷,他也每天去操场跑步。	jíshǐ dōngtiān hěn lěng, tā yě měitiān qù cāochǎng pǎobù。	Even if it’s very cold in winter, he still goes to the playground to job every day.
-4	4.01.5	Lesson	(在) N 上	( zài) N shàng	with regard to N	在爱好上,我更像我妈妈。	zài àihào shàng, wǒ gèng xiàng wǒ māma。	In terms of hobbies, I am more like my mother.
-4	4.02.1	Lesson	正好	zhènghǎo	just right	衣服大小正好。	yīfu dàxiǎo zhènghǎo。	The clothes are just the right size.
-4	4.02.1	Lesson	V 得正好	V dé zhènghǎo	V’ed at just the right time	你来得正好。	nǐ láide zhènghǎo。	You came at just the right time.
-4	4.02.2	Lesson	N & N 差不多	N & N chàbuduō	N & N are about the same	这辆⻋的颜色和那辆⻋的颜色差不多。	zhè liàng chē de yánsè hé nà liàng chē de yánsè chàbuduō。	The color of this car is similar to the color of that car.
-4	4.02.2	Lesson	差不多 #	chàbuduō #	about #	这台电脑差不多5000块。	zhè tái diànnǎo chàbuduō5000 kuài。	This computer is about 5,000 yuan.
-4	4.02.2	Lesson	差不多 A	chàbuduō A	about A	女儿个子跟我差不多一样高。	nǚ'ér gèzi gēn wǒ chàbuduō yīyàng gāo。	My daughter is about as tall as me.
-4	4.02.2	Lesson	差不多 V	chàbuduō V	about V’ed	工作差不多干完了。	gōngzuò chàbuduō gàn wánle。	Work is about finished.
-4	4.02.2	Lesson	几乎 #	jīhū #	almost #	这台电脑几乎5000块。	zhè tái diànnǎo jīhū5000 kuài。	This computer is almost 5,000 yuan.
-4	4.02.2	Lesson	几乎 A	jīhū A	almost	得失几乎相当。	déshī jīhū xiāngdāng。	The loss and the gain are almost the same.
-4	4.02.2	Lesson	几乎 V	jīhū V	almost	这件事我几乎忘了告诉你了。	zhè jiàn shì wǒ jīhū wàng le gàosu nǐ le。	I almost forgot to tell you about this.
-4	4.02.3	Lesson	尽管	jǐnguǎn	although	尽管今天很冷,可是他穿的衣服很少。	jǐnguǎn jīntiān hěn lěng, kěshì tā chuān de yīfu hěn shǎo。	Although it is very cold today, he wears very little clothes.
-4	4.02.4	Lesson	(虽然/尽管) ...... 却	( suīrán/ jǐnguǎn) ...... què	(although)... but	(虽然/尽管) 工作很忙,她们却每天坚持锻炼。	( suīrán/ jǐnguǎn) gōngzuò hěn máng, tāmen què měitiān jiānchí duànliàn。	(Although) they are busy at work, but they insist on exercising every day.
-4	4.02.5	Lesson	而	ér	and/but	听、说能力很重要,而写汉字的能力也重要。	tīng、 shuō nénglì hěn zhòngyào, ér xiě hànzì de nénglì yě zhòngyào。	Listening and speaking abilities are very important, and (on the other hand) the ability to write Chinese characters is also important.
-4	4.03.1	Lesson	挺 A 的	tǐng A de	quite A	我挺喜欢这个地方的。	wǒ tǐng xǐhuan zhège dìfang de。	I quite like this place.
-4	4.03.2	Lesson	本来 V/A	běnlái V/A	originally V/A	她本来想学新闻,但是现在学习法律。	tā běnlái xiǎng xué xīnwén, dànshì xiànzài xuéxí fǎlǜ。	She originally wanted to learn the news, but now she is studying law.
-4	4.03.2	Lesson	本来就 V/A	běnlái jiù V/A	V/A in the first place	学生本来就不应该上课迟到。	xuésheng běnlái jiù bù yīnggāi shàngkè chídào。	Students should not be late for class in the first place.
-4	4.03.3	Lesson	另/另外/另外的 + # + N	lìng/ lìngwài/ lìngwài de + # + N	another # N	他拿出另/另外/另外的一本书。	tā náchū lìng/ lìngwài/ lìngwài de yī běn shū。	He took out another book.
-4	4.03.3	Lesson	另外的/其他的/别的N	lìngwài de/ qítā de/ biéde N	other N	不要看这本书,请看另外的/其他的/别的书。	bùyào kàn zhè běn shū, qǐngkàn lìngwài de/ qítā de/ biéde shū。	Don't read this book, please read other books.
-4	4.03.3	Lesson	另/另外 V	lìng/ lìngwài V	V another	他另/另外给了我三十元。	tā lìng/ lìngwài gěi le wǒ sānshí yuán。	He gave me another 30 yuan.
-4	4.03.3	Lesson	另外,......	lìngwài,......	In addition, ...	多吃水果。另外,还要记得多喝水。	duō chī shuǐguǒ。 lìngwài, hái yào jìde duō hē shuǐ。	Eat more fruits. Also, remember to drink more water.
-4	4.03.4	Lesson	首先......其次......	shǒuxiān...... qícì......	First... second...	应聘时,首先要穿正式的衣服,其次不要紧张。	yìngpìn shí, shǒuxiān yào chuān zhèngshì de yīfu, qícì bùyào jǐnzhāng。	At the job interview, first [you] should wear formal clothing, and second don't be nervous.
-4	4.03.5	Lesson	不管	bùguǎn	no matter	不管什么电影,我都喜欢看。	bùguǎn shénme diànyǐng, wǒ dōu xǐhuan kàn。	I like to watch all kinds of movies. (Lit. No matter what movie, I like to watch them all.)
-4	4.04.1	Lesson	以为	yǐwéi	to believe falsely	我以为东⻄是给我的,其实是给爸爸的。	wǒ yǐwéi dōngxi shì gěi wǒ de, qíshí shì gěi bàba de。	I thought the thing was for me, but actually it was for my father.
-4	4.04.2	Lesson	原来/本来	yuánlái/ běnlái	originally	原来/本来需要12个小时。	yuánlái/ běnlái xūyào12 gè xiǎoshí。	It originally required 12 hours.
-4	4.04.2	Lesson	原来 clause	yuánlái clause	it turns out	我还以为是谁帮我打扫房间呢,原来是你啊!	wǒ hái yǐwéi shì shéi bāng wǒ dǎsǎo fángjiān ne, yuánlái shì nǐ ā!	I was wondering who was cleaning the room for me. It turns out it’s you!
-4	4.04.2	Lesson	本来就 V/A	běnlái jiù V/A	(see 4.03.2)	-	-	-
-4	4.04.3	Lesson	并不/并没 V/A	bìngbù/ bìng méi V/ A	(emphasize the negative)	大家说外面很冷,但我并不觉得冷。	dàjiā shuō wàimiàn hěn lěng, dàn wǒ bìngbù juéde lěng。	Everyone said that it was cold outside, but I (rather) didn’t feel cold.
-4	4.04.4	Lesson	按照 N	ànzhào N	according to N	我们还是按照原来的计划进行。	wǒmen háishi ànzhào yuánlái de jìhuà jìnxíng。	We are still proceeding according to the original plan.
-4	4.04.5	Lesson	甚至 V/A	shènzhì V/A	even V/A	他工作很努力,甚至忘了吃饭。	tā gōngzuò hěn nǔlì, shènzhì wàng le chīfàn。	He worked hard and even forgot to eat.
-4	4.05.1	Lesson	肯定 V/A	kěndìng V/A	certainly V/A	运动对身体健康肯定有好处。	yùndòng duì shēntǐ jiànkāng kěndìng yǒu hǎochu。	Exercise is definitely good for your health.
-4	4.05.1	Lesson	肯定	kěndìng	certain	我能肯定,张远一定会来。	wǒ néng kěndìng, zhāng yuǎn yīdìng huì lái。	I can be sure that Zhang Yuan will definitely come.
-4	4.05.1	Lesson	肯定的	kěndìng de	affirmative, positive	他的回答是肯定的。	tā de huídá shì kěndìng de。	His answer is yes (in the affirmative).
-4	4.05.2	Lesson	再说	zàishuō	talk about it / deal with it until a later time	现在学习忙,考完再说吧。	xiànzài xuéxí máng, kǎowán zàishuō ba。	I’m busy studying now, let’s talk about it / deal with it (until) after the exam.
-4	4.05.2	Lesson	再说	zàishuō	besides	毕业后大家都很忙,再说,很多同学不在一个城市。	bìyè hòu dàjiā dōu hěn máng, zàishuō, hěn duō tóngxué bùzài yī gè chéngshì。	After graduation, everyone was very busy. Besides, many students are not in a city.
-4	4.05.3	Lesson	实际的	shíjì de	real	实际的东⻄跟广告上的不一样。	shíjì de dōngxi gēn guǎnggào shàng de bùyīyàng。	The actual thing is different from the one on the advertisement.
-4	4.05.3	Lesson	实际	shíjì	reality	广告跟实际不一样。	guǎnggào gēn shíjì bùyīyàng。	Advertising is not the same as the actual [thing].
-4	4.05.3	Lesson	实际上	shíjìshàng	in reality	广告说得好,实际上不一定好。	guǎnggào shuō dé hǎo, shíjìshàng bùyīdìng hǎo。	The advertisement is well said, but it is not necessarily good in reality.
-4	4.05.4	Lesson	对......来说	duì...... láishuō	for, as for	对我来说,学习机会更重要。	duìwǒláishuō, xuéxí jīhuì gèng zhòngyào。	For me, learning opportunities are more important.
-4	4.05.5	Lesson	特别	tèbié	very much, extremely	您女儿⻓得特别像您。	nín nǚ'ér zhǎngde tèbié xiàng nín。	Your daughter looks especially like you.
-4	4.05.5	Lesson	特别/尤其	tèbié/ yóuqí	especially, particularly	您女儿⻓得真像您,特别是/尤其眼睛。	nín nǚ'ér zhǎngde zhēn xiàng nín, tèbié shì/ yóuqí yǎnjing。	Your daughter looks like you, especially her eyes.
-4	4.05.5	Lesson	特别的	tèbié de	special	我有一个特别的要求。	wǒ yǒu yī gè tèbié de yāoqiú。	I have a special request.
-4	4.06.1	Lesson	竟然 V/A	jìngrán V/A	(expressing surprise)	这个歌特别好听,最近很流行,你竟然没听过?	zhège gē tèbié hǎotīng, zuìjìn hěn liúxíng, nǐ jìngrán méi tīng guò?	This song is particularly nice, it has been very popular recently, you’re telling me you’ve never heard of it?
-4	4.06.2	Lesson	# 倍	# bèi	# times	二的五倍是十。	èr de wǔ bèi shì shí。	2, multiplied 5 times, is 10.
-4	4.06.3	Lesson	值得 V	zhíde V	is worth	您看看这个,不管从价格方面看,还是从质量上看, 都是值得考虑的。	nín kànkan zhège, bùguǎn cóng jiàgé fāngmiàn kàn, háishi cóng zhìliàng shàng kàn, dōu shì zhíde kǎolǜ de。	Look at this, both in terms of price and quality, it is worth considering.
-4	4.06.3	Lesson	值/值得	zhí/ zhíde	is worth it	别总是为一点儿小事生气,不值/值得。	bié zǒngshì wéi yīdiǎnr xiǎoshì shēngqì, bùzhí/ zhíde。	Don't always be angry with a little thing, it’s not worth it.
-4	4.06.3	Lesson	值 $	zhí $	is worth $	这个手表值五十块。	zhège shǒubiǎo zhí wǔshí kuài。	This watch is worth fifty yuan.
-4	4.06.4	Lesson	其中	qízhōng	among them	我们不仅要会读书,还要会选择其中的好书来读。	wǒmen bùjǐn yào huì dúshū, hái yào huì xuǎnzé qízhōng de hǎo shū lái dú。	Not only do we have to read books, but we also need to know how to choose the good ones among them to read.
-4	4.06.5	Lesson	(在) SITUATION 下	( zài) SITUATION xià	under SITUATION	(在) 一般情况下,你花的钱越多,买的东⻄也就越好。	( zài) yībān qíngkuàng xià, nǐ huā de qián yuè duō, mǎi de dōngxi yě jiù yuè hǎo。	In general (lit. under general circumstances), the more money you spend, the better the goods you buy.
-4	4.07.1	Lesson	估计/可能 CLAUSE	gūjì/ kěnéng CLAUSE	perhaps CLAUSE	你有没有去问问小王?估计/可能他应该有办法。	nǐ yǒu méiyǒu qù wèn wèn xiǎo wáng? gūjì/ kěnéng tā yīnggāi yǒubànfǎ。	Have you asked Xiao Wang? Perhaps he should have a solution.
-4	4.07.1	Lesson	估计/可能 V	gūjì/ kěnéng V	perhaps V	我还不习惯北方的气候,估计/可能是天气太干。	wǒ hái bù xíguàn běifāng de qìhòu, gūjì/ kěnéng shì tiānqì tài gàn。	I am not used to the climate in the north. Perhaps it’s because the weather is too dry.
-4	4.07.1	Lesson	可能的 N	kěnéng de N	probable	他这么多天没来上课,最可能的原因就是他回国了。	tā zhème duō tiān méi lái shàngkè, zuì kěnéng de yuányīn jiùshì tā huíguó le。	He did not come to class for so many days. The most probable reason is that he returned to China.
-4	4.07.2	Lesson	来不及	láibují	be too late	等你身体出现问题了,后悔就来不及了。	děng nǐ shēntǐ chūxiàn wèntí le, hòuhuǐ jiù láibují le。	When you have a problem with your health, it’ll be too late to regret it.
-4	4.07.3	Lesson	V + V + O	V + V + O	VO for a bit (reduplication)	咱们午饭后就去附近的公园散散步吧。	zánmen wǔfàn hòu jiù qù fùjìn de gōngyuán sànsànbù ba。	Let's go for a walk in the nearby park after lunch.
-4	4.07.3	Lesson	V + 了 + V + O	V + le + V + O	V’ed O for a bit (reduplication)	星期天我睡了睡觉,游了游泳,做了做作业。	Xīngqītiān wǒ shuì le shuìjiào, yóu le yóuyǒng, zuò le zuò zuòyè。	On Sunday, I slept a bit, did some swimming, [and] did some homework.
-4	4.07.4	Lesson	要是	yàoshi	if	要是质量好的话,那么价格贵一点儿也没关系。	yàoshi zhìliàng hǎo dehuà, nàme jiàgé guì yīdiǎnr yě méiguānxi。	If the quality is good, then it doesn't matter if the price is a little bit expensive.
-4	4.07.5	Lesson	既..... 又/也/还......	jì..... yòu/ yě/ hái......	not only... but also...	散步既可以活动身体,又可以减肥。	sànbù jì kěyǐ huódòng shēntǐ, yòu kěyǐ jiǎnféi。	Walking can [allow you to] both move the body and lose weight.
-4	4.08.1	Lesson	使 O A/V	shǐ O A/V	make O A/V	怎么样才能使她喜欢我呢?	zěnmeyàng cáinéng shǐ tā xǐhuan wǒ ne?	How can I make her like me?
-4	4.08.2	Lesson	只要......(就)......	zhǐyào......( jiù)......	as long as... (then)...	只要这次你好好儿准备,(就) 一定能把比赛踢好。	zhǐyào zhè cì nǐhǎo hǎo r zhǔnbèi,( jiù) yīdìng néng bǎ bǐsài tī hǎo。	As long as you are ready this time, you will be able to play the match well.
-4	4.08.3	Lesson	可不是!	kěbushì!	No kidding!	A: 没想到咱们毕业都已经十年了。B:可不是!时间过得太快了, 真想大家。	A: méixiǎngdào zánmen bìyè dōu yǐjīng shí nián le。B: kěbushì! shíjiān guòdé tài kuài le, zhēn xiǎng dàjiā。	A: I didn't expect that we have graduated for ten years. B: Tell me about it! Time flies too fast, I really miss everyone.
-4	4.08.4	Lesson	因此	yīncǐ	therefore	我认识他很多年,因此,很了解他的性格。	wǒ rènshi tā hěn duō nián, yīncǐ, hěn liǎojiě tā de xìnggé。	I have known him for many years, so I know his character very well.
-4	4.08.5	Lesson	往往	wǎngwǎng	usually, often	女孩子对衣服颜色的选择往往与她们的性格有关。	nǚháizi duì yīfu yánsè de xuǎnzé wǎngwǎng yǔ tāmen de xìnggé yǒuguān。	Girls' choice of clothing color is often related to their personality.
-4	4.08.5	Lesson	经常/常	jīngcháng/ cháng	often	上大学时我很喜欢运动,经常/常打篮球、踢足球。	shàng dàxué shí wǒ hěn xǐhuan yùndòng, jīngcháng/ cháng dǎ lánqiú、 tī zúqiú。	When I was in college, I liked sports very much. I often played basketball and football.
-4	4.09.1	Lesson	难道	nándào	could it be that	怎么又买了这么多饼干和巧克力?难道你不减肥了?	zěnme yòu mǎi le zhème duō bǐnggān hé qiǎokèlì? nándào nǐ bù jiǎnféi le?	How did you buy so many cookies and chocolates? Could it be that you’re not dieting any more?
-4	4.09.2	Lesson	通过	tōngguò	through	任何成功都要通过努力才能得到。	rènhé chénggōng dōu yào tōngguò nǔlì cáinéng dédào。	Any success must be achieved through hard work.
-4	4.09.2	Lesson	经过	jīngguò	after having gone through	经过一次次失败之后,他终于成功了。	jīngguò yīcì cì shībài zhīhòu, tā zhōngyú chénggōng le。	Having gone through many failures, he finally succeeded.
-4	4.09.2	Lesson	通过	tōngguò	pass through	这条街只能步行通过。	zhè tiáo jiē zhǐnéng bùxíng tōngguò。	You can only go through this street on foot.
-4	4.09.2	Lesson	经过	jīngguò	pass by	我正好经过这儿,顺便过来看看你。	wǒ zhènghǎo jīngguò zhèr, shùnbiàn guòlái kànkan nǐ。	It just so happened that I’m passing by, [so I] came to see you on the way.
-4	4.09.2	Lesson	通过	tōngguò	to pass (an exam, interview or resolution)	我通过那家公司的面试了。	wǒ tōngguò nà jiā gōngsī de miànshì le。	I passed the interview with that company.
-4	4.09.2	Lesson	经过	jīngguò	the whole story	小王把事情的经过告诉我了。	xiǎo wáng bǎ shìqing de jīngguò gàosu wǒ le。	Xiao Wang told me the whole story of [how] the event [happened].
-4	4.09.3	Lesson	可是	kěshì	but	当时她的父母和亲戚都不支持她,可是她坚持自己的选择。	dāngshí tā de fùmǔ hé qīnqi dōu bù zhīchí tā, kěshì tā jiānchí zìjǐ de xuǎnzé。	At that time her parents and relatives did not support her, but she insisted on her choice.
-4	4.09.4	Lesson	结果	jiéguǒ	result	请把调查结果交上来。	qǐng bǎ diàochájiéguǒ jiāo shànglái。	Please submit the results of the investigation.
-4	4.09.4	Lesson	结果......	jiéguǒ......	As a result, ...	上学期他学习很用功,结果考试及格了。	shàng xuéqī tā xuéxí hěn yònggōng, jiéguǒ kǎoshì jígé le。	He studied hard last term and, as a result, he passed the examination.
-4	4.09.5	Lesson	上 #	shàng #	over #	这个城市的地铁已经有上百年的历史了。	zhège chéngshì de dìtiě yǐjīng yǒu shàng bǎinián de lìshǐ le。	The city's subway has been around for over a hundred years.
-4	4.10.1	Lesson	不过	bùguò	nevertheless	我本来想当律师,不过后来我发现自己对新闻更感兴趣。	wǒ běnlái xiǎng dāng lǜshī, bùguò hòulái wǒ fāxiàn zìjǐ duì xīnwén gèng gǎnxìngqù。	I originally wanted to be a lawyer, nevertheless I found myself more interested in news.
-4	4.10.1	Lesson	不过 V	bùguò V	only V	我们不过谈了点儿工作方面的问题,别的都没谈。	wǒmen bùguò tán le diǎnr gōngzuò fāngmiàn de wèntí, biéde dōu méi tán。	We only talked about some work problems (and nothing more), and we didn’t talk about anything else.
-4	4.10.2	Lesson	确实	quèshí	indeed	爱情确实是结婚的重要原因,但仅有爱情是不够的。	àiqíng quèshí shì jiéhūn de zhòngyào yuányīn, dàn jǐn yǒu àiqíng shì bùgòu de。	Love is indeed an important reason for marriage, but only love is not enough.
-4	4.10.3	Lesson	在 S 看来	zài S kànlai	the way S see it	在很多人看来,听流行音乐仅仅是年轻人的爱好。	zài hěn duō rén kànlai, tīng liúxíngyīnyuè jǐnjǐn shì niánqīngrén de àihào。	The way a lot of people sees it [is that] listening to pop music is only a hobby of young people.
-4	4.10.4	Lesson	由于......	yóuyú......	because ...	由于我们的共同努力,任务提前完成了。	yóuyú wǒmen de gòngtóngnǔlì, rènwu tíqián wánchéng le。	Owing to our joint efforts, the task was fulfilled ahead of schedule.
-4	4.10.4	Lesson	由于 N	yóuyú N	due to N	由于种种原因,我们不得不改变原来的计划。	yóuyú zhǒngzhǒng yuányīn, wǒmen bùdébù gǎibiàn yuánlái de jìhuà。	For various reasons, we had to change the original plan.
-4	4.10.5	Lesson	比如......	bǐrú......	for example, ......	旅游前最好做个计划,比如要去几个地方,怎么坐⻋等。	lǚyóu qián zuìhǎo zuò gè jìhuà, bǐrú yào qù jǐge dìfang, zěnme zuòchē děng。	It is best to make a plan before the trip, for example, how many places to go to, how to take transit, etc.
-4	4.11.1	Lesson	连 O 也/都 V	lián O yě/ dōu V	even V O	你太厉害了,连中文报纸都看得懂。	nǐ tài lìhai le, lián Zhōngwén bàozhǐ dōu kàn dé dǒng。	You are so awesome/skilled you can even understand Chinese newspapers.
-4	4.11.1	Lesson	连 S 也/都 V	lián S yě/ dōu V	even S V	如果连你自己都不喜欢自己,又怎么能让别人喜欢你呢?	rúguǒ lián nǐ zìjǐ dōu bù xǐhuan zìjǐ, yòu zěnme néng ràng biéren xǐhuan nǐ ne?	If even you don’t like yourself, how can you let others like you?
-4	4.11.2	Lesson	否则	fǒuzé	if not, otherwise	他一定有重要的事找你,否则不会打这么多次电话来。	tā yīdìng yǒu zhòngyào de shì zhǎo nǐ, fǒuzé bùhuì dǎ zhème duōcì diànhuà lái。	He must have something important to see (lit. look for) you about, otherwise he won't call so many times.
-4	4.11.3	Lesson	无论/不管 Q 都	wúlùn/ bùguǎn Q dōu	regardless of Q	无论/不管做什么事都要注意方法,正确的方法可以让我们做得更好。	wúlùn/ bùguǎn zuò shénmeshì dōu yào zhùyì fāngfǎ, zhèngquè de fāngfǎ kěyǐ ràng wǒmen zuò dé gèng hǎo。	Regardless of what you do, choose the right [lit. pay attention to] your methods. The right way can make us do better.
-4	4.11.4	Lesson	然而	rán'ér	but	很多人觉得自己的生活是幸福的,然而每个人对幸福的看法却不完全相同。	hěn duō rén juéde zìjǐ de shēnghuó shì xìngfú de, rán'ér měigerén duì xìngfú de kànfǎ què bù wánquán xiāngtóng。	Many people feel that their lives are happy, but everyone's views on happiness are not exactly the same.
-4	4.11.5	Lesson	同时......	tóngshí......	at the same time, ...	阅读能丰富你的知识,同时还会丰富你的情感。	yuèdú néng fēngfù nǐ de zhīshi, tóngshí hái huì fēngfù nǐ de qínggǎn。	Reading can enrich your knowledge and (at the same time) [it will] enrich your affects.
-4	4.11.5	Lesson	......的同时	...... de tóngshí	at the same time when...	在学习汉语的同时,我还了解了中国的文化。	zài xuéxí Hànyǔ de tóngshí, wǒ hái liǎojiě le Zhōngguó de wénhuà。	While learning Chinese (at the same time), I also learned about Chinese culture.
-4	4.12.1	Lesson	并/并且 V	bìng/ bìngqiě V	and V	他做事很认真,并且有丰富的经验,让他负责很合适。	tā zuòshì hěn rènzhēn, bìngqiě yǒu fēngfù de jīngyàn, ràng tā fùzé hěn héshì。	He is very serious in his work and has a wealth of experience, which makes him very suitable to be responsible [for this].
-4	4.12.2	Lesson	再......也......	zài...... yě......	no matter how... still...	事情已经发生了,你再后悔也无法改变,别伤心了。	shìqing yǐjīng fāshēng le, nǐ zài hòuhuǐ yě wúfǎ gǎibiàn, bié shāngxīn le。	Things have already happened, no matter how you regret it you (still) won’t be able to change it, don't be sad.
-4	4.12.3	Lesson	对于 N	duìyú N	regarding N	对于这件事, 我跟大家的看法不同。	duìyú zhè jiàn shì, wǒ gēn dàjiā de kànfǎ bùtóng。	My opinion on it (lit. regarding this matter) is different from everyone else’s.
-4	4.12.3	Lesson	关于 N	guānyú N	about N	关于这次调查计划,经理说有很多不清楚的地方。	guānyú zhè cì diàochá jìhuà, jīnglǐ shuō yǒu hěn duō bùqīngchu de dìfang。	About the survey plan, the manager said that there are many unclear places.
-4	4.12.4	Lesson	M + M + (N) + 都	M + M + (N) + dōu	every N	件件小事都应该被看成是一次学习的机会。	jiàn jiàn xiǎoshì dōu yīnggāi bèi kànchéng shì yīcì xuéxí de jīhuì。	Each small thing should (all) be seen as an opportunity to learn.
-4	4.12.5	Lesson	相反,......	xiāngfǎn,......	on the other hand, ...	使用正确的方法就能“事半功倍”,相反就会“事倍功半”。	shǐyòng zhèngquè de fāngfǎ jiù néng“ shìbàngōngbèi”, xiāngfǎn jiù huì“ shìbèigōngbàn”。	Using the right method will be able to “do more with less”, but if we do the opposite we will “do less with more”.
-4	4.12.5	Lesson	和/跟 N 相反	hé/ gēn N xiāngfǎn	to be the opposite of N	调查结果和他们想的几乎完全相反。	diàochájiéguǒ hé tāmen xiǎng de jīhūwánquán xiāngfǎn。	The results of the survey are almost completely the opposite of what they thought.
-4	4.13.1	Lesson	大概/也许 V/A	dàgài/ yěxǔ V/A	probably/perhaps V/ A	我想校⻓大概/也许会同意。	wǒ xiǎng xiàozhǎng dàgài/ yěxǔ huì tóngyì。	I think the principal probably will agree.
-4	4.13.1	Lesson	大概的 N	dàgài de N	approximate N	请给我一个大概的数字。	qǐng gěi wǒ yī gè dàgài de shùzì。	Please give me an approximate number.
-4	4.13.1	Lesson	大概 #	dàgài #	about #	他8岁就开始上台演出,到现在大概唱了60多年了。	tā8 suì jiù kāishǐ shàngtái yǎnchū, dàoxiànzài dàgài chàng le60 duō nián le。	He started performing on stage at the age of eight, and has been singing for about over 60 years.
-4	4.13.2	Lesson	偶尔	ǒu'ěr	occasionally	我常常跟着电视学唱京剧,偶尔跟中国人一起唱上几句。	wǒ chángcháng gēnzhe diànshì xué chàng Jīngjù, ǒu'ěr gēn Zhōngguórén yīqǐ chàng shàng jǐ jù。	I often learn to sing Beijing opera with [lit. by following] TV programs, and occasionally sing a few lines with Chinese people.
-4	4.13.3	Lesson	由 S V	yóu S V	V’ed by S	按照规定,这件事情应该由王大夫负责。	ànzhào guīdìng, zhè jiàn shìqing yīnggāi yóu wáng dàifu fùzé。	According to regulations, this matter should be handled by Dr. Wang.
-4	4.13.4	Lesson	进行	jìnxíng	to proceed	10点30分会议继续进行。	10 diǎn30 fēn huìyì jìxù jìnxíng。	The meeting will continue to proceed at half past 10.
-4	4.13.4	Lesson	进行 O	jìnxíng O	to carry out O	进行观察	jìnxíng guānchá	carry out an observation
-4	4.13.5	Lesson	随着 N	suízhe N	with N (as N happens)	随着社会的发展,京剧也在改变。	suízhe shèhuì de fāzhǎn, Jīngjù yě zài gǎibiàn。	With the development of society, Peking Opera is also changing.
-4	4.14.1	Lesson	够	gòu	sufficient	钱不够。	qián bùgòu。	The money is not enough.
-4	4.14.1	Lesson	V 够 (#)	V gòu (#)	V (and fulfill) #	睡觉时间太⻓并不好,一般睡够八小时就可以了。	shuìjiào shíjiān tài cháng bìngbù hǎo, yībān shuì gòu bā xiǎoshí jiù kěyǐ le。	It’s not good if [your] sleeping time is too long. Usually it’s enough just to sleep for a good eight hours (lit. sleep to fulfill 8 hours).
-4	4.14.1	Lesson	够 A	gòu A	(good) enough	不用装这些,箱子已经够重的了!	bùyòng zhuāng zhèxiē, xiāngzi yǐjīng gòu zhòng de le!	No need to load these, the box is already heavy enough!
-4	4.14.2	Lesson	以 N	yǐ N	with N (speed, standard)	经理您放心,我一定以最快的速度完成。	jīnglǐ nín fàngxīn, wǒ yīdìng yǐ zuì kuài de sùdù wánchéng。	Manager, you can rest assured that I will finish at the fastest speed.
-4	4.14.2	Lesson	以 N1 为 N2	yǐ N1 wéi N2	consider N1 as N2	我们应该以历史为镜子。	wǒmen yīnggāi yǐ lìshǐ wéi jìngzi。	We should use history as a mirror.
-4	4.14.2	Lesson	以	yǐ	in order to	她送来了一份礼物以表示感谢。	tā sòng lái le yī fèn lǐwù yǐ biǎoshì gǎnxiè。	She sent a gift to express her gratitude.
-4	4.14.3	Lesson	既然	jìrán	now that	你既然不愿意打球,为什么还要打?	nǐ jìrán bù yuànyì dǎqiú, wèishénme hái yào dǎ?	Since you don't want to play, why [bother] playing?
-4	4.14.4	Lesson	于是......	yúshì......	consequently...	小时候,他经常生病,于是每天都去跑步锻炼身体。	xiǎoshíhou, tā jīngcháng shēngbìng, yúshì měitiān dōu qù pǎobù duànliàn shēntǐ。	When he was a child, he was often ill, consequently he went to run and exercise every day.
-4	4.14.4	Lesson	因此......	yīncǐ......	therefore...	小时候,他经常生病,因此每天都去跑步锻炼身体。	xiǎoshíhou, tā jīngcháng shēngbìng, yīncǐ měitiān dōu qù pǎobù duànliàn shēntǐ。	When he was a child, he was often ill, [and] as a result he went to run and exercise every day.
-4	4.14.5	Lesson	什么的	shénmede	and stuff like that	明天出去玩儿,得买点儿饼干、面包什么的。	míngtiān chūqù wánr, dé mǎi diǎnr bǐnggān、 miànbāo shénmede。	Go out to play tomorrow, you have to buy some biscuits, bread or things like that.
-4	4.15.1	Lesson	V 起来	V qilai	V up	你这样躺着看书对眼晴不好,快坐起来!	nǐ zhèyàng tǎng zhe kànshū duìyǎn qíng bùhǎo, kuài zuò qilai!	If you lie down and read a book, it is not good for your eyes. Sit up quick!
-4	4.15.1	Lesson	想起来	xiǎngqilai	remember, call to mind	现在我全都想起来了。	xiànzài wǒ quándōu xiǎngqilai le。	Now I recall (lit. think up) everything.
-4	4.15.2	Lesson	弄 A O	nòng A O	cause O to be A	搬的时候要小心点儿,别弄坏沙发了。	bān de shíhou yào xiǎoxīn diǎnr, bié nònghuài shāfā le。	Be careful when moving, don't break the sofa.
-4	4.15.2	Lesson	弄得 O CLAUSE	nòng dé O CLAUSE	make O CLAUSE	每天因为这些小事批评她,弄得我俩心情都不好。	měitiān yīnwèi zhèxiē xiǎoshì pīpíng tā, nòng dé wǒ liǎ xīnqíng dōu bùhǎo。	Every day I tell her off for these small things, [which] makes the two of us both in a bad mood.
-4	4.15.3	Lesson	千万不能/不要/别 V	qiānwàn bùnéng/ bùyào/ bié V	make sure not to V	我要等她生日那天再送给她这个礼物,你现在千万别告诉她。	wǒ yào děng tā shēngrì nàtiān zài sònggěi tā zhège lǐwù, nǐ xiànzài qiānwàn bié gàosu tā。	I have to give her this gift on her birthday, make sure you don’t tell her now.
-4	4.15.3	Lesson	一定要/得 V/A	yīdìngyào/ dé V/A	must V, must be A	比赛前一定要把动作练好。	bǐsài qián yīdìngyào bǎ dòngzuò liàn hǎo。	You must practice your moves before the game.
-4	4.15.3	Lesson	一定(会) V/A	yīdìng( huì) V/A	definitely V/A	感谢您的支持和鼓励,我一定会继续努力。	gǎnxiè nín de zhīchí hé gǔlì, wǒ yīdìng huì jìxù nǔlì。	Thank you for your support and encouragement, I will definitely continue to work hard.
-4	4.15.3	Lesson	不一定	bùyīdìng	not necessarily	个子高不一定力气大。	gèzi gāo bùyīdìng lìqi dà。	If someone is tall he/she is not necessarily strong.
-4	4.15.3	Lesson	一定的	yīdìng de	some, a certain	如果有一定的语言基础,那么出国学习外语是最好的选择。	rúguǒ yǒu yīdìng de yǔyán jīchǔ, nàme chūguó xuéxí wàiyǔ shì zuìhǎo de xuǎnzé。	If you have a certain language foundation, then studying a foreign language abroad is the best choice.
-4	4.15.4	Lesson	来 V	lái V	(verb prefix, indicating the verb hasn’t happened)	这个沙发这么大,我来帮你们一起抬。	zhège shāfā zhème dà, wǒ lái bāng nǐmen yīqǐ tái。	This sofa is so big, I will help you carry it together.
-4	4.15.4	Lesson	通过/用 N 来 V	tōngguò/ yòng N lái V	V through N	有的孩子会通过哭或者扔东⻄来引起父母的注意。	yǒude háizi huì tōngguò kū huòzhě rēng dōngxi lái yǐnqǐ fùmǔ de zhùyì。	Some children will get their parents' attention by crying or throwing things.
-4	4.15.5	Lesson	# 左右	# zuǒyòu	around #	网上买的那本书估计三天左右就能到。	wǎngshàng mǎi de nà běn shū gūjì sān tiān zuǒyòu jiù néng dào。	The book bought online is estimated to be available in about three days.
-4	4.16.1	Lesson	可 V/A 了	kě V/A le	really A/V	今天天气可热了。	jīntiān tiānqì kě rè le。	The weather is really hot today.
-4	4.16.1	Lesson	可 Q	kě Q	Q on earth?	下个星期就要去使馆办签证了,这可怎么办?	xiàgèxīngqī jiùyào qù shǐguǎn bàn qiānzhèng le, zhè kě zěnmebàn?	I am going to the embassy to apply for a visa next week, what on earth am I supposed to do?
-4	4.16.1	Lesson	可 V	kě V	indeed	这可是个大问题,我也不太清楚。	zhè kěshì gè dà wèntí, wǒ yě bù tài qīngchu。	Now this (this indeed) is a big question, and I am not too sure about it.
-4	4.16.2	Lesson	怕/害怕	pà/ hàipà	to be afraid	我的工作经验还比较少,那份工作我怕/害怕完成不了。	wǒ de gōngzuò jīngyàn hái bǐjiào shǎo, nà fèn gōngzuò wǒ pà/ hàipà wánchéng bùliǎo。	My work experience is still relatively small, I am afraid the job cannot be completed.
-4	4.16.2	Lesson	恐怕......	kǒngpà......	I guess I’m afraid...	听完我的回答,恐怕你已经知道我的答案了吧。	tīng wán wǒ de huídá, kǒngpà nǐ yǐjīng zhīdào wǒ de dá'àn le ba。	After listening to my response, I guess I’m afraid you already know the answer.
-4	4.16.2	Lesson	怕/恐怕 V	pà/ kǒngpà V	probably I’m afraid	他离开这里怕/恐怕有二十天了。	tā líkāi zhèlǐ pà/ kǒngpà yǒu èrshí tiān le。	He left here for probably 20 days (I’m afraid).
-4	4.16.3	Lesson	到底	dàodǐ	to the end	今天我一定陪你逛街逛到底,保证让你买到合适的衣服。	jīntiān wǒ yīdìng péi nǐ guàngjiē guàng dàodǐ, bǎozhèng ràng nǐ mǎi dào héshì de yīfu。	Today I will go shopping with you to the end. [I can] guarantee that you will buy the right clothes.
-4	4.16.3	Lesson	到底 Q	dàodǐ Q	in the world	到底你怎么打算的呀?	dàodǐ nǐ zěnme dǎsuàn de ya?	What in the world are you planning?
-4	4.16.4	Lesson	拿......来说	ná...... láishuō	take... for example	拿我来说,我已经学了十年汉语了。	ná wǒ láishuō, wǒ yǐjīng xué le shí nián Hànyǔ le。	Take me, for example, I’ve been learning Chinese for 10 years.
-4	4.16.5	Lesson	敢 V	gǎn V	to dare to V	谁也不敢说他的坏话。	shéi yě bù gǎn shuō tā de huàihuà。	No one dares to say bad things about her.
-4	4.17.1	Lesson	倒	dǎo	to pour	我给你倒杯水吧。	wǒ gěi nǐ dǎo bēi shuǐ ba。	I will pour you a glass of water.
-4	4.17.1	Lesson	倒	dǎo	to reverse	“我爱你”,倒过来就是“你爱我”。	“ wǒ ài nǐ”, dǎo guòlái jiùshì“ nǐ ài wǒ”。	“I love you” said in reverse is “you love me.”
-4	4.17.1	Lesson	S 倒 V	S dǎo V	although S V	你说得倒是容易,做起来可就难了!	nǐ shuō dé dàoshi róngyì, zuò qilai kějiù nán le!	Although you say [it as if] it is easy, it’s hard to do it!
-4	4.17.2	Lesson	干 (gān)	gàn (gān)	dry	把头发擦干。	bǎ tóufa cāgān。	Wipe your hair dry.
-4	4.17.2	Lesson	干 (gàn)	gàn (gàn)	to do	你在干什么呢?	nǐ zài gànshénme ne?	What are you doing?
-4	4.17.3	Lesson	# 趟	# tàng	# times (of trips)	回来的路上我顺便去了趟银行。	huílai de lùshang wǒ shùnbiàn qù le tàng yínháng。	On the way back, I made a visit to the bank along the way.
-4	4.17.3	Lesson	# 次	# cì	No. # (bus/train route)	502次公交⻋很快就要到了。	502 cì gōngjiāochē hěn kuài jiùyào dàoliǎo。	Bus No. 502 are coming soon.
-4	4.17.4	Lesson	为了 V1 而 V2	wèile V1 ér V2	V2 in order to V1	不少动物为了保护自己而改变身体的颜色。	bùshǎo dòngwù wèile bǎohù zìjǐ ér gǎibiàn shēntǐ de yánsè。	Many animals change the color of their body in order to protect themselves.
-4	4.17.4	Lesson	为了 N 而 V	wèile N ér V	V for N	植物会为了阳光、空气和水而竞争。	zhíwù huì wèile yángguāng、 kōngqì hé shuǐ ér jìngzhēng。	Plants compete for sunlight, air, and water.
-4	4.17.5	Lesson	仍然 V/A	réngrán V/A	still V/A	就算在几公里深的海底也仍然能看到东⻄。	jiùsuàn zài jǐ gōnglǐ shēn de hǎidǐ yě réngrán néng kàn dào dōngxi。	Even at a few kilometers deep on the sea floor, you can still see things.
-4	4.18.1	Lesson	是否	shìfǒu	if, whether	不过她这么小,这本书我不知道她是否能读懂。	bùguò tā zhème xiǎo, zhè běn shū wǒ bù zhīdào tā shìfǒu néng dúdǒng。	But she is so young, I don't know if she can read this book.
-4	4.18.2	Lesson	受不了	shòubùliǎo	tolerate	我真的受不了你了,你到底还要逛多久?	wǒ zhēn de shòubùliǎo nǐ le, nǐ dàodǐ hái yào guàng duōjiǔ?	I really can't tolerate you, how long do you have to keep shopping?
-4	4.18.3	Lesson	接着 V	jiēzhe V	continue to V	你看完这本书以后先不要还,我接着看。	nǐ kàn wán zhè běn shū yǐhòu xiān bùyào hái, wǒ jiēzhe kàn。	Don't pay back after reading this book, I will continue to watch.
-4	4.18.3	Lesson	接着	jiēzhe	then	他毕业后在老家工作了一年,接着又考上了北京大学,读研究生。	tā bìyè hòu zài lǎojiā gōngzuò le yī nián, jiēzhe yòu kǎoshàng le Běijīng Dàxué, dú yánjiūshēng。	After graduating, he worked in his hometown for a year. And then he was admitted to Peking University to study for graduate students.
-4	4.18.4	Lesson	除此以外	chú cǐ yǐwài	other than that	他和弟弟同一天出生,兄弟俩⻓得很像,但除此以外几乎再找不到其他共同点。	tā hé dìdi tóngyī tiān chūshēng, xiōngdì liǎ zhǎngde hěn xiàng, dàn chú cǐ yǐwài jīhū zài zhǎobudào qítā gòngtóngdiǎn。	He and his brother were born on the same day. The two brothers look very much alike, but other than that they can hardly find other things in common.
-4	4.18.5	Lesson	把 N1 叫作 N2	bǎ N1 jiàozuò N2	call N1 N2	中国人把⻩河叫作“母亲河” 。	Zhōngguórén bǎ Huáng Hé jiàozuò“ mǔqīn hé” 。	The Chinese call the Yellow River "Mother River."
-4	4.19.1	Lesson	(无论/不管) Q 都	( wúlùn/ bùguǎn) Q dōu	no matter Q	没关系,不用道歉,(无论/不管) 谁都有粗心填错的时候。	méiguānxi, bùyòng dàoqiàn, ( wúlùn/ bùguǎn) shéi dōu yǒu cūxīn tián cuò de shíhou。	It doesn't matter, don't apologize, anyone (lit. no matter who) can make a mistake.
-4	4.19.2	Lesson	V 上	V shàng	get to V	看来今天吃不上羊肉饺子了。	kànlai jīntiān chībushàng yángròu jiǎozi le。	It seems that I don’t get to eat lamb dumplings today.
-4	4.19.3	Lesson	V 出来	V chūlái	V out (an outcome is produced)	有几个选择题,实在想不出来该选哪个,只好随便选一个。	yǒu jǐge xuǎnzétí, shízài xiǎng bù chūlái gāi xuǎn nǎge, zhǐhǎo suíbiàn xuǎn yī gè。	There were a few multiple-choice questions. I really couldn’t think of (lit. think out) which [answer] one to choose, [so I could only] choose one at random.
-4	4.19.4	Lesson	总的来说	zǒngdeláishuō	overall	这个公司总的来说还不错。	zhège gōngsī zǒngdeláishuō hái bùcuò。	Overall, this company is good.
-4	4.19.5	Lesson	在于	zàiyú	is all about	人们常说“生命在于运动”。	rénmen cháng shuō“ shēngmìngzàiyúyùndòng”。	People often say that "life is all about moving/exercising.”
-4	4.20.1	Lesson	V1 着 V1 着 V2了	V1 zhe V1 zhe V2 le	V2’ed while V1-ing	她讲着讲着就笑了。	tā jiǎng zhe jiǎng zhe jiù xiào le。	As she was speaking, she started to laugh.
-4	4.20.2	Lesson	一......就......	yī...... jiù......	as soon as ... then ...	她一回家就看电视。	tā yī huíjiā jiù kàn diànshì。	As soon as she gets home, (then) she watches TV.
-4	4.20.2	Lesson	一......就......	yī...... jiù......	每次只要	儿子小时候一说话就脸红。	érzi xiǎoshíhou yī shuōhuà jiù liǎnhóng。	When [my] son was a child, as soon as he speaks, (then) he blushes.
-4	4.20.3	Lesson	究竟 Q	jiūjìng Q	Q exactly	究竟哪个季节去旅游比较好呢?	jiūjìng nǎge jìjié qù lǚyóu bǐjiào hǎo ne?	Which season exactly is better to travel?
-4	4.20.4	Lesson	V 起(来)	V qǐ( lái)	V up	你先把桌子上的东⻄拿起(来),我擦完之后你再放下来。	nǐ xiān bǎ zhuōzi shàng de dōngxi náqǐ( lái), wǒ cā wán zhīhòu nǐ zài fàng xiàlai。	You pick up the things on the table first, and then you [can] put them down after I clean it.
-4	4.20.4	Lesson	V 起来	V qilai	to start to V	小王又唱起来了。	xiǎo wáng yòu chàng qilai le。	Xiao Wang started singing again.
-4	4.20.4	Lesson	V 起来	V qilai	seems like, sounds like	上海话听起来就像外语一样。	Shànghǎihuà tīngqilai jiù xiàng wàiyǔ yīyàng。	The Shanghai dialect sounds like a foreign language.
-4	4.20.5	Lesson	说起 O	shuōqǐ O	speaking of O	说起吃的东⻄,给我印象最深的是湖南菜。	shuōqǐ chī de dōngxi, gěi wǒ yìnxiàng zuì shēn de shì Húnán cài。	Speaking of food, the one that impressed me the most is Hunan cuisine.
-5	5.01.1	Lesson	如何	rúhé	how	评委叫第一对夫妻说说他俩是如何恩爱的。	píngwěi jiào dìyī duì fūqī shuōshuo tā liǎ shì rúhé ēn'ài de。	The judge called the first couple to talk about how they loved each other.
-5	5.01.1	Lesson	如何	rúhé	how is	“80后”们月收入情况如何?	“80 hòu” men yuèshōurù qíngkuàng rúhé?	How is the monthly income situation with those born in the 80s?
-5	5.01.1	Lesson	怎么,......	zěnme,......	(expression of surprise)	怎么,你不认识我了?!	zěnme, nǐ bù rènshi wǒ le?!	What, you don't know me anymore?!
-5	5.01.2	Lesson	靠	kào	to lean	王老师喜欢靠着桌子讲课。	wáng lǎoshī xǐhuan kào zhe zhuōzi jiǎngkè。	Teacher Wang likes to give her lecture while leaning on the table.
-5	5.01.2	Lesson	靠	kào	beside	我的座位是17号,是靠窗的座位。	wǒ de zuòwèi shì17 hào, shì kàochuāng de zuòwèi。	My seat is No. 17, which is (a seat) by the window.
-5	5.01.2	Lesson	靠	kào	to depend	在家靠父母,出⻔靠朋友。	zài jiā kào fùmǔ, chūmén kào péngyou。	At home [you] relies on [your] parents, [when you] go out [you] rely on [your] friends.
-5	5.01.3	Lesson	居然	jūrán	(See 竟然)	这么简单的题,你居然也不会做?	zhème jiǎndān de tí, nǐ jūrán yě bùhuì zuò?	[For] such a simple question, [you’re telling me that] you don’t know how to do it?
-5	5.02.1	Lesson	以来	yǐlái	since	改革开放以来,中国发生了巨大的变化。	gǎigékāifàng yǐlái, Zhōngguó fāshēng le jùdà de biànhuà。	Since the reform and opening up, China has undergone tremendous changes.
-5	5.02.2	Lesson	临	lín	adjacent to	我想买一套不临街的房子,这样不会太吵。	wǒ xiǎng mǎi yītào bù línjiē de fángzi, zhèyàng bùhuì tài chǎo。	I want to buy a house that is not adjacent to a street, so it won't be too noisy.
-5	5.02.2	Lesson	临	lín	just before	临走那天,父亲从老家赶来送我们。	línzǒu nàtiān, fùqīn cóng lǎojiā gǎnlái sòng wǒmen。	On the day (just before) he left, my father came to us from my hometown.
-5	5.02.3	Lesson	立刻	lìkè	immediately	我们回来时,立刻感受到了家的温暖。	wǒmen huílai shí, lìkè gǎnshòu dàoliǎo jiāde wēnnuǎn。	When we came back, we immediately felt the warmth of home.
-5	5.03.1	Lesson	包括	bāokuò	to include	汉语技能教学包括听、说、读、写四个方面。	Hànyǔ jìnéng jiàoxué bāokuò tīng、 shuō、 dú、 xiě sì gè fāngmiàn。	Chinese language skills teaching includes listening, speaking, reading and writing.
-5	5.03.2	Lesson	各自	gèzì	each by themselves	中场休息时间到了,比赛双方队员各自回场外休息。	zhōngchǎng xiūxi shíjiān dàoliǎo, bǐsài shuāngfāng duìyuán gèzì huí chǎng wài xiūxi。	The intermission time has arrived, and the players on both sides of the game (each by themselves) went back out of the court to rest.
-5	5.03.3	Lesson	勿	wù	do not	非工作人员,请勿入内。	fēi gōngzuòrényuán, qǐng wù rù nèi。	If you’re not a staff member, please do not enter.
-5	5.03.4	Lesson	时刻	shíkè	moment	在最后时刻,他为本队踢进了关键一球。	zài zuìhòu shíkè, tā wéi běn duì tī jìn le guānjiàn yī qiú。	At the last moment, he scored the key goal for the team.
-5	5.03.4	Lesson	时刻,时时刻刻	shíkè, shíshíkèkè	at all times	工作中,他时时刻刻提醒自已: 乘客的安全是最重要的。	gōngzuò zhōng, tā shíshíkèkè tíxǐng zì yǐ: chéngkè de ānquán shì zuì zhòngyào de。	At work, he reminds himself at all times: The safety of passengers is the most important.
-5	5.04.1	Lesson	至今	zhìjīn	to this day	我在北京出生、⻓大,至今还没离开过呢。	wǒ zài Běijīng chūshēng、 zhǎngdà, zhìjīn hái méi líkāi guò ne。	I was born and raised in Beijing and have never left to this day.
-5	5.04.2	Lesson	顶	dǐng	(measure word for hats)	我这顶新帽子怎么样?	wǒ zhè dǐng xīn màozi zěnmeyàng?	How [what do you think of] this new hat of mine?
-5	5.04.2	Lesson	顶	dǐng	the top of	请把手举过头顶。	qǐng bǎshǒu jǔ guòtóu dǐng。	Please raise your hand over (the top of) your head.
-5	5.04.2	Lesson	顶	dǐng	to lift	他能用头顶起20斤重的东⻄。	tā néng yòng tóudǐng qǐ20 jīn zhòng de dōngxi。	He can use his head to lift 20 pounds.
-5	5.04.2	Lesson	顶着	dǐng zhe	against	天气非常寒冷,子路顶着大雪往前走。	tiānqì fēicháng hánlěng, Zǐ Lù dǐng zhe Dàxuě wǎngqián zǒu。	The weather is very cold, and Zilu was trudging ahead against heavy snow.
-5	5.04.3	Lesson	......得很/得不行/得不得了	...... dehěn/ dé bùxíng/ dé bùdéliǎo	very/so/extremely	这个地方这么热闹,孩子们高兴得很/得不行/得不得了。	zhège dìfang zhème rènao, háizimen gāoxìng dehěn/ dé bùxíng/ dé bùdéliǎo。	The place is so lively, the children are very/so/extremely happy.
-5	5.04.4	Lesson	反而	fǎn'ér	actually (opposite to what one expects)	大城市的生活虽然很精彩,但一辈子生活在农村的父母反而会不适应。	dàchéngshì de shēnghuó suīrán hěn jīngcǎi, dàn yībèizi shēnghuó zài nóngcūn de fùmǔ fǎn'ér huìbùhuì shìyìng。	Although the life in a big city is very exciting, [my] parents who have lived in rural areas for a lifetime will actually (opposite to what one expects) find themselves ill- adapted.
-5	5.05.1	Lesson	从而	cóng'ér	consequently	比赛前做好思想准备可以减少运动员的压力,从而取得比赛的成功。	bǐsài qián zuò hǎo sīxiǎng zhǔnbèi kěyǐ jiǎnshǎo yùndòngyuán de yālì, cóng'ér qǔdé bǐsài de chénggōng。	Preparing mentally before the game can reduce the stress on the athletes [and] consequently achieve the success of the game.
-5	5.05.2	Lesson	V 于 N	V yú N	V in N	这家公司成立于1997年。	zhè jiā gōngsī chénglì yú1997 nián。	This company was founded in 1997.
-5	5.05.2	Lesson	V 于 N	V yú N	V to N	李明没办法,只好求助于当经理的老同学王峰。	lǐ míng méibànfǎ, zhǐhǎo qiúzhù yú dāng jīnglǐ de lǎo tóngxué wáng fēng。	Li Ming had no choice but to turn to Wang Feng (for help), the old classmate of the manager.
-5	5.05.2	Lesson	V 于 N	V yú N	V from N	他出身于知识分子家庭。	tā chūshēn yú zhīshifènzǐ jiātíng。	He came from an intellectual family.
-5	5.05.2	Lesson	A 于 N	A yú N	A to N	运动有助于健康。	yùndòng yǒuzhùyú jiànkāng。	Exercise is beneficial to health.
-5	5.05.2	Lesson	A 于 N	A yú N	A from/than N	水生动物不同于陆地动物。	shuǐshēng dòngwù bùtóng yú lùdì dòngwù。	Aquatic creatures are different from terrestrial ones.
-5	5.05.3	Lesson	V 为 (wéi) N	V wéi (wéi) N	V into N	压力也可以变为动力。	yālì yě kěyǐ biànwéi dònglì。	Stress can also be turned into strength.
-5	5.05.3	Lesson	V 为 (wéi) N	V wéi (wéi) N	V as N	在他看来,没有工作的生活就不能称其为生活。	zài tā kànlai, méiyǒu gōngzuò de shēnghuó jiù bùnéng chēng qí wéi shēnghuó。	In his view, life without work cannot be called (as) life.
-5	5.05.4	Lesson	V 起来	V qilai	V up	地下水积蓄起来,越积越多。	dìxiàshuǐ jīxù qilai, yuè jī yuè duō。	The groundwater is store (up) and accumulates.
-5	5.05.4	Lesson	藏起来/躲起来	cáng qilai/ duǒ qilai	V away	刘丽知道自己做得不对,躲起来不敢⻅我。	Liú lì zhīdào zìjǐ zuò dé bùduì, duǒ qilai bù gǎn jiàn wǒ。	Liu Li knows that she is doing something wrong, and she hides [herself] away and does not dare to see me.
-5	5.06.1	Lesson	替	tì	to replace	⻅了外公,请替我向他问好。	jiàn le wàigōng, qǐng tì wǒ xiàng tā wènhǎo。	When you see my grandfather, please say hello to him (on my behalf).
-5	5.06.1	Lesson	替	tì	on behalf of	李阳要去留学了,我们都替他高兴。	lǐ yáng yào qù liúxué le, wǒmen dōu tì tā gāoxìng。	Li Yang is going to study abroad, and we are all happy for him.
-5	5.06.2	Lesson	说不定	shuōbudìng	uncertain	这事儿经理已经同意了,只是出发的时间还说不定。	zhè shìr jīnglǐ yǐjīng tóngyì le, zhǐshì chūfā de shíjiān hái shuōbudìng。	The manager has already agreed, but the time of departure is still uncertain.
-5	5.06.2	Lesson	说不定	shuōbudìng	maybe	别随随便便就说放弃,说不定下次就成功了。	bié suí suíbiàn biàn jiù shuō fàngqì, shuōbudìng xiàcì jiù chénggōng le。	Don't just give up so easily, maybe you will succeed next time.
-5	5.06.3	Lesson	N 似的	N shìde	like N	我不敢相信这是真的,好像做梦似的。	wǒ bù gǎn xiāngxìn zhè shì zhēn de, hǎoxiàng zuòmèng shìde。	I can't believe this is true, it seems like a dream.
-5	5.06.3	Lesson	A 得什么似的	A dé shénme shìde	so A (to an extreme)	他背着重重的电脑包挤地铁,下班回到家累得什么似的。	tā bèi zhuózhòng zhòng de diànnǎo bāo jǐ dìtiě, xiàbān huídào jiā lèi dé shénme shìde。	He squeezed into the [crowded] subway with [his] heavy computer bag, and he was so tired when he got home from work.
-5	5.06.4	Lesson	纷纷 V	fēnfēn V	V in quick succession	要下雨了, 路上的人纷纷往家里跑。	yào xiàyǔ le, lùshang de rén fēnfēn wǎng jiālǐ pǎo。	It’s going to rain, and people on the road are running home (one after another in quick succession).
-5	5.07.1	Lesson	瞎	xiā	blind	一天, 他让士兵们去找一头大象和一些出生时眼晴就瞎了的人回来。	yī tiān, tā ràng shìbīng men qù zhǎo yītóu dàxiàng hé yīxiē chūshēng shí yǎn qíng jiù xiā le de rén huílai。	One day, he asked the soldiers to find an elephant and some people who were blind when they were born.
-5	5.07.1	Lesson	瞎	xiā	thoughtlessly	他会想办法的,你就别替他瞎担心了。	tā huì xiǎng bànfǎ de, nǐ jiù bié tì tā xiā dānxīn le。	He will find a way, you don't (thoughtlessly) worry about him.
-5	5.07.2	Lesson	分别	fēnbié	to separate	分别是暂时的,我们以后一定会再⻅。	fēnbié shì zànshí de, wǒmen yǐhòu yīdìng huì zàijiàn。	The separation is temporary. We will definitely see each other again in the future.
-5	5.07.2	Lesson	分别	fēnbié	difference	我不知道这两种做法有什么分别。	wǒ bù zhīdào zhè liǎng zhǒng zuòfǎ yǒu shénme fēnbié。	I don't know the difference between the two approaches.
-5	5.07.2	Lesson	分别	fēnbié	separately	我分别找两个人打听了这件事,他们的说法都是一样的。	wǒ fēnbié zhǎo liǎng gèrén dǎting le zhè jiàn shì, tāmen de shuōfa dōu shì yīyàng de。	I asked two people (separately) to ask about this, and they all said the same thing.
-5	5.07.2	Lesson	分别	fēnbié	respectively	砂岩和砾岩分别是砂和砾石固结的产物。	shāyán hé lìyán fēnbié shì shā hé lìshí gù jié de chǎnwù。	Sandstone and conglomerate are the consolidated equivalent of sand and gravel, respectively.
-5	5.07.3	Lesson	根	gēn	(measure word)	摸到尾巴的盲人说大象像一根绳子。	mō dào wěiba de mángrén shuō dàxiàng xiàng yī gēn shéngzi。	The blind man who touched the tail said that the elephant is like a rope.
-5	5.07.3	Lesson	根	gēn	root	这棵树的根又粗又⻓。	zhè kē shù de gēn yòu cū yòu cháng。	The root of this tree is thick and long.
-5	5.07.4	Lesson	便	biàn	then	楼上新买了一架钢琴,我们家便多了一些不安静。	lóushàng xīn mǎi le yī jià gāngqín, wǒmen jiā biàn duō le yīxiē bù ānjìng。	A new piano was bought upstairs, and then there were more noise (lit. unquiet) [heard] in our home.
-5	5.08.1	Lesson	倒/反倒	dǎo/ fǎndào	contrary to logic	少年不解地问:“怎么勇敢反倒成为缺点了?”	shàonián bùjiě dì wèn:“ zěnme yǒnggǎn fǎndào chéngwéi quēdiǎn le?”	Puzzled, the teenager asked: "How is it that bravery is a fault now (which is contrary to logic)?”
-5	5.08.1	Lesson	倒	dǎo	despite all	质量倒是挺好,就是价格太贵了。	zhìliàng dàoshi tǐnghǎo, jiùshì jiàgé tài guì le。	(Despite all) the quality is (actually) pretty good, it’s just that the price is too expensive.
-5	5.08.1	Lesson	倒	dǎo	for crying out loud	你倒是说说看,这件事你不负责谁负责?	nǐ dàoshi shuōshuo kàn, zhè jiàn shì nǐ bù fùzé shéi fùzé?	Now you tell us, for crying out loud, if you’re not responsible for this, then who is?
-5	5.08.2	Lesson	V 来 V 去	V lái V qù	V around	小狗追着自己的尾巴, 在草地上跑来跑去。	xiǎogǒu zhuī zhe zìjǐ de wěiba, zài cǎo dìshang pǎo lái pǎo qù。	The dog chased his tail and ran around on the grass.
-5	5.08.3	Lesson	要不/不然/要不然	yàobù/ bùrán/ yàobùrán	otherwise	还好碰⻅你了,要不/不然/要不然我今天肯定要迟到了。	háihǎo pèngjiàn nǐ le, yàobù/ bùrán/ yàobùrán wǒ jīntiān kěndìng yào chí dàoliǎo。	Fortunately, I ran into you, otherwise I must have been late today.
-5	5.08.3	Lesson	要不/不然/要不然	yàobù/ bùrán/ yàobùrán	why not try	今天太晚了,要不/不然/要不然你明天再走吧。	jīntiān tài wǎn le, yàobù/ bùrán/ yàobùrán nǐ míngtiān zài zǒu ba。	It’s too late today, why don’t (you) leave tomorrow instead?
-5	5.08.4	Lesson	彼此 V	bǐcǐ V	each other	好朋友应该彼此帮助。	hǎopéngyou yīnggāi bǐcǐ bāngzhù。	Good friends should help each other.
-5	5.08.4	Lesson	彼此	bǐcǐ	(pronoun for 2 people)	我们彼此的爱好相同。	wǒmen bǐcǐ de àihào xiāngtóng。	We (us two) have the same hobbies.
-5	5.08.4	Lesson	彼此彼此	bǐcǐbǐcǐ	about the same	咱们俩彼此彼此, 我画得比你好不了多少。	zánmen liǎ bǐcǐbǐcǐ, wǒ huà dé bǐ nǐhǎo bùliǎo duōshao。	We (the two of us) are pretty much the same, I can't paint much better than you.
-5	5.09.1	Lesson	算	suàn	counts as	这钱就算我借给你的,将来你有了的时候再还我。	zhè qián jiùsuàn wǒ jiègěi nǐ de, jiānglái nǐ yǒule de shíhou zài hái wǒ。	Let’s just say that the money is loaned to you, you can pay me back when you have [more money].
-5	5.09.1	Lesson	V 了/掉 算了	V le/ diào suànle	might as well V	不就是一个空瓶子吗?扔掉算了。	bù jiùshì yī gè kōng píngzi ma? rēngdiào suànle。	Isn't it just an empty bottle? Might as well throw it away.
-5	5.09.2	Lesson	作为 N	zuòwéi N	as N	作为大作家、大学问家,鲁迅对吃很讲究。	zuòwéi dà zuòjiā、 dàxué wèn jiā, Lǔ Xùn duì chī hěn jiǎngjiu。	As a great writer and a great intellectual, Lu Xun is very particular about eating.
-5	5.09.3	Lesson	曾经	céngjīng	once	孔子曾经带着学生周游各国14年,传播他的思想。	Kǒngzǐ céngjīng dài zhe xuésheng zhōuyóu gèguó14 nián, chuánbō tā de sīxiǎng。	Confucius once took students around the country for 14 years, spreading his thoughts.
-5	5.10.1	Lesson	毕竟	bìjìng	after all	虽然我们遇到了很多困难,但毕竟完成了任务。	suīrán wǒmen yù dàoliǎo hěn duō kùnnan, dàn bìjìng wánchéng le rènwu。	Although we have encountered a lot of difficulties, we have completed the task after all.
-5	5.10.2	Lesson	逐渐	zhújiàn	gradually	⻝物越来越少,老人不得不逐渐限制猴子的⻝量。	shíwù yuèláiyuè shǎo, lǎorén bùdébù zhújiàn xiànzhì hóuzi de shíliàng。	With less and less food, the elderly have to gradually limit the amount of food they eat.
-5	5.10.3	Lesson	或许	huòxǔ	maybe	虽然以前她不支持你,但或许这次会有变化。	suīrán yǐqián tā bù zhīchí nǐ, dàn huòxǔ zhè cì huì yǒu biànhuà。	Although she did not support you before, maybe this time things will change.
-5	5.11.1	Lesson	V 过来	V guòlái	V and recover	过了半天,脑子才清醒过来。	guò le bàntiān, nǎozi cái qīngxǐng guòlái。	My head cleared up only after a long time,
-5	5.11.1	Lesson	V 得过来 / V 不过来	V dé guòlái / V bùguò lái	can finish V / cannot finish V	天上的星星那么多,谁数得过来呀?	tiānshàng de xīngxing nàme duō, shéi shǔ dé guòlái ya?	There are so many stars in the sky, who can count them (out)?
-5	5.11.2	Lesson	所	suǒ	(measure word for institutions)	他来自北京的一所大学。	tā láizì Běijīng de yī suǒ dàxué。	He is from a university in Beijing.
-5	5.11.2	Lesson	S + (所) + V + 的	S + ( suǒ) + V + de	what S V	山水画(所)表现的是人与自然的关系。	shānshuǐhuà( suǒ) biǎoxiàn de shì rén yǔ zìrán de guānxi。	What the landscape painting shows is the relationship between man and nature.
-5	5.11.2	Lesson	有所 V	yǒusuǒ V	has/have V’ed	随着年龄的增大,女性的职场幸福感有所提高。	suízhe niánlíng de zēngdà, nǚxìng de zhíchǎng xìngfú gǎn yǒusuǒ tígāo。	As [their] age increases, women’s happiness at work has increased.
-5	5.11.2	Lesson	无所 V	wú suǒ V	have nothing to V	你要是坚持真理就可以无所畏惧。	nǐ yàoshi jiānchí zhēnlǐ jiù kěyǐ wú suǒ wèijù。	If you stick to the truth, you've nothing to fear.
-5	5.11.3	Lesson	与 N 相当	yǔ N xiāngdāng	equivalent to N	开⻋打电话的人的反应速度与醉酒者相当。	kāichē dǎdiànhuà de rén de fǎnyìng sùdù yǔ zuìjiǔ zhě xiāngdāng。	The reaction speed of the person who calls while driving is equivalent to a drunk.
-5	5.11.3	Lesson	相当于 N	xiāngdāngyú N	equivalent to N	这种⻦一天所⻝的害虫相当于自己的体重。	zhèzhǒng niǎo yī tiān suǒ shí de hàichóng xiāngdāngyú zìjǐ de tǐzhòng。	The pests that this bird eats a day are equivalent to its own weight.
-5	5.11.3	Lesson	相当	xiāngdāng	quite	菜的味道好极了,服务也周到,我相当满意。	cài de wèidao hǎo jíle, fúwù yě zhōudào, wǒ xiāngdāng mǎnyì。	The dish is very delicious, the service is also thoughtful, I am quite satisfied.
-5	5.11.3	Lesson	相当	xiāngdāng	considerable	相当一部分人会以收入多少作为幸福的标准。	xiāngdāng yībùfèn rén huì yǐ shōurù duōshao zuòwéi xìngfú de biāozhǔn。	A considerable number of people will regard their income as a standard of happiness.
-5	5.11.4	Lesson	数 (shǔ)	shǔ (shǔ)	to count	我大概数了一下,⻋上有32个学生。	wǒ dàgài shǔ le yīxià, chē shàng yǒu32 gè xuésheng。	I roughly counted it, there are 32 students in the vehicle.
-5	5.11.4	Lesson	数 (shǔ)	shǔ (shǔ)	to be reckoned as	要说我们班跑得最快的,那就数李阳了。	yàoshuō wǒmen bān pǎo dé zuì kuài de, nà jiù shǔ lǐ yáng le。	If we were to discuss who our class runs the fastest, then it’s no other than Li Yang.
-5	5.11.4	Lesson	数 (shù)	shǔ (shù)	several	这里夏季的雷阵雨一般可持续数小时或者更久的时间。	zhèlǐ xiàjì de léizhènyǔ yībān kěchíxù shùxiǎoshí huòzhě gèng jiǔ de shíjiān。	The thunderstorms in summer here generally last for several hours or longer.
-5	5.12.1	Lesson	以及	yǐjí	and	学校的领导、教师以及一些学生代表观看了演出。	xuéxiào de lǐngdǎo、 jiàoshī yǐjí yīxiē xuésheng dàibiǎo guānkàn le yǎnchū。	School leaders, teachers, and some student representatives watched the show.
-5	5.12.2	Lesson	程度	chéngdù	degree	问题已经发展到了十分严重的程度。	wèntí yǐjīng fāzhǎn dàoliǎo shífēn yánzhòng de chéngdù。	The problem has grown to a very serious degree.
-5	5.13.1	Lesson	(更)何况	( gèng) hékuàng	let alone	连运动员都不满意,更何况看比赛的球迷呢?	lián yùndòngyuán dōu bùmǎnyì, gèng hékuàng kàn bǐsài de qiúmí ne?	Even the athletes are not satisfied, let alone the fans watching the game?
-5	5.13.2	Lesson	何必	hébì	What for? Why do you have to...?	你何必亲自送一趟呢?叫个快递不就行了?	nǐ hébì qīnzì sòng yī tàng ne? jiào gè kuàidì bù jiù xíng le?	Why do you have to deliver it yourself? Calling a courier is not enough?
-5	5.13.3	Lesson	多亏	duōkuī	thanks to	多亏了他这句话,人们如梦初醒。	duōkuī le tā zhè jù huà, rénmen rú mèng chū xǐng。	Thanks to his words, people wake up like a dream.
-5	5.14.1	Lesson	所谓	suǒwèi	so-called	他所谓的“新闻”, 其实我们早就知道了!	tā suǒwèi de“ xīnwén”, qíshí wǒmen zǎojiù zhīdàole!	His so-called "news", in fact, we already know!
-5	5.14.2	Lesson	N 则 V/A	N zé V/A	whereas N V	他高中毕业以后出国留学了,而我则一直留在国内。	tā gāozhōng bìyè yǐhòu chūguó liúxué le, ér wǒ zé yīzhí liú zài guónèi。	After graduating from high school, he went abroad to study, whereas I stayed at home.
-5	5.14.2	Lesson	......则......	...... zé......	if... then...	北京的冬天,有⻛则寒,无⻛则暖。	Běijīng de dōngtiān, yǒufēng zé hán, wú fēng zé nuǎn。	Beijing in the winter, if it’s windy then it’s cold, and if not then it’s warm.
-5	5.14.2	Lesson	# 则	# zé	(measure word for stories)	今天的报纸上有一则非常重要的新闻。	jīntiān de bàozhǐ shàng yǒu yīzé fēicháng zhòngyào de xīnwén。	There is a very important news in today's newspaper.
-5	5.14.3	Lesson	为 S 所 V	wéi S suǒ V	is V’ed by S	有了科学,大自然就可以更好地为人所用。	yǒule kēxué, dàzìrán jiù kěyǐ gèng hǎo dì wéirén suǒ yòng。	With science, nature can be better used by mankind.
-5	5.14.4	Lesson	V 起	V qǐ	V up	拉起手,我们就是好朋友。	lā qǐ shǒu, wǒmen jiùshì hǎopéngyou。	Joining (lit. grab/pull up) our hands, we are good friends.
-5	5.15.1	Lesson	V 得过	V dé guò	can V and overcome	跟别人谈论起军事来,没有人说得过他。	gēn biéren tánlùn qǐ jūnshì lái, méiyǒu rén shuō dé guò tā。	Talking to others about military affairs, no one can win arguments (lit. talk) over him.
-5	5.15.2	Lesson	迟早	chízǎo	sooner or later	随着网络技术的发展,这些问题迟早都会得到解决。	suízhe wǎngluòjìshù de fāzhǎn, zhèxiē wèntí chízǎo dūhuì dédào jiějué。	With the development of network technology, these problems will be solved sooner or later.
-5	5.15.3	Lesson	再三	zàisān	repeatedly	赵括的母亲再三阻止赵王任命儿子为大将。	Zhào Kuò de mǔqīn zàisān zǔzhǐ zhào wáng rènmìng érzi wéi dàjiàng。	Zhao Kuo’s mother repeatedly prevented Zhao Wang from appointing his son as a general.
-5	5.16.1	Lesson	即	jí	that is	“旦”是象形字,即太阳从地平线上升起。	“ dàn” shì xiàngxíngzì, jí tàiyang cóng dì píng xiànshàng shēngqǐ。	“旦” is a pictograph, that is, the sun rising from the horizon.
-5	5.16.1	Lesson	......即......	...... jí......	if... then...	不懂即问是他最大的优点,也是他成功的主要原因。	bù dǒng jí wèn shì tā zuì dà de yōudiǎn, yě shì tā chénggōng de zhǔyào yuányīn。	If he doesn’t understand something, (then) he’ll just ask. This is his greatest strength, but also the main reason for his success.
-5	5.16.2	Lesson	个别 V	gèbié V	individually V, separately V	他经常采取个别谈话的方式了解情况和解决问题。	tā jīngcháng cǎiqǔ gèbié tánhuà de fāngshì liǎojiě qíngkuàng hé jiějué wèntí。	He often uses individual conversations to understand the situation and solve problems.
-5	5.16.2	Lesson	个别 N	gèbié N	only a few N (as an exception)	除了个别人以外,多数人体重的增加会从周六开始。	chúle gè biéren yǐwài, duōshù rén tǐzhòng de zēngjiā huì cóng Zhōuliù kāishǐ。	Except for a few individual [persons], the weight gain of most people starts on Saturday.
-5	5.16.3	Lesson	非	fēi	to insist on	他非要离婚,我们谁拦也拦不住。	tā fēiyào líhūn, wǒmen shéi lán yě lán bùzhù。	He insists on divorcing, and we can’t stop it.
-5	5.16.3	Lesson	非	fēi	not, un-	出现非正常情况时请不要紧张。	chūxiàn fēizhèngcháng qíngkuàng shí qǐng bùyào jǐnzhāng。	Please do not be nervous when emergencies (lit. abnormal conditions) occur.
-5	5.16.3	Lesson	并非	bìngfēi	not	成功有时候并非想象中那么难。	chénggōng yǒushíhou bìngfēi xiǎngxiàng zhōng nàme nán。	Success is sometimes not as difficult as it might seem.
-5	5.17.1	Lesson	以	yǐ	(see 4.14.2 “以”)	-	-	-
-5	5.17.2	Lesson	平常	píngcháng	ordinary	对小王来说,今天是一个不平常的日子。	duì xiǎo wáng láishuō, jīntiān shì yī gè bùpíngcháng de rìzi。	For Xiao Wang, today is an extraordinary day.
-5	5.17.2	Lesson	平常	píngcháng	usually	他平常总是来得很早,今天却迟到了。	tā píngcháng zǒngshì lái dehěn zǎo, jīntiān què chí dàoliǎo。	He usually comes very early, but he is late today.
-5	5.17.3	Lesson	宁可	nìngkě	would rather	作为母亲,她宁可自已累一点儿,也不想委屈了孩子。	zuòwéi mǔqīn, tā nìngkě zì yǐ lèi yīdiǎnr, yě bùxiǎng wěiqu le háizi。	As a mother, she would rather be tired of herself and would not want to wrong her child.
-5	5.18.1	Lesson	极其	jíqí	extremely	在中国,餐桌上放一把刀是极其少⻅的现象。	zài Zhōngguó, cānzhuō shàng fàng yī bǎ dāo shì jíqí shǎojiàn de xiànxiàng。	In China, putting a knife on the table is an extremely rare phenomenon.
-5	5.18.2	Lesson	其余	qíyú	the rest	怎么只有你们两个人?其余的同学呢?	zěnme zhǐyǒu nǐmen liǎng gèrén? qíyú de tóngxué ne?	How come you two people? What about the rest of the classmates?
-5	5.18.3	Lesson	(由此) 可⻅	( yóucǐ) kějiàn	This shows that	由此可⻅,成功是需要努力的。	yóucǐkějiàn, chénggōng shì xūyào nǔlì de。	This shows that success requires hard work.
-5	5.19.1	Lesson	N 般	N bān	like N	她的脸上露出了阳光般的笑容。	tā de liǎn shàng lùchū le yángguāng bān de xiàoróng。	Her face showed a sunny (lit. like sunlight) smile.
-5	5.19.2	Lesson	闻	wén	to smell	他把壶盖儿打开,闻了闻,原来是酒。	tā bǎ hú gàir dǎkāi, wén le wén, yuánlái shì jiǔ。	He opened the lid of the pot and smelled it. It turned out to be alcohol.
-5	5.19.2	Lesson	闻	wén	to hear	百闻不如一⻅。	bǎiwénbùrúyījiàn。	Seeing is believing. (Lit. hearing about something 100 times is not as good as seeing it once.)
-5	5.19.3	Lesson	趁	chèn	while (an opportunity exists)	趁电影还没开始,我去买两瓶矿泉水。	chèn diànyǐng hái méi kāishǐ, wǒ qù mǎi liǎng píng kuàngquánshuǐ。	The movie hasn’t started, I’ll make use of the opportunity and get two bottles of mineral water.
-5	5.20.1	Lesson	V 不起	V bù qǐ	cannot	他家里很穷,买不起灯,一到晚上就不能读书。	tā jiālǐ hěn qióng, mǎibuqǐ dēng, yī dào wǎnshang jiù bùnéng dúshū。	His family is very poor and can't afford a lamp, [so he] can’t read at night.
-5	5.20.1	Lesson	V 得起	V dé qǐ	can stand/tolerate	经得起时间考验的朋友才算是真正的朋友。	jīngdeqǐ shíjiān kǎoyàn de péngyou cái suànshì zhēnzhèng de péngyou。	A friend who can stand the test of time is a true friend.
-5	5.20.2	Lesson	支	zhī	to prop up, to support	他的两只手放在桌上,支着脑袋,想着事情。	tā de liǎng zhǐ shǒu fàng zài zhuō shàng, zhī zhe nǎodài, xiǎng zhe shìqing。	His two hands were on the table, propping up his head, and he thought about things.
-5	5.20.2	Lesson	支	zhī	(measure word for guns, songs, or armies)	给他十支枪,他就能拉起一支军队来。	gěi tā shí zhī qiāng, tā jiù néng lā qǐ yī zhī jūnduì lái。	Give him ten guns and he can raise an army.
-5	5.20.3	Lesson	凭	píng	to reply on	干工作不能光凭经验,还要有创新。	gàn gōngzuò bùnéng guāng píng jīngyàn, hái yàoyǒu chuàngxīn。	When we work, we can’t just rely on experience, we also need to innovate.
-5	5.21.1	Lesson	硬 V	yìng V	by brute force	虽然中药有点儿苦,但他还是硬喝下去了。	suīrán Zhōngyào yǒudiǎnr kǔ, dàn tā háishi yìng hē xiàqù le。	Although the Chinese medicine is a bit bitter, he still bit the bullet and drank it.
-5	5.21.1	Lesson	硬 V	yìng V	to insist on V-ing	我不让他去,他硬要去。	wǒ bù ràng tā qù, tā yìngyào qù。	I won’t let him go, he just insists on going.
-5	5.21.2	Lesson	偶然的	ǒurán de	accidental (opportunity)	那是一次偶然的相遇。	nàshi yīcì ǒurán de xiāngyù。	It was an accidental encounter.
-5	5.21.2	Lesson	偶然 V	ǒurán V	occasionally	她专心地织着毛衣,偶然也会抬眼看一下墙上的挂钟。	tā zhuānxīn dì zhī zhe máoyī, ǒurán yě huì tái yǎnkàn yīxià qiáng shàng de guàzhōng。	She focused on knitting a sweater, and occasionally glances at the clock on the wall.
-5	5.21.3	Lesson	尽快 V	jǐnkuài V	as soon as possible	新产品出了点儿问题,你和严经理尽快商量一下这事。	xīnchǎnpǐn chū le diǎnr wèntí, nǐ hé yán jīnglǐ jǐnkuài shāngliang yīxià zhè shì。	The new product has some problems. You should discuss with Manager Yan as soon as you can.
-5	5.22.1	Lesson	一旦 V	yīdàn V	once (something happens)	女人一旦做了母亲,就变得矛盾了。	nǚrén yīdàn zuò le mǔqīn, jiù biànde máodùn le。	Once a woman becomes a mother, she becomes torn (by conflicting [emotions])
-5	5.22.2	Lesson	难免	nánmiǎn	inevitable	刚开始工作,这样的错误是难免的。	gāng kāishǐ gōngzuò, zhèyàng de cuòwù shì nánmiǎn de。	At the beginning of work, such mistakes are inevitable.
-5	5.22.3	Lesson	自从 TIME	zìcóng TIME	since TIME	自从我到北京以后,身体越来越好了。	zìcóng wǒ dào Běijīng yǐhòu, shēntǐ yuèláiyuè hǎole。	Since I arrived in Beijing, my body has gotten better and better.
-5	5.23.1	Lesson	一致	yīzhì	in agreement	他们的意⻅不一致。	tāmen de yìjiàn bù yīzhì。	Their opinions do not agree.
-5	5.23.1	Lesson	一致 V	yīzhì V	unanimously	专家们一致认为这是一种成功的产品。	zhuānjiā men yīzhì rènwéi zhè shì yīzhǒng chénggōng de chǎnpǐn。	Experts agree (lit. unanimously think) that this is a successful product.
-5	5.23.2	Lesson	某 (M) N	mǒu (M) N	certain	进行某(个)方面的训练,就可以在那方面的能力提高。	jìnxíng mǒu( gè) fāngmiàn de xùnliàn, jiù kěyǐ zài nà fāngmiàn de nénglì tígāo。	If you receiving training in a certain discipline (lit. aspect), you will be able to improve your ability in that discipline.
-5	5.23.2	Lesson	某某	mǒumǒu	so-and-so	在墙上写“某某到此一游”的行为是不文明的。	zài qiáng shàng xiě“ mǒumǒu dàocǐyīyóu” de xíngwéi shì bù wénmíng de。	It is not civil to write “so-and-so visited here” on the wall.
-5	5.23.2	Lesson	name 某/某某	name mǒu/ mǒumǒu	placeholder for a name	公司业务员李某/李某某闻之大喜。	gōngsī yèwùyuán lǐ mǒu/ lǐ mǒumǒu wén zhī dàxǐ。	Company salesman Li (So-and-so) heard the big joy.
-5	5.23.3	Lesson	幸亏......	xìngkuī......	thankfully...	幸亏你提醒了我,我今天就去报名。	xìngkuī nǐ tíxǐng le wǒ, wǒ jīntiān jiù qù bàomíng。	Thankfully you reminded me. I am going to sign up today.
-5	5.24.1	Lesson	行动	xíngdòng	activity, action	我们应该勇敢面对困难,迅速采取行动。	wǒmen yīnggāi yǒnggǎn miànduì kùnnan, xùnsù cǎiqǔxíngdòng。	We should meet difficulties with courage and act quickly.
-5	5.24.1	Lesson	行动	xíngdòng	move around	他运动时受伤了,行动不便。	tā yùndòng shí shòushāng le, xíngdòngbùbiàn。	When he was doing sports he injured his feet, so it’s hard for him to move around.
-5	5.24.1	Lesson	行动	xíngdòng	act	有些⻦类喜欢单独行动。	yǒuxiē niǎolèi xǐhuan dāndú xíngdòng。	Some birds like to act alone.
-5	5.24.2	Lesson	义务	yìwù	obligation	建设家乡,人人有责,我们也要承担这个义务。	jiànshè jiāxiāng, rénrényǒuzé, wǒmen yě yào chéngdān zhège yìwù。	Everyone has the responsibility of building his/her hometown, and we should also take up this obligation.
-5	5.24.2	Lesson	义务	yìwù	compulsory	我们每个学期都要至少参加三次义务劳动。	wǒmen měi gè xuéqī dōu yào zhìshǎo cānjiā sāncì yìwù láodòng。	We must participate in at least three compulsory labor per semester.
-5	5.25.1	Lesson	朝	cháo	toward	我仿佛看到胜利正朝我们走来。	wǒ fǎngfú kàn dào shènglì zhèng cháo wǒmen zǒu lái。	I seem to see victory coming towards us.
-5	5.25.1	Lesson	朝	cháo	to face toward	我们学校的正⻔坐⻄朝东。	wǒmen xuéxiào de zhèngmén zuò xī cháo dōng。	The main entrance of our school is situated in the west and oriented toward the east.
-5	5.25.2	Lesson	简直	jiǎnzhí	practically, in essence	船⻓简直是疯了!	chuánzhǎng jiǎnzhí shì fēng le!	The captain is practically mad!
-5	5.26.1	Lesson	来	lái	over	他几乎每天都能钓到5斤来重的大⻥。	tā jīhū měitiān dōu néng diào dào5 jīn lái zhòng de dà yú。	He can catch over 5 pounds (weight) of fish almost every day.
-5	5.26.1	Lesson	一来(是)......二来(是)......	yīlái( shì)...... èrlái( shì)......	First... secondly...	我到这里看看大家,一(来)是给大家送水果,二(来)是看看大家过节还有什么难处。	wǒ dào zhèlǐ kànkan dàjiā, yī( lái) shì gěi dàjiā sòng shuǐguǒ, èr( lái) shì kànkan dàjiā guòjié háiyǒu shénme nánchu。	I am here to see everyone, one [reason] is to bring fruit to everyone, another [reason] is to see if anyone has any difficulties over the holidays.
-5	5.26.2	Lesson	至于	zhìyú	as for	我们决定明年结婚,至于具体时间还要再商量。	wǒmen juédìng míngnián jiéhūn, zhìyú jùtǐ shíjiān hái yào zài shāngliang。	We decided to get married next year. As for the specific time, we’ll have to discuss later.
-5	5.26.2	Lesson	至于	zhìyú	go so far as	他不至于撒谎。	tā bùzhìyú sāhuǎng。	He won’t go so far as to tell a lie.
-5	5.26.3	Lesson	总算	zǒngsuàn	finally	经过沟通,大导演总算搞明白了。	jīngguò gōutōng, dà dǎoyǎn zǒngsuàn gǎo míngbai le。	After communicating, the principal director has finally figured it out.
-5	5.26.3	Lesson	总算	zǒngsuàn	finally	虽然这家宾馆不太好,但总算有个睡觉的地方了。	suīrán zhè jiā bīnguǎn bùtàihǎo, dàn zǒngsuàn yǒu gè shuìjiào de dìfang le。	Although this hotel is not very good, there is finally a place to sleep.
-5	5.27.1	Lesson	V 下来	V xiàlai	V down	你的论文大概什么时候发表?定下来了吗?	nǐ de lùnwén dàgài shénmeshíhou fābiǎo? dìng xiàlai le ma?	When will your paper be published? Have you decided (lit. decided down)?
-5	5.27.2	Lesson	舍得	shěde	willing (to to let go)	把你最喜欢的玩具送给小朋友,你舍得吗?	bǎ nǐ zuì xǐhuan de wánjù sònggěi xiǎopéngyǒu, nǐ shěde ma?	Give your favorite toys to children, are you willing (to let go)?
-5	5.27.2	Lesson	舍不得	shěbude	unwilling (to to let go)	有些人舍不得把钱花在有意思的事情上。	yǒuxiērén shěbude bǎ qián huā zài yǒuyìsi de shìqing shàng。	Some people are reluctant to spend money on fun things.
-5	5.28.1	Lesson	从此	cóngcǐ	since then	从此李白刻苦用功,最后成了一位伟大的诗人。	cóngcǐ Lǐ Bái kèkǔ yònggōng, zuìhòu chéngle yī wèi wěidà de shīrén。	Since then, Li Bai has worked hard and finally became a great poet.
-5	5.28.2	Lesson	假设......	jiǎshè......	suppose ...	假设你的钱用完了呢?你该怎么办呢?	jiǎshè nǐ de qián yòng wánle ne? nǐ gāi zěnmebàn ne?	Suppose your money is running out? What would you do?
-5	5.28.2	Lesson	假设	jiǎshè	supposition	您当年的假设已经被证明是对的。	nín dāngnián de jiǎshè yǐjīng bèi zhèngmíng shì duì de。	Your assumptions for the year have been proven to be correct.
-5	5.28.3	Lesson	堆	duī	a pile, a heap	工厂旁边有一个建筑材料堆。	gōngchǎng pángbiān yǒu yī gè jiànzhù cáiliào duī。	There is a pile of building materials next to the factory.
-5	5.28.3	Lesson	堆	duī	to pile, to heap	这些零件怎么都堆在这儿啊?	zhèxiē língjiàn zěnme dōu duī zài zhèr ā?	How are these parts piled up here?
-5	5.29.1	Lesson	不如 N A	bùrú N A	not as A as N	三家的营业额加起来还不如他一家高。	sān jiāde yíngyè'é jiā qilai háibùrú tā yījiā gāo。	The turnover of the three companies is not as high as his family.
-5	5.29.1	Lesson	(与其)......不如......	( yǔqí)...... bùrú......	rather than... it’s better to	与其待在家里,不如去外边走走。	yǔqí dài zài jiālǐ, bùrú qù wàibian zǒu zǒu。	Instead of staying at home, it is better to go outside.
-5	5.29.2	Lesson	干脆 V	gāncuì V	simply, quick and dirty	许多亲朋好友建议他干脆把另三家书店挤垮。	xǔduō qīnpénghǎoyǒu jiànyì tā gāncuì bǎ lìng sān jiā shūdiàn jǐkuǎ。	Many relatives and friends suggested that he simply “squeeze out” the other three bookstores, [quick and dirty]. [That its, drive them out of their business.]
-5	5.29.2	Lesson	干脆	gāncuì	decisive	我求他帮忙,他答应得很干脆。	wǒ qiú tā bāngmáng, tā dāying dehěn gāncuì。	I asked him for help, and he readily agreed.
-5	5.29.3	Lesson	万一	wànyī	in the unlikely case where	如果鸡蛋都放在一个篮子里,万一不小心就有可能全部打碎。	rúguǒ jīdàn dōu fàng zài yī gè lánzi lǐ, wànyī bù xiǎoxīn jiù yǒukěnéng quánbù dǎsuì。	If all [your] eggs are placed in one basket, should an accident happen they would all be crushed.
-5	5.29.3	Lesson	万一	wànyī	unlikely case, mishap	不怕一万,就怕万一。	bùpà yī wàn, jiù pà wànyī。	We’re not afraid of the usual, just the unexpected mishap.
-5	5.30.1	Lesson	无意中/无意地	wúyìzhōng/ wúyì dì	accidentally	她在收拾花园时,无意中/无意地找到了这只耳环。	tā zài shōushi huāyuán shí, wúyìzhōng/ wúyì dì zhǎo dàoliǎo zhè zhǐ ěrhuán。	When she was cleaning up the garden, she accidentally found this earring.
-5	5.30.1	Lesson	无意	wúyì	no intention to	他无意伤害任何人。	tā wúyì shānghài rènhé rén。	He has no intention to hurt anyone.
-5	5.30.2	Lesson	有利	yǒulì	to be beneficial	适度的压力有利于我们保持良好的状态。	shìdù de yālì yǒulì yú wǒmen bǎochí liánghǎo de zhuàngtài。	Moderate pressure helps us stay in good shape.
-5	5.30.3	Lesson	的确	díquè	indeed	他的确是我所教过的学生中最聪明的。	tā díquè shì wǒ suǒ jiāo guò de xuésheng zhōng zuì cōngming de。	He is indeed the smartest of the students I have taught.
-5	5.31.1	Lesson	嗯	èn	Yep	A:吃了吗?B:嗯,吃了。	A: chī le ma?B: èn, chī le。	A: Have you eaten? B: Yep, I did.
-5	5.31.1	Lesson	嗯?	èn?	Huh?	嗯?难道是我记错了?	èn? nándào shì wǒ jì cuò le?	Hmm... Is it that I remember correctly?
-5	5.31.1	Lesson	嗯!	èn!	Man...!	嗯!你怎么还没走啊?	èn! nǐ zěnme hái méi zǒu ā?	(Man...) Why haven't you left yet?
-5	5.31.2	Lesson	轻易地 V	qīngyì dì V	easily	他学什么都可以很轻易地记住。	tā xué shénme dōu kěyǐ hěn qīngyì dì jìzhu。	What he can learn can be easily remembered.
-5	5.31.2	Lesson	轻易 V	qīngyì V	frivolously	他从不轻易决定,决定了就不轻易转变。	tā cóngbù qīngyì juédìng, juédìng le jiù bù qīngyì zhuǎnbiàn。	He never decided easily, and he decided not to change easily.
-5	5.32.1	Lesson	密切	mìqiè	closely	污染和我们的日常生活密切相关。	wūrǎn hé wǒmen de rìcháng shēnghuó mìqièxiāngguān。	Pollution is closely related to our daily lives.
-5	5.32.1	Lesson	密切	mìqiè	close (in relationship)	从此,两人来往比先前密切了。	cóngcǐ, liǎng rén láiwǎng bǐ xiānqián mìqiè le。	Since then, the two have been closer than [ever] before.
-5	5.32.1	Lesson	密切	mìqiè	to strengthen	这条铁路大大密切了⻄南地区与首都的联系。	zhè tiáo tiělù dàdà mìqiè le xīnán dìqū yǔ shǒudū de liánxì。	This railway has greatly strengthened the connection between the southwest and the capital.
-5	5.32.2	Lesson	尽量 (jǐnliàng)	jǐnliàng (jǐnliàng)	as ... as possible	尽量多骑自行⻋,多选择公共交通。	jǐnliàng duō qí zìxíngchē, duō xuǎnzé gōnggòngjiāotōng。	Try to cycle as much as possible, and choose [to use] public transportation as much as possible.
-5	5.32.3	Lesson	逐步	zhúbù	step by step	调整能源消费结构,逐步向可再生能源转变。	tiáozhěng néngyuán xiāofèi jiégòu, zhúbù xiàng kězàishēng néngyuán zhuǎnbiàn。	Adjust energy consumption structure and gradually shift to renewable energy.
-5	5.33.1	Lesson	照常	zhàocháng	as usual	虽然战争临近,但这里的日常生活,一切照常。	suīrán zhànzhēng línjìn, dàn zhèlǐ de rìcháng shēnghuó, yīqiè zhàocháng。	Although the war is approaching, everyday life here is as usual.
-5	5.33.2	Lesson	难怪/怪不得	nánguài/ guàibude	no wonder	你的抽屉真乱,难怪/怪不得总是找不到东⻄。	nǐ de chōuti zhēn luàn, nánguài/ guàibude zǒngshì zhǎobudào dōngxi。	Your drawer is really messy, no wonder you can never find [your] things.
-5	5.33.2	Lesson	难怪/怪不得	nánguài/ guàibude	understandable	他从来不操心孩子的事。这也难怪/怪不得,他那么忙,哪儿有时间啊。	tā cóngláibù cāoxīn háizi de shì。 zhè yě nánguài/ guàibude, tā nàme máng, nǎr yǒu shíjiān ā。	He never concerns [himself] with his children’s problems (lit. matters). But that’s no surprise. He’s so busy, how could he find the time?
-5	5.33.3	Lesson	与其......(倒)不如......	yǔqí......( dǎo) bùrú......	Instead of... it’s better to...	与其堵在路上,倒不如改乘公交出行。	yǔqí dǔ zài lùshang, dǎo bùrú gǎi chéng gōngjiāo chūxíng。	Instead of being stuck on the road, it would be better to use public transit instead.
-5	5.34.1	Lesson	总之	zǒngzhī	In short	我想去上海、南京,杭州......总之想去南方转转。	wǒ xiǎng qù Shàng Hǎi、 Nánjīng, Hángzhōu...... zǒngzhī xiǎng qù nánfāng zhuànzhuan。	I want to go to Shanghai, Nanjing, Hangzhou... In short, I want to go south.
-5	5.34.2	Lesson	V 过	V guò	V away	他转过身,一句话也不说。	tā zhuàn guò shēn, yījùhuà yě bù shuō。	He turned (his body) away, and didn’t say a word.
-5	5.34.2	Lesson	V 过	V guò	V over, V by	短短的几分钟里,我的脑子里闪过了很多想法。	duǎn duǎn de jǐ fēnzhōng lǐ, wǒ de nǎozi lǐ shǎnguò le hěn duō xiǎngfǎ。	In as little as a few minutes, many thoughts flashed by my mind.
-5	5.34.3	Lesson	V 开	V kāi	V open	猴子突然站了起来,张开手臂抱住了管理员。	hóuzi tūrán zhàn le qilai, zhāngkāi shǒubì bào zhù le guǎnlǐyuán。	The monkey suddenly stood up and opened his arm and hugged the zookeeper.
-5	5.35.1	Lesson	赶快	gǎnkuài	quickly, urgently	我下个月要搬家, 得赶快找房子。	wǒ xiàgèyuè yào bānjiā, dé gǎnkuài zhǎo fángzi。	I have to move next month, I have to find housing quickly.
-5	5.35.2	Lesson	片	piàn	a piece of	天上飘着一片云。	tiānshàng piāo zhe yīpiàn yún。	There is a cloud in the sky.
-5	5.35.2	Lesson	片	piàn	a wave of	同学们听了,发出一片热烈的欢呼声。	tóngxué men tīng le, fāchū yīpiàn rèliè de huānhū shēng。	The students listened and gave a (wave of) warm cheer.
-5	5.35.3	Lesson	根本 + negative	gēnběn + negative	at all	我发现自己根本读不懂考试题。	wǒ fāxiàn zìjǐ gēnběn dú bù dǒng kǎoshì tí。	I found myself unable to read the exam questions at all.
-5	5.35.3	Lesson	根本	gēnběn	root cause, fundamental	教育是国家的根本。	jiàoyù shì guójiā de gēnběn。	Education is the foundation of the country.
-5	5.35.3	Lesson	根本 肯定	gēnběn kěndìng	completely	事情已经根本解决了。	shìqing yǐjīng gēnběn jiějué le。	Things have been completely (lit. from the root) solved.
-5	5.35.3	Lesson	根本(就)是	gēnběn( jiù) shì	simply	他根本就是在故意找我们的麻烦。	tā gēnběn jiùshì zài gùyì zhǎo wǒmen de máfan。	He is simply trying to make trouble for us.
-5	5.36.1	Lesson	除非......否则......	chúfēi...... fǒuzé......	unless	除非再给我一个星期,否则我们无法完成任务。	chúfēi zài gěi wǒ yī gè xīngqī, fǒuzé wǒmen wúfǎ wánchéng rènwu。	Unless you give me another week, (otherwise) we can't complete the task.
-5	5.36.1	Lesson	(除非)......才......	( chúfēi)...... cái......	unless	(除非)你答应我的条件,我才告诉你。	( chúfēi) nǐ dāying wǒ de tiáojiàn, wǒ cái gàosu nǐ。	(Unless) you promise me, I won’t tell you.
-5	5.36.1	Lesson	除非	chúfēi	except	这种机器,除非李阳,没人修得好。	zhèzhǒng jīqì, chúfēi lǐ yáng, méi rén xiū dé hǎo。	This kind of machine, except Li Yang, no one can fix.
-5	5.36.2	Lesson	V1 得 (O) 直 V2	V1 dé (O) zhí V2	V1 O so much that O V2	父亲听说儿子卖了房子,气得(他)直发抖。	fùqīn tīngshuō érzi mài le fángzi, qì dé( tā) zhí fādǒu。	The father heard that his son had sold the house. He was so angry that he kept on shivering.
-5	5.36.2	Lesson	直到	zhídào	untill	直到今天,我也不明白他当时为什么发那么大脾气。	zhídào jīntiān, wǒ yě bù míngbai tā dāngshí wèishénme fā nàme dà píqi。	Until today, I don’t understand why he had such a bad temper at the time.
-5	5.36.3	Lesson	反正	fǎnzhèng	anyway	不管你们谁去,反正我不会去。	bùguǎn nǐmen shéi qù, fǎnzhèng wǒ bùhuì qù。	I don’t care if any of you go. I won’t go anyway.
-5	5.A01		# 点 ##	# diǎn ##	# point ##	三点一四	sān diǎn yī sì	3.14
-5	5.A02		#1 分之 #2	#1 fēnzhī #2	#2 #1-th (fraction)	五分之一	wǔfēnzhīyī	1/5
-5	5.A02		百分之 #	bǎifēnzhī #	# percent	百分之九	bǎifēnzhī jiǔ	9 percent
-5	5.A03		甲乙丙丁	jiǎyǐ bǐng dīng	A, B, C, D (series)	如果乙方同意,甲方可以可以提前把产品交给乙方。	rúguǒ yǐfāng tóngyì, jiǎfāng kěyǐ kěyǐ tíqián bǎ chǎnpǐn jiāogěi yǐfāng。	If Party B agrees, Party A may give the product to Party B in advance.
-5	5.A04		顺(着)	shùn( zhe)	along	汗水顺着他的脸往下流。	hànshuǐ shùnzhe tā de liǎn wǎng xiàliú。	The sweat flowed down (along) his face.
-5	5.A05		自	zì	from	⻦类能觉察得出地球自北向南磁极的磁力线。	niǎolèi néng juéchá déchū dìqiú zì běi xiàngnán cíjí de cílìxiàn。	Birds can perceive the magnetic field lines from the earth’s north magnetic pole to the south magnetic pole.
-5	5.A06		把......V 着	bǎ......V zhe	(imperative)	你把书带着。	nǐ bǎ shū dài zhe。	Bring your book.
-5	5.A06		把 O (给) V 了	bǎ O ( gěi) V le	have V’ed the O	我把这事(给)忘了。	wǒ bǎ zhè shì( gěi) wàng le。	I forgot about this matter.
-5	5.A07		给	gěi	(See 被)	我的手机给小偷偷走了。	wǒ de shǒujī gěi xiǎo tōutōu zǒu le。	My mobile phone was stolen by the thief.
-5	5.A08		何不	hébù	why not	天气这么好,何不出去玩儿玩儿呢?	tiānqì zhème hǎo, hébù chūqù wánr wánr ne?	The weather is so good, why not go out and play?
-5	5.A09		何尝	hécháng	why wouldn’t	我何尝不想买一所大房子呢?	wǒ hécháng bùxiǎng mǎi yī suǒ dà fángzi ne?	Why wouldn’t I want to buy a big house?
-5	5.A10		何至于	hé zhìyú	why must	你何至于生这么大的气呢?	nǐ hé zhìyú shēng zhème dà de qì ne?	Why do you have to get so angry?
-5	5.A11		V 了个 RESULT	V le gè RESULT	V to RESULT	我们喝了个痛快。	wǒmen hē le gè tòngkuài。	We drank to [our] satisfaction.
-5	5.A12		据说......	jùshuō......	It is said that...	据说,他年轻时曾经一个人去过非洲大森林。	jùshuō, tā niánqīng shí céngjīng yīgèrén qù guò Fēizhōu dà sēnlín。	It is said that at one time he went to the great forest in Africa when he was young.
-5	5.A13		因而	yīn'ér	therefore	这条河河道很窄,因而容易发生水灾。	zhè tiáo hé hédào hěn zhǎi, yīn'ér róngyì fāshēng shuǐzāi。	The river is narrow and is therefore prone to flooding.
-5	5.A14		也	yě	still	你不想干也得干。	nǐ bùxiǎng gàn yě dé gàn。	You still have to do it even if you don’t want to.
-5	5.A15		再......也......	zài...... yě......	no matter how	我再累也要把作业做完。	wǒ zài lèi yě yào bǎ zuòyè zuòwán。	No matter how tired I am, I need to finish my homework.
-6	6.01.1	Lesson	巴不得	bābude	be only too eager to	我巴不得他们能真的和好,从此以后和和睦睦过日子。	wǒ bābude tāmen néng zhēn de héhǎo, cóngcǐ yǐhòu hé hémù mù guòrìzi。	I only wish that they could really be reconciled and lived in harmony from now on.
-6	6.01.2	Lesson	别提多......了	bié tíduō...... le	indescribably	这个人办事,别提多负责了。	zhège rén bànshì, bié tíduō fùzé le。	This person does things, don't mention more responsibility.
-6	6.01.3	Lesson	具有语体差别的同义词	jùyǒu yǔ tǐ chà biéde tóngyìcí	synonyms that differ by style	他便/就回答说/道:“将/把这只戒指拿去吧。”	tā biàn/ jiù huídá shuō/ dào:“ jiāng/ bǎ zhè zhǐ jièzhi ná qù ba。”	Then he just said, “Take this ring.”
-6	6.02.1	Lesson	恨不得	hènbude	to wish (badly)	工作忙的时候,她恨不得一个人干两个人的活儿。	gōngzuò máng de shíhou, tā hènbude yīgèrén gàn liǎng gèrén de huór。	When the work [gets] busy, she wished [she could] do two people’s work all by herself.
-6	6.02.2	Lesson	顿时	dùnshí	suddenly	听了医生的话,顿时,他的心里又燃起了希望。	tīng le yīshēng dehuà, dùnshí, tā de xīnli yòu ránqǐ le xīwàng。	After hearing to the doctor's words, suddenly, his heart lit up hope again.
-6	6.02.3	Lesson	不由得	bùyóude	can’t help but to	李朋带病上场参加比赛了,我不由得有些担心。	lǐ péng dàibìng shàngchǎng cānjiā bǐsài le, wǒ bùyóude yǒuxiē dānxīn。	Li Peng was sick and went to the competition. I couldn't help but worry (somewhat).
-6	6.03.1	Lesson	V # 番	V # fān	V’ed # times over	他打量了我一番,到嘴边的话又不说了。	tā dǎliang le wǒ yī fān, dào zuǐ biān dehuà yòu bù shuō le。	He sized me up (once over) and swallowed his words. (Lit. [As for] the words that [came] to the edge of his mouth, he [changed his mind] again and didn’t utter them.)
-6	6.03.1	Lesson	番	fān	(measure word for tumultuous events)	经过了几番⻛雨,他才懂得人生的价值。	jīngguò le jǐ fān fēngyǔ, tā cái dǒngde rénshēng de jiàzhí。	Only after a few (times of) setbacks (lit. storms), he understood the value of life.
-6	6.03.1	Lesson	翻 (#) 番	fān (#) fān	multiply # times	和五年前比,多数人的工资已经翻番了。	hé wǔ niánqián bǐ, duōshù rén de gōngzī yǐjīng fānfān le。	Compared to five years ago, most people’s wages have doubled.
-6	6.03.2	Lesson	过于	guòyú	too	他出来得过于匆忙,居然忘了带手机。	tā chūlái dé guòyú cōngmáng, jūrán wàng le dài shǒujī。	He came out too hurriedly and forgot to bring his mobile phone.
-6	6.03.3	Lesson	着呢	zhene	state + emphasis	这儿坐吧,这个位空着呢。	zhèr zuò ba, zhège wèi kōng zhene。	Sit here, this seat is vacant (which you perhaps didn’t know).
-6	6.04.1	Lesson	乘机	chéngjī	take this opportunity and	这次出差去北京,我们可以乘机游览一下⻓城。	zhè cì chūchāi qù Běijīng, wǒmen kěyǐ chéngjī yóulǎn yīxià Chángchéng。	On this business trip to Beijing, we can take the opportunity and take a tour of the Great Wall.
-6	6.04.2	Lesson	不料	bùliào	who would have thought	我只想和她开个玩笑,不料她却生气了。	wǒ zhǐ xiǎng hé tā kāi gè wánxiào, bùliào tā què shēngqì le。	I just wanted to joke with her, but who would have thought she got angry.
-6	6.04.3	Lesson	未免+太+A+了	wèimiǎn+ tài+A+ le	can’t say it’s not too A	警察赶到时未免太迟了。	jǐngchá gǎn dàoshí wèimiǎn tài chíle。	The police arrived rather too late. (Lit. you can’t say they didn’t arrive too late.)
-6	6.04.3	Lesson	未免+有些/有点+A	wèimiǎn+ yǒuxiē/ yǒudiǎn+A	can’t say it’s not a bit A	拒绝他的建议未免有些/有点失礼。	jùjué tā de jiànyì wèimiǎn yǒuxiē/ yǒudiǎn shīlǐ。	It’s rather a bit rude to reject his suggestions. (Lit. you can’t say it’s not rude.)
-6	6.05.1	Lesson	仅仅/只不过......而已	jǐnjǐn/ zhǐbuguò...... éryǐ	only	他的工作是警察, 写小说仅仅是他的业余爱好而已。	tā de gōngzuò shì jǐngchá, xiě xiǎoshuō jǐnjǐn shì tā de yèyú àihào éryǐ。	His works as a policeman, and writing novels is just his hobby (that’s all).
-6	6.05.2	Lesson	固然	gùrán	granted	考上大学固然好,没考上大学也不是就没有出路了。	kǎoshàng dàxué gùrán hǎo, méi kǎoshàng dàxué yě bùshì jiù méiyǒu chūlù le。	Granted, it’s good to go to college, [but even if] you don’t go to college it doesn’t mean you have no way out.
-6	6.05.3	Lesson	无非	wúfēi	simply	他这么努力地工作,无非想多挣些钱,让妻子、孩子生活得更舒适。	tā zhème nǔlì dì gōngzuò, wúfēi xiǎng duō zhèng xiē qián, ràng qīzi、 háizi shēnghuó dé gèng shūshì。	He works so hard, simply [because] he wants to make more money and make his wife and children live more comfortably.
-6	6.06.1	Lesson	唯独	wéidú	only	那次旅行大家都去了,唯独你没有去成。	nà cì lǚxíng dàjiā dōu qù le, wéidú nǐ méiyǒu qù chéng。	Everyone went on that trip, only you didn't go.
-6	6.06.2	Lesson	明明	míngmíng	obviously	你唱的明明是流行歌曲,哪里是京剧啊?	nǐ chàng de míngmíng shì liúxíng gēqǔ, nǎlǐ shì Jīngjù ā?	What you are singing is obviously a pop song, how can you [say] it’s Beijing opera?
-6	6.06.3	Lesson	大不了......	dàbùliǎo......	If the worst came to the worst, ...	失败了不要紧,大不了从头再来。	shībài le bùyàojǐn, dàbùliǎo cóngtóu zài lái。	It doesn't matter if you fail. If the worst came to the worst, you can start from scratch again.
-6	6.06.3	Lesson	大不了的	dàbùliǎo de	big deal	接个吻有什么大不了的?	jiē gè wěn yǒu shénme dàbùliǎo de?	What's the big deal with a kiss?
-6	6.07.1	Lesson	V 于 PLACE	V yú PLACE	V in PLACE	著名的⻄湖⻰井茶产于浙江看的⻄湖一带。	zhùmíng de Xīhú lóngjǐngchá chǎn yú Zhèjiāng kàn de Xīhú yīdài。	The famous West Lake Longjing tea is produced in the West Lake area in Zhejiang.
-6	6.07.1	Lesson	A 于 V	A yú V	A to V	做决定,需要勇于承担责任。	zuò juédìng, xūyào yǒngyú chéngdān zérèn。	To make a decision, you need to be courageous to take responsibility.
-6	6.07.2	Lesson	致使	zhìshǐ	to cause	他的粗心致使试验失败。	tā de cūxīn zhìshǐ shìyàn shībài。	His carelessness caused the test to fail.
-6	6.07.3	Lesson	并非	bìngfēi	not (with emphasis, see “并”4.04.3)	类似小王这样的年轻人并非少数。	lèisì xiǎo wáng zhèyàng de niánqīngrén bìngfēi shǎoshù。	Young people like Xiao Wang are not a minority.
-6	6.08.1	Lesson	对 N 而言	duì N éryán	for N (see 4.05.4 “对......来说”)	对今天的中国而言,经济发展必须坚持走可持续发展的道路。	duì jīntiān de Zhōngguó éryán, jīngjìfāzhǎn bìxū jiānchí zǒu kěchíxùfāzhǎn de dàolù。	For today's China, economic development must adhere to the path of sustainable development.
-6	6.08.2	Lesson	有关 N	yǒuguān N	about N	他查阅了大量有关服饰问题的资料。	tā cháyuè le dàliàng yǒuguān fúshì wèntí de zīliào。	He consulted a lot of information about clothing issues.
-6	6.08.2	Lesson	和 N 有关	hé N yǒuguān	related to N	中国的语文教学向来重视识字,这固然和汉字的特点有关。	Zhōngguó de yǔwén jiàoxué xiànglái zhòngshì shízì, zhè gùrán hé hànzì de tèdiǎn yǒuguān。	Chinese language teaching has always attached importance to literacy, which is of course related to the characteristics of Chinese characters.
-6	6.08.3	Lesson	不瞒你说	bù mán nǐ shuō	actually	不瞒你说,对这个问题,我是这样想的。	bù mán nǐ shuō, duì zhège wèntí, wǒ shì zhèyàng xiǎng de。	To tell you the truth, regarding this question, this is what I think.
-6	6.08.3	Lesson	说真的/说实在的	shuō zhēn de/ shuō shízài de	indeed, truthfully	说真的,这次真是孩子给我上了一课。	shuō zhēn de, zhè cì zhēnshi háizi gěi wǒ shàng le yī kè。	Seriously, this time the child really gave me a lesson.
-6	6.09.1	Lesson	通红、雪白	tōnghóng、 xuěbái	very red, very white	我脸憋得通红。	wǒ liǎn biē dé tōnghóng。	My face is red from suffocation.
-6	6.09.2	Lesson	说 V/A 就 V/A	shuō V/A jiù V/A	V without thinking, be A without thinking	挺好的工作,怎么说不干就不干了?	tǐnghǎo de gōngzuò, zěnme shuō bù gàn jiù bù gàn le?	Very good job, how come you quit just like that (without thinking)?
-6	6.09.3	Lesson	V/A 得要命	V/A dé yàomìng	V so much one could die, so A one could die	五个小时没碰手机,我空虚得要命。	wǔ gè xiǎoshí méi pèng shǒujī, wǒ kōngxū dé yàomìng。	I didn't touch my cell phone for five hours, and I feel so empty [from not having anythnig to do] I could die.
-6	6.10.1	Lesson	以至 (于)	yǐzhì ( yú)	as a result	中国的饮⻝文化汲收不同国家的优异之处,以至于辉煌至今。	Zhōngguó de yǐnshí wénhuà jí shōu bùtóng guójiā de yōuyì zhī chǔ, yǐzhìyú huīhuáng zhìjīn。	China's food culture has absorbed the excellence of different countries, [and] as a result its brilliance [has shone] to this day.
-6	6.10.2	Lesson	即便	jíbiàn	even if	她最近心情不好,即便有些不讲理,你也要原谅她。	tā zuìjìn xīnqíng bùhǎo, jíbiàn yǒuxiē bù jiǎnglǐ, nǐ yě yào yuánliàng tā。	She has a bad mood recently. Even if she is a little unreasonable, you still have to forgive her.
-6	6.10.3	Lesson	所在	suǒzài	where ... lies	培养人是教育的立足点,是教育价值的根本所在,是教育的本体功能。	péiyǎng rén shì jiàoyù de lìzúdiǎn, shì jiàoyù jiàzhí de gēnběn suǒzài, shì jiàoyù de běntǐ gōngnéng。	Cultivating people is the foothold of education, is where the foundation of education’s value lies, and the ontological function of education.
-6	6.10.3	Lesson	所在	suǒzài	place	他选择了⻛景秀美、气候宜人的所在。	tā xuǎnzé le fēngjǐng xiùměi、 qìhòu yírén de suǒzài。	He chose a place with beautiful scenery and a pleasant climate.
-6	6.11.1	Lesson	统统	tǒngtǒng	all	影院、酒吧,统统与他无缘。	yǐngyuàn、 jiǔbā, tǒngtǒng yǔ tā wúyuán。	Theaters and bars (all) have nothing to do with him.
-6	6.11.2	Lesson	以 A 为 B	yǐ A wéi B	regard A as B	高级阶段的汉语学习应以阅读吸收为主,语法学习为辅。	gāojí jiēduàn de Hànyǔ xuéxí yīng yǐ yuèdú xīshōu wéizhǔ, yǔfǎ xuéxí wéi fǔ。	At the advanced stage of Chinese learning, [we] should consider reading and input should as the primary, [and] consider grammar learning as secondary.
-6	6.11.3	Lesson	该 V (就)(得) V	gāi V ( jiù)( dé) V	if one should V then one must V	中国过年过节的时候商店最忙了,根本不放假,该开⻔就得开⻔。	Zhōngguó guònián guòjié de shíhou shāngdiàn zuì máng le, gēnběn bù fàngjià, gāi kāimén jiù dé kāimén。	When the Chinese New Year is over, the store is the busiest, and there is no holiday at all. We have no choice but to stay open. (Lit. If we should open the door [for business] then we must open the door [for business].)
-6	6.12.1	Lesson	不妨 V	bùfáng V	it won’t hurt to V	有什么意⻅,你不妨直说。	yǒu shénme yìjiàn, nǐ bùfáng zhí shuō。	If you have any comments, it won’t hurt for you to say it frankly. (You’re welcome to say it frankly. There’s nothing preventing you to say it frankly.)
-6	6.12.2	Lesson	务必	wùbì	must	⻜机起⻜前务必系好安全带。	fēijī qǐfēi qián wùbì xì hǎo ānquándài。	you must fasten your seatbelt before the plane takes off.
-6	6.12.3	Lesson	鉴于	jiànyú	in view of	鉴于农村教师严重缺乏,他决定大学毕业以后,到农村去当老师。	jiànyú nóngcūn jiàoshī yánzhòng quēfá, tā juédìng dàxué bìyè yǐhòu, dào nóngcūn qù dāng lǎoshī。	In view of the serious shortage of rural teachers, he decided to go to the countryside to become a teacher after graduating from college.
-6	6.13.1	Lesson	便于	biànyú	easy to	科普文章应该写得简明易懂、便于理解。	kēpǔ wénzhāng yīnggāi xiě dé jiǎnmíng yìdǒng、 biànyú lǐjiě。	Popular science articles should be written in a concise way, [so it’s] easy to understand.
-6	6.13.2	Lesson	犹如 N (一般/般) A	yóurú N ( yībān/ bān) A	as A as N (metaphorically)	公司的劣质产品气坏了消费者,顾客的愤怒情绪犹如火山爆发(一般/般)难以控制。	gōngsī de lièzhì chǎnpǐn qì huàile xiāofèizhě, gùkè de fènnù qíngxù yóurú huǒshānbàofā( yībān/ bān) nányǐ kòngzhì。	The company's inferior products have angered consumers, and their anger is as difficult to control as a volcanic eruption.
-6	6.13.3	Lesson	和......相比	hé...... xiāngbǐ	compared to...	和10年前相比,人们要经历更多次的职业选择。	hé10 niánqián xiāngbǐ, rénmen yào jīnglì gèng duōcì de zhíyè xuǎnzé。	People have to go through more career choices compared to 10 years ago.
-6	6.14.1	Lesson	一 + M + M	yī + M + M	one batch after another	每天都会有一拨拨同行前来考察访问。	měitiān dūhuì yǒu yī bō bō tóngháng qiánlái kǎochá fǎngwèn。	Every day, there are group after group of people from the same profession coming to tour [the facilities] and visit.
-6	6.14.2	Lesson	难以 V	nányǐ V	hard to	他能否成功尚难以预料。	tā néngfǒu chénggōng shàng nányǐ yùliào。	It’s still hard to predict whether he will be successful.
-6	6.14.3	Lesson	免得	miǎnde	lest	今天大家晚点儿走,把活儿都干完,免得明天再来。	jīntiān dàjiā wǎndiǎn r zǒu, bǎ huór dōu gàn wán, miǎnde míngtiān zài lái。	Everyone [please] leave a little later today and finish all the work, lest you [have to] come again tomorrow.
-6	6.15.1	Lesson	时而......时而......	shí'ér...... shí'ér......	sometimes... sometimes...	阳光下,蝴蝶的颜色鲜艳极了,时而金⻩,时而翠绿,时而由紫变蓝。	yángguāng xià, húdié de yánsè xiānyàn jíle, shí'ér jīnhuáng, shí'ér cuìlǜ, shí'ér yóu zǐ biàn lán。	In the sun, the color of the butterfly is very bright, sometimes golden, sometimes green, sometimes from purple to blue.
-6	6.15.1	Lesson	时而	shí'ér	from time to time	主人去世以后,那狗没有了往日的精神,时而发出令人伤心的叫声。	zhǔrén qùshì yǐhòu, nà gǒu méiyǒu le wǎngrì de jīngshén, shí'ér fāchū lìngrén shāngxīn de jiàoshēng。	After the death of the owner, the dog did not have the spirit like it did in the past, and it sometimes makes a sad call.
-6	6.15.2	Lesson	不禁 V	bùjīn V	can’t help but to V	听到这个消息,大家不禁兴奋起来。	tīngdào zhège xiāoxi, dàjiā bùjīn xīngfèn qilai。	When you heard the news, everyone couldn't help but get excited.
-6	6.15.3	Lesson	无不 V	wúbù V	there is nothing that doesn’t V	你的一言一行,一举一动,无不影响着你周围的人们。	nǐ de yīyányīxíng, yījǔyīdòng, wúbù yǐngxiǎng zhe nǐ zhōuwéi de rénmen。	Your words and deeds, every move, they all (lit. there is nothing that doesn’t) affect the people around you.
-6	6.16.1	Lesson	换句话说/(也)就是说	huànjùhuàshuō/( yě) jiùshìshuō	in other words	每个国家都应与他国和睦相处。换句话说/(也)就是说,国家不能为所欲为。	měi gè guójiā dōu yīng yǔ tāguó hémùxiāngchǔ。 huànjùhuàshuō/ ( yě) jiùshìshuō, guójiā bùnéng wéisuǒyùwéi。	Every country should live in harmony with other countries. In other words, a country can't do whatever it wants.
-6	6.16.2	Lesson	为 S 所 V	wéi S suǒ V	V’ed by S	没有一个人不为这部电影中的人物所感动。	méiyǒu yīgèrén bù wéi zhè bù diànyǐng zhòngdì rénwù suǒ gǎndòng。	No one is [left] untouched by the characters in this movie.
-6	6.16.3	Lesson	足以	zúyǐ	is enough to	对这样的坏人不严惩就不足以平⺠愤。	duì zhèyàng de huàirén bù yánchéng jiù bùzú yǐ píngmín fèn。	If they do not severely punish such bad people, it won’t be enough to calm the anger civilians.
-6	6.17.1	Lesson	东 # M ⻄ # M	dōng # M xī # M	one here and one there, willy nilly	客人还不走,我只好跟他东一句⻄一句地没话找话说。	kèrén hái bù zǒu, wǒ zhǐhǎo gēn tā dōng yījù xī yījù dì méi huà zhǎo huàshuō。	The guest is not leaving yet, so I have to talk aimlessly to him.
-6	6.17.2	Lesson	V 中 (zhòng)	V zhōng (zhòng)	V on the mark	⻜来一只苍蝇,人动手去打,却总是打不中。	fēi lái yī zhǐ cāngying, rén dòngshǒu qù dǎ, què zǒngshì dǎ bù zhōng。	A fly flew in. People tried to hit it with their hands but always missed it.
-6	6.17.2	Lesson	中 (zhòng) N	zhōng (zhòng) N	hit by N	这种蘑菇不能吃,吃了会中毒的。	zhèzhǒng mógu bùnéng chī, chī le huì zhòngdú de。	This kind of mushroom can't be eaten. You will be poisoned if you eat it.
-6	6.17.3	Lesson	姑且	gūqiě	for now	这件事,你姑且先答应下来,然后再慢慢想办法。	zhè jiàn shì, nǐ gūqiě xiān dāying xiàlai, ránhòu zài mànmàn xiǎng bànfǎ。	As for this matter, you can agree to it for now, and then take your time and think about how to deal with it.
-6	6.18.1	Lesson	随即	suíjí	as soon as	耶稣受了洗,随即从水里上来。	Yēsū shòu le xǐ, suíjí cóng Shuǐlǐ shànglái。	As soon as Jesus was baptized, he went up out of the water.
-6	6.18.2	Lesson	宁愿	nìngyuàn	would rather	咱们宁愿多花点儿钱,也要买个质量好的。	zánmen nìngyuàn duō huā diǎnr qián, yě yào mǎi gè zhìliàng hǎo de。	We'd rather spend more money than buy a good one.
-6	6.18.3	Lesson	N 归 N	N guī N	although N is N	朋友之间,开玩笑归开玩笑,但千万别过了头。	péngyou zhījiān, kāiwánxiào guī kāiwánxiào, dàn qiānwàn bié guò le tóu。	Between friends, [although] jokes are jokes, but don't go too far.
-6	6.19.1	Lesson	进而	jìn'ér	and then	人是在实践中接受环境的影响,进而改造自己的。	rén shì zài shíjiàn zhōng jiēshòu huánjìng de yǐngxiǎng, jìn'ér gǎizào zìjǐ de。	It is through trial and error, mankind is influenced by their environment, and then transform themselves.
-6	6.19.2	Lesson	得以 V	déyǐ V	be enabled to V	他因为年轻,得以免除惩罚。	tā yīnwèi niánqīng, déyǐ miǎnchú chéngfá。	He is young, [which] enabled [him] to be exempt from punishment.
-6	6.19.3	Lesson	偏偏 V	piānpiān V	just V, to insist on V	那里太危险了,大家都劝他不要去,他偏偏要去。	nàli tài wēixiǎn le, dàjiā dōu quàn tā bùyào qù, tā piānpiān yào qù。	It's too dangerous there. Everyone advised him not to go. He just wanted to go. (He insisted on going.)
-6	6.19.3	Lesson	偏偏 CLAUSE	piānpiān CLAUSE	(CLAUSE is an undesirable occurence by chance)	正当我坐下来吃晚饭时, 偏偏电话来了。	zhèngdàng wǒ zuò xiàlai chī wǎnfàn shí, piānpiān diànhuà lái le。	It just have to [be] when I sit down and eat supper that a call came.
-6	6.20.1	Lesson	况且	kuàngqiě	besides	这套房子交通方便,附近有书店,况且房租又不贵,真是再合适不过了。	zhè tào fángzi jiāotōng fāngbiàn, fùjìn yǒu shūdiàn, kuàngqiě fángzū yòu bù guì, zhēnshi zài héshì bùguò le。	This apartment has convenient transportation, a bookstore nearby. And besides, the rent is not expensive. It's perfect.
-6	6.20.2	Lesson	大 TIME	dà TIME	(emphasize on TIME)	那辆汽⻋大白天被人偷走了。	nà liàng qìchē dàbáitiān bèi rén tōu zǒu le。	The car was stolen in broad daylight.
-6	6.20.3	Lesson	(与其) V 倒不如 V	( yǔqí) V dǎo bùrú V	rather than V, it’s better to V	(与其)说这是一本像册,倒不如说这是他大半生的历史。	( yǔqí) shuō zhè shì yī běn xiàng cè, dǎo bùrú shuō zhè shì tā dàbàn shēng de lìshǐ。	This is not so much a photo album as the history of most of his life. (Lit. Rather than saying it’s a photo album, it’s better to say it’s the history of most of his life.)
-6	6.21.1	Lesson	以免	yǐmiǎn	为了避免	感冒时应尽量少去公共场所,以免传染别人。	gǎnmào shí yīng jǐnliàng shǎo qù gōnggòng chǎngsuǒ, yǐmiǎn chuánrǎn biéren。	When you have a cold, you should go to public places as little as possible so as not to infect others.
-6	6.21.2	Lesson	嫌	xián	dislike, have a strong negative opinion about	大家都嫌这个旅行计划不够合理。	dàjiā dōu xián zhège lǚxíng jìhuà bùgòu hélǐ。	Everyone feels (badly) that travel plan is unreasonable.
-6	6.22.1	Lesson	动不动就 V	dòngbudòng jiù V	on a whim	他最近工作忙、压力大,动不动就着急、发脾气。	tā zuìjìn gōngzuò máng、 yālì dà, dòngbudòng jiù zháojí、 fāpíqì。	He's been busy and stressed recently. He gets angry on a whim.
-6	6.22.2	Lesson	甲乙丙丁	jiǎyǐ bǐng dīng	A, B, C, D (series)	甲、乙、丙、丁是一个序列,相当于英文的A、B、C、D。	jiǎ、 yǐ、 bǐng、 dīng shì yī gè xùliè, xiāngdāngyú Yīngwén deA、 B、C、D。	A, B, C and D are sequences equivalent to A, B, C and D in English.
-6	6.23.1	Lesson	加以 V	jiāyǐ V	proceed with V	对于你的意⻅和建议,我们会认真加以研究。	duìyú nǐ de yìjiàn hé jiànyì, wǒmen huì rènzhēn jiāyǐ yánjiū。	As for your opinions and suggestions, we will carefully (conduct a) study.
-6	6.23.2	Lesson	大大/远远 V	dàdà/ yuǎnyuǎn V	V by far	你的能力大大/远远超出了我们的想象。	nǐ de nénglì dàdà/ yuǎnyuǎn chāochū le wǒmen de xiǎngxiàng。	Your abilities exceeded our imagination by far.
-6	6.23.2	Lesson	远远 + 不/没 + V/A	yuǎnyuǎn + bù/ méi + V/A	far from V-ing, far from A	你现在的知识、能力都远远不能胜任你理想中的工作。	nǐ xiànzài de zhīshi、 nénglì dōu yuǎnyuǎn bùnéng shèngrèn nǐ lǐxiǎng zhòngdì gōngzuò。	Your current knowledge and abilities are far from [sufficient for you to be] competent for your ideal job.
-6	6.24.1	Lesson	紧缩句	jǐnsuō jù	(omitting “if” words)	站住!(要是) 不站住,我就开枪了。	zhànzhù!( yàoshi) bù zhànzhù, wǒ jiù kāiqiāng le。	Stop! If you don't stop, I'll shoot.
-6	6.24.2	Lesson	特意	tèyì	on purpose	那一年我出差去天津,特意绕道北京,去了趟圆明园。	nà yī nián wǒ chūchāi qù Tiānjīn, tèyì ràodào Běijīng, qù le tàng Yuánmíngyuán。	That year, I went to Tianjin on business. On purpose, I made a detour to Beijing and went to Yuanmingyuan.
-6	6.25.1	Lesson	即将	jíjiāng	about	我们已经完成了学业,即将走上工作岗位,开始人生新的一⻚。	wǒmen yǐjīng wánchéng le xuéyè, jíjiāng zǒu shàng gōngzuò gǎngwèi, kāishǐ rénshēng xīn de yī yè。	We have finished our studies and about to go to work and start a new page in our lives.
-6	6.25.2	Lesson	能 + V + 就 + V	néng + V + jiù + V	V if possible	这个手机没用多久,能修就修,尽量别换新的。	zhège shǒujī méiyòng duōjiǔ, néng xiū jiù xiū, jǐnliàng bié huànxīn de。	This mobile phone hasn’t been used for long. If it can be repaired, (then) repair it. Try not to replace it.
-6	6.26.1	Lesson	别说	bié shuō	let alone	晚上看书别说蜡烛了,就是灯油也要节省着用。	wǎnshang kànshū bié shuō làzhú le, jiùshì dēng yóu yě yào jiéshěng zhe yòng。	When [I] read at night, let alone candles, I had to scrooge even on the lamp oil.
-6	6.26.2	Lesson	V1V1V2V2	V1V1V2V2	(repeated action)	小孩子就喜欢打打闹闹,磕磕碰碰是难免的,过几天就好了, 别担心。	xiǎoháizi jiù xǐhuan dǎ dǎ nào nào, kē kēpèng pèng shì nánmiǎn de, guò jǐtiān jiù hǎole, bié dānxīn。	Children like to make a lot of noise. It's inevitable to bump into each other. It'll be all right in a few days. Don't worry.
-6	6.27.1	Lesson	左 # M N 右 # M N	zuǒ # M N yòu # M N	one N after another	妈妈左一个电话右一个电话地催他回家。	māma zuǒ yī gè diànhuà yòu yī gè diànhuà dì cuī tā huíjiā。	Mother called him left and right (lit. with one call after another), trying to hurry him to come home.
-6	6.27.2	Lesson	莫非/难道 ...... 不成	mòfēi/ nándào ...... bùchéng	could it be that	他大吃一惊,头脑中一片空白——莫非受了骗不成?	tā dàchīyījīng, tóunǎo zhōng yīpiàn kòngbái—— mòfēi shòu le piàn bùchéng?	He was shocked and his mind was blank - could he possibly be deceived?
-6	6.28.1	Lesson	一个 N	yī gè N	with a...	他手没抓住栏杆,一个跟头栽了下来。	tā shǒu méi zhuāzhù lángān, yī gè gēntou zāi le xiàlai。	He missed the railing and fell with a flip.
-6	6.28.1	Lesson	(了) 个 A	( le) gè A	to the extent that it became A	他把心爱的琴摔了个粉碎。	tā bǎ xīn'ài de qín shuāi le gè fěnsuì。	He smashed his beloved violin to pieces (lit. to the extent that it became shattered).
-6	6.28.2	Lesson	向来 V/A	xiànglái V/A	always have (been) V/A	他们向来忠厚、老实,为人诚恳。	tāmen xiànglái zhōnghòu、 lǎoshi, wéirén chéngkěn。	They have always been loyal, honest and sincere.
-6	6.29.1	Lesson	预先	yùxiān	ahead of time	大家预先都没有想到,本届绘画展览竟然这么受欢迎。	dàjiā yùxiān dōu méiyǒu xiǎngdào, běnjiè huìhuà zhǎnlǎn jìngrán zhème shòuhuānyíng。	It was never expected (ahead of time) that this painting exhibition would be so popular.
-6	6.29.2	Lesson	CLAUSE1 也好CLAUSE2 也罢	CLAUSE1 yě hǎo CLAUSE2 yěbà	it doesn’t matter whether CLAUSE1 or CLAUSE2	开汽⻋也好,骑自行⻋也罢,行进中打电话都会影响注意力与反应能力。	kāi qìchē yě hǎo, qí zìxíngchē yěbà, xíngjìn zhōng dǎdiànhuà dūhuì yǐngxiǎng zhùyìlì yǔ fǎnyìng nénglì。	It doesn’t matter whether [you are] driving a car or riding a bicycle, making phone calls during the journey can affect attention and reaction ability.
-6	6.30.1	Lesson	不时	bùshí	from time to time	不时传来的几声⻦叫提醒我们,新的一天又开始了。	bùshí chuánlái de jǐ shēng niǎo jiào tíxǐng wǒmen, xīn de yī tiān yòu kāishǐ le。	A few bird calls from time to time remind us that a new day has begun.
-6	6.30.2	Lesson	多多少少	duōduōshǎoshǎo	more or less	他的话多多少少有些真实。	tā dehuà duōduōshǎoshǎo yǒuxiē zhēnshí。	What he said was more or less truthful.
-6	6.31.1	Lesson	逐 M	zhú M	one by one	雨季快到了,水库要逐个检查,以排除安全隐患。	yǔjì kuài dàoliǎo, shuǐkù yào zhúgè jiǎnchá, yǐ páichú ānquán yǐnhuàn。	As the rainy season is approaching, reservoirs should be inspected one by one to eliminate potential safety hazards.
-6	6.31.2	Lesson	归根到底	guīgēndàodǐ	after all	运动健身归根到底是自己的事,胡乱对付其实是在骗自己。	yùndòng jiànshēn guīgēndàodǐ shì zìjǐ de shì, húluàn duìfu qíshí shì zài piàn zìjǐ。	Exercise and fitness is after all [your] own business. If you just try to scrape through it, you are actually deceiving yourself.
-6	6.32.1	Lesson	哪怕	nǎpà	even if	您放心,我们 一定会尽全力抢救病人,哪怕只有一线希望。	nín fàngxīn, wǒmen yīdìng huì jìn quánlì qiǎngjiù bìngrén, nǎpà zhǐyǒu yīxiànxīwàng。	You can rest assured that we will do our best to save the patients, even if there is only a glimmer of hope.
-6	6.32.2	Lesson	反之	fǎnzhī	on the contrary	经济发展了,百姓的收入增加了,消费能力就强,反之,百姓的消费能力就差。	jīngjìfāzhǎn le, bǎixìng de shōurù zēngjiā le, xiāofèi nénglì jiù qiáng, fǎnzhī, bǎixìng de xiāofèi nénglì jiù chà。	If the economy develops, people's income increases, and their buying power increases. On the contrary [if the opposite is true], people's buying power will be less.
-6	6.33.1	Lesson	V/A1 的 V/A1,V/A2的 V/A2	V/A1 de V/A1,V/A2 de V/A2	some V/A1, some V/ A2	进了果园,大家看到一树的桃 ,红的红,绿的绿,漂亮极了。	jìn le guǒyuán, dàjiā kàn dào yī shù de táo , hóng de hóng, lǜ de lǜ, piàoliang jíle。	Entering the orchard, you can see a tree of peaches, some red, some green, very beautiful.
-6	6.33.2	Lesson	一时	yīshí	momentarily	她一时心急,连⻔都没有锁就冲出家⻔。	tā yīshí xīnjí, lián mén dōu méiyǒu suǒ jiù chōngchū jiāmén。	She was anxious at the time and she rushed out without locking the door.
-6	6.34.1	Lesson	(CLAUSE) S 尚且 V	(CLAUSE) S shàngqiě V	even (CLAUSE) S V	经济增⻓时,这个企业尚且如此,经济衰退时,企业肯定会出现生存问题。	jīngjìzēngzhǎng shí, zhège qǐyè shàngqiě rúcǐ, jīngjìshuāituì shí, qǐyè kěndìng huì chūxiàn shēngcún wèntí。	Even during economic growth, the company is (yet) like this. It will certainly face survival problems in economic recession.
-6	6.34.2	Lesson	当年、当时、当代	dāngnián、 dāngshí、 dāngdài	at that time	他已不是当年的他了。	tā yǐ bùshì dāngnián de tā le。	He is not the same man as he used to be (back in those days).
-6	6.35.1	Lesson	终究	zhōngjiū	after all	猫终究是动物,动物急了咬人也是常的。	māo zhōngjiū shì dòngwù, dòngwù jí le yǎo rén yě shì cháng de。	Cats are animals after all, and it is normal for animals to bite people when they get frantic.
-6	6.35.2	Lesson	愈......愈......	yù...... yù......	the more... the more...	愈是经营年画久了,他对年画就愈是热爱。	yù shì jīngyíng nián huà jiǔ le, tā duì nián huà jiù yù shì rè'ài。	The longer he has been selling New Year's paintings, the more he loves them.
-6	6.36.1	Lesson	一经	yī jīng	once	领导集团会对重大问题做出决定。一经决定,集团成员必须共同遵守。	lǐngdǎo jítuán huì duì zhòngdà wèntí zuòchū juédìng。 yī jīng juédìng, jítuán chéngyuán bìxū gòngtóng zūnshǒu。	Leading groups will make decisions on major issues. Once a decision has been made, the members of the group must abide by it together.
-6	6.36.2	Lesson	本着 N	běnzhe N	based on	两国谈判代表本着互谅互让的精神,解决了拖延多年的问题。	liǎngguó tánpàn dàibiǎo běnzhe hù liàng hù ràng de jīngshén, jiějué le tuōyán duō nián de wèntí。	In the spirit of mutual understanding and compromise, the negotiators of the two countries solved the problem of many years’ delay.
-6	6.37.1	Lesson	为......起⻅	wéi...... qǐjiàn	for the sake of	购买餐具后,为安全起⻅可先将餐具进行消毒处理。	gòumǎi cānjù hòu, wéi ānquán qǐjiàn kě xiān jiāng cānjù jìnxíng xiāodú chǔlǐ。	After you purchasing tableware, they can be disinfected in view of safety.
-6	6.37.2	Lesson	暂且	zànqiě	for now	干了几天,小王就不想干了。大家没办法,只得暂且由他去。	gàn le jǐtiān, xiǎo wáng jiù bùxiǎng gàn le。 dàjiā méibànfǎ, zhǐdé zànqiě yóu tā qù。	After a few days, Xiao Wang didn't want to work [that job] anymore. Everyone had no choice but to leave him for the time being.
-6	6.38.1	Lesson	屡次	lǚcì	repeatedly	屡次创业,却屡次惨遭失败的人总想知道,创业有窍⻔吗?	lǚcì chuàngyè, què lǚcì cǎnzāo shībài de rén zǒng xiǎng zhīdào, chuàngyè yǒu qiàomén ma?	People who repeatedly start businesses but repeatedly fail miserably often wonder, “Are there any secrets to starting a [successful] business?”
-6	6.38.2	Lesson	依据	yījù	basis	你们这样做有法律依据吗?	nǐmen zhèyàng zuò yǒu fǎlǜ yījù ma?	Do you have any legal basis for doing so?
-6	6.38.2	Lesson	依据	yījù	based on	创业必须依据市场需求,这是一条永恒的真理。	chuàngyè bìxū yījù shìchǎng xūqiú, zhè shì yī tiáo yǒnghéng de zhēnlǐ。	It is an eternal truth that entrepreneurship must be based on market demand.
-6	6.39.1	Lesson	任意	rènyì	arbitrary	合同一旦生效,任何一方都不能任意反悔了。	hétong yīdàn shēngxiào, rènhé yīfāng dōu bùnéng rènyì fǎnhuǐ le。	Once the contract comes into force, neither party can change their minds arbitrarily.
-6	6.39.2	Lesson	尚未	shàngwèi	not yet	所谓潜在的市场,就是尚未被人们认识的市场。	suǒwèi qiánzài de shìchǎng, jiùshì shàngwèi bèi rénmen rènshi de shìchǎng。	The so-called potential market is the market not yet recognized by people.
-6	6.40.1	Lesson	(把)......放在眼里	( bǎ)...... fàngzàiyǎnlǐ	take ... seriously	这点困难她根本不放在眼里。	zhè diǎn kùnnan tā gēnběn bù fàngzàiyǎnlǐ。	[As for] this (little bit of) difficulty, she didn't take it seriously at all.
-6	6.40.2	Lesson	不无	bùwú	not without	她说工资低,这也不无道理。	tā shuō gōngzī dī, zhè yě bùwú dàoli。	She says that her salary is low. This is not without reason.
+1	1.01	语素	小—、第—		前缀	"小高去哪儿了？
+今天我们学习第一课。"		
+1	1.02	语素	—们、—边		后缀	"同学们，你们好！
+学校里边有超市。
+外边正在下雨呢。
+电影院在医院的后边。"		
+1	1.03	词类	上、下、里、外、前、后		名词 · 方位名词	"桌子上有几本书？
+书店里的人很多。
+他们都在国外。"		
+1	1.04	词类	会、能		动词 · 能愿动词	"我会说中文。
+他不会开车。
+你明天能不能去？
+她生病了，不能来上课。"		
+1	1.05	词类	想、要		动词 · 能愿动词	"我想买一些水果。
+你想喝茶吗？
+他们要去书店。
+我要学习汉语。"		
+1	1.06	词类	可以		动词 · 能愿动词	"这儿不可以吃东西。
+我可以问一个问题吗？"		
+1	1.07	词类	看病、睡觉、说话、上课、下课、上班、下班、生病		动词 · 离合词	"他去医院看病了。
+我想睡一觉，休息一下（儿）。
+上课不要说话。
+今天我上中文课。
+我下了课要去食堂。
+下了班你做什么？
+她昨天生病了。"		
+1	1.08	词类	多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么、怎么样		代词 · 疑问代词	"你弟弟多大？
+这件衣服多少钱？
+现在几点？
+她是哪国人？
+你去哪儿？
+你住在哪里？
+哪些是汉语书？
+那是什么？
+那个人是谁？
+你怎么去学校？
+明天天气怎么样？"		
+1	1.09	词类	我、你、您、他、她、我们、你们、他们、她们、它、它们、大家		代词 · 人称代词	"我是学生。
+你是哪国人？
+老师，您好！
+他会开车吗？
+她是不是老师？
+我们都是大学生。
+你们是学生吗？
+他们去哪儿了？
+她们都是我的朋友。
+你看，它正在吃饭呢。
+这些小狗真漂亮，它们叫什么名字？
+大家都喜欢学习汉语。"		
+1	1.10	词类	这、那、这儿、那儿、这里、那里、这些、那些、有的、这个、那个、有些		代词 · 指示代词	"这是谁的书？
+那个手机多少钱？
+我在这儿学习中文。
+那儿有一家书店。
+这里是我的家。
+那里有一家饭店。
+这些是老师的书。
+我不认识那些人。
+到了饭店，大家有的想吃米饭，有的想吃面条。
+这个杯子多少钱？
+她在那个房间。
+有些学生不在学校住。"		
+1	1.11	词类	一、二/两、三、四、五、六、七、八、九、零、十、百、半、千		数词	一个、两百、五十八、一百零六、两千三百五十、九点半、半个小时		
+1	1.12	词类	专用名量词：本、个、家、口、块、件、只、元		量词 · 名量词	"这本书是中文书。
+我吃了两个包子。
+前边有一家书店。
+你家有几口人？
+我有十块钱。
+这只小猫真漂亮。
+这件衣服三百元。"		
+1	1.13	词类	借用名量词：杯		量词 · 名量词	喝杯茶吧。		
+1	1.14	词类	日、号、岁、点、分、年、天		量词 · 时量词	"今天几月几日（号）？
+她今年几岁？
+现在八点二十分。
+一年有十二个月。
+你一天学习几个汉字？"		
+1	1.15	词类	非常、很、太、真、有（一）点儿		副词 · 程度副词	"我非常喜欢学中文。
+这里的水果很便宜。
+房间里太热了。
+这儿的菜真好吃。
+今天天气有点儿冷。"		
+1	1.16	词类	都1		副词 · 范围副词	"我们都学习汉语。
+他们都是中国学生。"		
+1	1.17	词类	在、正在		副词 · 时间副词	"他们在做什么？
+学生们正在上课。"		
+1	1.18	词类	再1		副词 · 频率副词	"我想再买一本。
+我再问一个问题，可以吗？"		
+1	1.19	词类	还1、也		副词 · 关联副词	"我想吃面条儿，还想吃包子。
+我有两个姐姐，还有一个哥哥。
+他是学生，我也是学生。
+我学习汉语，我弟弟也学习汉语。"		
+1	1.20	词类	不、没（有）、不要		副词 · 否定副词	"她不是老师。
+我没看电视。
+她去超市了，我没有去。
+请大家不要说话。"		
+1	1.21	词类	在		介词 · 引出时间、处所	"我想在中国工作。
+你在哪儿学习中文？"		
+1	1.22	词类	和1、对		介词 · 引出对象	"我没和她一起去超市。
+我对老师说“谢谢”。"		
+1	1.23	词类	和2		连词 · 连接词语或短语	"我和姐姐都喜欢唱歌。
+今天和明天都下雨。"		
+1	1.24	词类	的1		助词 · 结构助词	"这是你的手机吗？
+她是我的好朋友。"		
+1	1.25	词类	了1		助词 · 动态助词	"今天我们学了十个汉字。
+我买了一些苹果。"		
+1	1.26	词类	吧1、了2 、吗、呢1、呢2、呢3		助词 · 语气助词	"我们走吧。
+八点了，起床吧。
+她病了，在家休息呢。
+他是中国人吗？
+这个电影好看吗？
+她正在学习呢1。
+我是中国人，你呢2？
+A：你的手机呢3？
+B：我的手机在房间里。"		
+1	1.27	词类	喂		叹词	"喂，请问，李老师在吗？
+喂，你去哪儿？"		
+1	1.28	短语	联合短语		结构类型 · 基本结构类型	哥哥姐姐、今天和明天、有没有		
+1	1.29	短语	偏正短语		结构类型 · 基本结构类型	好朋友、我的书包、很喜欢		
+1	1.30	短语	动宾短语		结构类型 · 基本结构类型	买东西、回学校、去公司		
+1	1.31	短语	主谓短语		结构类型 · 基本结构类型	我们学习、孩子高兴、房间很大		
+1	1.32	短语	数量短语		结构类型 · 其他结构类型	一杯、两个		
+1	1.33	短语	介宾短语		结构类型 · 其他结构类型	在学校（学习）、对老师（说）、和朋友（说汉语）		
+1	1.34	短语	方位短语		结构类型 · 其他结构类型	桌子上、饭店里、椅子下边		
+1	1.35	句子成分	名词、代词或名词性短语作主语		主语	"电影很好看。
+她是老师。
+这本书多少钱？"		
+1	1.36	句子成分	名词、代词、数词或数量短语作谓语		谓语	"明天星期三。
+那个饭店怎么样？
+我今年十二，我哥哥十五。
+这本书二十八块。"		
+1	1.37	句子成分	动词或动词性短语、形容词或形容词性短语作谓语		谓语	"老师来了。
+哥哥去学校了。
+我的房间不大。
+这个菜很好吃。"		
+1	1.38	句子成分	名词、代词或名词性短语作宾语		宾语	"我喝茶。
+明天我去找你。
+我吃了二十个饺子。"		
+1	1.39	句子成分	名词性词语、形容词性短语、数量短语作定语		定语	"她不会唱中文歌。
+我的中文老师是中国人。
+我想买便宜的手机。
+桌子下边有一只小狗。"		
+1	1.40	句子成分	副词、形容词作状语 表示时间、处所的词语作状语		状语	"他们都是中国学生。
+你多吃一点儿。
+我们十二点下课。
+我妈妈在医院工作。"		
+1	1.41	句子成分	动词+动量补语		补语 · 数量补语1	"休息一下吧。
+请问一下，医院在哪儿？
+我想看一下那件衣服。
+请写一下你的名字。"		
+1	1.42	句子的类型	主谓句1：动词谓语句		句型 · 单句	"我买了一个面包。
+他今天不休息。"		
+1	1.43	句子的类型	主谓句2：形容词谓语句		句型 · 单句	"今天天气很热。
+你女儿真漂亮！"		
+1	1.44	句子的类型	主谓句3：名词谓语句		句型 · 单句	"今天星期一。
+现在十二点半。"		
+1	1.45	句子的类型	非主谓句		句型 · 单句	"对不起！
+下雨了。"		
+1	1.46	句子的类型	陈述句		句类 · 陈述句	"她是我的朋友。
+我不想吃面条儿。"		
+1	1.47	句子的类型	是非问句		句类 · 疑问句	他是中国人吗？		
+1	1.48	句子的类型	特指问句		句类 · 疑问句	他是哪国人？		
+1	1.49	句子的类型	正反问句		句类 · 疑问句	"你想不想学中文？
+你吃没吃晚饭？
+同学们都来了没有？
+今天冷不冷？"		
+1	1.50	句子的类型	祈使句		句类 · 祈使句	"您请坐。
+走吧！
+请大家不要说话！"		
+1	1.51	句子的类型	感叹句		句类 · 感叹句	"今天真冷啊！
+太贵了！"		
+1	1.52	句子的类型	表示等同或类属		特殊句型 · “是”字句1	我哥哥是大学生。		
+1	1.53	句子的类型	表示领有		特殊句型 · “有”字句1	我有哥哥，没有姐姐。		
+1	1.54	句子的类型	所处+是+名词		特殊句型 · 存现句1	"前边是不是电影院？
+超市后边是一家饭店。"		
+1	1.55	句子的类型	处所+有+数量短语+名词		特殊句型 · 存现句1	"学校外边有一家书店。
+桌子上有一本中文书。"		
+1	1.56	句子的类型	前后动作先后发生，后一动作是前一动作的目的		特殊句型 · 连动句1	"我来中国学汉语。
+晚上我们去电影院看电影。"		
+1	1.57	句子的类型	前一动作是后一动作的方式		特殊句型 · 连动句1	"我坐飞机去上海。
+爸爸每天开车上班。"		
+1	1.58	句子的类型	主语+动词+宾语1+宾语2		特殊句型 · 双宾语句1	"老师给我一本书。
+我问你一个问题。"		
+1	1.59	句子的类型	不用关联词语的复句		复句 · 不用关联词语的复句	"这是我哥哥，他学习中文。
+我有一个姐姐，没有妹妹。
+她今天生病了，不能上课。
+上午去，下午去？你说。"		
+1	1.60	句子的类型	……，也……		复句 · 并列复句	"我喜欢唱歌，我弟弟也喜欢唱歌。
+这家饭店的饺子很好吃，也很便宜。"		
+1	1.61	句子的类型	……，还……		复句 · 并列复句	"这个房间很大，还很漂亮。
+我会说英语，还会说汉语。"		
+1	1.62	动作的态	用动态助词“了1”表示		完成态	"你学了多少个汉字？
+我买了一些苹果。"		
+1	1.63	动作的态	用语气助词“了2”表示		变化态	"八点了，起床吧。
+她病了，在家休息呢。"		
+1	1.64	动作的态	……在/正在+动词		进行态	同学们在/正在上课。		
+1	1.65	动作的态	……在/正在+动词……+呢		进行态	王老师在/正在打电话呢。		
+1	1.66	动作的态	……呢		进行态	我没看电视，学习呢。		
+1	1.67	特殊表达法	钱数表示法		数的表达法	"这本书二十四块（钱）。
+包子三块（钱）一个。"		
+1	1.68	特殊表达法	序数表达法1：第+数词		数的表达法	"今天我们学习第六课。
+第一本是我的书，第二本是她的书。"		
+1	1.69	特殊表达法	年、月、日、星期表示法		时间表示法	"2022年2月4日
+九月十五号、五月一日
+星期一、星期二、星期三、星期四、星期五、星期六、星期日/星期天"		
+1	1.70	特殊表达法	钟点表示法		时间表示法	两点、七点零五、九点二十（分）、十点半		
+2	2.01	语素	面		后缀	"我想坐在教室前面。
+你的书包里面有什么？
+学校后面有一家超市。"		
+2	2.02	词类	左、右		名词 · 方位名词	"左边那件多少钱？
+你右边那个人是谁？"		
+2	2.03	词类	AA、A一A、A了A、ABAB		动词 · 动词重叠	"那本书能给我看看吗？
+请大家说一说自己的爱好。
+我尝了尝，觉得很好吃。
+喝杯茶，休息休息吧。"		
+2	2.04	词类	可能		动词 · 能愿动词	"她可能回家了。
+小猫可能在房间里。"		
+2	2.05	词类	帮忙、游泳、跳舞、跑步		动词 · 离合词	"你能帮我一个忙吗？
+晚上一起去游游泳，运动一下吧。
+星期六的晚上，我喜欢和朋友们一起唱唱歌，跳跳舞。
+有时间你可以去外面跑跑步。"		
+2	2.06	词类	为什么		代词 · 疑问代词	"他昨天为什么没来上课？
+你为什么想学中文？"		
+2	2.07	词类	自己		代词 · 人称代词	下午我有事，你自己去，可以吗？		
+2	2.08	词类	那么、那样、这么、这样、每		代词 · 指示代词	"他为什么学得那么好？
+那样的事情经常有。
+这么多人，我们明天再来吧。
+这个字这样写，对吗？
+你每天怎么去学校？"		
+2	2.09	词类	AA、AABB		形容词 · 形容词重叠	"她高高的个子，大大的眼睛，非常漂亮。
+大家高高兴兴地回家了。"		
+2	2.10	词类	万、好多、多		数词	两万三千、五万零八百、好多东西、好多人、二十多年、五十多人		
+2	2.11	词类	专用名量词：条、位、间、名		量词 · 名量词	一条裤子、一位老师、一间教室、一名学生		
+2	2.12	词类	借用名量词：包		量词 · 名量词	一包衣服、一包书		
+2	2.13	词类	次		量词 · 动量词	去一次、看一次		
+2	2.14	词类	多、好、最		副词 · 程度副词	"这只小狗多可爱啊！
+这个教室好大啊！
+我最喜欢打篮球。"		
+2	2.15	词类	一起		副词 · 范围副词	"晚上我们一起吃饭吧。
+一起去看电影，怎么样？"		
+2	2.16	词类	还2、已经、有时（候）、快、快要、正		副词 · 时间副词	"他还没有起床呢。
+张老师已经下班了。
+我有时（候）去超市买东西。
+下雨了，快回家吧。
+新年快要到了。
+我出来的时候，他正睡觉呢。"		
+2	2.17	词类	常、经常		副词 · 频率副词	"我不常坐地铁。
+你经常上网买东西吗？"		
+2	2.18	词类	别		副词 · 否定副词	"下雨了，别出去了。
+别忘了，明天有考试。"		
+2	2.19	词类	再2、就1		副词 · 关联副词	"我先休息一会儿再工作。
+你洗完手再吃水果。
+因为身体不舒服，我就没去上课。
+他一到北京就去了长城。"		
+2	2.20	词类	都2、就2、还是1		副词 · 语气副词	"都十二点了，快睡觉吧。
+车站就在那个饭馆旁边。
+就买这件白色的吧。
+外边很冷，还是多穿一点儿吧。"		
+2	2.21	词类	从1		介词 · 引出时间、处所	"我们从八点到十二点上课。
+你从哪儿来？"		
+2	2.22	词类	往		介词 · 引出方向、路径	"你从这儿往前走。
+从这儿往下看，真漂亮啊！"		
+2	2.23	词类	从2		介词 · 引出方向、路径	"这路公交车不从学校门口过。
+前门没开，咱们从后门进去吧。"		
+2	2.24	词类	给		介词 · 引出对象	"我经常给爸爸妈妈打电话。
+我给老师买了一杯咖啡。"		
+2	2.25	词类	比		介词 · 引出对象	"今天比昨天热。
+我觉得红色的比黑色的好看。"		
+2	2.26	词类	跟1		介词 · 引出对象	"跟我说说你的爱好吧。
+我跟他见过一次。"		
+2	2.27	词类	因为1		介词 · 引出原因	因为中国电影，我开始学习中文。		
+2	2.28	词类	跟2		连词 · 连接词或短语	"爸爸跟妈妈都不在家。
+我跟哥哥都在中国上学。"		
+2	2.29	词类	但、但是、那、虽然、还是2、因为2、所以		连词 · 连接分句或者句子	"这家饭馆的菜很好吃，但/但是有点儿贵。
+你不舒服，那就别去了。
+手机虽然不大，但/但是能帮我们做很多事。
+你想喝茶还是喝咖啡？
+因为我最近每天看手机，所以眼睛有点儿不舒服。"		
+2	2.30	词类	得、地		助词 · 结构助词	"他汉语说得很好。
+大家正在高兴地唱歌。"		
+2	2.31	词类	过		助词 · 动态助词	"你学过中文吗？
+我没去过北京。"		
+2	2.32	词类	着		助词 · 动态助词	"他穿着一条黑色的裤子。
+教室的门开着。
+他们唱着歌，跳着舞，非常高兴。"		
+2	2.33	词类	呢4、吧2、的2、啊1		助词 · 语气助词	"她怎么不在家呢？
+明天你想去哪儿呢？
+这是你的手机吧？
+这么晚了，超市已经关门了吧？
+我是去年九月来中国的。
+我们是在北京认识的。
+他们是坐飞机去上海的。
+今天的晚饭是我做的。
+你汉语说得真好啊！"		
+2	2.34	短语	动补短语1		结构类型 · 基本结构类型	听懂、回去、跑得很快、等一下		
+2	2.35	短语	“的”字短语		结构类型 · 其他结构类型	老师的、白色的、便宜的、妈妈做的		
+2	2.36	短语	连谓短语		结构类型 · 其他结构类型	来上课、去上海旅游、坐地铁去学校		
+2	2.37	短语	兼语短语		结构类型 · 其他结构类型	请他来、叫朋友帮忙、让妈妈洗衣服		
+2	2.38	短语	名词性短语		功能类型 · 名词性短语	新电脑、老师的书、火车票、一个男孩、两条、这间		
+2	2.39	短语	动词性短语		功能类型 · 动词性短语	写汉字、听懂、回去、经常上网、可以进去		
+2	2.40	短语	形容词性短语		功能类型 · 形容词性短语	很累、非常忙、慢一点儿		
+2	2.41	短语	什么的		固定短语 · 其他	"他喜欢唱歌、跳舞什么的。
+足球、篮球什么的，我都喜欢。"		
+2	2.42	固定格式	还是……吧		固定格式	"这些菜我都没吃过，还是你点吧。
+你还是去医院看看吧。"		
+2	2.43	固定格式	要/快要/就要……了		固定格式	"电影要开始了。
+我们快要开学了。
+下星期就要考试了。"		
+2	2.44	固定格式	都……了		固定格式	"都这么晚了，你怎么还不睡觉？
+都十一点了，别看电视了。"		
+2	2.45	句子成分	受事主语		主语	"水果都吃完了。                                               
+那本书我看过了。"		
+2	2.46	句子成分	名词性短语作谓语		谓语	"她高个子、大眼睛，很漂亮。
+王老师上海人，四十多岁。"		
+2	2.47	句子成分	动词或动词性短语、主谓短语作定语		定语	"那个唱歌的女孩儿是谁？
+这就是儿子我学习汉语的学校。
+我还不知道电影开始的时间。"		
+2	2.48	句子成分	动词+错/懂/好/会/完		补语 · 结果补语1	"这个字你写错了。
+老师的话你听懂了吗？
+衣服已经洗好了。
+我学会游泳了。
+题太多了，我没做完。"		
+2	2.49	句子成分	简单趋向补语的趋向意义用法：动词+来/去		补语 · 趋向补语1	"你上来吧，我在楼上等你。
+太晚了，你快回去吧。"		
+2	2.50	句子成分	简单趋向补语的趋向意义用法：动词+上/下/进/出/过/回		补语 · 趋向补语1	"飞机飞上天了。
+弟弟跑下楼了。
+老师走进办公室了。
+他从包里拿出一本书。
+我们一起走回学校吧。"		
+2	2.51	句子成分	复合趋向补语的趋向意义用法：动词+出来/出去/过来/过去/回来/回去/进来/进去/起来/上来/上去/下来/下去		补语 · 趋向补语1	"车开过来了，大家快上车。
+她在那边等着呢，咱们走过去吧。
+他从书包里拿出来一本中文书。
+妈妈从超市买回来一些水果。
+王老师我走进教室来了。
+咱们的车能开进学校去吗？
+你可以站起来吗？
+他们怎么还没有走上来？
+你在楼上等我，我给你送上去。
+他们从山上走下来了。
+这些东西你帮我拿下去吧。"		
+2	2.52	句子成分	动词+得+形容词性短语		补语 · 状态补语1	"大家玩儿得很高兴。
+他篮球打得很好。"		
+2	2.53	句子成分	表示动作持续的时间		补语 · 数量补语2	"我学了两年中文了。
+我等了她一个多小时。
+他们昨天看了一晚上的电视。"		
+2	2.54	句子成分	形容词+数量补语		补语 · 数量补语2	"坐地铁比坐公交车快一些。
+我哥哥比我大两岁。"		
+2	2.55	句子的类型	主谓句4：主谓谓语句		句型 · 单句	"她个子很高。
+这件事我知道。"		
+2	2.56	句子的类型	用“还是”连接的选择问句		句类 · 疑问句	"是我自己去，还是你跟我一起去？
+你喜欢打篮球，还是喜欢踢足球？"		
+2	2.57	句子的类型	用“别”的祈使句		句类 · 祈使句	"下雨了，别出去了。
+别忘了，明天有考试。"		
+2	2.58	句子的类型	表示说明或特征		特殊句式 · “是”字句2	"那件衣服是新的。
+这个手机是坏的，不能用。"		
+2	2.59	句子的类型	表示达到		特殊句式 · “有”字句2	"王老师有三十岁吗？
+这些水果有一百块钱吗？"		
+2	2.60	句子的类型	处所+动词+着(+数量短语)+名词		特殊句式 · 存现句2	"门口站着一个人。
+教室里坐着十几个学生。"		
+2	2.61	句子的类型	A比B+形容词		特殊句式 · 比较句1	"姐姐比我高。
+公交车比地铁便宜。"		
+2	2.62	句子的类型	A比B+形容词+数量补语/程度补语		特殊句式 · 比较句1	"哥哥比我大两岁。
+咖啡比奶茶贵一点儿。
+今天比昨天冷多了。
+姐姐的个子比妹妹高得多。"		
+2	2.63	句子的类型	A有/没有B（+这么/那么）+形容词		特殊句式 · 比较句1	"你有他高吗？
+今天没有昨天（那么）冷。
+我的汉语没有你（这么）好。"		
+2	2.64	句子的类型	A比B+动词+得+形容词/A+动词+得+比+B+形容词		特殊句式 · 比较句1	"她比我说得好。
+我跑得比弟弟快。"		
+2	2.65	句子的类型	强调时间、地点、方式、动作者		特殊句式 · “是……的”句1	"我是去年九月来中国的。
+我们是在北京认识的。
+他们是坐飞机去上海的。
+今天的晚饭是我做的。"		
+2	2.66	句子的类型	表使令：主语+请/叫/让……+宾语1+动词+宾语2		特殊句式 · 兼语句1	"妈妈叫我去超市买水果。
+我想请老师教我中文。
+老师让我们介绍一下自己的爱好。"		
+2	2.67	句子的类型	主语+动词+给+宾语1+宾语2		特殊句式 · 双宾语句2	"爸爸送给我一个新手机。
+他卖给我一本中文书。"		
+2	2.68	句子的类型	（是）……，还是……		复句 · 选择复句	"你（是）喝茶，还是喝咖啡？
+你（是）喜欢白色的，还是黑色的？"		
+2	2.69	句子的类型	虽然……，但是……		复句 · 转折复句	"虽然学习的时间不长，但是他汉语说得很好。
+学汉语虽然难，但是很有意思。"		
+2	2.70	句子的类型	因为……，所以……		复句 · 因果复句	"因为机票太贵了，所以我准备坐火车去。
+因为我爸爸在中国工作，所以我来这儿学习中文。"		
+2	2.71	句子的类型	一……就……		复句 · 紧缩复句	"他一下课就去打篮球了。
+我一到商场就想买东西。"		
+2	2.72	动作的态	动词+着：表示状态的持续		持续态	"门开着，你进去吧。
+别站着，快请坐。"		
+2	2.73	动作的态	动词+着：表示动作的持续		持续态	"他们正吃着饭呢。
+教室里正上着课呢。"		
+2	2.74	动作的态	用动态助词“过”表示		经历态	"你学过中文吗？
+我没去过北京。"		
+2	2.75	特殊表达法	序数表示法2：数词+量词		数的表达法	"我的房间在三楼。
+你可以坐304路公交车。"		
+2	2.76	特殊表达法	概数表达法1：用“几”表示概数		数的表达法	"这几件衣服你帮我洗一下。
+我们学校有几百名外国学生。"		
+2	2.77	特殊表达法	概数表达法1：数词+多+量词		数的表达法	"教室里有二十多个学生。
+那个手机五千多块钱。"		
+2	2.78	特殊表达法	概数表达法1：数词+量词+多		数的表达法	"我来中国已经三年多了。
+王老师的儿子今年六岁多了。"		
+3	3.01	语素	老—		前缀	这家饭店的经理老李是我的朋友。		
+3	3.02	语素	—家、—子、—员		后缀	"你听说过这个画家吗？
+屋子有点儿小，可是很干净。
+她以前是一名羽毛球运动员。"		
+3	3.03	词类	东、南、西、北、北方、东方、南方、西方、中间		名词 · 方位名词	"我听说北方的冬天很冷。
+中国的北方和南方我都去过。
+你们两个人中间的那个人是谁？
+东方人和西方人的生活习惯不太一样。"		
+3	3.04	词类	需要、该、应该、愿意、得		动词 · 能愿动词	"从这儿过去，大概需要多长时间？
+医生说我感冒了，需要吃药。
+已经十一点了，你该睡觉了。
+你学了一天了，该休息休息了。
+我们应该多练习说中文。
+我要去动物园，应该怎么坐车呢？
+你愿意帮我学习汉语吗？
+我很愿意参加这次汉语比赛。
+要上课了，咱们得快点儿走。
+我明天有考试，今天得认真复习。"		
+3	3.05	词类	动宾式离合词：放假、见面、结婚、洗澡		动词 · 离合词	"我放了假就准备去旅游。
+我们已经很长时间没见过面了。
+结了婚以后，你还打算工作吗？
+你先去洗个澡，休息一会儿。"		
+3	3.06	词类	动补式离合词：打开、看见、离开、完成、分开		动词 · 离合词	"我打不开这瓶水，你能帮帮我吗？
+黑板上的字你看得见吗？
+他已经离不开这个地方了。
+今天的作业我可能完不成了。
+我的中文越来越好，跟老师的帮助是分不开的。"		
+3	3.07	词类	怎样		代词 · 疑问代词	"怎样才能学好中文呢？
+他是怎样一个人？"		
+3	3.08	词类	疑问代词的非疑问用法：任指用法：①疑问代词+都…… ②疑问代词+疑问代词		代词 · 疑问代词	"这次旅行谁都可以参加。
+我最近感冒了，哪儿都没去。
+谁感兴趣谁就去参加。
+你想吃什么就点什么吧。"		
+3	3.09	词类	疑问代词的非疑问用法：不定指用法		代词 · 疑问代词	"我好像在哪儿见过她。
+你先吃点儿什么再走吧。
+我下周搬家，想请谁来帮帮忙。
+咱们哪天一起去踢足球吧。"		
+3	3.10	词类	别人、咱们		代词 · 人称代词	"我不太清楚，你问问别人吧。
+别人能学好，我也一定能学好。
+咱们明天一起去动物园，怎么样？
+要迟到了，咱们快走吧。"		
+3	3.11	词类	别的、其他		代词 · 指示代词	"除了北京，你还去过别的城市吗？
+我喜欢学习别的国家的语言和文化。
+其他同学都回国了，只有我还在中国。
+除了看足球比赛，你还有其他爱好吗？"		
+3	3.12	词类	专用名量词：把、双、张、种、层、封、页、辆、节、所、班、段、头、句公斤、斤、角、毛、刻、米		量词 · 名量词	"下雨了，记得带一把伞。
+我在网上买了两双鞋。
+桌子上放着几张照片。
+这里有多少种水果？
+我们的教室在四层。
+我想给我的爸爸妈妈写一封信。
+请大家打开书，第五页。
+那辆黑色的自行车是我的。
+我每周都有一节中文课。
+这个城市一共有三所大学。
+咱们坐下一班地铁走吧。
+请大家用这些词写一段话。
+爷爷家里养了十几头牛。
+这句话是什么意思？
+苹果多少钱一斤/公斤？
+这些一共八块五角（毛）钱。
+现在八点一刻。
+我哥哥身高一米八五。"		
+3	3.13	词类	借用名量词：碗、盘		量词 · 名量词	"我要一碗面条和一碗米饭。
+中午我在食堂吃了一盘饺子。"		
+3	3.14	词类	口、回、遍、声		量词 · 动量词	"他喝了一口茶，然后开始工作。
+我已经说过好几回了，但他还是不记得。
+对不起，我没听懂，请再说一遍。
+她跟我说了一声“谢谢”就走了。"		
+3	3.15	词类	个个、张张		量词 · 量词重叠	"这些苹果个个都很大。
+他画的画，张张都很漂亮。"		
+3	3.16	词类	比较、还3、更、特别、挺、有些、越、极		副词 · 程度副词	"这本书的内容比较简单，我读得很快。
+外面太热了，屋子里还凉快一些。
+搬家以后，我们的生活更方便了。
+我弟弟特别喜欢看足球比赛。
+多穿点儿衣服，外面挺冷的。
+孩子这么晚还没回来，妈妈心里有些着急。
+冬天快要到了，天气越来越冷了。
+我对中国历史极有兴趣。
+他工作特别忙，周末极少休息。"		
+3	3.17	词类	就3、一块儿、一共、只、到处、只是		副词 · 范围副词	"我就要两斤苹果，不要别的。
+办公室里就张老师一个人。
+你跟我一块儿去图书馆，好吗？
+我们经常一块儿踢足球。
+你们班一共有多少留学生？
+这些水果一共多少钱？
+我只有一个哥哥，没有弟弟妹妹。
+她只说了自己的名字，没说别的。
+公园里到处都是锻炼身体的老人。
+她只是笑了笑，一句话也没说。"		
+3	3.18	词类	才1、马上、先、一会儿、刚、刚刚、一直		副词 · 时间副词	"他才到家，还没有吃饭呢。
+我才搬来北京，还不太习惯这里的生活
+请等一下，我马上来。
+接了电话，她马上就跑出去了。
+你先走吧，我还有工作要做。
+我想先洗个澡，然后再写作业。
+最近天气变化很快，一会儿阴，一会儿晴。
+他刚开始学汉语，说得还不太好。
+报纸是早上刚送来的。
+刚刚还是晴天，怎么突然下雨了？
+他不在，刚刚出去。
+我一直都住在北京。
+别出去了，外面一直在下雨。"		
+3	3.19	词类	总、总是、又、常常		副词 · 频率副词	"一到冬天，孩子就总生病。
+上学的时候，我总是让爸爸开车送我。
+那个电影太有意思了，我昨天又看了一遍。
+下课以后，我常常去体育馆打篮球。"		
+3	3.20	词类	一边		副词 · 关联副词	"孩子们高兴地一边唱歌一边跳舞。
+我想找一个工作，一边工作一边学习。"		
+3	3.21	词类	大概、必须、差不多、一定、好像、几乎		副词 · 情态副词	"他大概已经回家了。
+你们学校大概有多少留学生？
+我必须做完才能下班。
+老师要求我们必须每天复习。
+我学习中文差不多三年了。
+我跟哥哥差不多高。
+放心，我一定不会迟到。
+我明天不一定有时间。
+她好像没有明白我的意思。
+我好像在哪里见过她。
+他几乎每天都去图书馆学习。
+他太忙了，几乎没有时间休息。"		
+3	3.22	词类	当然、其实、终于、才2、才3、就4		副词 · 语气副词	"我当然愿意帮助你。
+当然没问题，欢迎你参加。
+这个问题其实不难。
+我以为他回国了，其实他一直在中国。
+经过一年多的努力，工作终于完成了。
+考试终于都结束了，我太开心了。
+课文有点儿难，我读了三遍才2明白。
+这些旧书才3卖了二十多块钱。
+她今天六点半就起床了。
+这个句子不难，我听一遍就懂了。"		
+3	3.23	词类	不必、不用		副词 · 否定副词	"你可以用手机买票，不必去车站，非常方便。
+不用担心，我们帮你一起准备。"		
+3	3.24	词类	为1、向1、关于		介词 · 引出对象	"生日快乐，这是我为你做的蛋糕。
+大家为这次比赛做了很多准备。
+如果你不能去上课，应该向老师请假。
+老师让我们向她学习。
+关于这个问题，我们还需要认真讨论。
+关于比赛的时间，我明天一定告诉大家。"		
+3	3.25	词类	向2		介词 · 引出方向、路径	"他向门口走去，好像准备离开。
+老师让大家看向前边。"		
+3	3.26	词类	为了、为2		介词 · 引出目的、原因	"为了身体健康，我们应该坚持锻炼。
+妈妈经常为了工作睡得很晚。
+大家都为我的好成绩感到高兴。
+同学们都在为下个星期的考试做准备。"		
+3	3.27	词类	把、被		介词 · 引出施事、受事	"你把箱子放在这儿吧。
+我的自行车被朋友借走了。"		
+3	3.28	词类	根据		介词 · 引出凭借、依据	"大家可以根据兴趣选择自己喜欢的运动。
+根据要求，我们必须参加明天的会议。"		
+3	3.29	词类	或、或者		连词 · 连接词或者短语	"我喝茶或/或者咖啡都可以。
+我们可以打车或/或者坐地铁去。"		
+3	3.30	词类	只有、只要、不但、而且、如果、可1、可是、然后		连词 · 连接分句或句子	"只有大家一起想办法，才能解决这个问题。
+只要你想学，就一定能学好。
+我不但学习了中文，而且认识了很多新朋友。
+如果你有时间，我想请你参加我的生日晚会。
+她特别想来中国看看，可一直没有合适的机会。
+我很早就到了机场，可是没想到飞机晚点了。
+你先去那边买票，然后过来找我。"		
+3	3.31	词类	的话		助词 · 其他助词	"你喜欢的话，就送给你吧。
+如果明天下雨的话，我们就不去爬山了。"		
+3	3.32	短语	同位短语		结构类型 · 其他结构类型	首都北京、她一个人、我们学生		
+3	3.33	短语	动补短语2		结构类型 · 其他结构类型	漂亮极了、累坏了、看不懂、写得完		
+3	3.34	短语	数量重叠：数词+量词+数词+量词		结构类型 · 其他结构类型	"工作要一步一步地做。
+老师一句一句地教我们读课文。"		
+3	3.35	短语	不A 不 B		固定短语 · 四字格	"这件衣服不大不小，特别合适。
+最近天气不冷不热，很舒服。"		
+3	3.36	短语	不一会儿		固定短语 · 其他	"不一会儿，张校长就来了。
+时间不一会儿就过去了。"		
+3	3.37	短语	看来		固定短语 · 其他	"电梯坏了，看来咱们只能走楼梯了。
+这么晚了，看来他今天不会来了。"		
+3	3.38	短语	在……看来		固定短语 · 其他	"在同事们看来，她对工作非常认真。
+在我看来，坚持读书是一种很好的习惯。"		
+3	3.39	短语	越来越		固定短语 · 其他	"听说学习中文的年轻人越来越多。
+我越来越习惯这里的生活了。"		
+3	3.40	短语	看起来		固定短语 · 其他	"这些菜看起来都很好吃。
+那个新来的老师看起来很年轻。"		
+3	3.41	短语	看上去		固定短语 · 其他	"这道题看上去很难，其实很简单。
+她看上去不像五十多岁的人。"		
+3	3.42	短语	一般来说		固定短语 · 其他	"一般来说，早上锻炼身体比较好。
+一般来说，学习外语需要多练习。"		
+3	3.43	短语	不怎么样		固定短语 · 其他	"我觉得这些照片照得不怎么样。
+虽然考试前我复习了很长时间，但是成绩不怎么样。"		
+3	3.44	固定格式	除了 ……（以外），……还/也/都……		固定格式	"除了看新闻（以外），人们还/也可以在网上看电影、买东西。
+除了北京（以外），别的城市我都没去过。"		
+3	3.45	固定格式	从……起		固定格式	"从那天起，我们就变成了好朋友。
+从现在起，我一定要努力学习。"		
+3	3.46	固定格式	对……来说		固定格式	"对他来说，这个机会非常重要。
+对我来说，学习汉语很有意思。"		
+3	3.47	固定格式	一……也/都+不/没……		固定格式	"来中国以前，我一句汉语也不会说。
+你说的这些地方我一个都没去过。"		
+3	3.48	固定格式	一点儿也不		固定格式	"快要考试了，你怎么一点儿也不着急？
+今天天气很好，一点儿也不冷。"		
+3	3.49	固定格式	越……越……		固定格式	"我想认识中国朋友，越多越好。
+医生让我多休息，休息得越多，好得越快。"		
+3	3.50	固定格式	（在）……以前/以后/前/后		固定格式	"考试以前，你一定要认真复习。
+来到中国以后，我慢慢习惯了这里的生活。
+睡觉前别忘记吃药。
+放学后，我要参加留学生篮球比赛。
+在离开中国以前，我一定要去长城看看。"		
+3	3.51	固定格式	X什么(啊)		固定格式	"难过什么啊，你的成绩不是挺好的吗？
+方便什么啊，附近一个超市都没有。"		
+3	3.52	固定格式	该……了		固定格式	"八点了，该上课了。
+下周要考试，我该复习了。"		
+3	3.53	固定格式	在……上/下/中		固定格式	"在学习上，老师和同学给了我许多帮助。
+在父母的影响下，我从小就对中文很感兴趣。
+在这次比赛中，我认识了一些新朋友。"		
+3	3.54	句子成分	动词或动词性短语、形容词或形容词性短语作主语		主语	"哭没有用。
+多穿一点儿比较好。
+太胖了不好，太瘦了也不好。"		
+3	3.55	句子成分	主谓短语作主语		主语	"你来也可以。
+身体健康最重要。"		
+3	3.56	句子成分	多项定语		定语	"我昨天新买的那条黑色的裤子你放在哪儿了？                 
+前面那个穿着蓝衬衫的短头发高个子的老人就是我的中文老师。"		
+3	3.57	句子成分	动词+到/住/走/上		补语 · 结果补语2	"火车票你买到了没有？
+老师说的话我都记住了。
+我的自行车让朋友骑走了。
+下班的时候，别忘了关上电脑。"		
+3	3.58	句子成分	趋向补语的引申用法：表示结果意义：动词+出/起/下		补语 · 趋向补语2	"我们终于想出了一个好办法。               
+你想起她的名字了没有？                
+请在这儿写下您的电话。"		
+3	3.59	句子成分	趋向补语的引申用法：表示动作行为的开始：动词+上/起来		补语 · 趋向补语2	"饿了一天，我们终于吃上饭了。
+儿子刚到家就玩上了电脑游戏。
+他们一见面就聊起来了。
+妈妈一出门，孩子就哭起来了。"		
+3	3.60	句子成分	趋向补语的引申用法：表示动作行为的持续：动词+下去/下来		补语 · 趋向补语2	"虽然学习汉语不容易，但是我一定会坚持下去。
+在老师的帮助下，我一定可以学下去。
+在过去的一年里，我把每天练习汉字的习惯坚持下来了。
+这三天玩下来太累了，我得好好休息休息。"		
+3	3.61	句子成分	动词+得/不+动词/形容词		补语 · 可能补语1	"老师说的话你听得懂吗？
+黑板上的字太小，我看不清楚。"		
+3	3.62	句子成分	形容词+得很		补语 · 程度补语1	"这里的环境好得很。
+这儿从早到晚都有风，凉快得很。"		
+3	3.63	句子成分	形容词/动词+极了/坏了		补语 · 程度补语1	"看见考试成绩的时候，我高兴极了。
+爬山回来，大家都累坏了。"		
+3	3.64	句子成分	表示动作结束到某个时间点的间隔时间		补语 · 数量补语3	"开学已经两个星期了。
+这件事已经过去五年了。"		
+3	3.65	句子的类型	“怎样+动词”的特指问句		句类 · 疑问句	"怎样才能学好汉语呢？
+中国人是怎样过新年的？"		
+3	3.66	句子的类型	用反问句表示强调：不是……吗？		句类 · 反问句1	"你不是写完作业了吗？
+考试不是下个星期一吗？"		
+3	3.67	句子的类型	主语+把+宾语+动词+在/到+处所		特殊句型 · “把”字句1	"你把箱子放在这儿吧。
+我们把桌子搬到教室外边了。"		
+3	3.68	句子的类型	主语+把+宾语1+动词（+给）+宾语2		特殊句型 · “把”字句1	"我们把礼物送给老师了。
+他把那本书借给我了。"		
+3	3.69	句子的类型	主语+把+宾语+动词+结果补语/趋向补语/状态补语		特殊句型 · “把”字句1	"我已经把晚饭准备好了。
+咱们把这些桌子搬进去吧。
+妈妈把衣服洗得干干净净。"		
+3	3.70	句子的类型	主语+被+宾语+动词+其他成分		特殊句型 · 被动句1	"我的词典被朋友借走了。
+冰箱里的水果被谁吃了？"		
+3	3.71	句子的类型	主语+被+动词+其他成分		特殊句型 · 被动句1	"桌子上的作业被拿走了。
+病人已经被送到医院了。"		
+3	3.72	句子的类型	“着”表示动作的伴随：动词1+着+动词2		特殊句型 · 连动句2	"老师总是笑着回答大家的问题。
+我喜欢听着音乐做运动。"		
+3	3.73	句子的类型	A比B+更/还+形容词		特殊句型 · 比较句2	"她的汉语比我更好。
+今天比昨天还冷。"		
+3	3.74	句子的类型	A跟B一样		特殊句型 · 比较句2	"我的爱好跟他一样。
+他买的新手机跟我的一样。"		
+3	3.75	句子的类型	A跟B一样+形容词		特殊句型 · 比较句2	"坐地铁跟坐公交车一样方便。
+这个房间跟那个房间一样大。"		
+3	3.76	句子的类型	A不比B+形容词		特殊句型 · 比较句2	"这张画不比那张好看。
+我的汉语水平不比他高。"		
+3	3.77	句子的类型	A比B+多/少/早/晚+动词+数量短语		特殊句型 · 比较句2	"我比他早到十分钟。
+哥哥比弟弟多吃了三个饺子。"		
+3	3.78	句子的类型	表示出现：处所词+动词+趋向补语/结果补语+动态助词（了）+数量短语+人/物		特殊句型 · 存现句3	"前边开过来一辆出租车。   
+楼上搬来了一家人。
+校门外走进来几个学生。"		
+3	3.79	句子的类型	表示消失：处所词+动词+结果补语+动态助词（了）+数量短语+人/物		特殊句型 · 存现句3	"树上飞走了三只小鸟。                    
+他家里跑丢了一只羊。"		
+3	3.80	句子的类型	强调说话人的看法或态度		特殊句型 · “是……的”句2	"这个问题其实是很简单的。
+多写多练对学习汉字是很有帮助的。"		
+3	3.81	句子的类型	主语+动词+宾语+动词+补语		特殊句型 · 重动句	"我们昨天打篮球打了一个下午。
+你今天上课上得怎么样？"		
+3	3.82	句子的类型	先……，再/然后……		复句 · 承接复句	"你先去买门票，再来这里找我。
+我想先吃饭，然后回房间休息。"		
+3	3.83	句子的类型	或者……，或者……		复句 · 选择复句	"每周末，我们或者踢足球，或者打篮球。
+春节的时候，人们或者回家过节，或者出门旅游。"		
+3	3.84	句子的类型	一会儿……，一会儿……		复句 · 并列复句	"他一会儿进来，一会儿出去，忙得很。
+最近的天气一会儿冷，一会儿热。"		
+3	3.85	句子的类型	又……，又……		复句 · 并列复句	"这件衣服又便宜又好看。
+那个又高又漂亮的女孩儿是谁？"		
+3	3.86	句子的类型	一边……，一边……		复句 · 并列复句	"他一边工作，一边学习中文。
+我喜欢一边跑步，一边听音乐。"		
+3	3.87	句子的类型	不但……，而且……		复句 · 递进复句	"不但我学习中文，而且我的弟弟也学习中文。
+我哥哥不但会打篮球，而且打得很好。"		
+3	3.88	句子的类型	虽然……，可是……		复句 · 转折复句	"房间虽然不大，可是很干净。
+虽然天气很冷，可是他还是坚持每天锻炼。"		
+3	3.89	句子的类型	如果……，就……		复句 · 假设复句	"如果明天不下雨，我们就去爬山。
+如果你需要帮忙，就给我打电话。"		
+3	3.90	句子的类型	……的话，就……		复句 · 假设复句	"你有时间的话，就一起去吧。
+你觉得满意的话，咱们就买。"		
+3	3.91	句子的类型	只有……，才……		复句 · 条件复句	"只有努力学习，才能得到好成绩。
+只有多听、多说、多看，你的中文水平才能提高。"		
+3	3.92	句子的类型	只要……，就……		复句 · 条件复句	"只要你坚持学习，就一定能学好。
+只要你同意，我们就这么决定了。"		
+3	3.93	句子的类型	为了……，……		复句 · 目的复句	"为了考上大学，她每天努力学习。
+为了早点儿到家，我打算坐飞机。"		
+3	3.94	句子的类型	……了……（就）……		复句 · 紧缩复句	"他吃了药就好多了。
+我打算下了课就去图书馆。"		
+3	3.95	特殊表达法	概数表达法2：用“大概”表示概数		数的表达法	"你大概多长时间能到？
+这些水果大概五十块钱。"		
+3	3.96	特殊表达法	概数表达法2：相邻数词连用表示概数		数的表达法	"教室里来了七八个学生。
+从我家到学校，走路需要十五六分钟。"		
+4	4.01	词类	敢		动词 · 能愿动词	"我刚学会开车，不敢开得很快。
+你敢不敢跟我比一比，谁的力气大？"		
+4	4.02	词类	各、各位、各种、任何、此		代词 · 指示代词	"对于这个问题，同学们各有各的看法。
+节日期间，各地举行了丰富的庆祝活动。
+各位同学，请大家安静一下。
+欢迎各位报名参加这次运动会。
+南方各种花都开了，可是北方还比较冷。
+商场、超市总是通过各种方式吸引顾客。
+你遇到任何困难都可以联系我。
+在中国，几乎任何一家商店都可以使用手机支付。
+此处不能扔垃圾，请扔到垃圾桶里。
+对于此事，你的父母有什么意见？"		
+4	4.03	词类	专用名量词：打、袋、棵、台、幅		量词 · 名量词	"昨晚老张买了一打啤酒。
+我买了一打鸡蛋，准备做蛋糕。
+我这儿有一袋方便面，你要不要吃？
+妈妈从市场买回来好几袋水果。
+我家院子里种着两棵苹果树。
+小猫爬上了路边的一棵大树。
+这台空调太旧了，没办法修。
+搬家时，我把家里那台冰箱卖了。
+您能介绍一下这幅画吗？
+张老师，我想请您给我写一幅字。"		
+4	4.04	词类	借用名量词：脸、手、盒、屋子、桌子		量词 · 名量词	"她拿着礼物，一脸兴奋地跑了进来。
+小明见到了自己喜欢的作家，满脸高兴。
+我不知道从哪儿弄了一手油。
+他从小练习书法，写得一手好字。
+我从国外买回来一盒巧克力。
+老师让我们准备一盒画笔。
+我非常喜欢读书，家里有一屋子的书。
+我有一屋子的衣服，你随便选。
+听到这个消息，一桌子的人都很开心。
+我每次回家，父母都会准备一桌子饭菜。"		
+4	4.05	词类	场、顿、趟		量词 · 动量词	"大卫参加了一场文化活动，体验了美食和音乐。
+同学们都想在中国观看一场京剧演出。
+周末咱们去饭馆好好吃一顿，怎么样？
+中秋节我们一起吃了一顿饭。
+我假期打算回一趟家，看看父母。
+我刚才去了一趟办公室，没看见王老师。"		
+4	4.06	词类	十分、更加、稍、稍微、尤其、多么		副词 · 程度副词	"她十分激动地对我们表示感谢。
+那位导游对游客十分热情。
+随着互联网的发展，网上购物变得更加方便了。
+读完这本书，他对中国历史更加感兴趣了。
+请您在这儿稍等一下，王经理马上就到。
+对于这个词，两本词典的解释稍有不同。
+如果裙子的颜色稍微浅一点儿，那就更好了。
+你能不能把字写得稍微大一些？
+人与人之间，尤其是父母和孩子之间，相互理解是很重要的。
+刚开始，我对这里的生活很不适应，尤其不习惯吃中国菜。
+你听，她唱得多么好听啊！
+成为母亲以后，我才明白教育孩子有多么不容易。"		
+4	4.07	词类	共、全、光、仅、仅仅、至少		副词 · 范围副词	"上一年大学，学费和生活费共需多少钱？
+中国人习惯一家人共吃一桌菜。
+昨天学习的生词和语法我已经全记住了。
+全班同学都报名参加了这次的运动会。
+光这一间教室，他就打扫了一整天。
+你不能光练口语，不练汉字，这样你的中文水平很难提高。
+这个公园平时不开，仅在周末开放。
+他仅用一年多的时间就学完了高中所有的课程。
+她仅仅去过一次，就深深地爱上了那里。
+你想学好中文，仅仅有想法是不够的，必须努力学习。
+你们两个人一起去，遇到问题至少能商量一下。
+那里的景点很多，都参观完至少要三天的时间。"		
+4	4.08	词类	按时、从来、赶紧、赶快、已、忽然、将、将要、从、本来		副词 · 时间副词	"时间很紧张，但我们必须按时完成任务。
+医生让我回家按时吃药，多喝热水。
+我从来没有离开过家乡，父母不放心我一个人出国留学。
+我常常吃饺子，可是从来不知道饺子是怎么做的。
+服务员见到我们，赶紧跑过来，热情地说“欢迎”。
+这儿的风景太漂亮了，我得赶紧拍几张照片。
+咱们赶快往前走，大家都在前面等着呢。
+你现在赶快叫一辆出租车，马上出发。
+到今年十月，公司的收入已超过去年。
+他的父亲已有五十多岁，两个姐姐也都已结婚了。
+看着儿子努力学习的样子，我忽然觉得他长大了。
+忽然，我听到一个声音说“小伙子，等一等”。
+比赛一结束，他就将自己获奖的消息告诉了父母。
+如果孩子学到自己感兴趣的知识，他的能力将得到更好的发展。
+根据计划，公司下周将要推出新产品。
+学校最近将要安排我们到南方进行调查研究。
+我从没有听说过这个消息。
+父母总是鼓励我，从不批评我。
+我本来计划学习一年中文就回国工作，现在我想继续学下去。
+我本来以为父母会反对我留在中国，没想到他们竟然这么支持。"		
+4	4.09	词类	重新、往往、偶尔、再次、老		副词 · 频率副词	"我们需要重新安排会议时间。
+这个问题，您能不能重新考虑一下？
+其实，一些看起来很小的事情往往会影响人的一生。
+这两个词意思差不多，如果不知道它们的区别，往往容易用错。
+他平时工作很忙，回家以后看看书、上上网，偶尔运动一下，就睡觉了。
+我们偶尔会一起出去玩儿，有时候看电影，有时候踢足球。
+老师再次提醒同学们考试以前一定要认真复习。
+再次回到童年时生活的地方，我感到既熟悉又感动。
+他老说要跟同学们多交流，可是从来不参加班级活动。
+大家的工作都很忙，你老想让别人照顾你，是不可能的。"		
+4	4.10	词类	故意、互相、相互		副词 · 方式副词	"真对不起，我不是故意的，你千万别生气。
+他故意提高声音，好让大家都能听见。
+我想练习中文，咱们互相学习，互相帮助，怎么样？
+大家都是同学，应该互相关心，互相照顾。
+国家之间应该相互尊重，相互交流，共同发展。
+随着信息技术的发展，不同语言的相互影响越来越普遍。"		
+4	4.11	词类	却		副词 · 关联副词	"有些打折的商品尽管便宜，质量却不能让人满意。
+她长得很像她的姐姐，但两个人的性格却完全不同。"		
+4	4.12	词类	也许、恐怕		副词 · 情态副词	"你可以加一点儿糖，味道也许不错。
+现在不愿意花时间练习写汉字，你将来也许会后悔的。
+我感觉头疼，还有点儿咳嗽，恐怕是感冒了。
+年底是公司最忙的时候，你想休假恐怕不行。"		
+4	4.13	词类	才4、就5、并1、还4、竟然、究竟、正好、到底、难道、千万、确实、只好、差（一）点儿		副词 · 语气副词	"昨天那场比赛才精彩呢！
+他总是迟到，我才不相信他今天能准时来。
+我就知道他肯定会答应的。
+我就不信我考不上大学。
+她并不相信我说的话。
+我以为考试很简单，其实并没有那么简单。
+没想到他的中文说得还真不错。
+老张还真厉害，这么快就把问题解决了。
+他竟然在那么短的时间内完成了这么复杂的工作，太厉害了。
+昨天天气还很暖和，没想到今天竟然下雪了。
+他究竟是不是真的喜欢我，我还是有些怀疑。
+我很想知道汉字究竟是怎么产生的。
+我明天下午正好有时间，可以帮你一起搬家。
+上个月我借了一本书，今天正好一个月了，你帮我还回去吧。
+明天就是最后一天了，你到底想不想报名？
+昨天的比赛你看了吗？他们队到底赢了没有？
+难道你不知道坐飞机需要带护照吗？
+你难道不认为网上购物更方便吗？
+你把地址写在这儿，千万别写错了。
+路上人多车也多，骑车时千万要小心。
+昨天晚上的京剧演出确实精彩。
+跟过去相比，这里确实发生了巨大的变化。
+电梯坏了，我们只好走楼梯上去。
+因为没买到火车票，我假期只好留在学校。
+出门的时候太着急，我差（一）点儿忘带手机。
+我早上七点半才起床，差（一）点儿没迟到。"		
+4	4.14	词类	自、当、由1、随着、等1		介词 · 引出时间、处所	"自1978年以来，中国发生了很大的变化。
+我们自北京出发，开车往南走，来到了上海。
+当遇到困难时，先冷静地想一想。
+当听到放假的消息时，同学们都非常高兴。
+各位乘客，由北京飞往上海的航班就要起飞了。
+学校决定由下个月开始每周增加一节中文课。
+随着生活水平的提高，人们对食品健康的要求越来越高。
+随着春天的到来，天气一天比一天暖和了。
+等我写完作业，咱们一起去踢足球。
+等我们赶到车站，火车已经开走了。"		
+4	4.15	词类	将、由2、叫、让		介词 · 引出施事、受事	"离开教室时，请将垃圾带走，并将门窗关好。
+根据规定，禁止将食物带入图书馆。
+这些商品的质量问题应该由工厂负责。
+我只是提供一些建议，到底怎么做由你决定。
+我刚才放在桌上的那些文件叫谁拿走了？
+我本来想去图书馆借书，可是学生证让我弄丢了。"		
+4	4.16	词类	由于1		介词 · 引出原因	"由于上次失败的经历，她对自己失去了信心。
+由于工作的原因，我一年内搬了好几次家。"		
+4	4.17	词类	对于、与1		介词 · 引出对象	"对于任何一种语言，文字的出现都是十分重要的。
+对于学习成绩优秀的同学，学校每年都会提供奖学金。
+你放心，我们会与你共同解决这个问题。
+这件事我没与任何人交流过。"		
+4	4.18	词类	作为、按、按照		介词 · 引出凭借、依据	"作为生活在中国的外国人，我很想了解中国人的生活习惯。
+作为首都，北京的发展比一般的城市更快，工作机会更多。
+你应该按医生说的方法坚持锻炼。
+这里租房子比较方便，房租可以按月付，也可以按天付。
+按照北方人的习惯，过年一般要吃饺子。
+我们已经按照计划完成了全部工作。"		
+4	4.19	词类	并2、而1、与2		连词 · 连接词或词组	"学校同意并支持学生们的想法。
+公司讨论并通过了这项计划。
+这里的人民热情而友好。
+她工作起来积极而努力。
+学校与家庭对孩子的影响同样重要。
+课程目标是帮助学生提高阅读能力与听说能力。"		
+4	4.20	词类	此外、而2、既然、甚至、不过、并且		连词 · 连接分句或句子	"我每天要上两节中文课，此外一周还要参加一次文化活动。
+我来中国是想提高自己的汉语水平，此外还想学习中国文化。
+冬天的时候，北方下雪比较多，而南方下雪比较少。
+他们兄弟的性格完全不同，哥哥喜欢热闹，而弟弟喜欢安静。
+你说得对，既然来了中国，就要学习一些中国的文化。
+既然你决定应聘那份工作，就应该认真准备面试。
+活动还没开始，教室里就坐满了人，甚至还有人站在后面。
+他最近工作很忙，有时候甚至连吃饭的时间都没有。
+我姐姐还没有结婚，不过已经有男朋友了。
+那家公司的地址我也不知道，不过我可以上网帮你查查。
+从那天开始，我就跟着老师学习中国功夫，并且一直坚持到现在。
+她打算在中国学习中文，并且还想申请读研究生。"		
+4	4.21	词类	不光、不仅、另外、要是、因此、由于2、加上		连词 · 连接分句或句子	"我不光要学习中文，还要学习中国的历史和文化。
+学校周围不光环境好，交通也很方便。
+我弟弟不仅学习成绩好，而且性格也很好。
+骑自行车旅行不仅便宜，还能锻炼身体。
+我大学学的是广告专业，另外还有三年工作经验。
+这些商品质量不错，另外价格也比较便宜。
+要是你也觉得满意，咱们就买吧。
+要是天气不好，明天的活动就取消。
+买汽车的人越来越多，因此堵车成为了城市交通的大问题。
+她在中国生活过，因此对中国文化有一些了解。
+由于去晚了，前面没有座位了，我只好坐在最后一排。
+由于天气原因，我们的航班被取消了。
+我爸爸平时工作很忙，加上经常出差，有时候一周也见不到他。
+景区实在太大了，加上天气这么热，走了半天，我们又累又渴。"		
+4	4.22	词类	等2、者、之、就是		助词 · 其他助词	"我会说英语、汉语、法语等很多种语言。
+你最好提前上网了解一下那里的天气、交通、景点等方面的信息。
+根据学校的规定，迟到十分钟以上者不允许参加考试。
+申请参加会议者，请将您的个人信息发送到此邮箱。
+其实，来中国留学一开始并不在我的计划之内。
+我希望在提高中文水平的基础之上，能够学习一些专业知识。
+我们明天一定完成任务，您放心就是了。
+我开车去学校接你，你在门口等我就是了。"		
+4	4.23	词类	啊、嗯		叹词	"啊，原来是这么一回事！                                          
+啊，这么多人排队！
+A：八点出发来得及吗？
+B：嗯，应该来得及。"		
+4	4.24	短语	数词+形容词+量词		结构类型	"奶奶把一小盒巧克力装进了孙子的书包里。
+回国前，我给父母买了两大包中国茶作为礼物。"		
+4	4.25	短语	一A一B		固定短语 · 四字格	"她说话的声音不大，但是一字一句说得很清楚。
+这会儿路上堵车，一来一回至少需要两个小时。"		
+4	4.26	短语	无A无B		固定短语 · 四字格	"我无儿无女，一人吃饱全家不饿。
+母亲无日无夜地照顾着生病的孩子。"		
+4	4.27	短语	有A有B		固定短语 · 四字格	"下课了，同学们有说有笑地走出了教室。
+这部作品的每个人物都写得有血有肉。"		
+4	4.28	短语	来得及/来不及		固定短语 · 其他	"我这两天很忙，没来得及考虑这个问题。                                   
+我想参加明天的比赛，现在报名来得及吗？
+我发现这个问题时已经太晚了，来不及做出任何改变。
+飞机就要起飞了，你得快一点儿，否则就来不及了。"		
+4	4.29	短语	有的是		固定短语 · 其他	"一次失败并不可怕，以后有的是机会。
+这种水果我的家乡有的是。"		
+4	4.30	短语	说不定		固定短语 · 其他	"客人来不来还说不定。
+说不定路上堵车，再等一会儿吧。"		
+4	4.31	短语	不怎么		固定短语 · 其他	"她从来都不怎么关心别人的看法。
+从检查结果来看，他受的伤不怎么严重。"		
+4	4.32	短语	就是说/这就是说		固定短语 · 其他	"他们没有直接拒绝你，而是让你回来等消息，就是说，你还有机会，千万不要放弃。
+他总是为自己的错误找各种原因，这就是说，他是一个不愿意负责任的人。"		
+4	4.33	固定格式	一+量词+比+一+量词		固定格式	"他的表演一次比一次精彩。
+最近天气一天比一天暖和。"		
+4	4.34	固定格式	在……方面		固定格式	"在教育孩子方面，张老师有丰富的经验。
+在生活方面，他还不太习惯。"		
+4	4.35	固定格式	够……的		固定格式	"这个房间真够大的，估计能住七八个人。
+你男朋友真够浪漫的，每天都给你送一枝花。"		
+4	4.36	固定格式	拿……来说		固定格式	"中国各地的生活习惯各不相同，拿吃饭来说，南方人一般喜欢吃米饭，而北方人爱吃面条、馒头等面食。
+科技改变了人类的生活，拿交通来说，高铁的出现使人们的日常出行更快、更方便了。"		
+4	4.37	固定格式	再也不/没……		固定格式	"我保证今后再也不迟到了。
+大学毕业以后，我再也没见过他。"		
+4	4.38	固定格式	怎么都/也+不/没……		固定格式	"他们跑了好几家医院，怎么也没查出孩子生病的原因。
+尽管每天细心照顾，可阳台上的花怎么都不开。"		
+4	4.39	固定格式	为了……而……		固定格式	"为了梦想而努力的人值得我们学习。
+我们减少使用塑料袋，是为了保护环境而改变习惯。"		
+4	4.40	固定格式	动词+一X是一X		固定格式	"虽然日子过得很难，但也不能过一天是一天。
+要学的内容实在太多了，学一点儿是一点儿吧。"		
+4	4.41	固定格式	（没）有什么（好）X的		固定格式	"想好了就直接做，有什么好害怕的。
+只是一次考试没考好，没有什么好难过的。"		
+4	4.42	固定格式	X是X，Y是Y		固定格式	"他是他，我是我，我们的意见不一样。
+工作是工作，家庭是家庭，不要用工作的方式解决家里的问题。"		
+4	4.43	固定格式	X也得X，不X也得X		固定格式	"这场会议很重要，你去也得去，不去也得去。
+结果改变不了了，你接受也得接受，不接受也得接受。"		
+4	4.44	固定格式	X就是了		固定格式	"别浪费时间了，有什么想法说就是了。
+你不要生气，下次別答应他就是了。"		
+4	4.45	固定格式	还X呢		固定格式	"还国际公司呢，服务质量这么差。
+还中文专业的呢，中文说得还不如我。"		
+4	4.46	固定格式	你X你的吧		固定格式	"我不饿，你吃你的吧，不用等我。
+没有什么重要的事，你忙你的吧。"		
+4	4.47	固定格式	让/叫你X你就X		固定格式	"老师让你多练你就多练，肯定没坏处。
+叫你拿着你就拿着，不用跟我客气。"		
+4	4.48	固定格式	说什么/怎么（着）也得X		固定格式	"他受伤了，我说什么也得去看看他。
+快要迟到了，说什么也得走了。
+这么有用的技术，我怎么（着）也得学。"		
+4	4.49	固定格式	X就X（点儿）吧		固定格式	"买就买（点儿）吧，也不太贵。
+慢就慢（点儿）吧，能做完就行。"		
+4	4.50	固定格式	X是X		固定格式	"我们讨论是讨论了，可是大家各有各的想法。
+留学生活累是累，不过我们学到了很多知识。"		
+4	4.51	句子成分	形容词/心理动词+死了/厉害		程度补语2	"面试的时候，我心里紧张死了。
+不知道从哪儿来的声音，吵死了。
+吃完冰激凌，我突然牙疼得厉害。
+我们这儿有个同学病得很厉害，请你们赶快来看看。"		
+4	4.52	句子成分	动词+得/不+了		可能补语2	"你点了这么多菜，咱们两个人吃得了吗？
+我帮你一起做，下班之前肯定完成得了。
+行李太重了，我一个人拿不了。
+明天的比赛他参加不了。"		
+4	4.53	句子的类型	难道……吗？		句类 · 反问句2	"作为学生，难道学习不是最重要的事情吗？
+工作出了问题，你难道不应该负责吗？"		
+4	4.54	句子的类型	由疑问代词构成的反问句		句类 · 反问句2	"这么有名的作家，谁不认识他？
+他去哪儿从来不说，我怎么会知道呢？
+事情这么多，我哪儿有时间出去旅游啊？"		
+4	4.55	句子的类型	主语+把+宾语+动词（+一/了）+动词		特殊句型 · “把”字句2	"你再把那件衣服洗一洗。
+你把窗户擦一擦，我把地板扫一扫
+他把钱算了算，又取了一点儿出来。"		
+4	4.56	句子的类型	主语+把+宾语+动词+了		特殊句型 · “把”字句2	"我把银行卡密码忘了。
+他把新买的手机丢了。"		
+4	4.57	句子的类型	主语+把+宾语+动词+动量补语/时量补语		特殊句型 · “把”字句2	"因为不收拾房间，妈妈把他批评了一顿。
+同学们把课文读了两遍。
+他把这个问题认真地考虑了好几天。"		
+4	4.58	句子的类型	主语+把+宾语+状语+动词		特殊句型 · “把”字句2	"你别把垃圾往地上扔。
+请大家把说明书认真读一读。"		
+4	4.59	句子的类型	主语+叫/让+宾语+动词+其他成分		特殊句型 · 被动句2	"我的自行车让朋友借去了。
+相机叫谁拿走了？"		
+4	4.60	句子的类型	表爱憎义：主语+表扬/批评+宾语1+动词+宾语2		特殊句型 · 兼语句2	"老师表扬我取得了好成绩。
+警察表扬那个小伙子帮助了别人。
+妈妈总是批评我不收拾房间。
+经理批评我没带会议资料。"		
+4	4.61	句子的类型	表称谓或认定义：主语+收/选+宾语1+做/当/为+宾语2		特殊句型 · 兼语句2	"同学们选我做小组长。
+大家想选他当队长。
+张教授同意收我为学生。"		
+4	4.62	句子的类型	表致使：主语+使/让+人称代词+动词短语		特殊句型 · 兼语句2	"这件事使我改变了对她的印象。
+那些美好的回忆让我永远难忘。"		
+4	4.63	句子的类型	A不如B（+形容词）		特殊句型 · 比较句3	"现在堵车，打车不如坐地铁快。
+我觉得玩游戏不如看小说有意思。"		
+4	4.64	句子的类型	跟……相比		特殊句型 · 比较句3	"跟线下购物相比，上网买东西更符合年轻人的习惯。
+跟其他公司相比，我们的产品不但便宜，而且服务也好。"		
+4	4.65	句子的类型	用双重否定表示强调		特殊句型 · 双重否定句	"没有学生不喜欢放假。
+这么重要的内容老师不可能没讲过。"		
+4	4.66	句子的类型	不是……，而是……		复句 · 并列复句	"他不是不想帮忙，而是确实没时间。
+我不是不爱喝咖啡，而是担心晚上睡不着。"		
+4	4.67	句子的类型	既……，又/也……		复句 · 并列复句	"这个牌子的奶茶既好喝，又健康。
+我每天骑自行车上学，这样既能锻炼身体，也对环境保护有帮助。"		
+4	4.68	句子的类型	一方面……，另一方面……		复句 · 并列复句	"参加文化活动一方面可以增长知识，另一方面可以认识新的朋友。
+想要解决大城市堵车的问题，一方面要提高公共交通服务质量，另一方面要让人们养成绿色出行的习惯。"		
+4	4.69	句子的类型	首先……，其次……		复句 · 承接复句	"选择职业的时候，应该首先了解自己的性格、能力，其次再考虑工资、收入等方面的问题。
+我学汉语首先是因为对中国文化感兴趣，其次是为了获得更多的工作机会。"		
+4	4.70	句子的类型	首先……，然后……		复句 · 承接复句	"首先要找到一个合适的目标，然后坚持学习，这样才能学好中文。
+校长首先对同学们表示欢迎，然后介绍了学校的一些基本情况。"		
+4	4.71	句子的类型	……，于是……		复句 · 承接复句	"人们喜欢一边喝咖啡，一边聊天儿，于是城市里的咖啡馆越来越多。
+大家不断地鼓励我，于是我决定报名参加这个比赛。"		
+4	4.72	句子的类型	……,甚至……		复句 · 递进复句	"为了锻炼身体，我一有空就去健身房，甚至专门请了一个健身教练。
+收到大学的入学通知，我高兴极了，甚至觉得自己是世界上最幸福的人。"		
+4	4.73	句子的类型	不仅/不光……，还/而且……		复句 · 递进复句	"我们学习生词，不仅要理解词语的意思，而且应该知道怎么使用。
+这里不光有美丽的风景，还有各种少见的动物、植物。"		
+4	4.74	句子的类型	……，并且……		复句 · 递进复句	"经过四年的努力，他终于顺利毕业，并且有了一家自己的公司。
+随着经济的发展，人们的生活水平提高了，并且对健康和生活质量的要求也越来越高。"		
+4	4.75	句子的类型	连……也/都……，……更……		复句 · 递进复句	"我有时候连老师说的话也听不懂，听广播就更难了。
+受伤以后，他连走路都困难，踢足球更不可能了。"		
+4	4.76	句子的类型	不是……，就是……		复句 · 选择复句	"毕业以后，同学们不是留在中国继续学习，就是回国工作。
+周末他不是在游泳馆游泳，就是在篮球场打篮球。"		
+4	4.77	句子的类型	尽管……，但是/可是……		复句 · 转折复句	"尽管收入不高，但是我对这份工作很满意。
+尽管已经很晚了，可是她仍然在学习。"		
+4	4.78	句子的类型	……，然而……		复句 · 转折复句	"我知道那部电影很有意思，然而太忙了，一直没时间看。
+她以为能轻松通过考试，然而成绩却不太好。"		
+4	4.79	句子的类型	……，不过……		复句 · 转折复句	"我很想参加你的生日晚会，不过我明天有考试，得好好复习。
+他只学了三个月中文，不过已经说得不错了。"		
+4	4.80	句子的类型	……X是X，就是/不过……		复句 · 转折复句	"这些衣服便宜是便宜，就是感觉质量不太好。
+小张这个人聪明是聪明，不过有时候比较懒。"		
+4	4.81	句子的类型	……，否则……		复句 · 假设复句	"你下了飞机记得给妈妈打个电话，否则她会一直担心你。
+课后一定要经常复习，否则很快就会忘记。"		
+4	4.82	句子的类型	要是……，就……		复句 · 假设复句	"你要是想取得成功，就必须坚持到底。
+要是人人都能节约用水，地球的环境就能得到更好的保护。"		
+4	4.83	句子的类型	要是……，（就）……，否则……		复句 · 假设复句	"要是你打算假期去旅游，就提前上网订票，否则到时候就买不到了。
+要是你不常穿，最好就不要买，否则买了也是浪费。"		
+4	4.84	句子的类型	不管……，都/也……		复句 · 条件复句	"不管在什么地方，说话、办事都要有礼貌。
+不管别人怎么说，我也不会改变主意。"		
+4	4.85	句子的类型	无论……，都/也……		复句 · 条件复句	"无论在多么紧张的情况下，他都表现得非常冷静。
+无论遇到多大的困难，我们也不应该随便放弃。"		
+4	4.86	句子的类型	既然……，就……		复句 · 因果复句	"既然你这么喜欢小孩儿，毕业以后就当老师吧。
+既然来了，就进屋喝杯茶吧。"		
+4	4.87	句子的类型	（由于）……，因此……		复句 · 因果复句	"由于您没带护照，因此不能办理银行卡。
+我对京剧很感兴趣，因此报名参加了这次活动。"		
+4	4.88	句子的类型	……，好……		复句 · 目的复句	"我每天都给父母打电话，好让他们放心。
+我们应该多鼓励他，好让他有信心。"		
+4	4.89	句子的类型	即使……，也……		复句 · 让步复句	"你即使干到明天早上，恐怕也干不完。
+即使工作再忙，也要常回家看看父母。"		
+4	4.90	句子的类型	就是……，也……		复句 · 让步复句	"我今天晚上就是不睡觉，也必须解决这个问题。
+你就是不同意，我也不会改变自己的决定。"		
+4	4.91	句子的类型	无标记		复句 · 紧缩复句	"你着急你先走吧。
+站得高看得远。
+他同意我不同意。"		
+4	4.92	句子的类型	不……也……		复句 · 紧缩复句	"今晚我不睡觉也要把作业写完。
+你不喜欢做也得做。"		
+4	4.93	特殊表达法	概数表示法3：数词+来+量词		数的表示法	"我们的宿舍楼有三百来间房。
+书架上放着一百来本书。
+这条大鱼估计有十来斤重。"		
+4	4.94	特殊表达法	用“大约、左右、前后”表示概数		数的表示法	"客人大约下午两点到公司参观。
+我的中文老师四十岁左右。
+春节前后，很多商场有打折活动。"		
+4	4.95	特殊表达法	小数、分数、百分数、倍数的表示法		数的表示法	"零点五、三分之一、百分之二十、两倍
+老师听写了二十个汉字，每个汉字零点五分，一共十分。
+我们班有三分之一的同学没去过长城。
+跟去年相比，今年游客的数量减少了百分之二十。
+我的收入比去年提高了两倍。"		
+5	5.01	语素	—头		后缀	"那块石头上刻着一些汉字。
+那本书里头是不是有一封信？"		
+5	5.02	词类	彼此、如此、本		代词 · 指示代词	"在日常交流中，我们应该尊重彼此。
+他们已经认识很久了，对彼此的习惯非常了解。
+这里的夏天异常炎热，年年如此。
+很多人都没有想到乡村的变化如此巨大。
+本规定自明日起正式实施。
+本次列车开往北京西站。"		
+5	5.03	词类	册、朵、届、颗、匹、行、架、群、支、根、批、束、副、集、周		量词 · 名量词	"这册历史书讲述了古代中国的发展过程。
+第一次见面时他送给了我一朵玫瑰花。
+这届会议讨论了许多重要的话题。
+城市夜晚的天空中几乎看不到几颗星星。
+那匹马跑得特别快，赢得了这次比赛。
+她在表格的最后一行写上了自己的名字。
+那架飞机在空中飞行了很久，最终安全降落。
+一群可爱的孩子正在舞台上表演节目。
+这支队伍非常优秀，连续几年都获得了冠军。
+他一不小心把一根筷子掉在了地上。
+王经理正在培训这批新员工。
+为了表示对朋友的欢迎，他特意买了一束花。
+选来选去还是这副手套戴着最舒服。
+别看书了，打开电视，看两集电视剧吧。
+地球绕太阳一周需要一年。"		
+5	5.04	词类	眼		量词 · 动量词	新娘看了一眼新郎，害羞得低下了头。		
+5	5.05	词类	过于、相当、较1、可2、格外、极其		副词 · 程度副词	"他在面试时过于紧张，连话都说不清楚了。
+过于追求完美反而会让人总是对现状不满意。
+这次考试的题目相当难，很多同学都没有及格。
+他的中文水平相当不错，可以和中国人流利对话。
+如何才能在短期内较快地提高中文水平？
+年轻人学习新事物的能力较强，能够很快适应新的环境。
+那家公司今年推出的新产品可受欢迎了。
+这部电影拍得可精彩了，你千万不能错过！
+这家餐厅的服务态度格外热情，常常需要提前预约。
+国庆假期的景区格外热闹，到处都是外地来的游客。
+那天的天气极其恶劣，我们不得不取消旅行计划。
+这次旅行给我留下了极其深刻的印象，尤其是当地的美食和历史。"		
+5	5.06	词类	时刻、曾经、立刻、连忙、始终、早已、即将、急忙、渐渐、尽快、早晚		副词 · 时间副词	"父母要时刻关心孩子的心理健康。
+他提醒我旅行时一定要时刻注意自己的护照和钱包。
+她曾经当过导游，在设计旅行线路方面很有经验。
+王校长去年曾经来我们学校访问过。
+为了迎接客人的到来，他一下班就立刻回家准备晚餐。
+张教授刚说完，学生们就立刻认真地写起来。
+妈妈连忙检查摔倒的孩子有没有受伤。
+他连忙向交警解释自己并非故意违反交通规则。
+最近一年，这套教材的销量始终保持增长。
+无论如何，亲朋好友始终是你的依靠。
+这里的乡村早已实现了现代化，不再是当年的样子。
+科学家早已研发出治疗这种疾病的药物。
+明天公司即将召开新品发布会，欢迎大家参加！
+他们的婚礼即将在下个月举行。
+听到消息后，她急忙收拾行李赶往机场。
+车祸发生后，他急忙打电话叫救护车。
+计算机技术渐渐成为各行各业的关键技术。
+春天一到，气温就开始渐渐上升了。
+如果您有任何问题，请尽快联系我。
+医生建议他尽快接受手术治疗。
+他们再这样一直吵下去，早晚会离婚的。
+父母应该明白，孩子早晚是要独立生活的。"		
+5	5.07	词类	老是、通常、时常		副词 · 频率副词	"他最近老是熬夜，所以脸色很不好。
+你出门老是忘记带钥匙，这个坏习惯一定要改！
+旅行社通常在寒暑假生意更好。
+中国的大学通常会为学生提供更换专业的机会。
+他时常下班后去公园散步，顺便放松一下心情。
+夫妻二人的工作都很忙，所以时常没有人做家务。"		
+5	5.08	词类	尽量、亲自		副词 · 方式副词	"冬天尽量少吃雪糕，容易着凉。
+请大家尽量在本周五提交论文。
+公司老板亲自参与了新产品的设计与开发。
+这些点心是我亲自为你做的。"		
+5	5.09	词类	便、一旦		副词 · 关联副词	"会议一结束，我便赶回公司了。
+这个学生很聪明，一教便懂。
+一旦确定了目标，就不要放弃。
+这次机会非常难得，一旦错过了，你会后悔的。"		
+5	5.10	词类	似乎、仿佛		副词 · 情态副词	"他似乎在犹豫要不要接受这份新工作。
+这家便利店似乎两周前就关门了。
+我们仿佛在哪儿见过似的。
+他俩见面不打招呼，仿佛谁也不认识谁。"		
+5	5.11	词类	毕竟、居然、反正、根本、果然、简直、绝对、的确、反而、白、刚好、可3		副词 · 语气副词	"毕竟他刚来公司一个月，还需要时间适应。
+他毕竟是个孩子，有些错误可以被原谅。
+昨天我才发现新来的同事居然是我的邻居。
+这么冷的天他居然没穿外套。
+你要去就去吧，反正我肯定不会去。
+反正我已经辞职了，今晚加班我是不会去的。
+你不用再劝他了，他根本不会听。
+我看根本没必要追求完美，世界上不存在完美的人和事。
+她果然选择了自己最喜欢的文学专业。
+他果然没有放弃，坚持完成了比赛。
+这简直是在开玩笑！
+画面里的竹子简直像真的一样。
+高科技绝对会成为各行各业发展的重要因素。
+老张这个人绝对可靠。
+近年来城乡差距的确缩小了不少。
+我今天上班的确迟到了，因为路上发生了交通事故。
+道歉不会损害企业的形象，反而能够赢得消费者的信任。
+我妈妈退休以后反而更忙了。
+不用白费力气了，结果已经无法改变了。
+妈妈的话白说了，孩子并没有听。
+今天刚好有空儿，咱们去爬山吧。
+我们去找他玩的时候，他刚好做完作业。
+这么难得的机会，你可不能错过啊！
+下周就要比赛了，咱们可得抓紧时间训练。"		
+5	5.12	词类	自从		介词 · 引出时间、处所	"自从和丈夫离了婚，她一个人去了很多地方旅行。
+自从进入大学，每次与就业有关的讲座他都会参加。"		
+5	5.13	词类	朝、沿（着）		介词 · 引出方向、路径	"沿着这条路朝东走就是我们今晚要住的酒店。
+冬天许多鸟都会朝南方温暖的地方飞去。
+沿着这条高速公路一直开，就能到达那座城市。
+老人沿着墙边种了很多花。
+你沿着这个思路进行下去，就能找到解决问题的方法。"		
+5	5.14	词类	替、同1、较2		介词 · 引出对象	"希望这次采访能替我们宣传一下公司的新产品。
+我出差期间，同事替我照顾我的宠物。
+汉语同其他语言一样，有很多独特的表达方式。
+这件事我得同父母谈谈，看看他们同意不同意。
+今年的放假时间较去年稍有变化。
+本月产品销量较上月增长百分之十五。"		
+5	5.15	词类	凭		介词 · 引出凭借、依据	"她凭这部电影成为了今年的最佳导演。
+凭这张票，你可以免费参观这场展览。"		
+5	5.16	词类	据		介词 · 引出凭借、依据	"据我们掌握的数据，这个地区的石油资源十分丰富。
+据我观察，这个问题不难解决。"		
+5	5.17	词类	依据		介词 · 引出凭借、依据	"法律的修改应当依据社会现实。
+企业要依据消费者的需求研发新产品。"		
+5	5.18	词类	以及、同2		连词 · 连接词或词组	"他负责项目的设计、执行以及最终的总结工作。
+我对这本书的内容以及作者还不太了解，你能介绍一下吗？
+你同新来的同事一起去吧，顺便给他介绍一下公司的情况。
+这项比赛要求孩子同家长一起参加。"		
+5	5.19	词类	从而、可见、假如、总之		连词 · 连接分句或句子	"学校更新了教学设备，从而为学生提供了更好的学习环境。
+这次合作让我们加深了对彼此的了解，从而建立了深厚的友谊。
+他每天都工作到很晚，可见他十分热爱这份工作。
+他的演讲得到了热烈的掌声，可见大家都很支持他的观点。
+假如让我重新选择，我还是会选择医学专业。
+假如你有机会出国旅行，你最想去哪个国家？
+一个人在国外生活，要自己照顾自己，还要学习当地的语言和文化，总之，挺不容易的。
+你同意也好，不同意也好，总之，我一定要去北京。"		
+5	5.20	词类	似的		助词 · 其他助词	"她笑得像个孩子似的。
+他们讨论得很激烈，像是要吵起来似的。"		
+5	5.21	短语	A来A去		固定短语 · 四字格	"我们争来争去，还是没找到最佳方案。
+他工作很忙，经常在国内外飞来飞去。
+我想来想去，决定先不告诉她这个坏消息。"		
+5	5.22	短语	A着A着		固定短语 · 四字格	"我今天太困了，写着写着作业就睡着了。
+他走着走着，突然发现自己迷路了。"		
+5	5.23	短语	没A没B		固定短语 · 四字格	"你这样没日没夜地工作，身体早晚会出问题的。
+这孩子说话没大没小，父母必须要好好教育。"		
+5	5.24	短语	说A就A		固定短语 · 四字格	"越来越多的年轻人选择说走就走的旅行。
+他总是说干就干，从不浪费时间。"		
+5	5.25	短语	不得了		固定短语 · 其他	"他最近的表现好得不得了，老师都说他进步很大。
+不得了了，厨房着火了！"		
+5	5.26	短语	用不着		固定短语 · 其他	"这点儿小病，用不着去医院。
+这件事用不着大家都来帮忙，我自己就能完成。
+我们还有时间，你现在用不着着急。"		
+5	5.27	固定格式	从……来看		固定格式	"从这次的考试成绩来看，大家都付出了很多努力。
+从长远来看，掌握一门外语对个人发展很有帮助。"		
+5	5.28	固定格式	A的A，B的B		固定格式	"这些汉字写得大的大、小的小，一点儿也不整齐。
+广场上孩子们跑的跑，跳的跳，热闹极了。"		
+5	5.29	固定格式	（自）……以来		固定格式	"自改革开放以来，中国社会发生了巨大的改变。
+外公去世以来，我时常梦到他。"		
+5	5.30	固定格式	由……组成		固定格式	"本课程由理论学习和实践操作两部分内容组成。
+项目团队由三位工程师组成。"		
+5	5.31	固定格式	X也不是，Y也不是		固定格式	"马上就要面试了，他紧张得坐也不是，站也不是。
+公司已经三个月没有发工资了，他走也不是，留也不是，不知道怎么办好。"		
+5	5.32	固定格式	X也X不得，Y也Y不得		固定格式	"对这个孩子他实在没办法，打也打不得，说也说不得。
+听到消息后，她哭也哭不得，笑也笑不得。"		
+5	5.33	固定格式	X是它，Y也是它		固定格式	"好是它，坏也是它，你没有别的选择。
+成功是它，失败也是它，这个决定我绝对不后悔。"		
+5	5.34	固定格式	X着也是X着		固定格式	"闲着也是闲着，明天我准备把车库打扫一遍。
+那辆旧车你很少开，放着也是放着，要不卖了吧。"		
+5	5.35	固定格式	不管怎样说		固定格式	"不管怎么说，健康才是最重要的，要注意身体。
+不管怎么说，用打骂的方法教育孩子是不对的。"		
+5	5.36	固定格式	真有你/他/她的		固定格式	"真有你的，这么难的题目都做对了！
+真有他的，一个人爬上了这么高的山！
+真有她的，在这么吵的地方都能睡着！"		
+5	5.37	固定格式	X什么X		固定格式	"吵什么吵，公共场所禁止大声说话！
+玩什么玩，作业还没写完呢！"		
+5	5.38	固定格式	什么X不X（的）		固定格式	"什么谢不谢的，我们之间不用这么客气。
+什么麻烦不麻烦的，朋友之间互相帮忙是应该的。"		
+5	5.39	固定格式	不X白不X		固定格式	"音乐会的门票是客户赠送的，咱们不听白不听。
+这件衣服难得打折，不买白不买。"		
+5	5.40	固定格式	X来X去，都是/就是……		固定格式	"听来听去，都是一些差不多的意见。
+大家商量来商量去，就是想不出什么好办法。"		
+5	5.41	固定格式	动词+什么（就）是什么		固定格式	"孩子长大了，不像以前，父母说什么就是什么。
+工作要按照公司的规定执行，不能你想什么就是什么。"		
+5	5.42	句子成分	多项状语		状语	"他为了锻炼身体每天早上在公园里跑步。
+他昨天晚上一个人在图书馆认真地复习了三个小时。"		
+5	5.43	句子成分	动词+得/不得		补语 · 可能补语2	"伤害人的玩笑可开不得。
+这院是出得还是出不得，得先问问医生的建议。
+写论文这件事情急不得，你得多看多想。"		
+5	5.44	句子成分	形容词/心理动词+得+不得了		补语 · 程度补语2	"收到大学的录取通知书，她激动得不得了。
+听到父亲被送去急诊的消息，她担心得不得了。"		
+5	5.45	句子成分	趋向补语的引申用法：表示状态意义：动词/形容词+下来/下去/起来/过来/过去		补语 · 趋向补语3	"听着窗外的雨声，我的心慢慢地平静下来了。
+不知道是什么原因，他的声音渐渐低了下去。
+该睡觉了，快把你的玩具收拾起来。
+在医生们的努力下，病人终于醒过来了。
+经过一天的长途旅行，大家都很累，一上车就纷纷睡过去了。"		
+5	5.46	句子成分	动词/形容词+得+动词短语		补语 · 状态补语2	"孩子们玩儿得忘了时间，直到天黑才回家。
+面对自己喜欢的明星，他紧张得说不出话。"		
+5	5.47	句子成分	动词/形容词+得+主谓短语		补语 · 状态补语2	"他跑得全身是汗，终于按时到了公司。
+天气热得大家都不想出门。"		
+5	5.48	句子成分	动词/形容词+得+固定短语		补语 · 状态补语2	"快上课了，他跑得上气不接下气。
+为了准备年夜饭，她累得满头大汗。"		
+5	5.49	句子的类型	表示存在、具有：主语+有+着+宾语		特殊句型 · “有”字句3	"尽管是兄弟，但是他们心里有着很深的矛盾。
+两国之间有着长期友好的关系。"		
+5	5.50	句子的类型	表示附着：主语+动词+有+宾语		特殊句型 · “有”字句3	"门关着，墙上挂有“暂停营业”的牌子。
+这本书的第一页写有作者的名字。"		
+5	5.51	句子的类型	主语+把+宾语+一+动词		特殊句型 · “把”字句3	"孩子把书包一扔，坐在地上哭了起来。
+经理把任务一说，员工们就开始干活了。"		
+5	5.52	句子的类型	主语+把+宾语1+动词+宾语2		特殊句型 · “把”字句3	"他把存款都买车了。
+我把父母给的生活费借朋友了。"		
+5	5.53	句子的类型	前后两个动词性词语具有因果、转折、条件关系		特殊句型 · 连动句3	"她丈夫生病住院了。（因果）
+王经理开会忘了带会议资料。（转折）
+面对快速变化的形势，我们应该尽快制定方案应对风险。（条件）"		
+5	5.54	句子的类型	A+形容词+B+数量补语		特殊句型 · 比较句4	"他高我一头。
+姐姐重我两公斤。
+哥哥早我两年上学。"		
+5	5.55	句子的类型	主语+被/叫/让+宾语+给+动词+其他成分		特殊句型 · 被动句3	"我新买的衣服被他给洗坏了。
+她的帽子叫风给吹跑了。
+对不起，这些资料让我给搞乱了。"		
+5	5.56	句子的类型	……，便……		复句 · 承接复句	"领导还没讲完，他便提前离开了。
+他看我心情不好，便陪我聊了半天。
+我写完作业便和朋友一起出去玩儿了。"		
+5	5.57	句子的类型	或是……，或是……		复句 · 选择复句	"晚餐我或是吃面条儿，或是喝粥。
+假期他或是去海边度假，或是去爬山。"		
+5	5.58	句子的类型	一旦……，就……		复句 · 假设复句	"一旦养成坏习惯，就很难改变。
+孩子一旦发烧，就赶快送去医院。"		
+5	5.59	句子的类型	假如……，（就）……		复句 · 假设复句	"假如他们也同意，我们就按照计划开展工作。
+假如有一天你当了校长，你会制定什么规则？"		
+5	5.60	句子的类型	万一……，（就）……		复句 · 假设复句	"万一他不配合，我们就要想其他办法。
+万一失败了，你考虑过后果吗？"		
+5	5.61	句子的类型	……，要不然/不然……		复句 · 假设复句	"公司需要敢想敢干的年轻人，要不然就很难有发展。
+还好我反应快，不然孩子就摔倒了。"		
+5	5.62	句子的类型	……，因而……		复句 · 因果复句	"她上课坚持认真听讲，因而成绩始终非常优秀。
+我和他认识很多年了，因而很了解他的性格。"		
+5	5.63	句子的类型	……，可见……		复句 · 因果复句	"这个项目完成得如此顺利，可见团队的合作非常有效。
+他每天都在图书馆学习，可见他对考试非常重视。"		
+5	5.64	句子的类型	哪怕……，也……		复句 · 让步复句	"哪怕时间再紧张，也要按时完成任务。
+哪怕租金继续提高，也仍然有很多人愿意住在这里。"		
+5	5.65	句子的类型	不但不/不但没有……，反而……		复句 · 递进复句	"他不但不改正错误，反而继续犯更大的错误。
+你这样做不但没有解决问题，反而增加了新问题。
+火不但没有灭，反而越来越大了。"		
+5	5.66	句子的类型	不是……，还/还是……		复句 · 递进复句	"不是光有目标就可以，还要行动起来。
+这个问题不是我一个人就能解决的，还是需要大家积极配合。"		
+5	5.67	句子的类型	……，为的是……		复句 · 目的复句	"他每天早起锻炼，为的是保持健康。
+她每天都练习中文，为的是将来能够来中国留学。"		
+5	5.68	句子的类型	没有……就没有……		复句 · 紧缩复句	"没有老师的努力付出就没有我们今天的成绩。
+没有汗水就没有收获。"		
+5	5.69	句子的类型	不……不……		复句 · 紧缩复句	"不尝不知道，这种水果的味道果然很独特。
+毛病虽然不大，但还是应该修理一下，不修不安全。"		
+5	5.70	句子的类型	再……也……		复句 · 紧缩复句	"这首歌再听多少遍也不会烦。
+困难再大也要坚持下去。"		
+6	6.01	语素	超—、多—、反—、无—、亚—、准—		类前缀	"没想到他竟然超水平发挥，最终赢得了这场比赛。
+这位演员的表演总能展现出多层次的人物心理。
+父母过分关注孩子的一举一动，会对孩子的成长起到反作用。
+公司所有电脑系统都经过了严格的安全检查，确保无病毒运行。
+新开发的商业区已经成为了城市亚中心，发展潜力巨大。
+小张和女朋友小李已经订婚了，小李现在是张家的准媳妇。"		
+6	6.02	语素	—化、—式、—型、—性		类后缀	"随着科技的发展，人们迎来了数字化时代。
+本课程采用专题式的教学方法，每课介绍一个专题。
+这种鱼是观赏型的，很多人把它们当做宠物。
+这款产品具备很好的便捷性，使用十分方便。"		
+6	6.03	词类	人家		代词 · 人称代词	"这是人家的东西，咱们不能随便拿。
+今天多亏了老张来帮忙，我们得好好感谢人家。"		
+6	6.04	词类	专用名量词：串、滴、枝、扇、卷1、卷2		量词 · 名量词	"这串项链是丈夫送给我的订婚礼物。
+你试试往碗里加几滴醋，说不定味道会更好。
+下班回家的路上，妈妈买了几枝玫瑰花。
+听了他的话，我心里就像打开了一扇窗，突然亮了。
+你把桌子上那卷胶带递给我一下。
+这套书分为上、中、下三卷。"		
+6	6.05	词类	番		量词 · 动量词	经过一番激烈的争论，我们最终达成了一致。		
+6	6.06	词类	特、异常、较为		副词 · 程度副词	"听说我获得了奖学金，同学们都特羡慕。
+相声是一种幽默的艺术，特有意思。
+改进后的仪器操作异常便捷。
+今年夏天异常炎热。
+这本小说较为客观地反映了当时的社会现实。
+专家们一致认为这项研究的设计较为合理。"		
+6	6.07	词类	净、一同、大都		副词 · 范围副词	"我们净忙着说话，甚至忘了给客人倒茶。
+那位老师的书房里净是外文书。
+我明天在大厅等你，咱们一同出发。
+人们聚集在广场上，一同迎接新年的到来。
+公园里散步的老年人大都是附近的居民。
+假期时，这里的人们大都选择去海边度假。"		
+6	6.08	词类	一时、不时、仍旧、依旧、一向		副词 · 时间副词	"他一时紧张，忘记要说什么了。
+面对眼前的比赛结果，人们一时难以接受。
+她不时看看手机，等待着朋友的消息。
+隔壁房间不时传来一阵笑声。
+实验失败了，但他们没有放弃，仍旧坚持干下去。
+他很努力地练习发音，但仍旧说得不太标准。
+他们带着孩子又跑了几家医院，但依旧没有得到明确的诊断。
+二十多年过去了，她依旧那么美丽动人。
+作为老师，她一向严格要求自己的学生。
+他一向喜欢跟朋友开玩笑。"		
+6	6.09	词类	一再、再三		副词 · 频率副词	"出发前老师一再提醒大家带上护照，可我还是忘了。
+王经理一再强调这个项目对于公司至关重要。
+他再三考虑要不要放弃工作的机会。
+小张再三向领导解释他上班迟到的原因。"		
+6	6.10	词类	不禁、赶忙、特地、特意、偷偷		副词 · 方式副词	"听到这可怕的消息，我的心不禁凉了。
+听完她的演讲，大家不禁鼓起掌来。
+上课铃一响，学生们就赶忙跑回了教室。
+听到有人求助，他赶忙过去帮忙。
+回国当天，朋友特地开车把我送到了机场。
+为了掌握实际情况，政府特地组织专家团队到当地开展调查。
+这些书是我特意请朋友从国外买回来的。
+我特意为您准备了一份礼物，请您一定收下。
+小女孩偷偷把糖装进了口袋。
+他偷偷把那件事告诉了老师。"		
+6	6.11	词类	未必		副词 · 否定副词	"她最近工作很忙，未必有时间回老家。
+有钱就一定会幸福吗？那也未必。"		
+6	6.12	词类	恰好、倒是、干脆、明明、总算		副词 · 语气副词	"婚礼那天恰好是新娘的生日。
+下周六我恰好有时间，咱们可以一起去爬山。
+你计划得倒是很好，可是你能做到吗？
+这部漫画的内容一般，绘画风格倒是生动有趣。
+既然双方不愿意合作，干脆就不要浪费时间再谈了。
+你今天这么累，干脆早点休息，明天再工作吧！
+你明明不胖，为什么总嫌自己胖呢？
+明明是他做错了事，凭什么让我向他道歉？
+我们在路边等了很久，总算有位好心的司机让我们搭车回到了学校。
+连着下了一周小雨，今天总算迎来了一个晴天。"		
+6	6.13	词类	于		介词 · 引出时间、处所	"这所学校成立于1950年。
+他已于上月离京。"		
+6	6.14	词类	至于		介词 · 引出对象	"刚来中国时，我既听不懂也说不清楚，至于写作和阅读，就更不行了。
+新产品已经开始生产了，至于销售时间和价格，现在还不能确定。"		
+6	6.15	词类	因		介词 · 引出目的、原因	"因天气原因，运动会延期至周六举行。
+他因迟到而错过了这次面试。"		
+6	6.16	词类	除		介词 · 表示排除	"除特殊情况外，不得随意离开工作岗位。
+除申请表以外，申请人还应提交一份个人简历。"		
+6	6.17	词类	不料		连词 · 连接分句或句子	"我本来打算在房间看书，不料突然停电了，我只好去图书馆。
+我以为两个孩子能一起好好玩儿，不料他俩刚一见面就吵起来了。"		
+6	6.18	词类	所		助词 · 结构助词	"这部电影是根据人们所熟悉的故事改编的。
+你所了解的情况只是一小部分。"		
+6	6.19	词类	啦、嘛		助词 · 语气助词	"我昨天就已经把作业交给老师啦！
+这些文件对于公司至关重要，你可千万别弄丢啦！
+我只是开个玩笑，你不要太认真嘛。
+要是觉得累了，就走慢一点儿嘛。"		
+6	6.20	词类	也好		助词 · 其他助词	"孩子们假期不回来也好，我可以好好休息休息了。
+手机也好，电脑也好，长时间使用都会造成眼睛疲劳。"		
+6	6.21	短语	A这A那		固定短语 · 四字格	"小孩子总是喜欢拉着父母问这问那。
+既然决定了就大胆去做吧，不要总是想这想那。"		
+6	6.22	短语	左A右B		固定短语 · 四字格	"天还没亮，他就醒了，躺在床上左思右想，怎么也睡不着。
+她在商场里左挑右选，始终没买到一件满意的衣服。"		
+6	6.23	短语	好（不）容易		固定短语 · 其他	"我好不容易才获得这次面试机会，一定不会轻易放弃。
+假期好不容易可以休息一下，你怎么还要去公司加班？"		
+6	6.24	短语	那倒（也）是		固定短语 · 其他	"假如去那家公司工作能为你提供更多的发展空间，那倒也是个不错的选择。
+要是你能从失败中吸取教训，那倒也是件值得高兴的事。"		
+6	6.25	短语	算了		固定短语 · 其他	"这些旧衣服扔掉算了，反正也不会再穿了。
+雪下得这么大，估计不会有客人来了，干脆早点儿关门算了。"		
+6	6.26	短语	得了		固定短语 · 其他	"得了，别再想了，结果不可能改变了。
+你这么喜欢这本书，干脆送给你得了。"		
+6	6.27	固定格式	A一+量词，B一+量词		固定格式	"我们左一句、右一句地安慰，她才终于不哭了。
+大家你一言，我一语，很快就商量出了解决的办法。"		
+6	6.28	固定格式	东一A，西一A		固定格式	"房间里的衣服东一件，西一件，扔得哪儿都是。
+最近他东一本，西一本地看了不少书。"		
+6	6.29	固定格式	到……为止		固定格式	"到目前为止，双方已经达成了初步的合作。
+他把产品设计改了很多遍，一直到客户满意为止。"		
+6	6.30	固定格式	X到Y头上来了		固定格式	"我把你当作好朋友，没想到你竟然骗到我头上来了。
+问题不是我造成的，怎么怪到我头上来了？"		
+6	6.31	固定格式	不X不……，一X……		固定格式	"不学不知道，一学才知道汉字如此有魅力。
+这茶不尝不知道，一尝就喜欢上了。"		
+6	6.32	固定格式	好你个X		固定格式	"好你个老张，原来是你在背后说我坏话！
+好你个骗子，赶紧把钱还给我，否则我就报警。"		
+6	6.33	固定格式	早（也）不X，晚（也）不X		固定格式	"早不来，晚不来，我正要出门你来了。
+早也不下雨，晚也不下雨，比赛刚一开始就下起来了。"		
+6	6.34	固定格式	看/瞧+把+宾语（施事）+X得		固定格式	"瞧把他兴奋得，简直像个孩子一样。
+看把你笑得，腰都直不起来了。"		
+6	6.35	固定格式	放着X不Y		固定格式	"你为什么放着自己的车不开，跑去借别人的车？
+他放着孩子不管，整天跑出去玩儿。"		
+6	6.36	固定格式	X了就X了，（没）有……		固定格式	"他已经是大人了，走了就走了，有什么好担心的？
+东西丢了就丢了，没有什么好可惜的。"		
+6	6.37	固定格式	这/那也不X，那/这也不Y		固定格式	"这也不好吃，那也不好吃，你干脆饿着吧。
+那也不喜欢，这也不满意，你到底想找什么样的工作？"		
+6	6.38	固定格式	X归X，Y归Y		固定格式	"打归打，骂归骂，父母永远是最疼你的人。
+计划归计划，行动归行动，二者并不完全一样。"		
+6	6.39	固定格式	看你X的/瞧他X的		固定格式	"我跟你开玩笑呢！看你吓的！
+不就是得了奖学金吗？瞧他得意的！"		
+6	6.40	句子成分	动词/形容词+透+了		补语 · 程度补语3	"我恨透了那些不诚信的商家。
+大雨把他身上的衣服全都淋透了。"		
+6	6.41	句子的类型	主语（非生物体）+把+宾语+动词+其他成分		特殊句型 · “把”字句4	"阳光把大地染成了红色。
+音乐声把游客都吸引过去了。"		
+6	6.42	句子的类型	主语+把+宾语（施事）+动词+其他成分		特殊句型 · “把”字句4	"孩子把妈妈气得睡不着觉。
+她讲述的故事把大家感动哭了。"		
+6	6.43	句子的类型	一时……一时……		复句 · 并列复句	"最近产品价格不太稳定，一时上升一时下降。
+这段时间天气变化快，一时冷一时热。"		
+6	6.44	句子的类型	要么……，要么……		复句 · 选择复句	"我平常要么点外卖，要么自己做，很少去食堂吃。
+那家饭馆的菜要么太咸，要么太辣，我都不爱吃。"		
+6	6.45	句子的类型	虽……，但/可/却/也……		复句 · 转折复句	"比赛虽未取得胜利，但我们收获了宝贵的经验。
+这道题虽有难度，可做出来的同学不在少数。
+文章虽短，读后却使人充满力量。
+她心里虽不喜欢，也坚持来上班了。"		
+6	6.46	句子的类型	凡是……，都……		复句 · 条件复句	"凡是有机会，他都会积极争取。
+凡是错误的行为，我们都应该纠正。"		
+6	6.47	句子的类型	除非……，才……		复句 · 条件复句	"除非你亲自邀请，他才有可能同意参加。
+除非是紧急情况，我才会向他求助。"		
+6	6.48	句子的类型	除非……，否则/不然……		复句 · 条件复句	"除非他承认错误并向我道歉，否则我不会原谅他。
+除非你说清楚是什么事情，不然我不可能同意帮忙。"		
+6	6.49	句子的类型	就算……，也……		复句 · 让步复句	"就算再累，我也要坚持完成任务。
+就算他做错了，你也要注意教育方法。"		
+6	6.50	句子的类型	……，以便……		复句 · 目的复句	"请留下您的联系方式，以便日后联系。
+当地政府计划调整地铁的发车时间，以便更多的乘客能够乘坐公共交通。"		

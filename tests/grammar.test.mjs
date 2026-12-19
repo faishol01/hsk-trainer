@@ -6,6 +6,7 @@ import {
   parseGrammarTSV,
   filterGrammar,
   grammarCounts,
+  translateGrammarStructure,
 } from "../assets/js/grammar-model.mjs";
 import { featureFromHash, FEATURES } from "../assets/js/shell.mjs";
 
@@ -14,45 +15,47 @@ const text = readFileSync(
   "utf8",
 );
 
-test("the supplied grammar TSV loads all 692 entries and all six levels", () => {
+test("the supplied grammar TSV loads all 459 entries and all six levels", () => {
   const entries = parseGrammarTSV(text);
-  assert.equal(entries.length, 692);
+  assert.equal(entries.length, 459);
   assert.deepEqual(grammarCounts(entries), {
-    1: 59,
-    2: 61,
-    3: 77,
-    4: 172,
-    5: 209,
-    6: 114,
+    1: 70,
+    2: 78,
+    3: 96,
+    4: 95,
+    5: 70,
+    6: 50,
   });
   assert.equal(new Set(entries.map((entry) => entry.id)).size, entries.length);
-  assert.equal(entries[0].structure, "什么");
-  assert.equal(entries[0].translation, "What is this?");
-  assert.equal(entries.at(-1).structure, "不无");
-  assert.equal(entries.filter((entry) => entry.code === "1.03.1").length, 2);
+  assert.equal(entries[0].code, "1.01");
+  assert.equal(entries[0].structure, "小—、第—");
+  assert.equal(entries[0].meaning, "前缀");
+  assert.equal(entries.at(-1).code, "6.50");
+  assert.equal(entries.at(-1).structure, "……，以便……");
+  assert.equal(entries.filter((entry) => entry.code === "1.01").length, 1);
 });
 
-test("grammar search matches characters, tone-insensitive pinyin, meaning, example and code", () => {
+test("grammar search matches characters, category meaning, example and code", () => {
   const entries = parseGrammarTSV(text);
   assert.ok(
-    filterGrammar(entries, { query: "shenme" }).some(
-      (entry) => entry.structure === "什么",
+    filterGrammar(entries, { query: "小—、第—" }).some(
+      (entry) => entry.code === "1.01",
     ),
   );
   assert.ok(
-    filterGrammar(entries, { query: "这是什么" }).some(
-      (entry) => entry.example === "这是什么?",
+    filterGrammar(entries, { query: "小高去哪儿了" }).some(
+      (entry) => entry.code === "1.01",
     ),
   );
   assert.ok(
-    filterGrammar(entries, { query: "not without" }).some(
-      (entry) => entry.structure === "不无",
+    filterGrammar(entries, { query: "目的复句" }).some(
+      (entry) => entry.structure === "……，以便……",
     ),
   );
-  assert.equal(filterGrammar(entries, { query: "1.03.1" }).length, 2);
-  assert.equal(filterGrammar(entries, { level: "4" }).length, 172);
+  assert.equal(filterGrammar(entries, { query: "1.01" }).length, 1);
+  assert.equal(filterGrammar(entries, { level: "4" }).length, 95);
   assert.ok(
-    filterGrammar(entries, { query: "什么", level: "1" }).every(
+    filterGrammar(entries, { query: "能愿动词", level: "1" }).every(
       (entry) => entry.level === 1,
     ),
   );
@@ -111,4 +114,27 @@ test("the first page offers six features and loads no vocabulary or network code
     /vocabulary|vis-network|startApp|features\.mjs/,
   );
   assert.match(bootstrap, /shell\.mjs/);
+});
+
+test("translateGrammarStructure translates meta-components while keeping target grammar words intact", () => {
+  assert.equal(
+    translateGrammarStructure("处所+动词+着(+数量短语)+名词"),
+    "Place + verb + 着 (+ quantity phrase) + noun",
+  );
+  assert.equal(
+    translateGrammarStructure("主语+把+宾语+动词+在/到+处所"),
+    "Subject + 把 + object + verb + 在/到 + place",
+  );
+  assert.equal(
+    translateGrammarStructure("因为……所以……"),
+    "",
+    "plain patterns without meta-components return empty string",
+  );
+  const entries = parseGrammarTSV(text);
+  assert.ok(entries.filter((e) => e.structureEnglish).length >= 130);
+  assert.ok(
+    filterGrammar(entries, { query: "quantity phrase" }).some(
+      (e) => e.code === "2.60",
+    ),
+  );
 });

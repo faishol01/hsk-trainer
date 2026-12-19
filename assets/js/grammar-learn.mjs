@@ -1,0 +1,335 @@
+// AI Grammar Learning mode:
+// 1. User chooses an HSK level (1–6).
+// 2. Selects a grammar point using the same priority as vocab quiz generation
+//    (due/hard -> learned weakest-first -> 5% chance for new).
+// 3. Generates 5 AI sentences strictly using that grammar and strictly using
+//    vocabulary at or below the chosen HSK level.
+// 4. User writes the Chinese translation for each sentence and marks all 5 with AI.
+
+import { requestAIJson } from "./story-ai.mjs";
+import { describeAIError } from "./translation-quiz.mjs";
+import { grammarKey } from "./grammar-quiz.mjs";
+import { orderGrammarCandidates, NEW_WORD_CHANCE } from "./quiz-priority.mjs";
+
+export const GRAMMAR_LEARN_SENTENCE_COUNT = 5;
+
+function shuffled(arr, rng = Math.random) {
+  const out = arr.slice();
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+export function normalizeGrammarLevel(level) {
+  const m = String(level ?? "1").match(/([1-6])/);
+  return m ? Number(m[1]) : 1;
+}
+
+/**
+ * Picks a single grammar entry for `level` using the same priority rule as
+ * vocabulary quiz generation (due/hard -> learned weakest-first -> 5% new).
+ */
+export function pickGrammarForLearning(
+  grammarEntries = [],
+  level = 1,
+  {
+    grammarProgressMap = null,
+    excludeKey = null,
+    now = Date.now(),
+    rng = Math.random,
+    newWordChance = NEW_WORD_CHANCE,
+  } = {},
+) {
+  const targetLevel = normalizeGrammarLevel(level);
+  const matching = (grammarEntries || []).filter(
+    (g) => Number(g?.level) === targetLevel && (g?.structure || g?.meaning),
+  );
+  if (!matching.length) {
+    throw new Error(`No grammar patterns found for HSK ${targetLevel}.`);
+  }
+  const pool =
+    excludeKey && matching.length > 1
+      ? matching.filter((g) => grammarKey(g) !== excludeKey)
+      : matching;
+  const ordered = orderGrammarCandidates(pool, {
+    grammarProgressMap,
+    now,
+    rng,
+    newWordChance,
+  });
+  return ordered[0];
+}
+
+/**
+ * Samples vocabulary words strictly at `hsk-1` through `hsk-<level>` to ground
+ * the AI sentence generation prompt.
+ */
+export function sampleAllowedWords(
+  words = [],
+  level = 1,
+  { maxSample = 90, rng = Math.random } = {},
+) {
+  const targetLevel = normalizeGrammarLevel(level);
+  const allowed = new Set(
+    Array.from({ length: targetLevel }, (_, i) => `hsk-${i + 1}`),
+  );
+  const pool = (words || []).filter((w) => w?.[0] && allowed.has(w[4]));
+  if (!pool.length) return [];
+  const exact = pool.filter((w) => w[4] === `hsk-${targetLevel}`);
+  const lower = pool.filter((w) => w[4] !== `hsk-${targetLevel}`);
+  const picked = [
+    ...shuffled(exact, rng).slice(0, Math.ceil(maxSample * 0.55)),
+    ...shuffled(lower, rng).slice(0, Math.floor(maxSample * 0.45)),
+  ];
+  return [...new Set(picked.map((w) => String(w[0]).trim()).filter(Boolean))].slice(
+    0,
+    maxSample,
+  );
+}
+
+/**
+ * Builds the AI prompt to generate 5 English→Chinese translation sentences
+ * strictly using `grammar` and strictly limited to HSK `level` or lower words.
+ */
+export function buildGrammarLearnGenerationPrompt({
+  grammar,
+  level = grammar?.level || 1,
+  allowedWords = [],
+  count = GRAMMAR_LEARN_SENTENCE_COUNT,
+}) {
+  const lvl = normalizeGrammarLevel(level);
+  const lexiconLine = allowedWords.length
+    ? allowedWords.join("、")
+    : `(any official New HSK 1–${lvl} words)`;
+  const exampleLine = grammar?.example
+    ? `\n- Reference pattern example(s) (do NOT copy verbatim):\n${grammar.example}`
+    : "";
+  const meaningLine = grammar?.meaning
+    ? `\n- Category / note: ${grammar.meaning}`
+    : "";
+
+  return `You are a native Mandarin Chinese speaker and experienced New HSK (3.0) teacher.
+
+Generate exactly ${count} original, natural everyday sentences for a learner practicing ONE target grammar pattern via English → Chinese translation.
+
+## Target Grammar Pattern
+- Level: HSK ${lvl}
+- Structure: ${grammar.structure || grammar.meaning}
+- Type: ${grammar.lesson || "Grammar"}${meaningLine}${exampleLine}
+
+## STRICT Rules
+1. STRICT GRAMMAR REQUIREMENT: EVERY single one of the ${count} Chinese sentences MUST explicitly and naturally use the target grammar pattern "${grammar.structure || grammar.meaning}". Do NOT omit it, swap it for an unrelated structure, or copy any reference example verbatim.
+2. STRICT VOCABULARY LEVEL LOCK (HSK ${lvl} OR LOWER):
+   - EVERY word in EVERY Chinese sentence MUST belong to HSK ${lvl} or lower (plus the target grammar pattern itself, Chinese numerals, and simple everyday names like 小明, 小红, 小李, 王老师).
+   - Do NOT use any HSK ${lvl + 1}+ vocabulary, idioms, or literary words.
+   - Sample allowed words you may draw from: ${lexiconLine}
+3. Naturalness & Variety:
+   - Write crisp, idiomatic Mainland China Mandarin (6–24 characters per sentence) covering ${count} DIFFERENT everyday situations.
+   - Make each English prompt unambiguous and natural so the learner can accurately translate it back into Chinese using the target grammar pattern.
+   - Provide tone-marked pinyin for each Chinese sentence and a one-sentence English note explaining how the grammar pattern works in that sentence.
+
+Return ONLY valid JSON (no markdown fences, no commentary) in this exact shape:
+{
+  "items": [
+    {
+      "english": "Natural English sentence to translate into Chinese",
+      "hanzi": "Original Chinese sentence strictly using the target grammar",
+      "pinyin": "Tone-marked pinyin",
+      "grammarNote": "Short English explanation of how the target grammar is used here",
+      "wordsUsed": ["词1", "词2"]
+    }
+  ]
+}
+The "items" array must contain exactly ${count} entries.`;
+}
+
+export function normalizeGrammarLearnItems(
+  json,
+  grammar,
+  expectedCount = GRAMMAR_LEARN_SENTENCE_COUNT,
+) {
+  const raw = Array.isArray(json?.items)
+    ? json.items
+    : Array.isArray(json)
+      ? json
+      : [];
+  const items = raw
+    .map((item) => {
+      if (
+        !item ||
+        typeof item.hanzi !== "string" ||
+        !item.hanzi.trim() ||
+        typeof item.english !== "string" ||
+        !item.english.trim()
+      ) {
+        return null;
+      }
+      return {
+        english: item.english.trim(),
+        hanzi: item.hanzi.replace(/\*\*/g, "").trim(),
+        pinyin: typeof item.pinyin === "string" ? item.pinyin.trim() : "",
+        grammarNote:
+          typeof item.grammarNote === "string" ? item.grammarNote.trim() : "",
+        wordsUsed: Array.isArray(item.wordsUsed)
+          ? item.wordsUsed.filter((w) => typeof w === "string" && w.trim())
+          : [],
+        grammar,
+      };
+    })
+    .filter(Boolean)
+    .slice(0, expectedCount);
+
+  if (!items.length) {
+    throw new Error("AI did not return any usable practice sentences.");
+  }
+  return items;
+}
+
+/**
+ * Builds the AI prompt to grade the learner's 5 Chinese translations, checking
+ * both translation accuracy and strict use of the target grammar pattern.
+ */
+export function buildGrammarLearnGradingPrompt({
+  grammar,
+  level = grammar?.level || 1,
+  items = [],
+  answers = [],
+}) {
+  const lvl = normalizeGrammarLevel(level);
+  const rows = items
+    .map((item, i) => {
+      const ans = String(answers[i] || "").trim();
+      return `${i + 1}. English prompt: ${item.english}\n   Reference Chinese: ${item.hanzi}\n   Learner Chinese answer: ${ans || "(blank)"}`;
+    })
+    .join("\n");
+
+  return `You are a fair, encouraging Mandarin Chinese teacher grading an HSK ${lvl} English → Chinese grammar translation exercise.
+
+Target grammar pattern: "${grammar.structure || grammar.meaning}"${grammar.meaning ? ` (${grammar.meaning})` : ""} [HSK ${lvl}]
+
+Grading Rules:
+- Judge whether each learner answer is grammatical, natural, and faithful to the English prompt.
+- Check specifically whether the learner correctly USED the target grammar pattern "${grammar.structure || grammar.meaning}" and report that as boolean "usedTargetGrammar".
+- If the meaning is right but the target grammar pattern was avoided or misused, cap the score at 75 ("partial") and explain how to use the target pattern in "feedback".
+- Accept any natural alternative phrasing/synonyms as long as meaning is faithful and the target grammar is used correctly.
+- Score 0 to 100. verdict: "correct" (>= 85), "partial" (50–84), "incorrect" (< 50). Blank answers score 0 with usedTargetGrammar: false.
+- "correction": the learner's sentence with minimal edits to make it correct using the target grammar (or the best natural translation if blank/unusable). Include tone-marked pinyin in "correctionPinyin".
+
+Items:
+${rows}
+
+Return ONLY valid JSON (no markdown fences) in this exact shape:
+{
+  "grades": [
+    {
+      "score": 90,
+      "verdict": "correct",
+      "usedTargetGrammar": true,
+      "feedback": "Concise, helpful English feedback",
+      "correction": "Corrected Chinese sentence (empty string if already perfect)",
+      "correctionPinyin": "Tone-marked pinyin of correction"
+    }
+  ]
+}
+The "grades" array must have exactly ${items.length} entries in the same order.`;
+}
+
+export function normalizeGrammarLearnGrades(json, expectedCount) {
+  const raw = Array.isArray(json?.grades)
+    ? json.grades
+    : Array.isArray(json)
+      ? json
+      : [];
+  return Array.from({ length: expectedCount }, (_, i) => {
+    const g = raw[i] || {};
+    const score = Math.max(0, Math.min(100, Math.round(Number(g.score) || 0)));
+    const verdict =
+      g.verdict === "correct" || g.verdict === "partial" || g.verdict === "incorrect"
+        ? g.verdict
+        : score >= 85
+          ? "correct"
+          : score >= 50
+            ? "partial"
+            : "incorrect";
+    return {
+      score,
+      verdict,
+      usedTargetGrammar: Boolean(g.usedTargetGrammar),
+      feedback: typeof g.feedback === "string" ? g.feedback.trim() : "",
+      correction: typeof g.correction === "string" ? g.correction.trim() : "",
+      correctionPinyin:
+        typeof g.correctionPinyin === "string" ? g.correctionPinyin.trim() : "",
+    };
+  });
+}
+
+export async function generateGrammarLearnSession({
+  level = 1,
+  grammarEntries = [],
+  words = [],
+  grammarProgressMap = null,
+  excludeKey = null,
+  count = GRAMMAR_LEARN_SENTENCE_COUNT,
+  now = Date.now(),
+  rng = Math.random,
+  fetcher = fetch,
+  requestJson = requestAIJson,
+  aiOptions = {},
+} = {}) {
+  const lvl = normalizeGrammarLevel(level);
+  const grammar = pickGrammarForLearning(grammarEntries, lvl, {
+    grammarProgressMap,
+    excludeKey,
+    now,
+    rng,
+  });
+  const allowedWords = sampleAllowedWords(words, lvl, { rng });
+  const prompt = buildGrammarLearnGenerationPrompt({
+    grammar,
+    level: lvl,
+    allowedWords,
+    count,
+  });
+  try {
+    const json = await requestJson({
+      prompt,
+      fetcher,
+      action: "GENERATE_GRAMMAR_LEARN",
+      ...aiOptions,
+    });
+    const items = normalizeGrammarLearnItems(json, grammar, count);
+    return { level: lvl, grammar, items, isFallback: false, notice: "" };
+  } catch (err) {
+    throw new Error(describeAIError(err));
+  }
+}
+
+export async function gradeGrammarLearnAnswers({
+  grammar,
+  level = grammar?.level || 1,
+  items = [],
+  answers = [],
+  fetcher = fetch,
+  requestJson = requestAIJson,
+  aiOptions = {},
+} = {}) {
+  const prompt = buildGrammarLearnGradingPrompt({
+    grammar,
+    level,
+    items,
+    answers,
+  });
+  try {
+    const json = await requestJson({
+      prompt,
+      fetcher,
+      action: "GRADE_GRAMMAR_LEARN",
+      ...aiOptions,
+    });
+    return normalizeGrammarLearnGrades(json, items.length);
+  } catch (err) {
+    throw new Error(describeAIError(err));
+  }
+}

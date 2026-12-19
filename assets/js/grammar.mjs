@@ -3,7 +3,9 @@ import {
   loadGrammarEntries,
   filterGrammar,
   grammarCounts,
+  splitGrammarExamples,
 } from "./grammar-model.mjs";
+import { highlightGrammarInExample } from "./grammar-quiz.mjs";
 import { createSpeechPlayer } from "./audio.mjs";
 import { esc } from "./utils.mjs";
 
@@ -31,11 +33,21 @@ export function initGrammarExplorer() {
       entry.structure || entry.meaning || `Grammar ${entry.code}`;
     el("structure").lang = entry.structure ? "zh-Hans" : "en";
     el("meta").textContent = `HSK ${entry.level} | ${entry.code}`;
-    el("pinyin").textContent = entry.pinyin;
-    el("pinyin").hidden = !entry.pinyin;
+    el("pinyin").textContent = entry.pinyin || entry.structureEnglish || "";
+    el("pinyin").hidden = !(entry.pinyin || entry.structureEnglish);
     el("meaning").textContent =
       entry.meaning || "No English equivalent supplied.";
-    el("example").textContent = entry.example || "No example supplied.";
+    const exampleLines = splitGrammarExamples(entry.example);
+    if (exampleLines.length) {
+      el("example").innerHTML = exampleLines
+        .map(
+          (line, idx) =>
+            `<span class="grammar-example-line"><span class="grammar-example-text" lang="zh-Hans">${highlightGrammarInExample({ structure: entry.structure, example: line })}</span><button type="button" class="grammar-learn-audio-btn" data-grammar-play-line="${idx}" aria-label="Play example ${idx + 1}">🔊</button></span>`,
+        )
+        .join("");
+    } else {
+      el("example").textContent = "No example supplied.";
+    }
     el("example-pinyin").textContent = entry.examplePinyin;
     el("translation").textContent = entry.translation;
     el("speech").textContent = "";
@@ -68,7 +80,7 @@ export function initGrammarExplorer() {
         .slice(page * pageSize, (page + 1) * pageSize)
         .map(
           (entry) =>
-            `<button class="grammar-item" type="button" data-grammar-id="${entry.id}" aria-current="${selected?.id === entry.id}"><span class="grammar-item-meta">HSK ${entry.level} | ${esc(entry.code)}</span><strong lang="zh-Hans">${esc(entry.structure || entry.meaning || `Grammar ${entry.code}`)}</strong><span>${esc(entry.pinyin)}</span><span class="grammar-item-meaning">${esc(entry.meaning)}</span></button>`,
+            `<button class="grammar-item" type="button" data-grammar-id="${entry.id}" aria-current="${selected?.id === entry.id}"><span class="grammar-item-meta">HSK ${entry.level} | ${esc(entry.code)}</span><strong lang="zh-Hans">${esc(entry.structure || entry.meaning || `Grammar ${entry.code}`)}</strong><span>${esc(entry.pinyin || entry.structureEnglish || "")}</span><span class="grammar-item-meaning">${esc(entry.meaning)}</span></button>`,
         )
         .join("") ||
       '<p class="grammar-empty">No grammar matches. Try another level or search term.</p>';
@@ -134,6 +146,13 @@ export function initGrammarExplorer() {
   el("retry").addEventListener("click", activate);
   el("speak").addEventListener("click", () => {
     if (selected?.example) speech.playSpeech(selected.example, el("speech"));
+  });
+  el("example")?.addEventListener("click", (event) => {
+    const btn = event.target.closest("[data-grammar-play-line]");
+    if (!btn || !selected?.example) return;
+    const lines = splitGrammarExamples(selected.example);
+    const line = lines[Number(btn.dataset.grammarPlayLine)];
+    if (line) speech.playSpeech(line, el("speech"));
   });
   el("practice-quiz")?.addEventListener("click", () => {
     const grammarTab = document.querySelector('input[name="quiz-type"][value="grammar"]');

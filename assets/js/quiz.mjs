@@ -20,6 +20,7 @@ import {
   PRIORITY_TIER,
   classifyWordPriority,
   orderByPriority,
+  orderVocabCandidates,
 } from "./quiz-priority.mjs";
 import {
   buildExplorerConnectionIndex,
@@ -288,16 +289,12 @@ export function makeQuizEngine(
     const baseCandidates = filterWithCooldown(pool, previous, recentIds);
     const candidates =
       flashcardMap || wordProgressMap
-        ? orderByPriority(
-            baseCandidates,
-            (i) =>
-              classifyWordPriority(data[i], {
-                flashcardMap,
-                wordProgressMap,
-                now,
-              }),
+        ? orderVocabCandidates(baseCandidates, (i) => data[i], {
+            flashcardMap,
+            wordProgressMap,
+            now,
             rng,
-          )
+          })
         : shuffleWith(baseCandidates.slice(), rng);
     for (const id of candidates) {
       let correct = answer(data[id], mode),
@@ -487,16 +484,12 @@ export function makeSentenceQuiz(
     const hasPriorityMaps = Boolean(flashcardMap || wordProgressMap);
     const base = filterWithCooldown(pool, previous, recentIds);
     const all = hasPriorityMaps
-      ? orderByPriority(
-          base,
-          (i) =>
-            classifyWordPriority(data[i], {
-              flashcardMap,
-              wordProgressMap,
-              now,
-            }),
+      ? orderVocabCandidates(base, (i) => data[i], {
+          flashcardMap,
+          wordProgressMap,
+          now,
           rng,
-        )
+        })
       : shuffleWith(base.slice(), rng);
     for (const id of all) {
       let target = data[id],
@@ -847,6 +840,10 @@ export function initQuiz({
     translateProgress = document.querySelector("#translate-progress"),
     translateNotice = document.querySelector("#translate-notice");
   const quizComprehension = document.querySelector("#quiz-comprehension"),
+    quizGrammarLearn = document.querySelector("#quiz-grammar-learn"),
+    grammarLearnProgress = document.querySelector("#grammar-learn-progress"),
+    grammarLearnStatus = document.querySelector("#grammar-learn-status"),
+    grammarLearnBody = document.querySelector("#grammar-learn-body"),
     compBody = document.querySelector("#comprehension-body"),
     compProgress = document.querySelector("#comprehension-progress"),
     compNotice = document.querySelector("#comprehension-notice");
@@ -1069,8 +1066,10 @@ export function initQuiz({
     if (quizGrammar) quizGrammar.hidden = true;
     if (quizTranslate) quizTranslate.hidden = true;
     if (quizComprehension) quizComprehension.hidden = true;
+    if (quizGrammarLearn) quizGrammarLearn.hidden = true;
     translateRun++; // cancel any pending AI translation request
     compRun++; // cancel any pending AI comprehension request
+    grammarLearnRun++; // cancel any pending AI grammar learn request
     sentenceAIGen++; // cancel any pending AI sentence prefetch
     sentenceAIQueue = [];
     sentenceAIPrefetch = null;
@@ -1101,6 +1100,7 @@ export function initQuiz({
     grammarNextBtn = document.querySelector("#grammar-quiz-next");
   const grammarSpeech = createSpeechPlayer();
   let grammarResources = null,
+    grammarQuizMod = null,
     grammarEngine = null,
     grammarStore = null,
     grammarProgressMap = new Map(),
@@ -1118,6 +1118,7 @@ export function initQuiz({
       ])
         .then(async ([quizMod, modelMod]) => {
           const entries = await modelMod.loadGrammarEntries();
+          grammarQuizMod = quizMod;
           grammarEngine = quizMod.makeGrammarQuizEngine(entries);
           grammarStore = quizMod.createGrammarProgressStore(window.indexedDB);
           try {
@@ -1639,7 +1640,12 @@ export function initQuiz({
 
   function getQuizType() {
     const val = document.querySelector('input[name="quiz-type"]:checked')?.value;
-    if (val === "translate" || val === "grammar" || val === "comprehension") {
+    if (
+      val === "translate" ||
+      val === "grammar" ||
+      val === "comprehension" ||
+      val === "grammar-learn"
+    ) {
       return val;
     }
     return "choice";
@@ -1651,14 +1657,19 @@ export function initQuiz({
     const grammar = document.querySelector("#quiz-grammar-settings");
     const translate = document.querySelector("#quiz-translate-settings");
     const comp = document.querySelector("#quiz-comprehension-settings");
+    const grammarLearn = document.querySelector("#quiz-grammar-learn-settings");
     const wordLevels = document.querySelector("#quiz-word-levels");
     const sentenceRow = document.querySelector("#quiz-sentence-row");
     if (choice) choice.hidden = type !== "choice";
     if (grammar) grammar.hidden = type !== "grammar";
     if (translate) translate.hidden = type !== "translate";
     if (comp) comp.hidden = type !== "comprehension";
+    if (grammarLearn) grammarLearn.hidden = type !== "grammar-learn";
     if (wordLevels) {
-      wordLevels.hidden = type === "grammar" || type === "comprehension";
+      wordLevels.hidden =
+        type === "grammar" ||
+        type === "comprehension" ||
+        type === "grammar-learn";
     }
     if (sentenceRow) sentenceRow.hidden = true;
     const start = document.querySelector("#quiz-start");
@@ -1670,7 +1681,9 @@ export function initQuiz({
             ? "Start AI session"
             : type === "comprehension"
               ? "Start comprehension quiz"
-              : "Start quiz";
+              : type === "grammar-learn"
+                ? "Generate 5 sentences"
+                : "Start quiz";
     }
     const err = document.querySelector("#quiz-setup-error");
     if (err) err.textContent = "";
@@ -2636,6 +2649,284 @@ export function initQuiz({
     runComprehensionSession(settings);
   }
 
+  // ---------- Learn grammar (AI English → Chinese) ----------
+  let grammarLearnRun = 0,
+    grammarLearnModule = null,
+    grammarLearnSession = null,
+    grammarLearnGrades = null,
+    grammarLearnBusy = false,
+    grammarLearnLastKey = null,
+    grammarLearnLevel = 1;
+
+  function setGrammarLearnStatus(text, { isError = false } = {}) {
+    if (!grammarLearnStatus) return;
+    grammarLearnStatus.textContent = text || "";
+    grammarLearnStatus.classList.toggle("error", isError);
+  }
+
+  function renderGrammarLearnSession() {
+    if (!grammarLearnBody) return;
+    if (!grammarLearnSession) {
+      grammarLearnBody.innerHTML = "";
+      return;
+    }
+    const { grammar, level, items } = grammarLearnSession;
+    if (grammarLearnProgress) {
+      grammarLearnProgress.textContent = `📝 Learn grammar · HSK ${level} · ${grammar.code}`;
+    }
+    const hasGrades =
+      Array.isArray(grammarLearnGrades) &&
+      grammarLearnGrades.length === items.length;
+    const savedAnswers = [
+      ...grammarLearnBody.querySelectorAll("[data-learn-input]"),
+    ].map((ta) => ta.value);
+
+    const highlightGrammarText = (structure, line) =>
+      grammarQuizMod?.highlightGrammarInExample
+        ? grammarQuizMod.highlightGrammarInExample({ structure, example: line })
+        : esc(line);
+    const itemsHtml = items
+      .map((item, idx) => {
+        const g = hasGrades ? grammarLearnGrades[idx] : null;
+        const itemClass = g ? ` ${g.verdict}` : "";
+        const val = esc(savedAnswers[idx] || "");
+        const feedbackHtml = g
+          ? `<div class="grammar-learn-feedback">
+              <div class="grammar-learn-badge-row">
+                <span class="grammar-learn-badge ${g.verdict}">${g.verdict === "correct" ? "Correct" : g.verdict === "partial" ? "Partial" : "Incorrect"} · ${g.score}/100</span>
+                <span class="grammar-learn-badge ${g.usedTargetGrammar ? "grammar-ok" : "grammar-miss"}">${g.usedTargetGrammar ? "✓ Used target grammar" : "⚠ Missing/misused target grammar"}</span>
+                <button type="button" class="grammar-learn-audio-btn" data-learn-play="${idx}">🔊 Play reference</button>
+              </div>
+              ${g.feedback ? `<p class="grammar-learn-note">${esc(g.feedback)}</p>` : ""}
+              <p class="grammar-learn-ref" lang="zh-Hans"><strong>Reference:</strong> ${highlightGrammarText(grammar.structure, item.hanzi)}</p>
+              ${item.pinyin ? `<p class="grammar-learn-py" lang="zh-Latn">${esc(item.pinyin)}</p>` : ""}
+              ${g.correction ? `<p class="grammar-learn-ref" lang="zh-Hans"><strong>Suggested:</strong> ${esc(g.correction)}${g.correctionPinyin ? ` <span class="grammar-learn-py" lang="zh-Latn">(${esc(g.correctionPinyin)})</span>` : ""}</p>` : ""}
+              ${item.grammarNote ? `<p class="grammar-learn-note"><em>${esc(item.grammarNote)}</em></p>` : ""}
+            </div>`
+          : "";
+        return `<article class="grammar-learn-item${itemClass}">
+          <p class="grammar-learn-prompt">${idx + 1}. ${esc(item.english)}</p>
+          <textarea class="grammar-learn-input" data-learn-input="${idx}" lang="zh-Hans" placeholder="Write your Chinese translation using ${esc(grammar.structure || grammar.meaning)}…" ${grammarLearnBusy ? "disabled" : ""}>${val}</textarea>
+          ${feedbackHtml}
+        </article>`;
+      })
+      .join("");
+
+    let summaryHtml = "";
+    if (hasGrades) {
+      const correctCount = grammarLearnGrades.filter(
+        (g) => g.verdict === "correct",
+      ).length;
+      const avg = Math.round(
+        grammarLearnGrades.reduce((sum, g) => sum + g.score, 0) /
+          grammarLearnGrades.length,
+      );
+      summaryHtml = `<span class="grammar-learn-summary">Result: ${correctCount}/${items.length} correct · Avg ${avg}/100</span>`;
+    }
+
+    const exampleLines = String(grammar.example || "")
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter(Boolean);
+    const exampleHtml = exampleLines.length
+      ? `<div class="grammar-learn-example-wrap">
+          <div class="grammar-learn-example-label">Implementation examples</div>
+          <div class="grammar-learn-example" lang="zh-Hans">
+            ${exampleLines
+              .map(
+                (line, idx) =>
+                  `<div class="grammar-example-line"><span class="grammar-example-text">${highlightGrammarText(grammar.structure, line)}</span><button type="button" class="grammar-learn-audio-btn" data-learn-play-example-line="${idx}" aria-label="Play example ${idx + 1}">🔊</button></div>`,
+              )
+              .join("")}
+          </div>
+        </div>`
+      : "";
+
+    grammarLearnBody.innerHTML = `<div class="grammar-learn-card">
+        <div class="grammar-learn-card-head">
+          <span class="grammar-meta">HSK ${level} · ${esc(grammar.code)} · ${esc(grammar.lesson || "Grammar")}</span>
+          ${grammar.example ? `<button type="button" class="grammar-learn-audio-btn" data-learn-play-example="1">🔊 Play all examples</button>` : ""}
+        </div>
+        <h3 class="grammar-learn-pattern" lang="zh-Hans">${esc(grammar.structure || grammar.meaning)}</h3>
+        ${grammar.structureEnglish ? `<p class="grammar-learn-py">${esc(grammar.structureEnglish)}</p>` : ""}
+        ${grammar.meaning ? `<p class="grammar-learn-meaning">${esc(grammar.meaning)}</p>` : ""}
+        ${exampleHtml}
+      </div>
+      <div class="grammar-learn-items">${itemsHtml}</div>
+      <div class="grammar-learn-footer">
+        <div>${summaryHtml}</div>
+        <div class="grammar-heading-actions">
+          <button type="button" class="grammar-learn-primary" data-learn-action="grade" ${grammarLearnBusy ? "disabled" : ""}>${hasGrades ? "Re-mark with AI" : "Mark with AI"}</button>
+          <button type="button" class="grammar-learn-secondary" data-learn-action="next" ${grammarLearnBusy ? "disabled" : ""}>Next grammar →</button>
+        </div>
+      </div>`;
+  }
+
+  async function runGrammarLearnSession(level) {
+    grammarSpeech.stopSpeech();
+    const run = ++grammarLearnRun;
+    grammarLearnLevel = Math.max(1, Math.min(6, Number(level) || 1));
+    grammarLearnBusy = true;
+    grammarLearnGrades = null;
+    grammarLearnSession = null;
+
+    quizSetup.hidden = true;
+    quizTest.hidden = true;
+    if (quizGrammar) quizGrammar.hidden = true;
+    if (quizTranslate) quizTranslate.hidden = true;
+    if (quizComprehension) quizComprehension.hidden = true;
+    if (quizGrammarLearn) quizGrammarLearn.hidden = false;
+    if (grammarLearnProgress) {
+      grammarLearnProgress.textContent = `📝 Learn grammar · HSK ${grammarLearnLevel}`;
+    }
+    setGrammarLearnStatus(
+      `Choosing an HSK ${grammarLearnLevel} grammar pattern and generating 5 AI sentences…`,
+    );
+    if (grammarLearnBody) {
+      grammarLearnBody.innerHTML = `<div class="translate-loading"><div class="translate-spinner" aria-hidden="true"></div><p>Generating 5 HSK ${esc(grammarLearnLevel)} practice sentences…</p></div>`;
+    }
+
+    try {
+      const [{ entries: gEntries, quizMod }] = await Promise.all([
+        ensureGrammarQuiz(),
+        grammarLearnModule
+          ? Promise.resolve(grammarLearnModule)
+          : import("./grammar-learn.mjs").then((m) => {
+              grammarLearnModule = m;
+              return m;
+            }),
+      ]);
+      if (run !== grammarLearnRun) return;
+      if (grammarStore) {
+        try {
+          grammarProgressMap = await grammarStore.readAll();
+        } catch {
+          // keep cached map
+        }
+      }
+      const session = await grammarLearnModule.generateGrammarLearnSession({
+        level: grammarLearnLevel,
+        grammarEntries: gEntries,
+        words: data,
+        grammarProgressMap,
+        excludeKey: grammarLearnLastKey,
+      });
+      if (run !== grammarLearnRun) return;
+      grammarLearnSession = session;
+      grammarLearnLastKey = quizMod.grammarKey(session.grammar);
+      setGrammarLearnStatus(
+        `Translate all 5 sentences into Chinese using “${session.grammar.structure || session.grammar.meaning}”, then click “Mark with AI”.`,
+      );
+    } catch (err) {
+      if (run !== grammarLearnRun) return;
+      setGrammarLearnStatus(String(err?.message || err), { isError: true });
+      if (grammarLearnBody) {
+        grammarLearnBody.innerHTML = `<div class="translate-error"><div class="translate-nav"><button type="button" class="translate-primary" data-learn-action="next">Try again</button></div></div>`;
+      }
+      grammarLearnBusy = false;
+      return;
+    }
+    grammarLearnBusy = false;
+    renderGrammarLearnSession();
+  }
+
+  function startGrammarLearnQuiz() {
+    const level =
+      Number(
+        document.querySelector('input[name="grammar-learn-level"]:checked')
+          ?.value,
+      ) || 1;
+    runGrammarLearnSession(level);
+  }
+
+  async function gradeGrammarLearnSession() {
+    if (grammarLearnBusy || !grammarLearnSession || !grammarLearnModule) return;
+    const answers = [
+      ...(grammarLearnBody?.querySelectorAll("[data-learn-input]") || []),
+    ].map((ta) => ta.value);
+    const run = grammarLearnRun;
+    grammarLearnBusy = true;
+    setGrammarLearnStatus("Marking your 5 Chinese translations with AI…");
+    renderGrammarLearnSession();
+    try {
+      const grades = await grammarLearnModule.gradeGrammarLearnAnswers({
+        grammar: grammarLearnSession.grammar,
+        level: grammarLearnSession.level,
+        items: grammarLearnSession.items,
+        answers,
+      });
+      if (run !== grammarLearnRun) return;
+      grammarLearnGrades = grades;
+      const correctCount = grades.filter((g) => g.verdict === "correct").length;
+      const avg = Math.round(
+        grades.reduce((sum, g) => sum + g.score, 0) / Math.max(1, grades.length),
+      );
+      if (grammarStore) {
+        try {
+          const updated = await grammarStore.record(
+            grammarLearnSession.grammar,
+            "ai-learn",
+            correctCount >= 4 || avg >= 80,
+          );
+          if (updated?.key) grammarProgressMap.set(updated.key, updated);
+        } catch {
+          // ignore storage write errors
+        }
+      }
+      setGrammarLearnStatus(
+        `Marked ${grades.length} sentences: ${correctCount}/${grades.length} correct (avg ${avg}/100). Grammar progress updated.`,
+      );
+    } catch (err) {
+      if (run !== grammarLearnRun) return;
+      setGrammarLearnStatus(String(err?.message || err), { isError: true });
+    } finally {
+      if (run === grammarLearnRun) {
+        grammarLearnBusy = false;
+        renderGrammarLearnSession();
+      }
+    }
+  }
+
+  document
+    .querySelector("#grammar-learn-settings")
+    ?.addEventListener("click", showQuizSetup);
+
+  grammarLearnBody?.addEventListener("click", (e) => {
+    const playRef = e.target.closest?.("[data-learn-play]");
+    if (playRef && grammarLearnSession) {
+      const item = grammarLearnSession.items[Number(playRef.dataset.learnPlay)];
+      if (item?.hanzi) grammarSpeech.playSpeech(item.hanzi, grammarLearnStatus);
+      return;
+    }
+    const playExLine = e.target.closest?.("[data-learn-play-example-line]");
+    if (playExLine && grammarLearnSession?.grammar?.example) {
+      const lines = String(grammarLearnSession.grammar.example)
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter(Boolean);
+      const line = lines[Number(playExLine.dataset.learnPlayExampleLine)];
+      if (line) grammarSpeech.playSpeech(line, grammarLearnStatus);
+      return;
+    }
+    if (
+      e.target.closest?.("[data-learn-play-example]") &&
+      grammarLearnSession?.grammar?.example
+    ) {
+      grammarSpeech.playSpeech(
+        grammarLearnSession.grammar.example,
+        grammarLearnStatus,
+      );
+      return;
+    }
+    const actionBtn = e.target.closest?.("[data-learn-action]");
+    if (!actionBtn) return;
+    if (actionBtn.dataset.learnAction === "grade") {
+      gradeGrammarLearnSession();
+    } else if (actionBtn.dataset.learnAction === "next") {
+      runGrammarLearnSession(grammarLearnLevel);
+    }
+  });
+
   document
     .querySelector("#comprehension-settings")
     ?.addEventListener("click", showQuizSetup);
@@ -2867,6 +3158,10 @@ export function initQuiz({
     }
     if (quizType === "comprehension") {
       startComprehensionQuiz();
+      return;
+    }
+    if (quizType === "grammar-learn") {
+      startGrammarLearnQuiz();
       return;
     }
     const modes = getSelectedModes();

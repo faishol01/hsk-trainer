@@ -1,6 +1,7 @@
 // Offline HSK 1–6 Grammar Quiz engine and local IndexedDB progress store.
 import { esc } from "./utils.mjs";
 import { classifyGrammarPriority, orderByPriority } from "./quiz-priority.mjs";
+import { stripGrammarMetaLabels } from "./grammar-model.mjs";
 
 export const GRAMMAR_QUIZ_MODES = [
   ["grammar-blank", "Fill in the grammar blank"],
@@ -23,7 +24,7 @@ const isPairedStructure = (s) => /\.{2,}|…+|，|,/.test(String(s || ""));
  * and slash alternatives (`也/还/而且`).
  */
 export function extractGrammarAnchors(entry) {
-  const structure = String(entry?.structure || "");
+  const structure = stripGrammarMetaLabels(String(entry?.structure || ""));
   const example = String(entry?.example || "");
   if (!structure || !example) return [];
 

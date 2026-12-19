@@ -113,6 +113,146 @@ export function classifyGrammarPriority(
 }
 
 /**
+ * Default probability (5%) of promoting a new (unseen) word ahead of due/learned
+ * words during vocabulary quiz generation.
+ */
+export const NEW_WORD_CHANCE = 0.05;
+
+function resultWeaknessRank(fc, wp) {
+  // Lower rank = weaker result = shown earlier among learned words.
+  if (wp?.lastResult === "incorrect" || fc?.lastResult === "again") return 0;
+  if (typeof fc?.lastQQuiz === "number" && fc.lastQQuiz < 3) return 0;
+  if (fc?.lastResult === "hard") return 1;
+  if (
+    wp?.lastResult === "correct" ||
+    fc?.lastResult === "good" ||
+    fc?.lastResult === "remembered"
+  ) {
+    return 2;
+  }
+  if (fc?.lastResult === "easy") return 3;
+  return 2;
+}
+
+function combinedWeaknessScore(entry, { flashcardMap, wordProgressMap }) {
+  const key = flashcardKey(entry);
+  const fc = flashcardMap?.get(key) || null;
+  const wp = wordProgressMap?.get(key) || null;
+  const wpTotal = wp ? (wp.correct || 0) + (wp.incorrect || 0) : 0;
+  const accuracy = wpTotal > 0 ? (wp.correct || 0) / wpTotal : null;
+  const easeFactor = typeof fc?.easeFactor === "number" ? fc.easeFactor : 2.5;
+  const dueAt = typeof fc?.dueAt === "number" ? fc.dueAt : Number.POSITIVE_INFINITY;
+  const resultRank = resultWeaknessRank(fc, wp);
+  const score =
+    accuracy !== null ? accuracy : Math.max(0, Math.min(1, (easeFactor - 1.3) / 1.5));
+  return { resultRank, score, easeFactor, dueAt };
+}
+
+/**
+ * Orders vocabulary quiz candidates by:
+ * 1. Due/hard words
+ * 2. Learned words (sorted weakest-first by quiz/flashcard result)
+ * 3. New words — promoted to the front with probability `newWordChance` (default 5%)
+ */
+export function orderVocabCandidates(
+  items,
+  getEntry,
+  {
+    flashcardMap = null,
+    wordProgressMap = null,
+    now = Date.now(),
+    rng = Math.random,
+    newWordChance = NEW_WORD_CHANCE,
+  } = {},
+) {
+  const due = [];
+  const fresh = [];
+  const learned = [];
+  for (const item of items || []) {
+    const entry = getEntry(item);
+    const tier = classifyWordPriority(entry, { flashcardMap, wordProgressMap, now });
+    if (tier === PRIORITY_TIER.DUE_HARD) due.push(item);
+    else if (tier === PRIORITY_TIER.NEW) fresh.push(item);
+    else learned.push(item);
+  }
+
+  const dueShuffled = shuffleWith(due, rng);
+  const freshShuffled = shuffleWith(fresh, rng);
+  const learnedSorted = shuffleWith(learned, rng)
+    .map((item) => ({
+      item,
+      meta: combinedWeaknessScore(getEntry(item), { flashcardMap, wordProgressMap }),
+    }))
+    .sort((a, b) => {
+      if (a.meta.resultRank !== b.meta.resultRank) {
+        return a.meta.resultRank - b.meta.resultRank;
+      }
+      if (a.meta.score !== b.meta.score) {
+        return a.meta.score - b.meta.score;
+      }
+      if (a.meta.easeFactor !== b.meta.easeFactor) {
+        return a.meta.easeFactor - b.meta.easeFactor;
+      }
+      return a.meta.dueAt - b.meta.dueAt;
+    })
+    .map((x) => x.item);
+
+  if (freshShuffled.length > 0 && rng() < newWordChance) {
+    return [...freshShuffled, ...dueShuffled, ...learnedSorted];
+  }
+  return [...dueShuffled, ...learnedSorted, ...freshShuffled];
+}
+
+/**
+ * Orders grammar candidates with the same priority policy as vocabulary quiz generation:
+ * 1. Due/hard grammar
+ * 2. Learned grammar (sorted weakest-first by quiz result)
+ * 3. New grammar — promoted to the front with probability `newWordChance` (default 5%)
+ */
+export function orderGrammarCandidates(
+  entries,
+  {
+    grammarProgressMap = null,
+    now = Date.now(),
+    rng = Math.random,
+    newWordChance = NEW_WORD_CHANCE,
+  } = {},
+) {
+  const due = [];
+  const fresh = [];
+  const learned = [];
+  for (const entry of entries || []) {
+    const tier = classifyGrammarPriority(entry, { grammarProgressMap, now });
+    if (tier === PRIORITY_TIER.DUE_HARD) due.push(entry);
+    else if (tier === PRIORITY_TIER.NEW) fresh.push(entry);
+    else learned.push(entry);
+  }
+
+  const dueShuffled = shuffleWith(due, rng);
+  const freshShuffled = shuffleWith(fresh, rng);
+  const learnedSorted = shuffleWith(learned, rng)
+    .map((entry) => {
+      const rec = grammarProgressMap?.get(grammarKeyFor(entry)) || null;
+      const total = rec ? (rec.correct || 0) + (rec.incorrect || 0) : 0;
+      const accuracy = total > 0 ? (rec.correct || 0) / total : 1;
+      const resultRank = rec?.lastResult === "incorrect" ? 0 : 1;
+      const dueAt = typeof rec?.dueAt === "number" ? rec.dueAt : Number.POSITIVE_INFINITY;
+      return { entry, resultRank, accuracy, dueAt };
+    })
+    .sort((a, b) => {
+      if (a.resultRank !== b.resultRank) return a.resultRank - b.resultRank;
+      if (a.accuracy !== b.accuracy) return a.accuracy - b.accuracy;
+      return a.dueAt - b.dueAt;
+    })
+    .map((x) => x.entry);
+
+  if (freshShuffled.length > 0 && rng() < newWordChance) {
+    return [...freshShuffled, ...dueShuffled, ...learnedSorted];
+  }
+  return [...dueShuffled, ...learnedSorted, ...freshShuffled];
+}
+
+/**
  * Orders `items` strictly by priority tier (`DUE_HARD` -> `NEW` -> `EASY`),
  * shuffling randomly within each tier for session variety.
  */
