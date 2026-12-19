@@ -2148,7 +2148,7 @@ sports_arts_leisure	Sports, arts & entertainment	戏曲	xìqǔ	noun	Chinese oper
 sports_arts_leisure	Sports, arts & entertainment	乐曲	yuèqǔ	noun	piece of music; musical composition	hsk-6
 sports_arts_leisure	Sports, arts & entertainment	演奏	yǎnzòu	verb	to perform music; to play an instrument	hsk-6
 sports_arts_leisure	Sports, arts & entertainment	争夺	zhēngduó	verb	to compete for; to fight for	hsk-6
-emotion_personality	Emotions, feelings & personality	客气	bú kèqi	verb	polite; you're welcome	hsk-1
+emotion_personality	Emotions, feelings & personality	不客气	bú kèqi	verb	polite; you're welcome	hsk-1
 emotion_personality	Emotions, feelings & personality	高兴	gāoxìng	adjective	happy; glad	hsk-1
 emotion_personality	Emotions, feelings & personality	喜欢	xǐhuan	verb	to like; to be fond of	hsk-1
 emotion_personality	Emotions, feelings & personality	爱	ài	verb	to love	hsk-1
@@ -2456,7 +2456,7 @@ cognition_mental	Thinking, memory & opinion	疑惑	yíhuò	verb	to doubt; to be 
 cognition_mental	Thinking, memory & opinion	疑惑	yíhuò	noun	doubt; puzzle; uncertainty	hsk-6
 cognition_mental	Thinking, memory & opinion	赞同	zàntóng	verb	to agree with; to approve	hsk-6
 cognition_mental	Thinking, memory & opinion	暗示	ànshì	verb	to hint; to suggest	hsk-6
-politeness_greeting	Greetings & polite expressions	客气	bú kèqi	verb	polite; you're welcome	hsk-1
+politeness_greeting	Greetings & polite expressions	不客气	bú kèqi	verb	polite; you're welcome	hsk-1
 politeness_greeting	Greetings & polite expressions	对不起	duìbuqǐ	verb	sorry; excuse me	hsk-1
 politeness_greeting	Greetings & polite expressions	没关系	méi guānxi	verb	it doesn't matter; it's okay	hsk-1
 politeness_greeting	Greetings & polite expressions	没事	méishì	verb	it's okay; there's no problem	hsk-1

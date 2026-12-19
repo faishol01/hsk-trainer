@@ -23,6 +23,7 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 病	bìng	1. illness; disease  2. to be ill; to fall ill	hsk-1	病毒	bìngdú	virus	hsk-6	prefix
 病	bìng	1. illness; disease  2. to be ill; to fall ill	hsk-1	传染病	chuánrǎnbìng	infectious disease; contagious disease	hsk-6	suffix
 病	bìng	1. illness; disease  2. to be ill; to fall ill	hsk-1	发病	fābìng	to fall ill; to have an attack of disease	hsk-6	suffix
+不	bù	not; no	hsk-1	不客气	bú kèqi	polite; you're welcome	hsk-1	prefix
 不	bù	not; no	hsk-1	不要	búyào	don't; don't want	hsk-1	prefix
 不	bù	not; no	hsk-1	对不起	duìbuqǐ	sorry; excuse me	hsk-1	infix
 不	bù	not; no	hsk-1	不好意思	bù hǎoyìsi	excuse me; sorry to bother	hsk-2	prefix
@@ -3785,6 +3786,7 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 克	kè	gram (unit of weight)	hsk-4	巧克力	qiǎokèlì	chocolate	hsk-4	infix
 克	kè	gram (unit of weight)	hsk-4	克服	kèfú	to overcome; to conquer	hsk-5	prefix
 克	kè	gram (unit of weight)	hsk-4	麦克风	màikèfēng	microphone	hsk-6	infix
+客气	kèqi	1. polite; courteous  2. to be polite; to show courtesy	hsk-4	不客气	bú kèqi	polite; you're welcome	hsk-1	suffix
 咳	ké	to cough	hsk-4	咳嗽	késou	to cough	hsk-4	prefix
 空	kòng	1. to empty out  2. empty; vacant  3. spare time	hsk-4	空调	kōngtiáo	air conditioner	hsk-3	prefix
 空	kòng	1. to empty out  2. empty; vacant  3. spare time	hsk-4	空气	kōngqì	air	hsk-4	prefix
@@ -3979,7 +3981,7 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 缺	quē	to lack; to be short of	hsk-4	缺乏	quēfá	to lack; to be short of	hsk-5	prefix
 缺	quē	to lack; to be short of	hsk-4	短缺	duǎnquē	shortage; shortage of; insufficient	hsk-6	suffix
 缺	quē	to lack; to be short of	hsk-4	缺陷	quēxiàn	defect; flaw; shortcoming	hsk-6	prefix
-气	qì	1. expression; look  2. to anger; to upset	hsk-4	客气	bú kèqi	polite; you're welcome	hsk-1	suffix
+气	qì	1. expression; look  2. to anger; to upset	hsk-4	不客气	bú kèqi	polite; you're welcome	hsk-1	suffix
 气	qì	1. expression; look  2. to anger; to upset	hsk-4	天气	tiānqì	weather	hsk-1	suffix
 气	qì	1. expression; look  2. to anger; to upset	hsk-4	生气	shēngqì	to get angry; to be mad	hsk-3	suffix
 气	qì	1. expression; look  2. to anger; to upset	hsk-4	客气	kèqi	1. polite; courteous  2. to be polite; to show courtesy	hsk-4	suffix
@@ -6527,7 +6529,6 @@ word	pinyin	meaning	hsk_level	linked_word	linked_pinyin	linked_meaning	linked_hs
 灾	zāi	disaster; catastrophe	hsk-6	灾区	zāiqū	disaster area	hsk-6	prefix
 岸	àn	shore; bank; coast	hsk-6	海岸	hǎi'àn	coast; seashore	hsk-6	suffix
 岸	àn	shore; bank; coast	hsk-6	两岸	liǎng'àn	both sides; both shores	hsk-6	suffix
-客气	bú kèqi	polite; you're welcome	hsk-1	客气	kèqi	1. polite; courteous  2. to be polite; to show courtesy	hsk-4	different reading
 还	hái	still; yet; also; in addition	hsk-1	还	huán	to return; to give back	hsk-3	different reading
 好	hǎo	1. good  2. good; well; hello  3. to like; to be fond of	hsk-1	好	hào	to like; to love	hsk-5	different reading
 看	kàn	to look; to read	hsk-1	看	kān	to guard; to watch over	hsk-5	different reading

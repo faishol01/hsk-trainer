@@ -3004,6 +3004,7 @@ radical	variants	radical_pinyin	radical_meaning	word	pinyin	part_of_speech	meani
 言	言,讠	yán	speech / word	自言自语	zìyán-zìyǔ		to talk to oneself; to mutter	hsk-6
 言	言,讠	yán	speech / word	总计	zǒngjì	verb	total; in total	hsk-6
 一	一	yī	one / horizontal stroke	不	bù	adverb	not; no	hsk-1
+一	一	yī	one / horizontal stroke	不客气	bú kèqi	verb	polite; you're welcome	hsk-1
 一	一	yī	one / horizontal stroke	不要	búyào	adverb	don't; don't want	hsk-1
 一	一	yī	one / horizontal stroke	对不起	duìbuqǐ	verb	sorry; excuse me	hsk-1
 一	一	yī	one / horizontal stroke	东西	dōngxi	noun	thing; stuff	hsk-1
@@ -3503,7 +3504,7 @@ radical	variants	radical_pinyin	radical_meaning	word	pinyin	part_of_speech	meani
 刀	刀,刂	dāo	knife / blade	周到	zhōudào	adjective	thoughtful; considerate; thorough	hsk-6
 刀	刀,刂	dāo	knife / blade	则	zé	conjunction	then; in that case	hsk-6
 刀	刀,刂	dāo	knife / blade	遭到	zāodào	verb	to suffer; to encounter	hsk-6
-宀	宀	mián	roof / house	客气	bú kèqi	verb	polite; you're welcome	hsk-1
+宀	宀	mián	roof / house	不客气	bú kèqi	verb	polite; you're welcome	hsk-1
 宀	宀	mián	roof / house	大家	dàjiā	pronoun	everyone; everybody	hsk-1
 宀	宀	mián	roof / house	家	jiā	noun	home; family; house	hsk-1
 宀	宀	mián	roof / house	家	jiā	classifier	classifier for families	hsk-1
@@ -9647,6 +9648,35 @@ radical	variants	radical_pinyin	radical_meaning	word	pinyin	part_of_speech	meani
 斤	斤	jīn	axe / catty	新颖	xīnyǐng	adjective	novel; innovative; fresh	hsk-6
 斤	斤	jīn	axe / catty	中断	zhōngduàn	verb	to interrupt; to break off	hsk-6
 斤	斤	jīn	axe / catty	崭新	zhǎnxīn	adjective	brand new; completely new	hsk-6
+气	气	qì	air / breath	不客气	bú kèqi	verb	polite; you're welcome	hsk-1
+气	气	qì	air / breath	天气	tiānqì	noun	weather	hsk-1
+气	气	qì	air / breath	生气	shēngqì	verb	to get angry; to be mad	hsk-3
+气	气	qì	air / breath	客气	kèqi	adjective	polite; courteous	hsk-4
+气	气	qì	air / breath	客气	kèqi	verb	to be polite; to show courtesy	hsk-4
+气	气	qì	air / breath	空气	kōngqì	noun	air	hsk-4
+气	气	qì	air / breath	力气	lìqi	noun	strength; power	hsk-4
+气	气	qì	air / breath	脾气	píqi	noun	temper; disposition	hsk-4
+气	气	qì	air / breath	气	qì	noun	expression; look	hsk-4
+气	气	qì	air / breath	气	qì	verb	to anger; to upset	hsk-4
+气	气	qì	air / breath	气候	qìhòu	noun	climate	hsk-4
+气	气	qì	air / breath	气温	qìwēn	noun	air temperature; temperature	hsk-4
+气	气	qì	air / breath	气球	qìqiú	noun	Balloon	hsk-5
+气	气	qì	air / breath	运气	yùnqi	noun	luck; fortune	hsk-5
+气	气	qì	air / breath	勇气	yǒngqì	noun	courage; bravery	hsk-5
+气	气	qì	air / breath	语气	yǔqì	noun	tone of voice; manner of speaking	hsk-5
+气	气	qì	air / breath	氛围	fēnwéi	noun	Atmosphere; ambiance	hsk-6
+气	气	qì	air / breath	名气	míngqi	noun	reputation; fame	hsk-6
+气	气	qì	air / breath	暖气	nuǎnqì	noun	heating; central heating	hsk-6
+气	气	qì	air / breath	气氛	qìfēn	noun	atmosphere; mood	hsk-6
+气	气	qì	air / breath	气体	qìtǐ	noun	gas	hsk-6
+气	气	qì	air / breath	气味	qìwèi	noun	odor; scent; smell	hsk-6
+气	气	qì	air / breath	气质	qìzhì	noun	temperament; bearing; charm	hsk-6
+气	气	qì	air / breath	天然气	tiānránqì	noun	natural gas	hsk-6
+气	气	qì	air / breath	淘气	táoqì	adjective	naughty; mischievous	hsk-6
+气	气	qì	air / breath	小气	xiǎoqi	adjective	stingy; mean	hsk-6
+气	气	qì	air / breath	一口气	yìkǒuqì	adverb	in one breath; without stopping	hsk-6
+气	气	qì	air / breath	氧气	yǎngqì	noun	oxygen	hsk-6
+气	气	qì	air / breath	二氧化碳	èryǎnghuàtàn	noun	carbon dioxide	hsk-6
 犬	犬,犭	quǎn	dog / animal (犭)	狗	gǒu	noun	dog	hsk-1
 犬	犬,犭	quǎn	dog / animal (犭)	猫	māo	noun	cat	hsk-1
 犬	犬,犭	quǎn	dog / animal (犭)	大熊猫	dàxióngmāo	noun	giant panda	hsk-3
@@ -9772,35 +9802,6 @@ radical	variants	radical_pinyin	radical_meaning	word	pinyin	part_of_speech	meani
 高	高	gāo	tall / high	高手	gāoshǒu	noun	expert; master; skilled person	hsk-6
 高	高	gāo	tall / high	高新技术	gāoxīn-jìshù		high technology; advanced technology	hsk-6
 高	高	gāo	tall / high	高原	gāoyuán	noun	plateau; high plain	hsk-6
-气	气	qì	air / breath	客气	bú kèqi	verb	polite; you're welcome	hsk-1
-气	气	qì	air / breath	天气	tiānqì	noun	weather	hsk-1
-气	气	qì	air / breath	生气	shēngqì	verb	to get angry; to be mad	hsk-3
-气	气	qì	air / breath	客气	kèqi	adjective	polite; courteous	hsk-4
-气	气	qì	air / breath	客气	kèqi	verb	to be polite; to show courtesy	hsk-4
-气	气	qì	air / breath	空气	kōngqì	noun	air	hsk-4
-气	气	qì	air / breath	力气	lìqi	noun	strength; power	hsk-4
-气	气	qì	air / breath	脾气	píqi	noun	temper; disposition	hsk-4
-气	气	qì	air / breath	气	qì	noun	expression; look	hsk-4
-气	气	qì	air / breath	气	qì	verb	to anger; to upset	hsk-4
-气	气	qì	air / breath	气候	qìhòu	noun	climate	hsk-4
-气	气	qì	air / breath	气温	qìwēn	noun	air temperature; temperature	hsk-4
-气	气	qì	air / breath	气球	qìqiú	noun	Balloon	hsk-5
-气	气	qì	air / breath	运气	yùnqi	noun	luck; fortune	hsk-5
-气	气	qì	air / breath	勇气	yǒngqì	noun	courage; bravery	hsk-5
-气	气	qì	air / breath	语气	yǔqì	noun	tone of voice; manner of speaking	hsk-5
-气	气	qì	air / breath	氛围	fēnwéi	noun	Atmosphere; ambiance	hsk-6
-气	气	qì	air / breath	名气	míngqi	noun	reputation; fame	hsk-6
-气	气	qì	air / breath	暖气	nuǎnqì	noun	heating; central heating	hsk-6
-气	气	qì	air / breath	气氛	qìfēn	noun	atmosphere; mood	hsk-6
-气	气	qì	air / breath	气体	qìtǐ	noun	gas	hsk-6
-气	气	qì	air / breath	气味	qìwèi	noun	odor; scent; smell	hsk-6
-气	气	qì	air / breath	气质	qìzhì	noun	temperament; bearing; charm	hsk-6
-气	气	qì	air / breath	天然气	tiānránqì	noun	natural gas	hsk-6
-气	气	qì	air / breath	淘气	táoqì	adjective	naughty; mischievous	hsk-6
-气	气	qì	air / breath	小气	xiǎoqi	adjective	stingy; mean	hsk-6
-气	气	qì	air / breath	一口气	yìkǒuqì	adverb	in one breath; without stopping	hsk-6
-气	气	qì	air / breath	氧气	yǎngqì	noun	oxygen	hsk-6
-气	气	qì	air / breath	二氧化碳	èryǎnghuàtàn	noun	carbon dioxide	hsk-6
 酉	酉	yǒu	wine / vessel	酒店	jiǔdiàn	noun	hotel	hsk-2
 酉	酉	yǒu	wine / vessel	酒	jiǔ	noun	alcohol; wine; liquor	hsk-3
 酉	酉	yǒu	wine / vessel	啤酒	píjiǔ	noun	beer	hsk-3
