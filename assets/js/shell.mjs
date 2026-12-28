@@ -1,7 +1,6 @@
 import { ensureCloudSync } from "./cloud-service.mjs";
 
 export const FEATURES = [
-  "explorer",
   "statistics",
   "flashcards",
   "quiz",
@@ -11,7 +10,6 @@ export const FEATURES = [
 ];
 export const PAGE_NAMES = {
   home: "HSK Study",
-  explorer: "Word explorer",
   statistics: "Statistics",
   flashcards: "Flashcards",
   quiz: "Quiz",
@@ -28,7 +26,6 @@ export function initFeatureShell() {
   const views = Object.fromEntries(
     Object.entries({
       home: "feature-home",
-      explorer: "word-view",
       statistics: "stats-view",
       flashcards: "flashcard-overlay",
       quiz: "quiz-overlay",
@@ -46,16 +43,10 @@ export function initFeatureShell() {
     quiz,
     grammar,
     storyController,
-    pendingStatsEntry = null,
-    pendingExplorerWordId = null;
-  let explorerStarted = false,
-    explorerController,
-    vendorPromise;
+    pendingStatsEntry = null;
   const cloudReady = ensureCloudSync();
   function navigate(feature = "home", entry = null) {
     pendingStatsEntry = feature === "statistics" ? entry : null;
-    pendingExplorerWordId =
-      feature === "explorer" && typeof entry === "number" ? entry : null;
     const hash = feature === "home" ? "#home" : "#" + feature;
     if (location.hash === hash) render();
     else location.hash = hash;
@@ -67,7 +58,6 @@ export function initFeatureShell() {
           common = module.ensureFeatures({
             onHome: () => navigate(),
             onStatistics: (entry) => navigate("statistics", entry),
-            onExploreWord: (wordId) => navigate("explorer", wordId),
           });
           return common;
         })
@@ -76,28 +66,6 @@ export function initFeatureShell() {
           throw error;
         });
     return commonPromise;
-  }
-  function loadVendor() {
-    if (window.vis) return Promise.resolve();
-    if (!vendorPromise)
-      vendorPromise = new Promise((resolve, reject) => {
-        const script = document.createElement("script");
-        script.src = new URL(
-          "../vendor/vis-network.min.js",
-          import.meta.url,
-        ).href;
-        script.onload = () =>
-          window.vis
-            ? resolve()
-            : reject(new Error("Network library unavailable"));
-        script.onerror = () => {
-          script.remove();
-          vendorPromise = null;
-          reject(new Error("Network library could not load"));
-        };
-        document.head.append(script);
-      });
-    return vendorPromise;
   }
   async function render() {
     const token = ++generation,
@@ -162,55 +130,7 @@ export function initFeatureShell() {
       } else {
         const shared = await ensureCommon();
         if (token !== generation) return;
-        if (feature === "explorer") {
-          if (!explorerStarted) {
-            const [module, mobile, explorerIndex, source] = await Promise.all([
-              import("./app.mjs"),
-              import("./mobile.mjs"),
-              shared.ensureExplorerConnections(),
-              shared.ensureSentences(),
-              loadVendor(),
-            ]);
-            if (!ready()) return;
-            mobile.initMobileLayout();
-            explorerStarted = true;
-            module.startApp({
-              features: shared,
-              relations: explorerIndex.wordRelations,
-              explorerIndex,
-              source,
-              onReady(controller) {
-                explorerController = controller;
-                if (active === "explorer") {
-                  const targetWordId = pendingExplorerWordId;
-                  pendingExplorerWordId = null;
-                  requestAnimationFrame(() => {
-                    controller.redraw();
-                    if (typeof targetWordId === "number") {
-                      controller.selectWord?.(targetWordId);
-                    }
-                  });
-                }
-              },
-              onError(error) {
-                if (active === "explorer")
-                  status.textContent =
-                    "Could not start the word explorer. Refresh the page to retry.";
-                console.error(error);
-              },
-            });
-          } else {
-            if (!ready()) return;
-            const targetWordId = pendingExplorerWordId;
-            pendingExplorerWordId = null;
-            requestAnimationFrame(() => {
-              explorerController?.redraw();
-              if (typeof targetWordId === "number") {
-                explorerController?.selectWord?.(targetWordId);
-              }
-            });
-          }
-        } else if (feature === "statistics") {
+        if (feature === "statistics") {
           if (!ready()) return;
           shared.wordStats.open(pendingStatsEntry);
           pendingStatsEntry = null;

@@ -96,12 +96,6 @@
         </p>
       </div>
       <nav class="feature-grid" aria-label="Choose a study feature">
-        <a class="feature-card" href="#explorer" data-feature="explorer"
-          ><span class="feature-tag">HSK 1-4</span
-          ><strong>Word explorer</strong>
-          <p>Explore words and their connections on an interactive map.</p>
-          <span class="feature-action">Open word mapping &#8594;</span></a
-        >
         <a class="feature-card" href="#grammar" data-feature="grammar"
           ><span class="feature-tag">HSK 1-6</span
           ><strong>Grammar explorer</strong>
@@ -463,253 +457,6 @@
       </div>
     </main>
 
-    <div id="browser-backdrop" class="browser-backdrop" hidden></div>
-    <div id="word-view" class="layout" hidden>
-      <aside id="sidebar" inert aria-busy="true" aria-label="Browse HSK words">
-        <div class="browser-heading">
-          <h2 id="browser-title">Browse words</h2>
-          <button
-            id="browser-close"
-            type="button"
-            aria-label="Close word browser"
-          >
-            &#10005;
-          </button>
-        </div>
-        <input
-          id="search"
-          type="search"
-          aria-label="Search Chinese, pinyin, or meaning"
-          autocomplete="off"
-          placeholder="Search Chinese, pinyin, meaning…"
-        /><label for="connection-mode" class="sort-label">Connect words by</label
-        ><select id="connection-mode" class="sort-select">
-          <option value="word">Word connection (characters)</option>
-          <option value="radical">Radical (部首)</option>
-          <option value="theme">Theme (主题)</option>
-        </select>
-        <div id="radical-filter-wrap" class="subfilter-wrap" hidden>
-          <label for="radical-filter" class="sort-label">Radical</label>
-          <select id="radical-filter" class="sort-select">
-            <option value="all">All radicals</option>
-          </select>
-        </div>
-        <div id="theme-filter-wrap" class="subfilter-wrap" hidden>
-          <label for="theme-filter" class="sort-label">Theme</label>
-          <select id="theme-filter" class="sort-select">
-            <option value="all">All semantic themes</option>
-          </select>
-        </div>
-        <label for="sort" class="sort-label">Sort by</label
-        ><select id="sort" class="sort-select">
-          <option value="level">HSK level</option>
-          <option value="pinyin">Pinyin A–Z</option>
-          <option value="links-desc">Most links</option>
-          <option value="links-asc">Fewest links</option>
-        </select>
-        <fieldset class="filters">
-          <legend>Filter</legend>
-          <div class="filter-levels">
-            <label
-              ><input
-                class="hsk-filter"
-                type="checkbox"
-                value="hsk-1"
-                checked
-              />
-              HSK 1</label
-            ><label
-              ><input
-                class="hsk-filter"
-                type="checkbox"
-                value="hsk-2"
-                checked
-              />
-              HSK 2</label
-            ><label
-              ><input
-                class="hsk-filter"
-                type="checkbox"
-                value="hsk-3"
-                checked
-              />
-              HSK 3</label
-            ><label
-              ><input
-                class="hsk-filter"
-                type="checkbox"
-                value="hsk-4"
-                checked
-              />
-              HSK 4</label
-            ><label
-              ><input
-                class="hsk-filter"
-                type="checkbox"
-                value="hsk-5"
-              />
-              HSK 5</label
-            ><label
-              ><input
-                class="hsk-filter"
-                type="checkbox"
-                value="hsk-6"
-              />
-              HSK 6</label
-            >
-          </div>
-          <div class="filter-toggles">
-            <label class="filter-reading"
-              ><input id="reading-filter" type="checkbox" /> ◈ Different reading
-              only</label
-            >
-            <label class="filter-reading"
-              ><input id="linked-only-filter" type="checkbox" /> Connected words
-              only</label
-            >
-          </div>
-        </fieldset>
-        <p class="hint" id="count"></p>
-        <div id="list" class="list"></div>
-      </aside>
-      <main>
-        <div class="word-heading"><h2 id="title" tabindex="-1"></h2></div>
-        <div class="word-actions">
-          <button
-            id="browse-words"
-            class="mobile-browse"
-            type="button"
-            aria-controls="sidebar"
-            aria-expanded="false"
-            aria-haspopup="dialog"
-            disabled
-          >
-            Browse words
-          </button>
-
-          <button
-            id="word-stats"
-            type="button"
-            aria-controls="stats-view"
-            disabled
-          >
-            Stats
-          </button>
-          <button
-            id="speak-word"
-            type="button"
-            disabled
-            aria-label="Speak selected word using online speech"
-          >
-            🔊 Speak</button
-          ><button
-            id="examples-button"
-            type="button"
-            disabled
-            aria-controls="examples-panel"
-            aria-expanded="false"
-          >
-            Examples</button
-          ><span id="speech-status" role="status" aria-live="polite"></span>
-        </div>
-        <p id="desc" class="desc"></p>
-        <div id="word-meta-chips" class="word-meta-chips" hidden></div>
-        <div class="network-frame">
-          <div id="canvas" class="canvas"></div>
-          <div
-            id="network-loading"
-            class="network-loading"
-            role="status"
-            aria-live="polite"
-          >
-            <div class="loading-card">
-              <span class="loading-spinner" aria-hidden="true"></span
-              ><strong>Preparing word network…</strong
-              ><span>Arranging words and connections</span>
-            </div>
-          </div>
-          <div class="canvas-legend">
-            <button id="reset" class="reset" type="button">Show all</button
-            ><span class="legend-label"
-              ><span class="legend-hsk-1">● HSK 1</span> &nbsp;
-              <span class="legend-hsk-2">● HSK 2</span> &nbsp;
-              <span class="legend-hsk-3">● HSK 3</span> &nbsp;
-              <span class="legend-hsk-4">● HSK 4</span> &nbsp;
-              <span class="legend-hsk-5">● HSK 5</span> &nbsp;
-              <span class="legend-hsk-6">● HSK 6</span> &nbsp;
-              <span class="legend-reading">◈ Different reading</span></span
-            >
-          </div>
-          <div class="network-controls">
-            <button id="toggle-physics" type="button" aria-pressed="false">
-              Pause arrangement
-            </button>
-          </div>
-          <section
-            id="linked-panel"
-            class="linked-panel"
-            hidden
-            aria-labelledby="linked-panel-title"
-          >
-            <div class="linked-header">
-              <div>
-                <span class="linked-kicker">WORD DETAIL &amp; CONNECTIONS</span>
-                <h2 id="linked-panel-title">Linked words</h2>
-              </div>
-              <button
-                id="linked-close"
-                type="button"
-                aria-label="Close linked words"
-              >
-                ✕
-              </button>
-            </div>
-            <p id="linked-summary" class="linked-summary"></p>
-            <div
-              id="linked-tabs"
-              class="linked-tabs"
-              role="tablist"
-              aria-label="Connection categories"
-            ></div>
-            <div id="linked-list" class="linked-list"></div>
-          </section>
-          <section
-            id="examples-panel"
-            class="examples-panel"
-            hidden
-            aria-label="Example sentences"
-          >
-            <div class="examples-header">
-              <strong id="examples-title">Examples</strong
-              ><button
-                id="close-examples"
-                type="button"
-                aria-label="Close examples"
-              >
-                ✕
-              </button>
-            </div>
-            <p class="examples-note">
-              Sentence matches use the written characters; a matching sentence
-              may use a different meaning or reading.
-            </p>
-            <div id="examples-content" aria-live="polite"></div>
-            <p class="examples-source">
-              Source: the supplied Chinese Example Sentences TSV (Tatoeba;
-              automatically generated pinyin and translations).
-            </p>
-          </section>
-        </div>
-        <p class="mobile-network-hint">
-          Pinch to zoom &middot; Drag to pan &middot; Tap a word
-        </p>
-        <p class="note">
-          All words and connections are shown. Select a word to highlight its
-          connections; scroll to zoom and drag to pan. Links reflect matching
-          characters; meanings and pronunciations may differ.
-        </p>
-      </main>
-    </div>
     <main
       id="quiz-overlay"
       class="quiz-overlay study-page"
@@ -1379,6 +1126,12 @@
           </fieldset>
           <div class="flashcard-settings">
             <label
+              >Card mode<select id="flashcard-mode">
+                <option value="hanzi-en" selected>Hanzi → English</option>
+                <option value="en-hanzi">English → Hanzi</option>
+              </select></label
+            >
+            <label
               >Review cards<select id="flashcard-scope">
                 <option value="due">New and due cards</option>
                 <option value="due-only">Only due cards</option>
@@ -1424,6 +1177,12 @@
               tabindex="-1"
             ></h3>
             <div id="flashcard-answer" class="flashcard-answer" hidden>
+              <p
+                id="flashcard-answer-word"
+                class="flashcard-answer-word"
+                lang="zh-Hans"
+                hidden
+              ></p>
               <div class="flashcard-pronunciation">
                 <p
                   id="flashcard-pinyin"
@@ -1448,6 +1207,11 @@
               ></p>
               <p id="flashcard-meaning" class="flashcard-meaning"></p>
               <p id="flashcard-pos" class="flashcard-pos"></p>
+              <div
+                id="flashcard-examples"
+                class="review-examples"
+                hidden
+              ></div>
               <div
                 id="flashcard-connections"
                 class="review-connections"

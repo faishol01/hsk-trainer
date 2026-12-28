@@ -96,8 +96,8 @@ export function initSentenceExamples({
   function commitSentenceRows(rows, statusText = "Sentence TSV loaded.") {
     localSentenceData.sentences = rows;
     sentenceCache.clear();
-    sentenceFileStatus.textContent = statusText;
-    chooseSentenceFile.hidden = true;
+    if (sentenceFileStatus) sentenceFileStatus.textContent = statusText;
+    if (chooseSentenceFile) chooseSentenceFile.hidden = true;
     return rows;
   }
   async function useSentenceText(text) {
@@ -131,33 +131,40 @@ export function initSentenceExamples({
           return await useSentenceText(await response.text());
         } catch (e) {}
       }
-      chooseSentenceFile.hidden = false;
-      sentenceFileStatus.textContent =
-        "Local and GitHub sources unavailable. Upload the sentence TSV.";
+      if (chooseSentenceFile) chooseSentenceFile.hidden = false;
+      if (sentenceFileStatus) {
+        sentenceFileStatus.textContent =
+          "Local and GitHub sources unavailable. Upload the sentence TSV.";
+      }
       throw Error("Sentence TSV unavailable");
     })().finally(() => {
       sentenceLoading = null;
     });
     return sentenceLoading;
   }
-  chooseSentenceFile.addEventListener("click", () => sentenceFile.click());
-  sentenceFile.addEventListener("change", async () => {
+  chooseSentenceFile?.addEventListener("click", () => sentenceFile?.click());
+  sentenceFile?.addEventListener("change", async () => {
     let file = sentenceFile.files[0];
     if (!file) return;
-    sentenceFileStatus.textContent = "Loading sentence TSV…";
+    if (sentenceFileStatus) sentenceFileStatus.textContent = "Loading sentence TSV…";
     try {
       await useSentenceText(await file.text());
-      document.querySelector("#quiz-setup-error").textContent = "";
-      if (!examplesPanel.hidden && getSelected() >= 0) showExamples();
+      const errEl = document.querySelector("#quiz-setup-error");
+      if (errEl) errEl.textContent = "";
+      if (examplesPanel && !examplesPanel.hidden && getSelected() >= 0) {
+        showExamples();
+      }
     } catch (e) {
-      chooseSentenceFile.hidden = false;
-      sentenceFileStatus.textContent =
-        "Could not use this file. Upload the original cmn_sen_db_2.tsv.";
+      if (chooseSentenceFile) chooseSentenceFile.hidden = false;
+      if (sentenceFileStatus) {
+        sentenceFileStatus.textContent =
+          "Could not use this file. Upload the original cmn_sen_db_2.tsv.";
+      }
     }
     sentenceFile.value = "";
   });
   async function showExamples() {
-    if (getSelected() < 0) return;
+    if (!examplesPanel || !examplesContent || !examplesTitle || getSelected() < 0) return;
     let id = getSelected(),
       word = data[id][0],
       request = ++requestNumber;
@@ -196,20 +203,20 @@ export function initSentenceExamples({
           '<p class="example-status">Local and GitHub sentence sources are unavailable. Upload the sentence TSV.</p><button class="example-file-button" type="button" data-load-sentences>Upload sentence TSV</button>';
     }
   }
-  examplesButton.addEventListener("click", () => {
-    if (getSelected() < 0) return;
+  examplesButton?.addEventListener("click", () => {
+    if (!examplesPanel || getSelected() < 0) return;
     examplesPanel.hidden = !examplesPanel.hidden;
     examplesButton.setAttribute("aria-expanded", String(!examplesPanel.hidden));
     if (!examplesPanel.hidden) showExamples();
   });
-  document.querySelector("#close-examples").addEventListener("click", () => {
-    examplesPanel.hidden = true;
-    examplesButton.setAttribute("aria-expanded", "false");
+  document.querySelector("#close-examples")?.addEventListener("click", () => {
+    if (examplesPanel) examplesPanel.hidden = true;
+    examplesButton?.setAttribute("aria-expanded", "false");
     requestNumber++;
   });
-  examplesContent.addEventListener("click", (e) => {
+  examplesContent?.addEventListener("click", (e) => {
     if (e.target.closest("[data-load-sentences]")) {
-      sentenceFile.click();
+      sentenceFile?.click();
       return;
     }
     let button = e.target.closest("[data-example]");

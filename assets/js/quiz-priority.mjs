@@ -6,6 +6,100 @@ export const PRIORITY_TIER = {
   EASY: 2,
 };
 
+export const CORE_WORD_MODES = ["character", "translation", "pinyin"];
+
+export const CORE_WORD_MODE_META = {
+  character: { label: "English → Hanzi", shortLabel: "EN→汉" },
+  translation: { label: "Hanzi → English", shortLabel: "汉→EN" },
+  pinyin: { label: "Pinyin", shortLabel: "Pīnyīn" },
+};
+
+const safeCount = (value) =>
+  Number.isFinite(value) && value >= 0 ? Math.floor(value) : 0;
+
+const roundScore = (value) => Math.round(value * 10) / 10;
+
+/**
+ * Computes separated scores (0–100, or null when unpracticed) for:
+ * - `character` (English → Hanzi)
+ * - `translation` (Hanzi → English)
+ * - `pinyin` (Pinyin)
+ * and calculates an equal-weighted `overallScore` across the practiced core modes
+ * (falling back to overall raw quiz accuracy if only non-core modes were attempted).
+ */
+export function computeWordModeScores(wordProgress = null) {
+  const byMode = wordProgress?.byMode || {};
+  const result = {
+    character: null,
+    translation: null,
+    pinyin: null,
+    practicedCoreModes: 0,
+    overallScore: null,
+  };
+  let coreScoreSum = 0;
+  for (const mode of CORE_WORD_MODES) {
+    const raw = byMode[mode];
+    const correct = safeCount(raw?.correct);
+    const incorrect = safeCount(raw?.incorrect);
+    const total = correct + incorrect;
+    const score = total > 0 ? roundScore((correct / total) * 100) : null;
+    if (score !== null) {
+      result.practicedCoreModes += 1;
+      coreScoreSum += score;
+    }
+    result[mode] = {
+      mode,
+      label: CORE_WORD_MODE_META[mode].label,
+      shortLabel: CORE_WORD_MODE_META[mode].shortLabel,
+      correct,
+      incorrect,
+      total,
+      score,
+      lastQScore:
+        typeof raw?.lastQScore === "number" && Number.isFinite(raw.lastQScore)
+          ? raw.lastQScore
+          : null,
+      lastResult: raw?.lastResult || null,
+    };
+  }
+  if (result.practicedCoreModes > 0) {
+    result.overallScore = roundScore(coreScoreSum / result.practicedCoreModes);
+  } else {
+    const totalCorrect = safeCount(wordProgress?.correct);
+    const totalIncorrect = safeCount(wordProgress?.incorrect);
+    const total = totalCorrect + totalIncorrect;
+    result.overallScore =
+      total > 0 ? roundScore((totalCorrect / total) * 100) : null;
+  }
+  return result;
+}
+
+/**
+ * Returns true once a word has been remembered in flashcards or answered
+ * correctly at least once in a quiz. Words that were only answered incorrectly
+ * stay "new" and are not treated as learned words.
+ */
+export function isLearnedWord(
+  entry,
+  { flashcardMap = null, wordProgressMap = null } = {},
+) {
+  if (!entry) return false;
+  const key = flashcardKey(entry);
+  const fc = flashcardMap?.get(key) || null;
+  const wp = wordProgressMap?.get(key) || null;
+  if (fc && safeCount(fc.remembered) > 0) return true;
+  if (wp && safeCount(wp.correct) > 0) return true;
+  // Backwards compatibility with legacy/mock flashcard fixtures that omit `remembered`
+  if (
+    fc &&
+    fc.remembered === undefined &&
+    (fc.reviews > 0 || typeof fc.dueAt === "number")
+  ) {
+    return true;
+  }
+  return false;
+}
+
 const DAY_MS = 86400000;
 const GRAMMAR_LEGACY_DUE_DAYS = 7;
 
@@ -47,6 +141,9 @@ export function classifyWordPriority(
   const hasWp = wpTotal > 0;
 
   if (!hasFc && !hasWp) return PRIORITY_TIER.NEW;
+  if (!isLearnedWord(entry, { flashcardMap, wordProgressMap })) {
+    return PRIORITY_TIER.NEW;
+  }
 
   if (hasFc) {
     if (isDue) {
@@ -71,7 +168,11 @@ export function classifyWordPriority(
     if (wp.lastResult === "incorrect") {
       return PRIORITY_TIER.DUE_HARD;
     }
-    const acc = (wp.correct || 0) / wpTotal;
+    const modeScores = computeWordModeScores(wp);
+    const acc =
+      modeScores.overallScore !== null
+        ? modeScores.overallScore / 100
+        : (wp.correct || 0) / wpTotal;
     if ((!hasDueSchedule || isDue) && acc < 0.7) {
       return PRIORITY_TIER.DUE_HARD;
     }
@@ -139,7 +240,13 @@ function combinedWeaknessScore(entry, { flashcardMap, wordProgressMap }) {
   const fc = flashcardMap?.get(key) || null;
   const wp = wordProgressMap?.get(key) || null;
   const wpTotal = wp ? (wp.correct || 0) + (wp.incorrect || 0) : 0;
-  const accuracy = wpTotal > 0 ? (wp.correct || 0) / wpTotal : null;
+  const modeScores = wp ? computeWordModeScores(wp) : null;
+  const accuracy =
+    modeScores?.overallScore !== null && modeScores?.overallScore !== undefined
+      ? modeScores.overallScore / 100
+      : wpTotal > 0
+        ? (wp.correct || 0) / wpTotal
+        : null;
   const easeFactor = typeof fc?.easeFactor === "number" ? fc.easeFactor : 2.5;
   const dueAt = typeof fc?.dueAt === "number" ? fc.dueAt : Number.POSITIVE_INFINITY;
   const resultRank = resultWeaknessRank(fc, wp);

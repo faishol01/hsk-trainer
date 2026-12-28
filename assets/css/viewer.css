@@ -1725,3 +1725,126 @@ button.meta-chip-theme:focus-visible {
 .conn-more-btn:hover {
   background: #e6f4e9;
 }
+
+.review-examples[hidden] {
+  display: none !important;
+}
+
+.review-examples {
+  margin-top: 14px;
+  text-align: left;
+  border: 1.5px solid #d5e6d8;
+  border-radius: 12px;
+  background: #f9fcf9;
+  padding: 11px 14px 12px;
+}
+
+.review-examples-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.review-examples-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #214e34;
+}
+
+.review-examples-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.review-example-word-label {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #2b573c;
+}
+
+.review-example-word-label [lang="zh-Latn"] {
+  font-weight: 500;
+  color: #4a6f56;
+  margin-left: 4px;
+}
+
+.review-example-item {
+  border: 1px solid #dfece1;
+  border-radius: 9px;
+  background: #ffffff;
+  padding: 9px 11px;
+}
+
+.review-example-zh-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.review-example-zh {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #1c3d29;
+  font-weight: 500;
+}
+
+.review-example-play {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  min-height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid #c8ddcc;
+  background: #f5fbf6;
+  color: #286d47;
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.review-example-play:hover {
+  background: #e3f3e6;
+}
+
+.review-example-py {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  color: #397a53;
+}
+
+.review-example-en {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  color: #506658;
+  line-height: 1.4;
+}
+
+.review-example-type {
+  display: inline-block;
+  margin-top: 5px;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #3d694c;
+  background: #edf6ef;
+  border: 1px solid #d5e8d9;
+  border-radius: 999px;
+  padding: 1px 7px;
+}
+
+.example-target-highlight {
+  background: #fef08a;
+  color: #713f12;
+  border-radius: 4px;
+  padding: 0 3px;
+  font-weight: 700;
+}

@@ -166,7 +166,7 @@
   margin: 18px 0 4px;
 }
 .stats-detail-metrics {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .stats-detail-section {
   margin-top: 22px;
@@ -190,7 +190,8 @@
     max-height: calc(100dvh - 16px);
     width: calc(100% - 16px);
   }
-  .stats-summary {
+  .stats-summary,
+  .stats-detail-metrics {
     grid-template-columns: 1fr 1fr;
   }
   .stats-filters {

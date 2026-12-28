@@ -272,3 +272,32 @@ test("storage failures remain errors rather than being reported as zero practice
   };
   await assert.rejects(readProgressSnapshot(api), /Storage denied/);
 });
+
+test("word stats compute separated EN->Hanzi, Hanzi->EN, and Pinyin scores with equal-weighted overallScore", () => {
+  const rows = buildWordStats(
+    entries,
+    {
+      quiz: [
+        {
+          key: flashcardKey(entries[0]),
+          correct: 10,
+          incorrect: 2,
+          byMode: {
+            translation: { correct: 10, incorrect: 0 },
+            character: { correct: 0, incorrect: 2 },
+          },
+        },
+      ],
+      flashcards: [],
+    },
+    2000,
+  );
+  assert.equal(rows[0].quiz.coreScores.translation.score, 100);
+  assert.equal(rows[0].quiz.coreScores.character.score, 0);
+  assert.equal(rows[0].quiz.coreScores.pinyin.score, null);
+  assert.equal(rows[0].quiz.coreScores.practicedCoreModes, 2);
+  assert.equal(rows[0].quiz.overallScore, 50);
+  assert.equal(rows[0].quiz.modes.find((m) => m.mode === "character").label, "English → Hanzi");
+  assert.equal(rows[0].quiz.modes.find((m) => m.mode === "translation").label, "Hanzi → English");
+  assert.equal(rows[0].quiz.modes.find((m) => m.mode === "pinyin").label, "Pinyin");
+});

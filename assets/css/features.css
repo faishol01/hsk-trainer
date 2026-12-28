@@ -3,9 +3,6 @@
 #grammar-view[hidden] {
   display: none !important;
 }
-body:not([data-feature="explorer"]) > header .header-actions {
-  display: none;
-}
 body[data-feature="home"] .feature-home-link {
   display: none;
 }

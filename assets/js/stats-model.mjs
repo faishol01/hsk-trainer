@@ -1,10 +1,11 @@
 import { flashcardKey } from "./flashcard-model.mjs";
+import { computeWordModeScores } from "./quiz-priority.mjs";
 import { norm } from "./utils.mjs";
 
 export const QUIZ_MODES = [
-  ["translation", "Character to translation"],
-  ["character", "Translation to character"],
-  ["pinyin", "Character to pinyin"],
+  ["translation", "Hanzi → English"],
+  ["character", "English → Hanzi"],
+  ["pinyin", "Pinyin"],
   ["sentence", "Fill in the sentence"],
   ["zh-any", "Chinese → any language"],
   ["en-zh", "English → Chinese"],
@@ -38,6 +39,7 @@ export function buildWordStats(entries, snapshot, now = Date.now()) {
       again = count(f?.again);
     const reviews = Math.max(count(f?.reviews), remembered + again);
     const dueAt = f ? timestamp(f.dueAt) : null;
+    const coreScores = computeWordModeScores(q);
     return {
       id,
       key,
@@ -49,6 +51,8 @@ export function buildWordStats(entries, snapshot, now = Date.now()) {
         incorrect,
         total: correct + incorrect,
         accuracy: accuracy(correct, correct + incorrect),
+        overallScore: coreScores.overallScore,
+        coreScores,
         lastAnswered: q ? timestamp(q.lastAnswered) : null,
         lastResult: q?.lastResult || null,
         modes: QUIZ_MODES.map(([mode, label]) => {
@@ -117,11 +121,12 @@ export function filterWordStats(
   const reviews = (row) => row.quiz.total + row.flashcards.reviews;
   return result.sort((a, b) => {
     if (sort === "accuracy") {
-      const delta =
-        (a.quiz.accuracy ?? Infinity) - (b.quiz.accuracy ?? Infinity);
+      const scoreA = a.quiz.overallScore ?? a.quiz.accuracy;
+      const scoreB = b.quiz.overallScore ?? b.quiz.accuracy;
+      const delta = (scoreA ?? Infinity) - (scoreB ?? Infinity);
       if (Number.isFinite(delta) && delta) return delta;
-      if (a.quiz.accuracy === null && b.quiz.accuracy !== null) return 1;
-      if (b.quiz.accuracy === null && a.quiz.accuracy !== null) return -1;
+      if (scoreA === null && scoreB !== null) return 1;
+      if (scoreB === null && scoreA !== null) return -1;
     } else if (sort === "due") {
       const delta = Number(b.due) - Number(a.due);
       if (delta) return delta;

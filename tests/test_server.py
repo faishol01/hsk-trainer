@@ -41,8 +41,7 @@ class ViewerServerTests(unittest.TestCase):
                      "/data/vocabulary.mjs", "/data/sentences-indexed.json",
                      "/data/character-shape-weights.json", "/data/word-themes.json",
                      "/data/word-radicals.json", "/assets/css/viewer.css",
-                     "/assets/js/app.mjs", "/assets/js/bootstrap.js",
-                     "/assets/vendor/vis-network.min.js"]:
+                     "/assets/js/shell.mjs", "/assets/js/bootstrap.js"]:
             for method in ["GET", "HEAD"]:
                 with self.subTest(path=path, method=method):
                     status, _, body = self.fetch(path, method)
@@ -50,7 +49,7 @@ class ViewerServerTests(unittest.TestCase):
                     self.assertEqual(bool(body), method == "GET")
 
     def test_modules_and_styles_have_browser_content_types(self):
-        for path, mime in [("/assets/js/app.mjs", "text/javascript"),
+        for path, mime in [("/assets/js/shell.mjs", "text/javascript"),
                            ("/assets/js/bootstrap.js", "text/javascript"),
                            ("/data/vocabulary.mjs", "text/javascript"),
                            ("/data/word-themes.json", "application/json"),
@@ -70,7 +69,7 @@ class ViewerServerTests(unittest.TestCase):
     def test_traversal_is_blocked_in_each_public_directory(self):
         for path in ["/assets/../README.md", "/assets/%2e%2e/README.md",
                      "/assets/%2e%2e%2fREADME.md", "/assets/%5c../README.md",
-                     "/data/../README.md", "/assets/js/%00app.mjs"]:
+                     "/data/../README.md", "/assets/js/%00shell.mjs"]:
             for method in ["GET", "HEAD"]:
                 with self.subTest(path=path, method=method):
                     self.assertEqual(self.fetch(path, method)[0], 404)

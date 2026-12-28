@@ -39,8 +39,6 @@ test("the shared header has one Home link and no feature buttons beside its titl
   assert.doesNotMatch(header, /<button/);
   assert.match(html, /id="cloud-sync-indicator"/);
   assert.doesNotMatch(html, /Back to features|Word quiz|<dialog\b/i);
-  const toolbar = html.match(/<div class="word-actions">[\s\S]*?<\/div>/)[0];
-  assert.doesNotMatch(toolbar, /id="(?:cloud-open|flashcard-open|quiz-open)"/);
 });
 
 test("Statistics is a dedicated page, and every full-page study feature keeps the shared header", () => {

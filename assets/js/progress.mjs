@@ -1,5 +1,6 @@
 import { readGuest } from "./cloud-sync.mjs";
 import { flashcardKey, updateFlashcardProgress } from "./flashcard-model.mjs";
+import { computeWordModeScores } from "./quiz-priority.mjs";
 
 export function createFlashcardStore(
   indexedDBApi,
@@ -146,10 +147,21 @@ export function createWordProgressStore(
         const by = old.byMode[mode] || { correct: 0, incorrect: 0 };
         by.correct += correct ? 1 : 0;
         by.incorrect += correct ? 0 : 1;
-        old.byMode[mode] = by;
-        old.lastResult = correct ? "correct" : "incorrect";
+        by.score =
+          Math.round((by.correct / (by.correct + by.incorrect)) * 1000) / 10;
+        by.lastResult = correct ? "correct" : "incorrect";
         old.lastAnswered = new Date().toISOString();
-        if (quizStats.qScore != null) old.lastQScore = quizStats.qScore;
+        by.lastAnswered = old.lastAnswered;
+        if (quizStats.qScore != null) {
+          old.lastQScore = quizStats.qScore;
+          by.lastQScore = quizStats.qScore;
+          by.qTotal =
+            Math.round(((by.qTotal || 0) + quizStats.qScore) * 100) / 100;
+          by.qCount = (by.qCount || 0) + 1;
+        }
+        old.byMode[mode] = by;
+        old.overallScore = computeWordModeScores(old).overallScore;
+        old.lastResult = correct ? "correct" : "incorrect";
         if (quizStats.time != null) old.lastTime = quizStats.time;
         updated = old;
         store.put(old);

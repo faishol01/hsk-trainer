@@ -3,7 +3,6 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync, existsSync} from 'node:fs';
 import {data} from '../data/vocabulary.mjs';
-import {initialPositions} from '../data/initial-positions.mjs';
 import {localSentenceData} from '../data/sentence-index.mjs';
 import {
   positions,
@@ -29,16 +28,13 @@ import {buildPinyinDistractors} from '../assets/js/pinyin-utils.mjs';
 import {buildAISentenceBlankQuestion} from '../assets/js/translation-quiz.mjs';
 import {initFlashcards} from '../assets/js/flashcards.mjs';
 import {renderWordConnectionsReview, findVocabularyIndex} from '../assets/js/word-connections-ui.mjs';
-import '../assets/js/app.mjs';
 
 const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 
-test('modular extraction preserves vocabulary IDs, positions, and sentence references', () => {
+test('modular extraction preserves vocabulary IDs and sentence references', () => {
   assert.equal(data.length, 5376);
-  assert.equal(initialPositions.length, data.length);
   assert.equal(new Set(data.map(flashcardKey)).size, data.length);
   assert.equal(hash(data), '9652495cac247f6c37e52d7ce1b5f8e6edc505f4b0182be4f76e43f3cc2cccf2');
-  assert.equal(hash(initialPositions), 'f7b544761833dba5f7707f89afccc4e9a39b1d6b3222d2b8b071ac426f3dcfa7');
   assert.equal(hash(localSentenceData), 'ade552a87665e65395ef59f91827df117506c7e64e23308ac0e62b1c06a9833f');
 });
 
@@ -537,18 +533,11 @@ test('optimized runtime JSON datasets (sentences-indexed, word-themes, word-radi
   assert.equal(g1.length, 459);
 });
 
-test('Word Explorer filters network and word list by radical, theme, or word connection and populates all 3 categories in Word Detail', () => {
+test('Connection index groups words by radical, theme, and word connection while Word Explorer route is removed', () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-  for (const id of [
-    'connection-mode',
-    'radical-filter',
-    'theme-filter',
-    'linked-only-filter',
-    'word-meta-chips',
-    'linked-tabs',
-  ]) {
-    assert.match(html, new RegExp(`id="${id}"`), `index.html exposes #${id}`);
-  }
+  assert.doesNotMatch(html, /id="word-view"/);
+  assert.doesNotMatch(html, /href="#explorer"/);
+  assert.doesNotMatch(html, /id="canvas"/);
 
   const themesJson = JSON.parse(readFileSync(new URL('../data/word-themes.json', import.meta.url), 'utf8'));
   const radicalsJson = JSON.parse(readFileSync(new URL('../data/word-radicals.json', import.meta.url), 'utf8'));
@@ -1004,6 +993,114 @@ test('word connections panel renders after Flashcard reveal and after Quiz answe
     }
     assert.equal(quizConnEl.hidden, false, 'word connections appear after reviewing quiz answer');
     assert.match(quizConnEl.innerHTML, /Word connections/);
+  } finally {
+    for (const [k, desc] of Object.entries(saved)) {
+      if (desc) Object.defineProperty(globalThis, k, desc);
+      else delete globalThis[k];
+    }
+  }
+});
+
+test('flashcards support English -> Hanzi mode and progressStore persists per-mode and overall scores', async () => {
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.match(html, /id="flashcard-mode"/);
+  assert.match(html, /<option value="hanzi-en"[^>]*>Hanzi → English<\/option>/);
+  assert.match(html, /<option value="en-hanzi"[^>]*>English → Hanzi<\/option>/);
+  assert.match(html, /id="flashcard-answer-word"/);
+
+  const { IDBFactory } = await import('fake-indexeddb');
+  const { createWordProgressStore } = await import('../assets/js/progress.mjs');
+
+  // Verify per-mode scores and overallScore in IndexedDB
+  const store = createWordProgressStore(new IDBFactory(), Promise.resolve(null));
+  const word = ['学习', 'xuéxí', 'verb', 'to study', 'hsk-1'];
+  await store.record(word, 'translation', true, { qScore: 4, time: 2 });
+  await store.record(word, 'character', false, { qScore: 1, time: 4 });
+  const rec = await store.record(word, 'pinyin', true, { qScore: 4, time: 3 });
+  assert.equal(rec.byMode.translation.score, 100);
+  assert.equal(rec.byMode.translation.lastQScore, 4);
+  assert.equal(rec.byMode.character.score, 0);
+  assert.equal(rec.byMode.character.lastQScore, 1);
+  assert.equal(rec.byMode.pinyin.score, 100);
+  assert.equal(rec.overallScore, 66.7);
+
+  // Verify flashcards UI in en-hanzi mode
+  class MockEl extends EventTarget {
+    constructor(value = '') {
+      super();
+      this.hidden = true;
+      this.disabled = false;
+      this.value = value;
+      this.textContent = '';
+      this.innerHTML = '';
+      this.dataset = {};
+      this.attrs = {};
+      const classes = new Set();
+      this.classList = {
+        add: c => classes.add(c),
+        remove: c => classes.delete(c),
+        contains: c => classes.has(c),
+      };
+    }
+    focus() {}
+    setAttribute(k, v) { this.attrs[k] = v; }
+    querySelector() { return null; }
+    querySelectorAll() { return []; }
+  }
+
+  const keys = ['window', 'document'];
+  const saved = Object.fromEntries(keys.map(k => [k, Object.getOwnPropertyDescriptor(globalThis, k)]));
+  const els = new Map();
+  const getEl = id => {
+    if (!els.has(id)) els.set(id, new MockEl());
+    return els.get(id);
+  };
+  const levelInput = new MockEl('hsk-1');
+  const doc = new EventTarget();
+  doc.body = new MockEl();
+  doc.getElementById = getEl;
+  doc.querySelector = sel => (sel === '.flashcard-level' ? levelInput : null);
+  doc.querySelectorAll = sel => (sel === '.flashcard-level:checked' ? [levelInput] : []);
+  const win = new EventTarget();
+  win.indexedDB = new IDBFactory();
+
+  Object.defineProperty(globalThis, 'window', { value: win, configurable: true, writable: true });
+  Object.defineProperty(globalThis, 'document', { value: doc, configurable: true, writable: true });
+
+  try {
+    getEl('flashcard-scope').value = 'all';
+    getEl('flashcard-limit').value = '20';
+    getEl('flashcard-mode').value = 'en-hanzi';
+
+    const fc = initFlashcards([word], Promise.resolve(null), { bindLaunch: false });
+    await fc.open();
+    getEl('flashcard-start').dispatchEvent(new Event('click'));
+
+    // Before reveal: English meaning on front, Hanzi prepared inside hidden answer
+    assert.equal(getEl('flashcard-word').textContent, 'to study');
+    assert.equal(getEl('flashcard-word').attrs.lang, 'en');
+    assert.equal(getEl('flashcard-word').classList.contains('flashcard-word-en'), true);
+    assert.equal(getEl('flashcard-level-tag').textContent, 'HSK 1 · verb');
+    assert.equal(getEl('flashcard-answer').hidden, true);
+    assert.equal(getEl('flashcard-answer-word').textContent, '学习');
+    assert.equal(getEl('flashcard-answer-word').hidden, false);
+    assert.equal(getEl('flashcard-meaning').hidden, true);
+
+    // Reveal shows answer block with Hanzi & pinyin while English meaning stays hidden
+    getEl('flashcard-reveal').dispatchEvent(new Event('click'));
+    assert.equal(getEl('flashcard-answer').hidden, false);
+    assert.equal(getEl('flashcard-pinyin').textContent, 'xuéxí');
+
+    // Switch back to hanzi-en mode and verify restoration
+    getEl('flashcard-mode').value = 'hanzi-en';
+    getEl('flashcard-end').dispatchEvent(new Event('click'));
+    getEl('flashcard-another').dispatchEvent(new Event('click'));
+    getEl('flashcard-start').dispatchEvent(new Event('click'));
+    assert.equal(getEl('flashcard-word').textContent, '学习');
+    assert.equal(getEl('flashcard-word').attrs.lang, 'zh-Hans');
+    assert.equal(getEl('flashcard-word').classList.contains('flashcard-word-en'), false);
+    assert.equal(getEl('flashcard-answer-word').hidden, true);
+    assert.equal(getEl('flashcard-meaning').hidden, false);
   } finally {
     for (const [k, desc] of Object.entries(saved)) {
       if (desc) Object.defineProperty(globalThis, k, desc);

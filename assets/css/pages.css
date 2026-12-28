@@ -112,27 +112,6 @@ body > header h1 {
 #flashcard-overlay .flashcard-head {
   display: none;
 }
-.word-actions {
-  display: flex;
-  flex: none;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 8px;
-}
-.word-actions button {
-  min-height: 44px;
-  border: 1px solid #bcd7c1;
-  background: #fff;
-  color: #286d47;
-  padding: 8px 12px;
-  border-radius: 8px;
-  cursor: pointer;
-}
-.word-actions button:disabled {
-  opacity: 0.45;
-  cursor: default;
-}
 @media (max-width: 900px) {
   body > header {
     padding: 10px 14px;
@@ -163,12 +142,5 @@ body > header h1 {
   }
   .study-content {
     padding: 16px;
-  }
-  .word-actions {
-    gap: 6px;
-  }
-  .word-actions button {
-    font-size: 13px;
-    padding: 8px 10px;
   }
 }

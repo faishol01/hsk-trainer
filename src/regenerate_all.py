@@ -8,7 +8,6 @@ Run from any directory (no third-party Python dependencies required):
 
 Outputs updated in `--data-dir` (default `data/`):
   - `vocabulary.mjs`                (deduplicated `[word, pinyin, pos, meaning, level]` rows)
-  - `initial-positions.mjs`         (matched by stable `(word, lower_nfc_pinyin)` key; deterministic layout for new words)
   - `hsk-1-4-word-links.tsv`        (prefix / suffix / infix / different-reading word links)
   - `sentence-index.mjs`            (`byWord` sentence ID index; auto-indexes newly added words)
   - `sentences-indexed.json`        (compact `[hanzi, pinyin, english]` map for all indexed IDs)
@@ -24,9 +23,7 @@ from __future__ import annotations
 
 import argparse
 import csv
-import hashlib
 import json
-import math
 import re
 import tempfile
 import unicodedata
@@ -169,57 +166,6 @@ def deduplicate_vocabulary(raw_rows: list[list[str]]) -> list[list[str]]:
             combined_meaning = "  ".join(f"{idx}. {m}" for idx, m in enumerate(meanings, 1))
         merged.append([word, pinyin, combined_pos, combined_meaning, first_level])
     return merged
-
-
-def build_positions(
-    vocab: list[list[str]],
-    existing_vocab: list[list[str]] | None,
-    existing_positions: list[list[int]] | None,
-) -> tuple[list[list[int]], int]:
-    """Preserve saved `[x, y]` coordinates by `(word, lower_nfc_pinyin)` and place new words deterministically."""
-    saved_by_key: dict[tuple[str, str], list[int]] = {}
-    if existing_vocab and existing_positions and len(existing_vocab) == len(existing_positions):
-        for entry, pos in zip(existing_vocab, existing_positions):
-            saved_by_key[stable_word_key(entry[0], entry[1])] = [int(pos[0]), int(pos[1])]
-
-    used_coords: set[tuple[int, int]] = set(
-        (p[0], p[1]) for p in saved_by_key.values()
-    )
-    out: list[list[int]] = []
-    new_count = 0
-    golden_angle = 2.399963229728653
-
-    for idx, entry in enumerate(vocab):
-        key = stable_word_key(entry[0], entry[1])
-        if key in saved_by_key:
-            out.append(saved_by_key[key])
-            continue
-
-        new_count += 1
-        # Anchor near an existing character-sharing word if available, else golden-angle spiral
-        anchor_x, anchor_y = 0, 0
-        for prev_entry, prev_pos in saved_by_key.items():
-            if prev_entry[0] != entry[0] and (
-                prev_entry[0] in entry[0] or entry[0] in prev_entry[0]
-            ):
-                anchor_x, anchor_y = prev_pos
-                break
-
-        digest = int(hashlib.sha256(f"{entry[0]}|{entry[1]}".encode("utf-8")).hexdigest()[:8], 16)
-        step = 1 + (digest % 37) + new_count
-        while True:
-            radius = 260 * math.sqrt(step) if (anchor_x or anchor_y) else 420 * math.sqrt(step + idx)
-            angle = step * golden_angle
-            x = int(round(anchor_x + radius * math.cos(angle)))
-            y = int(round(anchor_y + radius * math.sin(angle)))
-            if (x, y) not in used_coords:
-                used_coords.add((x, y))
-                out.append([x, y])
-                saved_by_key[key] = [x, y]
-                break
-            step += 1
-
-    return out, new_count
 
 
 def containment_positions(a: str, b: str) -> list[str]:
@@ -505,25 +451,13 @@ def regenerate_all(
 
     vocab = deduplicate_vocabulary(raw_word_rows)
 
-    # 2. Match & generate initial network positions
+    # 2. Write deduplicated vocabulary module
     vocab_mjs_path = data_dir / "vocabulary.mjs"
-    pos_mjs_path = data_dir / "initial-positions.mjs"
     existing_vocab = parse_mjs_json_export(vocab_mjs_path, "data")
-    existing_positions = parse_mjs_json_export(pos_mjs_path, "initialPositions")
-    positions, new_pos_count = build_positions(
-        vocab,
-        existing_vocab if isinstance(existing_vocab, list) else None,
-        existing_positions if isinstance(existing_positions, list) else None,
-    )
 
     vocab_mjs_path.write_text(
-        "// Authoritative viewer data; preserve IDs and parallel coordinate alignment.\n"
+        "// Authoritative vocabulary data; preserve IDs.\n"
         f"export const data = {json.dumps(vocab, ensure_ascii=False, separators=(',', ':'))};\n",
-        encoding="utf-8",
-    )
-    pos_mjs_path.write_text(
-        "// Authoritative viewer data; preserve IDs and parallel coordinate alignment.\n"
-        f"export const initialPositions = {json.dumps(positions, ensure_ascii=False, separators=(',', ':'))};\n",
         encoding="utf-8",
     )
 
@@ -601,7 +535,6 @@ def regenerate_all(
     summary = dict(
         raw_word_rows=len(raw_word_rows),
         deduplicated_words=len(vocab),
-        new_positions_assigned=new_pos_count,
         word_links=links_count,
         indexed_words_with_sentences=len(sentence_index_obj["byWord"]),
         newly_indexed_words=new_words_indexed,
@@ -644,7 +577,7 @@ def main() -> None:
         rebuild_sentences=args.rebuild_sentences,
     )
     print("\n=== HSK Dataset & Index Regeneration Complete ===")
-    print(f"  Vocabulary entries : {summary['deduplicated_words']} (from {summary['raw_word_rows']} raw TSV rows; {summary['new_positions_assigned']} new coordinates)")
+    print(f"  Vocabulary entries : {summary['deduplicated_words']} (from {summary['raw_word_rows']} raw TSV rows)")
     print(f"  Word links         : {summary['word_links']}")
     print(f"  Sentence index     : {summary['indexed_words_with_sentences']} words -> {summary['indexed_sentences']} unique sentences ({summary['newly_indexed_words']} newly indexed)")
     print(f"  Theme groups       : {summary['theme_groups']} ({summary['unclassified_theme_words']} unclassified)")

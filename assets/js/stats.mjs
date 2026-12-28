@@ -9,6 +9,12 @@ import { esc } from "./utils.mjs";
 
 const percent = (value) =>
   value === null ? "Not answered" : `${Math.round(value * 10) / 10}%`;
+const compactPercent = (value) =>
+  value === null ? "–" : `${Math.round(value * 10) / 10}%`;
+const coreScoreLine = (coreScores) => {
+  if (!coreScores) return "";
+  return `EN→汉 ${compactPercent(coreScores.character?.score)} · 汉→EN ${compactPercent(coreScores.translation?.score)} · Pīnyīn ${compactPercent(coreScores.pinyin?.score)}`;
+};
 const dateFormatter = new Intl.DateTimeFormat(undefined, {
   dateStyle: "medium",
   timeStyle: "short",
@@ -64,12 +70,18 @@ export function initWordStats({
     el("reading").textContent =
       `${row.entry[1]} | HSK ${row.entry[4].slice(-1)}`;
     el("meaning").textContent = row.entry[3];
+    const core = row.quiz.coreScores;
+    const overallLabel =
+      core?.practicedCoreModes > 0
+        ? `Overall (${core.practicedCoreModes}/3)`
+        : "Overall score";
     el("quiz-metrics").innerHTML =
-      metric("Correct", row.quiz.correct) +
-      metric("Incorrect", row.quiz.incorrect) +
-      metric("Accuracy", percent(row.quiz.accuracy));
+      metric(overallLabel, percent(row.quiz.overallScore)) +
+      metric("English → Hanzi", percent(core?.character?.score ?? null)) +
+      metric("Hanzi → English", percent(core?.translation?.score ?? null)) +
+      metric("Pinyin", percent(core?.pinyin?.score ?? null));
     el("quiz-last").textContent =
-      `Last answer: ${lastQuiz(row.quiz.lastResult)} | ${date(row.quiz.lastAnswered)}`;
+      `Correct: ${row.quiz.correct} | Incorrect: ${row.quiz.incorrect} | Last answer: ${lastQuiz(row.quiz.lastResult)} | ${date(row.quiz.lastAnswered)}`;
     el("modes").innerHTML = row.quiz.modes
       .map(
         (mode) =>
@@ -109,7 +121,7 @@ export function initWordStats({
       ? shown
           .map(
             (row) =>
-              `<tr><th scope="row"><button type="button" data-stats-id="${row.id}"><span lang="zh-Hans">${esc(row.entry[0])}</span><small>${esc(row.entry[1])} | HSK ${esc(row.entry[4].slice(-1))}</small></button></th><td>${esc(percent(row.quiz.accuracy))}<small>${row.quiz.correct} correct / ${row.quiz.total} answers</small></td><td>${row.flashcards.reviews} reviews<small>${row.flashcards.remembered} remembered | ${row.flashcards.again} again</small></td><td>${esc(nextReview(row))}</td></tr>`,
+              `<tr><th scope="row"><button type="button" data-stats-id="${row.id}"><span lang="zh-Hans">${esc(row.entry[0])}</span><small>${esc(row.entry[1])} | HSK ${esc(row.entry[4].slice(-1))}</small></button></th><td>${esc(percent(row.quiz.overallScore ?? row.quiz.accuracy))}<small>${row.quiz.correct} correct / ${row.quiz.total} answers</small><small>${esc(coreScoreLine(row.quiz.coreScores))}</small></td><td>${row.flashcards.reviews} reviews<small>${row.flashcards.remembered} remembered | ${row.flashcards.again} again</small></td><td>${esc(nextReview(row))}</td></tr>`,
           )
           .join("")
       : '<tr><td colspan="4">No words match these filters.</td></tr>';
@@ -163,7 +175,7 @@ export function initWordStats({
   }
   launch.disabled = false;
   if (bindLaunch) launch.addEventListener("click", () => open());
-  wordLaunch.addEventListener("click", () => {
+  wordLaunch?.addEventListener("click", () => {
     if (selected) {
       if (onNavigate) onNavigate(selected);
       else open(selected);
@@ -215,7 +227,7 @@ export function initWordStats({
     close,
     setSelected(entry) {
       selected = entry;
-      wordLaunch.disabled = !entry;
+      if (wordLaunch) wordLaunch.disabled = !entry;
     },
   };
 }

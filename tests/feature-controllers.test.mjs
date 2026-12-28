@@ -187,8 +187,7 @@ test("Home routes open real feature pages, start Quiz without sentence resources
     assert.equal(node("page-title").textContent, "Cloud sync");
     banner();
 
-    features.wordStats.setSelected(features.data[0]);
-    node("word-stats").dispatchEvent(new Event("click"));
+    shell.navigate("statistics", features.data[0]);
     await waitFor(
       () => shell.active() === "statistics" && !node("stats-detail").hidden,
     );

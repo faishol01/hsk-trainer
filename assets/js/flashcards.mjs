@@ -7,6 +7,7 @@ import { createFlashcardStore } from "./progress.mjs";
 import { createSpeechPlayer } from "./audio.mjs";
 import { buildExplorerConnectionIndex } from "./relationships.mjs";
 import { renderWordConnectionsReview } from "./word-connections-ui.mjs";
+import { renderWordExamplesReview } from "./word-examples-ui.mjs";
 
 export function initFlashcards(
   entries,
@@ -15,6 +16,7 @@ export function initFlashcards(
     bindLaunch = true,
     onClose,
     loadExplorerConnections = null,
+    loadWordExamples = null,
     onExploreWord = null,
   } = {},
 ) {
@@ -36,10 +38,19 @@ export function initFlashcards(
     rememberedCount = 0,
     generation = 0,
     revealToken = 0,
-    cachedExplorerIndex = null;
+    cachedExplorerIndex = null,
+    cachedWordExamples = null,
+    wordExamplesPromise = null;
+  const activeMode = () =>
+    el("mode")?.value === "en-hanzi" ? "en-hanzi" : "hanzi-en";
 
   function clearConnectionsPanel() {
     revealToken++;
+    const examplesEl = el("examples");
+    if (examplesEl) {
+      examplesEl.hidden = true;
+      examplesEl.innerHTML = "";
+    }
     const connEl = el("connections");
     if (connEl) {
       connEl.hidden = true;
@@ -47,10 +58,48 @@ export function initFlashcards(
     }
   }
 
+  function ensureWordExamplesMap() {
+    if (cachedWordExamples) return Promise.resolve(cachedWordExamples);
+    if (!wordExamplesPromise) {
+      const loader =
+        typeof loadWordExamples === "function"
+          ? loadWordExamples()
+          : fetch(
+              new URL("../../data/word-example-sentences.json", import.meta.url),
+            )
+              .then((res) => (res.ok ? res.json() : null))
+              .then((json) => json?.by_key || null);
+      wordExamplesPromise = Promise.resolve(loader)
+        .then((byKey) => {
+          cachedWordExamples = byKey || null;
+          return cachedWordExamples;
+        })
+        .catch(() => {
+          wordExamplesPromise = null;
+          return null;
+        });
+    }
+    return wordExamplesPromise;
+  }
+
+  async function showExamplesForEntry(entry, token) {
+    const examplesEl = el("examples");
+    if (!examplesEl || !entry) return;
+    const byKey = await ensureWordExamplesMap();
+    if (token !== revealToken || !revealed || current !== entry || !byKey) return;
+    renderWordExamplesReview(examplesEl, {
+      wordExamplesByKey: byKey,
+      entries: [entry],
+      onPlayAudio: (sentence) => speech.playSpeech(sentence, el("speech")),
+    });
+  }
+
   async function showConnectionsForEntry(entry) {
     const connEl = el("connections");
-    if (!connEl || !entry) return;
+    if (!entry) return;
     const token = ++revealToken;
+    showExamplesForEntry(entry, token);
+    if (!connEl) return;
     let explorerIndex = cachedExplorerIndex;
     if (!explorerIndex) {
       if (typeof loadExplorerConnections === "function") {
@@ -192,11 +241,38 @@ export function initFlashcards(
     el("ratings").hidden = true;
     el("reveal").hidden = false;
     el("reveal").setAttribute("aria-expanded", "false");
-    el("word").textContent = current[0];
-    el("level-tag").textContent = "HSK " + current[4].slice(-1);
+    const isEnToHanzi = activeMode() === "en-hanzi";
+    const wordEl = el("word");
+    const answerWordEl = el("answer-word");
+    const meaningEl = el("meaning");
+    const posEl = el("pos");
+    const levelLabel = "HSK " + current[4].slice(-1);
+    if (isEnToHanzi) {
+      wordEl.textContent = current[3];
+      wordEl.setAttribute("lang", "en");
+      wordEl.classList?.add?.("flashcard-word-en");
+      el("level-tag").textContent = current[2]
+        ? `${levelLabel} · ${current[2]}`
+        : levelLabel;
+      if (answerWordEl) {
+        answerWordEl.textContent = current[0];
+        answerWordEl.hidden = false;
+      }
+      if (meaningEl) meaningEl.hidden = true;
+    } else {
+      wordEl.textContent = current[0];
+      wordEl.setAttribute("lang", "zh-Hans");
+      wordEl.classList?.remove?.("flashcard-word-en");
+      el("level-tag").textContent = levelLabel;
+      if (answerWordEl) {
+        answerWordEl.textContent = "";
+        answerWordEl.hidden = true;
+      }
+      if (meaningEl) meaningEl.hidden = false;
+    }
     el("pinyin").textContent = current[1];
-    el("meaning").textContent = current[3];
-    el("pos").textContent = current[2];
+    if (meaningEl) meaningEl.textContent = current[3];
+    if (posEl) posEl.textContent = current[2];
     el("session-count").textContent =
       `${queue.length} cards remaining | ${rememberedCount} remembered`;
     const saved = progress.get(flashcardKey(current));
@@ -338,7 +414,7 @@ export function initFlashcards(
       }
     } else {
       const inConnections = Boolean(
-        event.target?.closest?.("#flashcard-connections"),
+        event.target?.closest?.("#flashcard-connections, #flashcard-examples"),
       );
       if (event.key === "s" || event.key === "S") {
         event.preventDefault();

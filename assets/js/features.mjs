@@ -5,14 +5,14 @@ import { initWordStats } from "./stats.mjs";
 
 // Shared progress and interfaces initialize once; heavier features remain lazy.
 let features;
-export function ensureFeatures({ onHome, onStatistics, onExploreWord } = {}) {
+export function ensureFeatures({ onHome, onStatistics } = {}) {
   if (features) return features;
   const cloudReady = ensureCloudSync(data);
   const flashcards = initFlashcards(data, cloudReady, {
     bindLaunch: false,
     onClose: onHome,
     loadExplorerConnections: () => features.ensureExplorerConnections(),
-    onExploreWord,
+    loadWordExamples: () => features.ensureWordExamples(),
   });
   const wordStats = initWordStats({
     entries: data,
@@ -67,6 +67,19 @@ export function ensureFeatures({ onHome, onStatistics, onExploreWord } = {}) {
         );
       }
       return features._wordMetadata;
+    },
+    ensureWordExamples() {
+      if (!features._wordExamples) {
+        features._wordExamples = retryable(
+          fetch(new URL("../../data/word-example-sentences.json", import.meta.url))
+            .then((res) => (res.ok ? res.json() : null))
+            .then((json) => json?.by_key || null),
+          () => {
+            features._wordExamples = null;
+          },
+        );
+      }
+      return features._wordExamples;
     },
     ensureExplorerConnections() {
       if (!features._explorerConnections) {
@@ -134,9 +147,9 @@ export function ensureFeatures({ onHome, onStatistics, onExploreWord } = {}) {
               localSentenceData: sentenceData,
               cloudReady,
               loadWordMetadata: () => features.ensureWordMetadata(),
+              loadWordExamples: () => features.ensureWordExamples(),
               loadExplorerConnections: () =>
                 features.ensureExplorerConnections(),
-              onExploreWord,
               async getSentenceCorpus() {
                 const source = await features.ensureSentences();
                 sentenceData.byWord = source.localSentenceData.byWord;

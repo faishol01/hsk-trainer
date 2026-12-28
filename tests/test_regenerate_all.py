@@ -75,11 +75,7 @@ class RegenerateAllPipelineTests(unittest.TestCase):
             self.assertEqual(first["grammar_entries"], 2)
 
             initial_vocab = regenerate_all.parse_mjs_json_export(data_dir / "vocabulary.mjs", "data")
-            initial_positions = regenerate_all.parse_mjs_json_export(
-                data_dir / "initial-positions.mjs", "initialPositions"
-            )
             self.assertEqual(len(initial_vocab), 6)
-            self.assertEqual(len(initial_positions), 6)
 
             # 2. Add extra words (6-col numbered new word + duplicate reading for 猫 + 足-radical word 跟)
             #    and an extra grammar entry
@@ -118,18 +114,10 @@ class RegenerateAllPipelineTests(unittest.TestCase):
             # 6 original + 3 extra rows = 9 raw rows -> 8 deduplicated (猫 merged!)
             self.assertEqual(second["raw_word_rows"], 9)
             self.assertEqual(second["deduplicated_words"], 8)
-            self.assertEqual(second["new_positions_assigned"], 2)
             self.assertEqual(second["grammar_entries"], 3)
 
             updated_vocab = regenerate_all.parse_mjs_json_export(data_dir / "vocabulary.mjs", "data")
-            updated_positions = regenerate_all.parse_mjs_json_export(
-                data_dir / "initial-positions.mjs", "initialPositions"
-            )
             self.assertEqual(len(updated_vocab), 8)
-            self.assertEqual(len(updated_positions), 8)
-
-            # Existing 6 coordinates preserved verbatim at indices 0..5
-            self.assertEqual(updated_positions[:6], initial_positions)
 
             # Duplicate (猫, māo) merged meanings and POS cleanly
             mao_entry = updated_vocab[0]

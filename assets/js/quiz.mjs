@@ -4,7 +4,7 @@ import {
   createFlashcardStore,
   readProgressSnapshot,
 } from "./progress.mjs";
-import { quizToQ } from "./flashcard-model.mjs";
+import { flashcardKey, quizToQ } from "./flashcard-model.mjs";
 import { createSpeechPlayer, speakWithWebSpeech } from "./audio.mjs";
 import {
   buildPinyinDistractors,
@@ -19,6 +19,8 @@ import {
 import {
   PRIORITY_TIER,
   classifyWordPriority,
+  computeWordModeScores,
+  isLearnedWord,
   orderByPriority,
   orderVocabCandidates,
 } from "./quiz-priority.mjs";
@@ -29,8 +31,72 @@ import {
   isDirectWordConnectionNeighbor,
 } from "./relationships.mjs";
 import { renderWordConnectionsReview } from "./word-connections-ui.mjs";
+import { renderWordExamplesReview } from "./word-examples-ui.mjs";
 
 export const RECENT_COOLDOWN_WINDOW = 6;
+export const BASE_CORRECT_GAP = 5;
+
+/**
+ * Computes how many intervening questions must pass before a word appears
+ * again after being answered correctly `correctStreak` times in a row:
+ * 1 -> 5, 2 -> 10, 3 -> 15, 4 -> 20, ...
+ */
+export function computeCorrectGap(correctStreak, baseGap = BASE_CORRECT_GAP) {
+  const s = Math.max(0, Math.floor(Number(correctStreak) || 0));
+  if (s === 0) return 0;
+  return s * baseGap;
+}
+
+/**
+ * Updates per-word session spacing after a quiz answer.
+ * On a correct answer, increases the gap (`5, 10, 15, ...`) before the word
+ * can appear again. On an incorrect answer, resets the streak to 0.
+ */
+export function updateWordSpacing(
+  wordSpacing,
+  wordId,
+  isCorrect,
+  questionIndex = 0,
+  baseGap = BASE_CORRECT_GAP,
+) {
+  if (!(wordSpacing instanceof Map) || typeof wordId !== "number" || wordId < 0) {
+    return { streak: 0, gap: 0, nextAllowedAt: questionIndex + 1 };
+  }
+  const prev = wordSpacing.get(wordId);
+  const next = isCorrect
+    ? (() => {
+        const streak = (prev?.streak || 0) + 1;
+        const gap = computeCorrectGap(streak, baseGap);
+        return { streak, gap, nextAllowedAt: questionIndex + gap + 1 };
+      })()
+    : { streak: 0, gap: 0, nextAllowedAt: questionIndex + 1 };
+  wordSpacing.set(wordId, next);
+  return next;
+}
+
+/**
+ * Returns false for a brand-new (never learned) word answered incorrectly so
+ * it stays in the new-word pool instead of entering learned/review records.
+ */
+export function shouldRecordQuizEntry(
+  entry,
+  isCorrect,
+  { flashcardMap = null, wordProgressMap = null } = {},
+) {
+  if (isCorrect) return true;
+  return isLearnedWord(entry, { flashcardMap, wordProgressMap });
+}
+
+const fmtShortPct = (value) =>
+  value === null || value === undefined ? "–" : `${Math.round(value * 10) / 10}%`;
+
+export function formatWordScoreSummary(wordProgress) {
+  if (!wordProgress) return "";
+  const scores = computeWordModeScores(wordProgress);
+  const overall = fmtShortPct(scores.overallScore);
+  const breakdown = `EN→汉 ${fmtShortPct(scores.character?.score)} · 汉→EN ${fmtShortPct(scores.translation?.score)} · Pīnyīn ${fmtShortPct(scores.pinyin?.score)}`;
+  return `${wordProgress.word}: Overall ${overall} (${breakdown})`;
+}
 
 const cleanHanzi = (s) =>
   String(s || "")
@@ -55,9 +121,34 @@ export function filterWithCooldown(
   previous = -1,
   recentIds = null,
   maxWindow = RECENT_COOLDOWN_WINDOW,
+  { wordSpacing = null, questionIndex = 0 } = {},
 ) {
   if (!Array.isArray(pool) || pool.length <= 1) return pool || [];
-  const poolSet = new Set(pool);
+  const hasSpacing = wordSpacing instanceof Map && wordSpacing.size > 0;
+  const afterSpacing = hasSpacing
+    ? pool.filter((id) => {
+        const state = wordSpacing.get(id);
+        return !state || !(state.nextAllowedAt > questionIndex);
+      })
+    : pool;
+  if (hasSpacing && afterSpacing.length === 0) {
+    // All pool words are on spacing cooldown: prefer the ones expiring soonest
+    // (avoiding an immediate back-to-back repeat of `previous` if possible).
+    const nonPrev =
+      previous >= 0 && pool.length > 1
+        ? pool.filter((id) => id !== previous)
+        : pool;
+    let minAllowed = Infinity;
+    for (const id of nonPrev) {
+      const nextAt = wordSpacing.get(id)?.nextAllowedAt ?? 0;
+      if (nextAt < minAllowed) minAllowed = nextAt;
+    }
+    return nonPrev.filter(
+      (id) => (wordSpacing.get(id)?.nextAllowedAt ?? 0) === minAllowed,
+    );
+  }
+  const activePool = afterSpacing;
+  const poolSet = new Set(activePool);
   const orderedRecent = [];
   const seen = new Set();
   const pushId = (id) => {
@@ -70,15 +161,15 @@ export function filterWithCooldown(
   if (Array.isArray(recentIds)) {
     for (const id of recentIds) pushId(id);
   }
-  if (!orderedRecent.length) return pool;
+  if (!orderedRecent.length) return activePool;
   const cap = Math.min(
     maxWindow,
     orderedRecent.length,
-    Math.max(1, pool.length - 3),
+    Math.max(1, activePool.length - 3),
   );
   const excluded = new Set(orderedRecent.slice(0, cap));
-  const filtered = pool.filter((i) => !excluded.has(i));
-  return filtered.length ? filtered : pool;
+  const filtered = activePool.filter((i) => !excluded.has(i));
+  return filtered.length ? filtered : activePool;
 }
 
 export function matchesCharacterTextAnswer(
@@ -265,6 +356,8 @@ export function makeQuizEngine(
       wordThemeMap = null,
       wordRadicalMap = null,
       recentIds = null,
+      wordSpacing = null,
+      questionIndex = 0,
       now = Date.now(),
       rng = Math.random,
     } = {},
@@ -286,7 +379,13 @@ export function makeQuizEngine(
         (mode === "character" || readings.get(data[i][0]).size === 1),
     );
     if (pool.length < 4) return null;
-    const baseCandidates = filterWithCooldown(pool, previous, recentIds);
+    const baseCandidates = filterWithCooldown(
+      pool,
+      previous,
+      recentIds,
+      RECENT_COOLDOWN_WINDOW,
+      { wordSpacing, questionIndex },
+    );
     const candidates =
       flashcardMap || wordProgressMap
         ? orderVocabCandidates(baseCandidates, (i) => data[i], {
@@ -460,6 +559,8 @@ export function makeSentenceQuiz(
       wordThemeMap = null,
       wordRadicalMap = null,
       recentIds = null,
+      wordSpacing = null,
+      questionIndex = 0,
       now = Date.now(),
       rng = Math.random,
     } = {},
@@ -482,7 +583,13 @@ export function makeSentenceQuiz(
       if (term && !poolByTerm.has(term)) poolByTerm.set(term, idx);
     }
     const hasPriorityMaps = Boolean(flashcardMap || wordProgressMap);
-    const base = filterWithCooldown(pool, previous, recentIds);
+    const base = filterWithCooldown(
+      pool,
+      previous,
+      recentIds,
+      RECENT_COOLDOWN_WINDOW,
+      { wordSpacing, questionIndex },
+    );
     const all = hasPriorityMaps
       ? orderVocabCandidates(base, (i) => data[i], {
           flashcardMap,
@@ -689,6 +796,7 @@ export function initQuiz({
   localSentenceData,
   cloudReady,
   loadWordMetadata = null,
+  loadWordExamples = null,
   loadExplorerConnections = null,
   onExploreWord = null,
   getSentenceCorpus,
@@ -703,8 +811,56 @@ export function initQuiz({
     wordRadicalMap = null,
     wordMetaPromise = null,
     explorerIndexCache = null,
+    wordExamplesByKey = null,
+    wordExamplesPromise = null,
     wordProgressMap = new Map(),
     flashcardMap = new Map();
+
+  function ensureWordExamplesMap() {
+    if (wordExamplesByKey) return Promise.resolve(wordExamplesByKey);
+    if (!wordExamplesPromise) {
+      const loader =
+        typeof loadWordExamples === "function"
+          ? loadWordExamples()
+          : fetch(
+              new URL("../../data/word-example-sentences.json", import.meta.url),
+            )
+              .then((res) => (res.ok ? res.json() : null))
+              .then((json) => json?.by_key || null);
+      wordExamplesPromise = Promise.resolve(loader)
+        .then((byKey) => {
+          wordExamplesByKey = byKey || null;
+          return wordExamplesByKey;
+        })
+        .catch(() => {
+          wordExamplesPromise = null;
+          return null;
+        });
+    }
+    return wordExamplesPromise;
+  }
+
+  async function renderQuizWordExamples(question) {
+    const exEl = quizBody?.querySelector?.("#quiz-word-examples");
+    if (!exEl || !question) return;
+    const entries = question.entries?.length
+      ? question.entries
+      : question.entry
+        ? [question.entry]
+        : [];
+    if (!entries.length) return;
+    const byKey = await ensureWordExamplesMap();
+    if (quizCurrent !== question || !byKey) return;
+    renderWordExamplesReview(exEl, {
+      wordExamplesByKey: byKey,
+      entries,
+      onPlayAudio: (sentence) =>
+        sentenceAISpeech.playSpeech(
+          sentence,
+          document.querySelector("#quiz-storage-status"),
+        ),
+    });
+  }
 
   async function ensureQuizExplorerIndex() {
     if (explorerIndexCache) return explorerIndexCache;
@@ -849,13 +1005,124 @@ export function initQuiz({
     compNotice = document.querySelector("#comprehension-notice");
   const progressStore = createWordProgressStore(window.indexedDB, cloudReady);
   const flashcardStore = createFlashcardStore(window.indexedDB, cloudReady);
+  const entryIndexByKey = new Map(
+    data.map((entry, idx) => [flashcardKey(entry), idx]),
+  );
   let quizCurrent = null,
     quizLast = -1,
     quizRecentIds = [],
+    quizSpacing = new Map(),
+    quizQuestionIndex = 0,
     quizCorrect = 0,
     quizTotal = 0,
     questionStartTime = Date.now(),
     hintUsed = false;
+
+  function resolveEntryId(entry, fallbackId = -1) {
+    if (entry) {
+      const idx = entryIndexByKey.get(flashcardKey(entry));
+      if (typeof idx === "number") return idx;
+    }
+    return typeof fallbackId === "number" ? fallbackId : -1;
+  }
+
+  function dequeueAISentenceQuestion() {
+    if (!sentenceAIQueue.length) return null;
+    for (let i = 0; i < sentenceAIQueue.length; i++) {
+      const cand = sentenceAIQueue[i];
+      const targetEntry = cand?.entries?.[0] || cand?.entry;
+      const targetId = resolveEntryId(targetEntry, cand?.id);
+      const state = targetId >= 0 ? quizSpacing.get(targetId) : null;
+      if (!state || !(state.nextAllowedAt > quizQuestionIndex)) {
+        return sentenceAIQueue.splice(i, 1)[0];
+      }
+    }
+    return sentenceAIQueue.shift() || null;
+  }
+
+  function recordAndFormatQuizProgress(
+    question,
+    perEntry,
+    { responseTime = 0, hintUsed: usedHint = false } = {},
+  ) {
+    const qIdx =
+      typeof question.questionIndex === "number"
+        ? question.questionIndex
+        : Math.max(0, quizQuestionIndex - 1);
+    const results = perEntry.map(({ entry, correct: entryCorrect, qScore }) => {
+      const entryId = resolveEntryId(
+        entry,
+        perEntry.length === 1 ? question.id : -1,
+      );
+      const spacing = updateWordSpacing(
+        quizSpacing,
+        entryId,
+        entryCorrect,
+        qIdx,
+      );
+      const shouldSave = shouldRecordQuizEntry(entry, entryCorrect, {
+        flashcardMap,
+        wordProgressMap,
+      });
+      return { entry, correct: entryCorrect, qScore, spacing, shouldSave };
+    });
+
+    const toSave = results.filter((r) => r.shouldSave);
+    if (!toSave.length) {
+      if (quizCurrent === question) {
+        quizWordProgress.textContent = results
+          .map(
+            (r) =>
+              `${r.entry?.[0] || "Word"}: New word — not added to learned words.`,
+          )
+          .join(" | ");
+      }
+      return;
+    }
+
+    quizWordProgress.textContent = "Saving word progress…";
+    Promise.all(
+      toSave.map(async (r) => {
+        const [savedQuiz, savedFc] = await Promise.all([
+          progressStore.record(r.entry, question.mode, r.correct, {
+            qScore: r.qScore,
+            time: responseTime,
+            usedHint,
+          }),
+          flashcardStore.record(r.entry, r.qScore, { isQuiz: true }),
+        ]);
+        if (savedQuiz?.key) wordProgressMap.set(savedQuiz.key, savedQuiz);
+        if (savedFc?.key) flashcardMap.set(savedFc.key, savedFc);
+        return { ...r, savedQuiz };
+      }),
+    )
+      .then((savedItems) => {
+        const savedByEntry = new Map(savedItems.map((item) => [item.entry, item]));
+        if (quizCurrent === question) {
+          quizWordProgress.textContent = results
+            .map((r) => {
+              const saved = savedByEntry.get(r.entry);
+              if (!saved) {
+                return `${r.entry?.[0] || "Word"}: New word — not added to learned words.`;
+              }
+              const summary = formatWordScoreSummary(saved.savedQuiz);
+              const gapNote =
+                r.correct && r.spacing?.gap > 0
+                  ? ` · next in ${r.spacing.gap}`
+                  : "";
+              return summary + gapNote;
+            })
+            .join(" | ");
+        }
+        quizDbNote.textContent =
+          "Progress is saved on this device. Check Cloud sync for upload status.";
+      })
+      .catch(() => {
+        if (quizCurrent === question)
+          quizWordProgress.textContent = "Could not save this answer.";
+        quizDbNote.textContent = "Progress could not be saved in this browser.";
+      });
+  }
 
   function getSelectedModes() {
     const checked = [
@@ -924,7 +1191,7 @@ export function initQuiz({
           quizNext.disabled = false;
         }
       }
-      question = sentenceAIQueue.shift() || null;
+      question = dequeueAISentenceQuestion();
       if (!question) {
         if (
           !localSentenceData?.sentences &&
@@ -944,6 +1211,8 @@ export function initQuiz({
           flashcardMap,
           wordProgressMap,
           recentIds: quizRecentIds,
+          wordSpacing: quizSpacing,
+          questionIndex: quizQuestionIndex,
         });
       }
       if (sentenceAILevels.length) maybePrefetchSentences();
@@ -953,6 +1222,8 @@ export function initQuiz({
         wordProgressMap,
         charShapeMap,
         recentIds: quizRecentIds,
+        wordSpacing: quizSpacing,
+        questionIndex: quizQuestionIndex,
       });
     }
     quizNext.hidden = true;
@@ -962,12 +1233,13 @@ export function initQuiz({
       return false;
     }
     document.querySelector("#quiz-setup-error").textContent = "";
+    question.questionIndex = quizQuestionIndex++;
     quizCurrent = question;
-    quizLast = question.id ?? -1;
-    if (typeof question.id === "number" && question.id >= 0) {
+    quizLast = resolveEntryId(question.entry, question.id);
+    if (quizLast >= 0) {
       quizRecentIds = [
-        question.id,
-        ...quizRecentIds.filter((x) => x !== question.id),
+        quizLast,
+        ...quizRecentIds.filter((x) => x !== quizLast),
       ].slice(0, RECENT_COOLDOWN_WINDOW);
     }
     quizWordProgress.textContent = "";
@@ -1046,7 +1318,7 @@ export function initQuiz({
               return `<button type="button" class="quiz-option" data-option="${i}"><span class="quiz-option-text">${esc(o.text)}</span>${detail ? `<span class="quiz-option-detail" hidden style="display: none;">${detail}</span>` : ""}</button>`;
             })
             .join("")}</div>`;
-    quizBody.innerHTML = `<p class="quiz-prompt-label">${label}</p><div class="quiz-prompt">${esc(question.prompt)}</div>${hints}${answerArea}<p class="quiz-feedback" aria-live="polite"></p><div id="quiz-vocab-audio" hidden><button type="button" class="grammar-speak-btn" data-vocab-speak="1">🔊 Play</button></div><div id="quiz-sentence-explain" class="grammar-quiz-card" hidden></div><div id="quiz-word-connections" class="review-connections" hidden></div>`;
+    quizBody.innerHTML = `<p class="quiz-prompt-label">${label}</p><div class="quiz-prompt">${esc(question.prompt)}</div>${hints}${answerArea}<p class="quiz-feedback" aria-live="polite"></p><div id="quiz-vocab-audio" hidden><button type="button" class="grammar-speak-btn" data-vocab-speak="1">🔊 Play</button></div><div id="quiz-sentence-explain" class="grammar-quiz-card" hidden></div><div id="quiz-word-examples" class="review-examples" hidden></div><div id="quiz-word-connections" class="review-connections" hidden></div>`;
     if (isTextMode) {
       (quizBody.querySelector("[data-vocab-blank='0']") ||
         quizBody.querySelector("#quiz-text-answer"))?.focus();
@@ -1078,6 +1350,8 @@ export function initQuiz({
     quizCurrent = null;
     quizLast = -1;
     quizRecentIds = [];
+    quizSpacing = new Map();
+    quizQuestionIndex = 0;
     quizCorrect = quizTotal = 0;
     quizScore.textContent = "Score: 0 / 0";
     grammarCurrent = null;
@@ -3294,12 +3568,12 @@ export function initQuiz({
         : `${d[0]} · ${d[1]} · ${d[3]}`) +
       ` (Score: ${qQuiz}/5 · ${timeFormatted}${hintUsed ? " · hint used" : ""})`;
     renderSentenceExplainCard(question);
+    renderQuizWordExamples(question);
     renderQuizAnswerConnections(question);
     recordSentenceGrammarIfPresent(question, isCorrect);
     maybeReuseSentenceQuestion(question, isCorrect);
     quizNext.hidden = false;
     quizNext.focus();
-    quizWordProgress.textContent = "Saving word progress…";
     const entries = question.entries || (d ? [d] : []);
     const perEntry = scoreQuizEntries({
       entries,
@@ -3309,36 +3583,7 @@ export function initQuiz({
       hintUsed,
       answerType: "typed",
     });
-    Promise.all([
-      ...perEntry.map(({ entry, correct: entryCorrect, qScore }) =>
-        progressStore.record(entry, question.mode, entryCorrect, {
-          qScore,
-          time: responseTime,
-          usedHint: hintUsed,
-        }),
-      ),
-      ...perEntry.map(({ entry, qScore }) =>
-        flashcardStore.record(entry, qScore, { isQuiz: true }),
-      ),
-    ])
-      .then((saved) => {
-        const quizEntries = updateCachedWordProgress(saved, entries.length);
-        if (quizCurrent === question) {
-          quizWordProgress.textContent = quizEntries
-            .map(
-              (v) =>
-                `${v.word}: ${v.correct} correct · ${v.incorrect} incorrect`,
-            )
-            .join(" | ");
-        }
-        quizDbNote.textContent =
-          "Progress is saved on this device. Check Cloud sync for upload status.";
-      })
-      .catch(() => {
-        if (quizCurrent === question)
-          quizWordProgress.textContent = "Could not save this answer.";
-        quizDbNote.textContent = "Progress could not be saved in this browser.";
-      });
+    recordAndFormatQuizProgress(question, perEntry, { responseTime, hintUsed });
   });
   quizBody.addEventListener("click", (e) => {
     if (e.target.closest?.("[data-vocab-speak]")) {
@@ -3424,12 +3669,12 @@ export function initQuiz({
           })
           .filter(Boolean);
         renderSentenceExplainCard(question);
+        renderQuizWordExamples(question);
         renderQuizAnswerConnections(question, wrongChoiceEntries);
         recordSentenceGrammarIfPresent(question, isCorrect);
         maybeReuseSentenceQuestion(question, isCorrect);
         quizNext.hidden = false;
         quizNext.focus();
-        quizWordProgress.textContent = "Saving word progress…";
         const entries = question.entries || [];
         const perEntry = scoreQuizEntries({
           entries,
@@ -3439,36 +3684,10 @@ export function initQuiz({
           hintUsed,
           answerType: "multipleChoice",
         });
-        Promise.all([
-          ...perEntry.map(({ entry, correct: entryCorrect, qScore }) =>
-            progressStore.record(entry, question.mode, entryCorrect, {
-              qScore,
-              time: responseTime,
-              usedHint: hintUsed,
-            }),
-          ),
-          ...perEntry.map(({ entry, qScore }) =>
-            flashcardStore.record(entry, qScore, { isQuiz: true }),
-          ),
-        ])
-          .then((saved) => {
-            const quizEntries = updateCachedWordProgress(saved, entries.length);
-            if (quizCurrent === question) {
-              quizWordProgress.textContent = quizEntries
-                .map(
-                  (v) =>
-                    `${v.word}: ${v.correct} correct · ${v.incorrect} incorrect`,
-                )
-                .join(" | ");
-            }
-            quizDbNote.textContent =
-              "Progress is saved on this device. Check Cloud sync for upload status.";
-          })
-          .catch(() => {
-            if (quizCurrent === question)
-              quizWordProgress.textContent = "Could not save this answer.";
-            quizDbNote.textContent = "Progress could not be saved in this browser.";
-          });
+        recordAndFormatQuizProgress(question, perEntry, {
+          responseTime,
+          hintUsed,
+        });
       }
       return;
     }
@@ -3507,6 +3726,7 @@ export function initQuiz({
         : d[0] + " · " + d[1] + " · " + d[3]) +
       ` (Score: ${qQuiz}/4 · ${timeFormatted}${hintUsed ? " · hint used" : ""})`;
     renderSentenceExplainCard(question);
+    renderQuizWordExamples(question);
     renderQuizAnswerConnections(
       question,
       !chosen.correct && chosen.entry ? [chosen.entry] : [],
@@ -3515,38 +3735,15 @@ export function initQuiz({
     maybeReuseSentenceQuestion(question, chosen.correct);
     quizNext.hidden = false;
     quizNext.focus();
-    quizWordProgress.textContent = "Saving word progress…";
     const entries = question.entries || (d ? [d] : []);
-    Promise.all([
-      ...entries.map((entry) =>
-        progressStore.record(entry, question.mode, chosen.correct, {
-          qScore: qQuiz,
-          time: responseTime,
-          usedHint: hintUsed,
-        }),
-      ),
-      ...entries.map((entry) =>
-        flashcardStore.record(entry, qQuiz, { isQuiz: true }),
-      ),
-    ])
-      .then((saved) => {
-        const quizEntries = updateCachedWordProgress(saved, entries.length);
-        if (quizCurrent === question) {
-          quizWordProgress.textContent = quizEntries
-            .map(
-              (v) =>
-                `${v.word}: ${v.correct} correct · ${v.incorrect} incorrect`,
-            )
-            .join(" | ");
-        }
-        quizDbNote.textContent =
-          "Progress is saved on this device. Check Cloud sync for upload status.";
-      })
-      .catch(() => {
-        if (quizCurrent === question)
-          quizWordProgress.textContent = "Could not save this answer.";
-        quizDbNote.textContent = "Progress could not be saved in this browser.";
-      });
+    const perEntry = scoreQuizEntries({
+      entries,
+      isCorrect: chosen.correct,
+      responseTime,
+      hintUsed,
+      answerType: "multipleChoice",
+    });
+    recordAndFormatQuizProgress(question, perEntry, { responseTime, hintUsed });
   });
   return { open: openQuiz, close: closeQuiz };
 }
