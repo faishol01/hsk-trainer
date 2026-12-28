@@ -96,6 +96,15 @@
         </p>
       </div>
       <nav class="feature-grid" aria-label="Choose a study feature">
+        <a class="feature-card" href="#explorer" data-feature="explorer"
+          ><span class="feature-tag">HSK 1-6</span
+          ><strong>Word explorer</strong>
+          <p>
+            Browse words with highlighted sentence examples and connected words,
+            radicals, and themes.
+          </p>
+          <span class="feature-action">Explore words &#8594;</span></a
+        >
         <a class="feature-card" href="#grammar" data-feature="grammar"
           ><span class="feature-tag">HSK 1-6</span
           ><strong>Grammar explorer</strong>
@@ -145,6 +154,92 @@
           <span class="feature-action">Manage cloud sync &#8594;</span></a
         >
       </nav>
+    </main>
+    <main id="explorer-view" class="grammar-view explorer-view" hidden>
+      <div class="grammar-heading">
+        <h2 id="explorer-title" tabindex="-1">Word explorer</h2>
+        <p id="explorer-status" class="grammar-status" role="status">
+          Choose a word to see sentence examples and word connections.
+        </p>
+      </div>
+      <div id="explorer-controls" class="grammar-controls explorer-controls">
+        <label
+          >Search words<input
+            id="explorer-search"
+            type="search"
+            placeholder="Chinese, pinyin, or English meaning"
+            autocomplete="off"
+        /></label>
+        <label
+          >HSK level<select id="explorer-level">
+            <option value="all">All levels</option>
+            <option value="hsk-1">HSK 1</option>
+            <option value="hsk-2">HSK 2</option>
+            <option value="hsk-3">HSK 3</option>
+            <option value="hsk-4">HSK 4</option>
+            <option value="hsk-5">HSK 5</option>
+            <option value="hsk-6">HSK 6</option>
+          </select></label
+        >
+        <label
+          >Sort by<select id="explorer-sort">
+            <option value="level">HSK level</option>
+            <option value="pinyin">Pinyin A–Z</option>
+          </select></label
+        >
+      </div>
+      <div class="grammar-content">
+        <section
+          id="explorer-results"
+          class="grammar-results"
+          aria-label="Matching words"
+        >
+          <p id="explorer-count" class="grammar-count" role="status"></p>
+          <div id="explorer-list" class="grammar-list"></div>
+          <div class="grammar-pagination">
+            <button id="explorer-previous" type="button" disabled>
+              Previous</button
+            ><span id="explorer-page"></span
+            ><button id="explorer-next" type="button" disabled>Next</button>
+          </div>
+        </section>
+        <div id="explorer-placeholder" class="grammar-placeholder">
+          Select a word to see sentence examples and word connections.
+        </div>
+        <section
+          id="explorer-detail"
+          class="grammar-detail"
+          hidden
+          aria-labelledby="explorer-word"
+        >
+          <button id="explorer-back" type="button">← Back to word list</button>
+          <p id="explorer-meta" class="grammar-meta"></p>
+          <h3 id="explorer-word" lang="zh-Hans" tabindex="-1"></h3>
+          <p id="explorer-pinyin" class="grammar-pinyin" lang="zh-Latn"></p>
+          <p id="explorer-meaning"></p>
+          <div class="explorer-actions">
+            <button id="explorer-speak" type="button">🔊 Speak</button>
+            <button id="explorer-stats" type="button">View stats →</button>
+            <span id="explorer-speech" class="grammar-speech" role="status"></span>
+          </div>
+          <div id="explorer-examples" class="review-examples" hidden></div>
+          <div id="explorer-more-examples-wrap" class="explorer-more-examples">
+            <button id="explorer-load-more-examples" type="button">
+              Load more example sentences
+            </button>
+            <div
+              id="explorer-corpus-examples"
+              class="review-examples"
+              hidden
+            ></div>
+          </div>
+          <div
+            id="explorer-connections"
+            class="review-connections"
+            hidden
+          ></div>
+        </section>
+      </div>
     </main>
     <main id="grammar-view" class="grammar-view" hidden>
       <div class="grammar-heading">

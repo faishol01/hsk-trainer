@@ -5,7 +5,7 @@ import { initWordStats } from "./stats.mjs";
 
 // Shared progress and interfaces initialize once; heavier features remain lazy.
 let features;
-export function ensureFeatures({ onHome, onStatistics } = {}) {
+export function ensureFeatures({ onHome, onStatistics, onExploreWord } = {}) {
   if (features) return features;
   const cloudReady = ensureCloudSync(data);
   const flashcards = initFlashcards(data, cloudReady, {
@@ -13,6 +13,7 @@ export function ensureFeatures({ onHome, onStatistics } = {}) {
     onClose: onHome,
     loadExplorerConnections: () => features.ensureExplorerConnections(),
     loadWordExamples: () => features.ensureWordExamples(),
+    onExploreWord,
   });
   const wordStats = initWordStats({
     entries: data,
@@ -150,6 +151,7 @@ export function ensureFeatures({ onHome, onStatistics } = {}) {
               loadWordExamples: () => features.ensureWordExamples(),
               loadExplorerConnections: () =>
                 features.ensureExplorerConnections(),
+              onExploreWord,
               async getSentenceCorpus() {
                 const source = await features.ensureSentences();
                 sentenceData.byWord = source.localSentenceData.byWord;

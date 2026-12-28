@@ -533,11 +533,16 @@ test('optimized runtime JSON datasets (sentences-indexed, word-themes, word-radi
   assert.equal(g1.length, 459);
 });
 
-test('Connection index groups words by radical, theme, and word connection while Word Explorer route is removed', () => {
+test('Word Explorer shows examples and connections without the removed network/graph panel', async () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.match(html, /href="#explorer"/);
+  assert.match(html, /id="explorer-view"/);
+  assert.match(html, /id="explorer-examples"/);
+  assert.match(html, /id="explorer-corpus-examples"/);
+  assert.match(html, /id="explorer-connections"/);
   assert.doesNotMatch(html, /id="word-view"/);
-  assert.doesNotMatch(html, /href="#explorer"/);
   assert.doesNotMatch(html, /id="canvas"/);
+  assert.doesNotMatch(html, /vis-network/);
 
   const themesJson = JSON.parse(readFileSync(new URL('../data/word-themes.json', import.meta.url), 'utf8'));
   const radicalsJson = JSON.parse(readFileSync(new URL('../data/word-radicals.json', import.meta.url), 'utf8'));

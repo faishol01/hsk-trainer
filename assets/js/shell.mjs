@@ -1,6 +1,7 @@
 import { ensureCloudSync } from "./cloud-service.mjs";
 
 export const FEATURES = [
+  "explorer",
   "statistics",
   "flashcards",
   "quiz",
@@ -10,6 +11,7 @@ export const FEATURES = [
 ];
 export const PAGE_NAMES = {
   home: "HSK Study",
+  explorer: "Word explorer",
   statistics: "Statistics",
   flashcards: "Flashcards",
   quiz: "Quiz",
@@ -26,6 +28,7 @@ export function initFeatureShell() {
   const views = Object.fromEntries(
     Object.entries({
       home: "feature-home",
+      explorer: "explorer-view",
       statistics: "stats-view",
       flashcards: "flashcard-overlay",
       quiz: "quiz-overlay",
@@ -42,11 +45,15 @@ export function initFeatureShell() {
     commonPromise,
     quiz,
     grammar,
+    explorerController,
     storyController,
-    pendingStatsEntry = null;
+    pendingStatsEntry = null,
+    pendingExplorerWordId = null;
   const cloudReady = ensureCloudSync();
   function navigate(feature = "home", entry = null) {
     pendingStatsEntry = feature === "statistics" ? entry : null;
+    pendingExplorerWordId =
+      feature === "explorer" && typeof entry === "number" ? entry : null;
     const hash = feature === "home" ? "#home" : "#" + feature;
     if (location.hash === hash) render();
     else location.hash = hash;
@@ -58,6 +65,7 @@ export function initFeatureShell() {
           common = module.ensureFeatures({
             onHome: () => navigate(),
             onStatistics: (entry) => navigate("statistics", entry),
+            onExploreWord: (wordId) => navigate("explorer", wordId),
           });
           return common;
         })
@@ -74,6 +82,7 @@ export function initFeatureShell() {
     window.dispatchEvent(new Event("hsk-feature-leaving"));
     common?.stopSpeech();
     grammar?.deactivate();
+    explorerController?.deactivate?.();
     common?.flashcards.close({ force: true, notify: false });
     common?.wordStats.close();
     quiz?.close({ notify: false });
@@ -130,7 +139,30 @@ export function initFeatureShell() {
       } else {
         const shared = await ensureCommon();
         if (token !== generation) return;
-        if (feature === "statistics") {
+        if (feature === "explorer") {
+          if (!explorerController) {
+            const module = await import("./word-explorer.mjs");
+            if (token !== generation) return;
+            explorerController = module.initWordExplorer({
+              entries: shared.data,
+              loadExplorerConnections: () => shared.ensureExplorerConnections(),
+              loadWordExamples: () => shared.ensureWordExamples(),
+              async getSentenceCorpus() {
+                const source = await shared.ensureSentences();
+                const rows = await source.examples.getSentenceCorpus();
+                return {
+                  byWord: source.localSentenceData.byWord,
+                  sentences: rows,
+                };
+              },
+              onStatistics: (entry) => navigate("statistics", entry),
+            });
+          }
+          if (!ready()) return;
+          const targetWordId = pendingExplorerWordId;
+          pendingExplorerWordId = null;
+          await explorerController.activate(targetWordId);
+        } else if (feature === "statistics") {
           if (!ready()) return;
           shared.wordStats.open(pendingStatsEntry);
           pendingStatsEntry = null;

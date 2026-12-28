@@ -255,3 +255,102 @@ test("Flashcards and Quiz display highlighted example sentences during word revi
     }
   }
 });
+
+test("Word Explorer filters words and shows highlighted examples, corpus examples, and word connections without a graph", async () => {
+  const { filterExplorerWords, initWordExplorer } = await import(
+    "../assets/js/word-explorer.mjs"
+  );
+  const { buildExplorerConnectionIndex } = await import(
+    "../assets/js/relationships.mjs"
+  );
+
+  const vocabSubset = [
+    ["学", "xué", "verb", "to study", "hsk-1"],
+    ["学习", "xuéxí", "verb", "to learn", "hsk-1"],
+    ["苹果", "píngguǒ", "noun", "apple", "hsk-2"],
+  ];
+  assert.deepEqual(
+    filterExplorerWords(vocabSubset, { query: "learn" }).map((r) => r.id),
+    [1],
+  );
+  assert.deepEqual(
+    filterExplorerWords(vocabSubset, { level: "hsk-2" }).map((r) => r.id),
+    [2],
+  );
+
+  class MockEl extends EventTarget {
+    constructor(value = "") {
+      super();
+      this.hidden = true;
+      this.disabled = false;
+      this.value = value;
+      this.textContent = "";
+      this.innerHTML = "";
+      this.dataset = {};
+      const classes = new Set();
+      this.classList = {
+        add: (c) => classes.add(c),
+        remove: (c) => classes.delete(c),
+        contains: (c) => classes.has(c),
+      };
+    }
+    focus() {}
+    setAttribute() {}
+    querySelectorAll() {
+      return [];
+    }
+  }
+
+  const keys = ["document"];
+  const saved = Object.fromEntries(keys.map((k) => [k, Object.getOwnPropertyDescriptor(globalThis, k)]));
+  const els = new Map();
+  const getEl = (id) => {
+    if (!els.has(id)) els.set(id, new MockEl());
+    return els.get(id);
+  };
+  getEl("explorer-level").value = "all";
+  getEl("explorer-sort").value = "level";
+  const doc = new EventTarget();
+  doc.getElementById = getEl;
+  Object.defineProperty(globalThis, "document", { value: doc, configurable: true, writable: true });
+
+  try {
+    const idx = buildExplorerConnectionIndex(vocabSubset);
+    const mockExamples = {
+      [flashcardKey(vocabSubset[1])]: [
+        ["我每天学习中文。", "Wǒ měitiān xuéxí Zhōngwén.", "I study Chinese every day.", "statement"],
+        ["你喜欢学习吗？", "Nǐ xǐhuan xuéxí ma?", "Do you like studying?", "question"],
+      ],
+    };
+    const explorer = initWordExplorer({
+      entries: vocabSubset,
+      loadExplorerConnections: async () => idx,
+      loadWordExamples: async () => mockExamples,
+      getSentenceCorpus: async () => ({
+        byWord: { 学习: [1] },
+        sentences: { 1: ["他在学校学习。", "Tā zài xuéxiào xuéxí.", "He studies at school."] },
+      }),
+    });
+    await explorer.activate(1);
+    assert.equal(getEl("explorer-word").textContent, "学习");
+    assert.equal(getEl("explorer-detail").hidden, false);
+    assert.equal(getEl("explorer-examples").hidden, false);
+    assert.match(getEl("explorer-examples").innerHTML, /<mark class="example-target-highlight">学习<\/mark>/);
+    assert.equal(getEl("explorer-connections").hidden, false);
+    assert.match(getEl("explorer-connections").innerHTML, /conn-review-details" open/);
+    assert.match(getEl("explorer-connections").innerHTML, /View word →/);
+
+    getEl("explorer-load-more-examples").dispatchEvent(new Event("click"));
+    const deadline = Date.now() + 2000;
+    while (getEl("explorer-corpus-examples").hidden && Date.now() < deadline) {
+      await new Promise((r) => setTimeout(r, 10));
+    }
+    assert.equal(getEl("explorer-corpus-examples").hidden, false);
+    assert.match(getEl("explorer-corpus-examples").innerHTML, /<mark class="example-target-highlight">学习<\/mark>/);
+  } finally {
+    for (const [k, desc] of Object.entries(saved)) {
+      if (desc) Object.defineProperty(globalThis, k, desc);
+      else delete globalThis[k];
+    }
+  }
+});

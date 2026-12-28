@@ -56,6 +56,7 @@ export function renderWordConnectionsReview(
     allowedLevels = null,
     defaultOpen = false,
     onExploreWord = null,
+    exploreLabel = "Open in Word Explorer →",
   } = {},
 ) {
   if (!container) return null;
@@ -289,7 +290,7 @@ export function renderWordConnectionsReview(
 
     const exploreBtnHtml =
       typeof onExploreWord === "function"
-        ? `<button type="button" class="conn-explore-btn" data-conn-explore="${activeWordId}">Open in Word Explorer →</button>`
+        ? `<button type="button" class="conn-explore-btn" data-conn-explore="${activeWordId}">${esc(exploreLabel)}</button>`
         : "";
 
     container.hidden = false;
