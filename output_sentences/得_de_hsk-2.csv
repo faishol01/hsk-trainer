@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+得,de,HSK 2,1,今天热得大家都不想出门。,Jīntiān rè de dàjiā dōu bù xiǎng chūmén.,Today is so hot that nobody wants to go out.,particle indicating degree or result,statement,今天 热 得 大家 都 不 想 出门,
+得,de,HSK 2,2,汉字写得非常漂亮。,Hànzì xiě de fēicháng piàoliang.,The Chinese characters are written very prettily.,particle indicating degree or result,statement,汉字 写 得 非常 漂亮,
+得,de,HSK 2,3,考试考得怎么样？,Kǎoshì kǎo de zěnmeyàng?,How did you do on the test?,particle indicating degree or result,question,考试 考 得 怎么样,
+得,de,HSK 2,4,昨天累得我很早就睡了。,Zuótiān lèi de wǒ hěn zǎo jiù shuì le.,Yesterday I was so tired that I went to sleep very early.,particle indicating degree or result,statement,昨天 累 得 我 很 早 就 睡 了,
+得,de,HSK 2,5,妈妈做饭做得很好吃。,Māma zuò fàn zuò de hěn hǎochī.,Mom cooks meals very deliciously.,particle indicating degree or result,statement,妈妈 做 饭 做 得 很 好吃,
+得,de,HSK 2,6,弟弟跑得比我快得多。,Dìdi pǎo de bǐ wǒ kuài de duō.,Younger brother runs much faster than me.,particle indicating degree or result,statement,弟弟 跑 得 比 我 快 得 多,
+得,de,HSK 2,7,今天冷得不想出门。,Jīntiān lěng de bù xiǎng chūmén.,Today it is so cold that I don't want to go out.,particle indicating degree or result,statement,今天 冷 得 不 想 出门,
+得,de,HSK 2,8,电影票买得真便宜。,Diànyǐng piào mǎi de zhēn piányi.,The movie tickets were bought really cheaply.,particle indicating degree or result,statement,电影 票 买 得 真 便宜,
+得,de,HSK 2,9,弟弟高兴得笑起来。,Dìdi gāoxìng de xiào qǐlái.,Younger brother laughed happily.,particle indicating degree or result,statement,弟弟 高兴 得 笑 起来,
+得,de,HSK 2,10,外面冷得让人不想出门。,Wàimiàn lěng de ràng rén bù xiǎng chūmén.,It is so cold outside that it makes people not want to go out.,particle indicating degree or result,statement,外面 冷 得 让 人 不 想 出门,
+得,de,HSK 2,11,妹妹高兴得跳了起来。,Mèimei gāoxìng de tiào le qǐlái.,Younger sister jumped up with joy.,particle indicating degree or result,statement,妹妹 高兴 得 跳 了 起来,out-of-level tokens: 跳
+得,de,HSK 2,12,老师说得太快了，我没听懂。,"Lǎoshī shuō de tài kuài le, wǒ méi tīng dǒng.","The teacher spoke too fast, and I did not understand.",particle indicating degree or result,statement,老师 说 得 太 快 了 我 没 听 懂,
+得,de,HSK 2,13,跑步跑得腿很疼。,Pǎobù pǎo de tuǐ hěn téng.,Running made my legs ache a lot.,particle indicating degree or result,statement,跑步 跑 得 腿 很 疼,out-of-level tokens: 腿
+得,de,HSK 2,14,她笑得像个小孩子一样。,Tā xiào de xiàng gè xiǎoháizi yíyàng.,She smiled like a little child.,particle indicating degree or result,statement,她 笑 得 像 个 小 孩子 一样,"out-of-level tokens: 像, 一样"
+得,de,HSK 2,15,弟弟玩得真开心。,Dìdi wán de zhēn kāixīn.,Younger brother is playing really happily.,particle indicating degree or result,statement,弟弟 玩 得 真 开心,out-of-level tokens: 开心

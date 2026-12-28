@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+下午,xiàwǔ,HSK 1,1,下午我有汉语课。,Xiàwǔ wǒ yǒu hànyǔ kè.,I have a Chinese class in the afternoon.,afternoon,statement,下午 我 有 汉语 课,
+下午,xiàwǔ,HSK 1,2,你下午做什么？,Nǐ xiàwǔ zuò shénme?,What are you doing this afternoon?,afternoon,question,你 下午 做 什么,
+下午,xiàwǔ,HSK 1,3,我们下午去商店。,Wǒmen xiàwǔ qù shāngdiàn.,We are going to the store in the afternoon.,afternoon,statement,我们 下午 去 商店,
+下午,xiàwǔ,HSK 1,4,老师下午不喝茶。,Lǎoshī xiàwǔ bù hē chá.,The teacher doesn't drink tea in the afternoon.,afternoon,negation,老师 下午 不 喝 茶,
+下午,xiàwǔ,HSK 1,5,明天下午天气很好。,Míngtiān xiàwǔ tiānqì hěn hǎo.,The weather is very good tomorrow afternoon.,afternoon,statement,明天 下午 天气 很 好,
+下午,xiàwǔ,HSK 1,6,下午三点见，好吗？,"Xiàwǔ sān diǎn jiàn, hǎo ma?","See you at three in the afternoon, okay?",afternoon,question,下午 三 点 见 好 吗,
+下午,xiàwǔ,HSK 1,7,爸爸下午去上班。,Bàba xiàwǔ qù shàngbān.,Dad goes to work in the afternoon.,afternoon,statement,爸爸 下午 去 上班,
+下午,xiàwǔ,HSK 1,8,下午我想喝牛奶。,Xiàwǔ wǒ xiǎng hē niúnǎi.,I want to drink milk this afternoon.,afternoon,statement,下午 我 想 喝 牛奶,
+下午,xiàwǔ,HSK 1,9,姐姐下午看电视。,Jiějiě xiàwǔ kàn diànshì.,Older sister watches TV in the afternoon.,afternoon,statement,姐姐 下午 看 电视,
+下午,xiàwǔ,HSK 1,10,你下午去学校吗？,Nǐ xiàwǔ qù xuéxiào ma?,Are you going to school in the afternoon?,afternoon,question,你 下午 去 学校 吗,
+下午,xiàwǔ,HSK 1,11,下午我在家睡觉。,Xiàwǔ wǒ zài jiā shuìjiào.,I sleep at home in the afternoon.,afternoon,statement,下午 我 在 家 睡觉,
+下午,xiàwǔ,HSK 1,12,今天下午没有雨。,Jīntiān xiàwǔ méiyǒu yǔ.,There is no rain this afternoon.,afternoon,negation,今天 下午 没有 雨,
+下午,xiàwǔ,HSK 1,13,下午妈妈不在家。,Xiàwǔ māmā bù zài jiā.,Mom is not home in the afternoon.,afternoon,statement,下午 妈妈 不在 家,out-of-level tokens: 不在
+下午,xiàwǔ,HSK 1,14,下午的苹果很甜。,Xiàwǔ de píngguǒ hěn tián.,The apples in the afternoon are very sweet.,afternoon,statement,下午 的 苹果 很 甜,out-of-level tokens: 甜
+下午,xiàwǔ,HSK 1,15,下午请喝一杯水。,Xiàwǔ qǐng hē yì bēi shuǐ.,Please have a cup of water in the afternoon.,afternoon,suggestion,下午 请 喝 一 杯 水,out-of-level tokens: 杯

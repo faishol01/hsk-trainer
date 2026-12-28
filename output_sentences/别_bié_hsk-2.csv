@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+别,bié,HSK 2,1,外面下雨了，你别出去了。,"Wàimiàn xià yǔ le, nǐ bié chūqù le.","It's raining outside, don't go out.",don't,suggestion,外面 下 雨 了 你 别 出 去 了,
+别,bié,HSK 2,2,上课的时候别说话。,Shàngkè de shíhòu bié shuōhuà.,Don't talk during class.,don't,suggestion,上课 的 时候 别 说话,
+别,bié,HSK 2,3,这件事情你别告诉他。,Zhè jiàn shìqing nǐ bié gàosù tā.,Don't tell him about this matter.,don't,suggestion,这 件 事情 你 别 告诉 他,
+别,bié,HSK 2,4,太晚了，别看电视了。,"Tài wǎn le, bié kàn diànshì le.","It's too late, don't watch TV anymore.",don't,suggestion,太 晚 了 别 看 电视 了,
+别,bié,HSK 2,5,前面路太远，别走路去了。,"Qiánmiàn lù tài yuǎn, bié zǒulù qù le.","The road ahead is too far, don't walk there.",don't,suggestion,前面 路 太 远 别 走路 去 了,
+别,bié,HSK 2,6,买东西别花太多钱。,Mǎi dōngxi bié huā tài duō qián.,Don't spend too much money when shopping.,don't,suggestion,买 东西 别 花 太 多 钱,
+别,bié,HSK 2,7,别忘吃早饭。,Bié wàng chī zǎofàn.,Don't forget to eat breakfast.,don't,suggestion,别 忘 吃 早饭,
+别,bié,HSK 2,8,身体不舒服就别去上班了。,Shēntǐ bù shūfu jiù bié qù shàngbān le.,"If you don't feel well, don't go to work.",don't,suggestion,身体 不 舒服 就 别 去 上班 了,
+别,bié,HSK 2,9,外面很冷，别穿太少衣服。,"Wàimiàn hěn lěng, bié chuān tài shǎo yīfu.","It's very cold outside, don't wear too few clothes.",don't,suggestion,外面 很 冷 别 穿 太 少 衣服,
+别,bié,HSK 2,10,考试快开始了，大家别说话。,"Kǎoshì kuài kāishǐ le, dàjiā bié shuōhuà.","The test is about to begin, everyone don't talk.",don't,suggestion,考试 快 开始 了 大家 别 说话,
+别,bié,HSK 2,11,医生说你身体不好，别吃太多肉。,"Yīshēng shuō nǐ shēntǐ bù hǎo, bié chī tài duō ròu.","The doctor says your health is not good, don't eat too much meat.",don't,suggestion,医生 说 你 身体 不 好 别 吃 太 多 肉,
+别,bié,HSK 2,12,弟弟生病了，妈妈叫他别去学校。,"Dìdi shēngbìng le, māmā jiào tā bié qù xuéxiào.","Younger brother is sick, Mom told him not to go to school.",don't,statement,弟弟 生病 了 妈妈 叫 他 别 去 学校,
+别,bié,HSK 2,13,快要下雨了，你别走路回家。,"Kuàiyào xià yǔ le, nǐ bié zǒulù huí jiā.","It's going to rain soon, don't walk home.",don't,suggestion,快要 下雨 了 你 别 走路 回 家,
+别,bié,HSK 2,14,考试快开始了，别紧张。,"Kǎoshì kuài kāishǐ le, bié jǐnzhāng.","The exam is about to begin, don't be nervous.",don't worry,suggestion,考试 快 开始 了 别 紧张,out-of-level tokens: 紧张
+别,bié,HSK 2,15,生病了别吃这么辣的菜。,Shēngbìng le bié chī zhème là de cài.,Don't eat such spicy food when you are sick.,don't,suggestion,生病 了 别 吃 这么 辣 的 菜,out-of-level tokens: 辣

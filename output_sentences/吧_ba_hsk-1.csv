@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+吧,ba,HSK 1,1,今天天气很好吧？,Jīntiān tiānqì hěn hǎo ba?,"The weather is very nice today, isn't it?",seeking confirmation,question,今天 天气 很 好 吧,
+吧,ba,HSK 1,2,你在家休息吧。,Nǐ zài jiā xiūxi ba.,Rest at home.,request,suggestion,你 在 家 休息 吧,
+吧,ba,HSK 1,3,他现在不在家吧。,Tā xiànzài bú zài jiā ba.,"He's not at home right now, I suppose?",supposition,question,他 现在 不 在 家 吧,
+吧,ba,HSK 1,4,我们看这个电影吧。,Wǒmen kàn zhège diànyǐng ba.,Let's watch this movie.,suggestion,suggestion,我们 看 这个 电影 吧,
+吧,ba,HSK 1,5,明天去买衣服吧。,Míngtiān qù mǎi yīfu ba.,Let's go buy clothes tomorrow.,suggestion,suggestion,明天 去 买 衣服 吧,
+吧,ba,HSK 1,6,你会说汉语吧？,Nǐ huì shuō Hànyǔ ba?,"You can speak Chinese, right?",seeking confirmation,question,你 会 说 汉语 吧,
+吧,ba,HSK 1,7,这本书给你吧。,Zhè běn shū gěi nǐ ba.,"Here, I'll give you this book.",request,suggestion,这 本 书 给 你 吧,
+吧,ba,HSK 1,8,老师不在学校吧。,Lǎoshī bú zài xuéxiào ba.,The teacher is probably not at school.,supposition,question,老师 不 在 学校 吧,
+吧,ba,HSK 1,9,妈妈在做饭吧？,Māma zài zuòfàn ba?,"Mom is cooking, isn't she?",seeking confirmation,question,妈妈 在 做饭 吧,
+吧,ba,HSK 1,10,你听我说吧。,Nǐ tīng wǒ shuō ba.,Listen to what I have to say.,request,suggestion,你 听 我 说 吧,
+吧,ba,HSK 1,11,这件衣服太贵了吧。,Zhè jiàn yīfu tài guì le ba.,"This piece of clothing is too expensive, don't you think?",softening tone,question,这 件 衣服 太 贵 了 吧,
+吧,ba,HSK 1,12,明天见吧。,Míngtiān jiàn ba.,See you tomorrow.,suggestion,suggestion,明天 见 吧,
+吧,ba,HSK 1,13,你在学校吃午饭吧？,Nǐ zài xuéxiào chī wǔfàn ba?,"You are having lunch at school, right?",seeking confirmation,question,你 在 学校 吃 午饭 吧,
+吧,ba,HSK 1,14,我们一起去吃饭吧。,Wǒmen yìqǐ qù chīfàn ba.,Let's go eat together.,suggestion,suggestion,我们 一起 去 吃饭 吧,"out-of-level tokens: 一起, 吃饭"
+吧,ba,HSK 1,15,你喝一杯水吧。,Nǐ hē yì bēi shuǐ ba.,Have a cup of water.,request,suggestion,你 喝 一 杯 水 吧,out-of-level tokens: 杯

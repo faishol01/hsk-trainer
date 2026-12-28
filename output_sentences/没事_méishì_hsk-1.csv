@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+没事,méishì,HSK 1,1,外面下雨了，你没事吧？,"Wàimiàn xià yǔ le, nǐ méishì ba?","It's raining outside, are you okay?",there's no problem,,外边 下 雨 了 你 没事 吧,
+没事,méishì,HSK 1,2,A：喂，你在哪儿？B：没事，在家呢。,"A: Wèi, nǐ zài nǎ'er? B: Méishì, zài jiā ne.","A: Hello, where are you? B: Nothing much, I'm at home.",there's no problem,,喂 你 在 哪儿 没事 在 家 呢,
+没事,méishì,HSK 1,3,A：我能看一下你的手机吗？B：没事，看吧。,"A: Wǒ néng kàn yíxià nǐ de shǒujī ma? B: Méishì, kàn ba.","A: Can I look at your phone? B: Sure, go ahead.",there's no problem,,我 能 看 一下 你 的 手机 吗 没事 看 吧,
+没事,méishì,HSK 1,4,今天下午我没事，去你家吧。,"Jīntiān xiàwǔ wǒ méishì, qù nǐ jiā ba.","I have nothing to do this afternoon, let's go to your home.",there's no problem,suggestion,今天 下午 我 没事 去 你 家 吧,
+没事,méishì,HSK 1,5,医生，我的病没事了吧？,"Yīsheng, wǒ de bìng méishì le ba?","Doctor, is my illness fine now?",there's no problem,question,医生 我 的 病 没事 了 吧,
+没事,méishì,HSK 1,6,妈妈说下午没事，可以去超市。,"Māma shuō xiàwǔ méishì, kěyǐ qù chāoshì.",Mom said she is free this afternoon and can go to the supermarket.,there's no problem,statement,妈妈 说 下午 没事 可以 去 超市,
+没事,méishì,HSK 1,7,外面下雨了，你开车没事吧？,"Wàimiàn xiàyǔ le, nǐ kāichē méishì ba?","It's raining outside, are you okay driving?",there's no problem,question,外边 下雨 了 你 开车 没事 吧,
+没事,méishì,HSK 1,8,桌子上的电脑没事吧？,Zhuōzi shàng de diànnǎo méishì ba?,Is the computer on the desk okay?,it's okay,question,桌子 上 的 电脑 没事 吧,
+没事,méishì,HSK 1,9,今天下午没事，我去书店买书。,"Jīntiān xiàwǔ méishì, wǒ qù shūdiàn mǎi shū.","I have nothing to do this afternoon, I'm going to the bookstore to buy books.",there's no problem,statement,今天 下午 没事 我 去 书店 买 书,
+没事,méishì,HSK 1,10,外边冷，你多穿衣服没事。,"Wàibian lěng, nǐ duō chuān yīfu méishì.","It's cold outside, it's fine if you wear more clothes.",there's no problem,statement,外边 冷 你 多 穿 衣服 没事,
+没事,méishì,HSK 1,11,买个便宜的椅子没事吧？,Mǎi gè piányi de yǐzi méishì ba?,Is it okay to buy a cheap chair?,there's no problem,question,买 个 便宜 的 椅子 没事 吧,
+没事,méishì,HSK 1,12,这件衣服太贵，我不买没事。,"Zhè jiàn yīfu tài guì, wǒ bù mǎi méishì.","This piece of clothing is too expensive, it doesn't matter if I don't buy it.",it's okay,statement,这 件 衣服 太 贵 我 不 买 没事,
+没事,méishì,HSK 1,13,A：对不起，我来晚了。B：没事。,"A: Duìbuqǐ, wǒ lái wǎn le. B: Méishì.","A: Sorry, I came late. B: It's okay.",it's okay,statement,对不起 我 来 晚 了 没事,
+没事,méishì,HSK 1,14,A：你累了吗？B：没事，我不累。,"A: Nǐ lèi le ma? B: Méishì, wǒ bú lèi.","A: Are you tired? B: It's okay, I'm not tired.",it's okay,,你 累 了 吗 没事 我 不 累,"out-of-level tokens: 累, 累"
+没事,méishì,HSK 1,15,A：对不起！B：没事，别客气。,"A: Duìbuqǐ! B: Méishì, bié kèqì.","A: Sorry! B: It's okay, you're welcome.",it's okay,,对不起 没事 别 客气,"out-of-level tokens: 别, 客气"

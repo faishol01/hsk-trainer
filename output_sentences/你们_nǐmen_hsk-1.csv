@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+你们,nǐmen,HSK 1,1,你们好，请坐这里。,"Nǐmen hǎo, qǐng zuò zhèli.","Hello everyone, please sit here.",you (plural),suggestion,你们 好 请 坐 这里,
+你们,nǐmen,HSK 1,2,你们今天想吃什么？,Nǐmen jīntiān xiǎng chī shénme?,What would you like to eat today?,you (plural),question,你们 今天 想 吃 什么,
+你们,nǐmen,HSK 1,3,你们是谁的同学？,Nǐmen shì shuí de tóngxué?,Whose classmates are you?,you (plural),question,你们 是 谁 的 同学,
+你们,nǐmen,HSK 1,4,明天你们去学校吗？,Míngtiān nǐmen qù xuéxiào ma?,Are you going to school tomorrow?,you (plural),question,明天 你们 去 学校 吗,
+你们,nǐmen,HSK 1,5,你们喜欢喝茶吗？,Nǐmen xǐhuān hē chá ma?,Do you like drinking tea?,you (plural),question,你们 喜欢 喝 茶 吗,
+你们,nǐmen,HSK 1,6,你们有几个苹果？,Nǐmen yǒu jǐ gè píngguǒ?,How many apples do you have?,you (plural),question,你们 有 几 个 苹果,
+你们,nǐmen,HSK 1,7,你们晚上几点睡觉？,Nǐmen wǎnshang jǐ diǎn shuìjiào?,What time do you go to bed at night?,you (plural),question,你们 晚上 几 点 睡觉,
+你们,nǐmen,HSK 1,8,你们买了很多衣服。,Nǐmen mǎi le hěn duō yīfu.,You bought a lot of clothes.,you (plural),statement,你们 买 了 很 多 衣服,
+你们,nǐmen,HSK 1,9,你们什么时候回家？,Nǐmen shénme shíhou huí jiā?,When are you going home?,you (plural),question,你们 什么 时候 回 家,
+你们,nǐmen,HSK 1,10,你们看那只小猫。,Nǐmen kàn nà zhī xiǎo māo.,"Look at that little cat, you guys.",you (plural),suggestion,你们 看 那 只 小 猫,
+你们,nǐmen,HSK 1,11,这是你们的房间吗？,Zhè shì nǐmen de fángjiān ma?,Is this your room?,you (plural),question,这 是 你们 的 房间 吗,
+你们,nǐmen,HSK 1,12,你们两个去买菜吧。,Nǐmen liǎng gè qù mǎi cài ba.,You two go buy some groceries.,you (plural),suggestion,你们 两 个 去 买 菜 吧,
+你们,nǐmen,HSK 1,13,你们下午几点回家休息？,Nǐmen xiàwǔ jǐ diǎn huí jiā xiūxī?,What time are you going home to rest this afternoon?,you (plural),question,你们 下午 几 点 回 家 休息,
+你们,nǐmen,HSK 1,14,你们下午几点回家？,Nǐmen xiàwǔ jǐ diǎn huí jiā?,What time are you all going home this afternoon?,you (plural),question,你们 下午 几 点 回 家,
+你们,nǐmen,HSK 1,15,谢谢你们的帮助。,Xièxie nǐmen de bāngzhù.,Thank you for your help.,you (plural),statement,谢谢 你们 的 帮助,out-of-level tokens: 帮助

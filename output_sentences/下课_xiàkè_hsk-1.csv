@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+下课,xiàkè,HSK 1,1,同学们，现在下课了。,"Tóngxuémen, xiànzài xiàkè le.","Students, class is over now.",class is over,statement,同学 们 现在 下课 了,
+下课,xiàkè,HSK 1,2,下课了，我们去喝水吧。,"Xiàkè le, wǒmen qù hē shuǐ ba.","Class is over, let's go drink water.",class is over,suggestion,下课 了 我们 去 喝 水 吧,
+下课,xiàkè,HSK 1,3,今天下午几点下课？,Jīntiān xiàwǔ jǐ diǎn xiàkè?,What time does class finish this afternoon?,to finish class,question,今天 下午 几 点 下课,
+下课,xiàkè,HSK 1,4,下课了，老师再见！,"Xiàkè le, lǎoshī zàijiàn!","Class is over, goodbye teacher!",class is over,statement,下课 了 老师 再见,
+下课,xiàkè,HSK 1,5,我们现在可以下课了吗？,Wǒmen xiànzài kěyǐ xiàkè le ma?,Can we finish class now?,to finish class,question,我们 现在 可以 下课 了 吗,
+下课,xiàkè,HSK 1,6,同学们，我们现在下课。不客气！,"Tóngxuémen, wǒmen xiànzài xiàkè. Bú kèqi!","Classmates, class is over now. You're welcome!",class is over,statement,同学 们 我们 现在 下课 不客气,
+下课,xiàkè,HSK 1,7,爸爸，我今天下午四点下课。,"Bàba, wǒ jīntiān xiàwǔ sì diǎn xiàkè.","Dad, I finish class at four o'clock this afternoon.",to finish class,statement,爸爸 我 今天 下午 四 点 下课,
+下课,xiàkè,HSK 1,8,下课了，你看见我的书了吗？,"Xiàkè le, nǐ kànjiàn wǒ de shū le ma?","Class is over, did you see my book?",class is over,question,下课 了 你 看见 我 的 书 了 吗,
+下课,xiàkè,HSK 1,9,哥哥说他今天不来下课。,Gēge shuō tā jīntiān bù lái xiàkè.,Older brother said he is not coming to class today.,to finish class,statement,哥哥 说 他 今天 不 来 下课,
+下课,xiàkè,HSK 1,10,老师，我们几点下课？,"Lǎoshī, wǒmen jǐ diǎn xiàkè?","Teacher, what time do we finish class?",to finish class,question,老师 我们 几 点 下课,
+下课,xiàkè,HSK 1,11,现在下课了，去吃午饭吧。,"Xiànzài xiàkè le, qù chī wǔfàn ba.","Class is over now, let's go eat lunch.",class is over,suggestion,现在 下课 了 去 吃 午饭 吧,
+下课,xiàkè,HSK 1,12,你们下午几点下课回家？,Nǐmen xiàwǔ jǐ diǎn xiàkè huí jiā?,What time do you finish class and go home in the afternoon?,to finish class,question,你们 下午 几 点 下课 回 家,
+下课,xiàkè,HSK 1,13,哥哥今天下午五点下课。,Gēge jīntiān xiàwǔ wǔ diǎn xiàkè.,Older brother finishes class at five o'clock this afternoon.,to finish class,statement,哥哥 今天 下午 五 点 下课,
+下课,xiàkè,HSK 1,14,下课了，学生们去学校外面了。,"Xiàkè le, xuéshengmen qù xuéxiào wàimiàn le.","Class is over, the students went outside the school.",class is over,statement,下课 了 学生 们 去 学校 外边 了,
+下课,xiàkè,HSK 1,15,老师，我们什么时候下课？,"Lǎoshī, wǒmen shénme shíhou xiàkè?","Teacher, when is class over for us?",class is over,question,老师 我们 什么时候 下课,out-of-level tokens: 什么时候

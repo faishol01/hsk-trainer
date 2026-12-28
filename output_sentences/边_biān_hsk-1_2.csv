@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+边,biān,HSK 1,1,她边买东西边打电话。,Tā biān mǎi dōng xi biān dǎ diàn huà.,She makes phone calls while shopping.,while; simultaneously,statement,她 边 买 东西 边 打电话,
+边,biān,HSK 1,2,我喜欢边喝牛奶边吃面包。,Wǒ xǐ huan biān hē niú nǎi biān chī miàn bāo.,I like eating bread while drinking milk.,while; simultaneously,statement,我 喜欢 边 喝 牛奶 边 吃 面包,
+边,biān,HSK 1,3,姐姐边听歌边写汉字。,Jiějie biān tīng gē biān xiě hànzì.,Older sister listens to songs while writing Chinese characters.,while; simultaneously,statement,姐姐 边 听 歌 边 写 汉字,
+边,biān,HSK 1,4,妈妈边做饭边听电话。,Māma biān zuò fàn biān tīng diànhuà.,Mom cooks while answering the phone.,while; simultaneously,statement,妈妈 边 做 饭 边 听 电话,
+边,biān,HSK 1,5,弟弟边喝水边看书。,Dìdi biān hē shuǐ biān kàn shū.,Younger brother drinks water while reading.,while; simultaneously,statement,弟弟 边 喝 水 边 看 书,
+边,biān,HSK 1,6,学生们边读汉字边写字。,Xuéshēngmen biān dú hànzì biān xiě zì.,The students read Chinese characters while writing them.,while; simultaneously,statement,学生 们 边 读 汉字 边 写 字,
+边,biān,HSK 1,7,她边吃苹果边看电影。,Tā biān chī píngguǒ biān kàn diànyǐng.,She eats apples while watching a movie.,while; simultaneously,statement,她 边 吃 苹果 边 看 电影,
+边,biān,HSK 1,8,哥哥边吃面包边喝牛奶。,Gēge biān chī miànbāo biān hē niúnǎi.,Older brother eats bread while drinking milk.,while; simultaneously,statement,哥哥 边 吃 面包 边 喝 牛奶,
+边,biān,HSK 1,9,她边听歌边写汉字。,Tā biān tīng gē biān xiě hànzì.,She writes Chinese characters while listening to songs.,while; simultaneously,statement,她 边 听 歌 边 写 汉字,
+边,biān,HSK 1,10,妈妈边做饭边看电视。,Māma biān zuò fàn biān kàn diànshì.,Mom watches TV while cooking meals.,while; simultaneously,statement,妈妈 边 做 饭 边 看 电视,
+边,biān,HSK 1,11,姐姐边吃苹果边喝茶。,Jiějie biān chī píngguǒ biān hē chá.,Elder sister drinks tea while eating apples.,while; simultaneously,statement,姐姐 边 吃 苹果 边 喝 茶,
+边,biān,HSK 1,12,大家边听课边写字。,Dàjiā biān tīng kè biān xiě zì.,Everyone writes while listening to the class.,while; simultaneously,statement,大家 边 听 课 边 写 字,
+边,biān,HSK 1,13,他喜欢边听歌边吃饭。,Tā xǐ huan biān tīng gē biān chī fàn.,He likes listening to songs while eating.,while; simultaneously,statement,他 喜欢 边 听 歌 边 吃饭,out-of-level tokens: 吃饭
+边,biān,HSK 1,14,妹妹边看电视边写字。,Mèi mei biān kàn diàn shì biān xiě zì.,Younger sister writes characters while watching TV.,while; simultaneously,statement,妹妹 边 看 电视 边 写字,out-of-level tokens: 写字
+边,biān,HSK 1,15,妈妈边喝茶边看书。,Mā ma biān hē chá biān kàn shū.,Mom drinks tea while reading a book.,while; simultaneously,statement,妈妈 边 喝 茶 边 看书,out-of-level tokens: 看书

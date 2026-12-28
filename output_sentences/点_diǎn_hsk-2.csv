@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+点,diǎn,HSK 2,1,我们在饭店点了几个菜。,Wǒmen zài fàndiàn diǎn le jǐ gè cài.,We ordered several dishes at the restaurant.,to order; to choose,statement,我们 在 饭店 点 了 几 个 菜,
+点,diǎn,HSK 2,2,你想点什么好吃的？,Nǐ xiǎng diǎn shénme hǎochī de?,What tasty food would you like to order?,to order; to choose,question,你 想 点 什么 好吃 的,
+点,diǎn,HSK 2,3,你们点好咖啡了吗？,Nǐmen diǎn hǎo kāfēi le ma?,Have you guys finished ordering coffee?,to order; to choose,question,你们 点 好 咖啡 了 吗,
+点,diǎn,HSK 2,4,今天是谁点午饭？,Jīntiān shì shuí diǎn wǔfàn?,Who is ordering lunch today?,to order; to choose,question,今天 是 谁 点 午饭,
+点,diǎn,HSK 2,5,我想点一点儿水果吃。,Wǒ xiǎng diǎn yìdiǎnr shuǐguǒ chī.,I want to order some fruit to eat.,to order; to choose,statement,我 想 点 一点儿 水果 吃,
+点,diǎn,HSK 2,6,我们人少，少点几个菜吧。,"Wǒmen rén shǎo, shǎo diǎn jǐ gè cài ba.","There are few of us, let's order a few fewer dishes.",to order; to choose,suggestion,我们 人 少 少 点 几 个 菜 吧,
+点,diǎn,HSK 2,7,你想点什么菜吃？,Nǐ xiǎng diǎn shénme cài chī?,What dishes would you like to order to eat?,to order; to choose,question,你 想 点 什么 菜 吃,
+点,diǎn,HSK 2,8,妈妈在饭店点了鱼和肉。,Māma zài fàndiàn diǎn le yú hé ròu.,Mom ordered fish and meat at the restaurant.,to order; to choose,statement,妈妈 在 饭店 点 了 鱼 和 肉,
+点,diǎn,HSK 2,9,你想点咖啡还是牛奶？,Nǐ xiǎng diǎn kāfēi háishì niúnǎi?,Would you like to order coffee or milk?,to order; to choose,question,你 想 点 咖啡 还是 牛奶,
+点,diǎn,HSK 2,10,今天我来点午饭请大家。,Jīntiān wǒ lái diǎn wǔfàn qǐng dàjiā.,Today I will order lunch to treat everyone.,to order; to choose,statement,今天 我 来 点 午饭 请 大家,
+点,diǎn,HSK 2,11,我们人少，少点一点儿吧。,"Wǒmen rén shǎo, shǎo diǎn yìdiǎnr ba.","There are few of us, let's order a little less.",to order; to choose,suggestion,我们 人 少 少 点 一点儿 吧,
+点,diǎn,HSK 2,12,我们在饭店点了三个菜。,Wǒmen zài fàndiàn diǎn le sān gè cài.,We ordered three dishes at the restaurant.,to order; to choose,statement,我们 在 饭店 点 了 三 个 菜,
+点,diǎn,HSK 2,13,服务员，我们要点菜。,"Fúwùyuán, wǒmen yào diǎncài.","Waiter, we want to order food.",to order; to choose,statement,服务员 我们 要 点菜,"out-of-level tokens: 服务员, 点菜"
+点,diǎn,HSK 2,14,他点了一碗牛肉面。,Tā diǎn le yì wǎn niúròu miàn.,He ordered a bowl of beef noodles.,to order; to choose,statement,他 点 了 一 碗 牛肉 面,"out-of-level tokens: 碗, 牛肉"
+点,diǎn,HSK 2,15,妈妈不吃辣，所以没点这个菜。,"Māma bù chī là, suǒyǐ méi diǎn zhè ge cài.","Mom doesn't eat spicy food, so she didn't order this dish.",to order; to choose,statement,妈妈 不 吃 辣 所以 没 点 这 个 菜,out-of-level tokens: 辣

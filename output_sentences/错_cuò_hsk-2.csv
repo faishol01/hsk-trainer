@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+错,cuò,HSK 2,1,对不起，我走错房间了。,"Duìbuqǐ, wǒ zǒu cuò fángjiān le.","Sorry, I walked into the wrong room.",wrong; incorrect,statement,对不起 我 走 错 房间 了,
+错,cuò,HSK 2,2,你听错这个词的意思了。,Nǐ tīng cuò zhège cí de yìsi le.,You heard the meaning of this word wrong.,wrong; incorrect,statement,你 听 错 这 个 词 的 意思 了,
+错,cuò,HSK 2,3,这件衣服的颜色买错了。,Zhè jiàn yīfú de yánsè mǎi cuò le.,The color of this piece of clothing was bought wrong.,wrong; incorrect,statement,这 件 衣服 的 颜色 买 错 了,
+错,cuò,HSK 2,4,做错了事情要说对不起。,Zuò cuò le shìqing yào shuō duìbuqǐ.,You must say sorry when you do something wrong.,wrong; incorrect,statement,做 错 了 事情 要 说 对不起,
+错,cuò,HSK 2,5,这个汉字你写错了一笔。,Zhège hànzì nǐ xiě cuò le yī bǐ.,You wrote one stroke of this Chinese character wrong.,wrong; incorrect,statement,这 个 汉字 你 写 错 了 一 笔,
+错,cuò,HSK 2,6,不好意思，我开错车了。,"Bùhǎoyìsi, wǒ kāi cuò chē le.","Excuse me, I drove the wrong car.",wrong; incorrect,statement,不好意思 我 开 错 车 了,
+错,cuò,HSK 2,7,没关系，谁都会做错事情。,"Méiguānxi, shéi dōu huì zuò cuò shìqing.","It doesn't matter, everyone can do things wrong.",wrong; incorrect,statement,没关系 谁 都 会 做 错 事情,
+错,cuò,HSK 2,8,你是不是看错时间了？,Nǐ shì bú shì kàn cuò shíjiān le?,Did you look at the time wrong?,wrong; incorrect,question,你 是 不 是 看 错 时间 了,
+错,cuò,HSK 2,9,你走错路了，往回走吧。,"Nǐ zǒu cuò lù le, wǎng huí zǒu ba.",You walked the wrong way; walk back.,wrong; incorrect,suggestion,你 走 错 路 了 往 回 走 吧,
+错,cuò,HSK 2,10,对不起，我买错药了。,"Duìbuqǐ, wǒ mǎi cuò yào le.","Sorry, I bought the wrong medicine.",wrong; incorrect,statement,对不起 我 买 错 药 了,
+错,cuò,HSK 2,11,名字写错了没关系。,Míngzi xiě cuò le méiguānxi.,It doesn't matter if the name is written incorrectly.,wrong; incorrect,statement,名字 写 错 了 没关系,
+错,cuò,HSK 2,12,你看错时间了，明天见。,"Nǐ kàn cuò shíjiān le, míngtiān jiàn.",You looked at the wrong time; see you tomorrow.,wrong; incorrect,statement,你 看 错 时间 了 明天 见,
+错,cuò,HSK 2,13,这道汉字题我写错了。,Zhè dào hànzì tí wǒ xiě cuò le.,I wrote this Chinese character question wrong.,wrong; incorrect,statement,这 道 汉字 题 我 写 错 了,out-of-level tokens: 道
+错,cuò,HSK 2,14,我的手机号码记错了。,Wǒ de shǒujī hàomǎ jì cuò le.,I remembered my mobile phone number wrong.,wrong; incorrect,statement,我 的 手机 号码 记 错 了,"out-of-level tokens: 号码, 记"
+错,cuò,HSK 2,15,老师，我这道题做错了吗？,"Lǎoshī, wǒ zhè dào tí zuò cuò le ma?","Teacher, did I do this question wrong?",wrong; incorrect,question,老师 我 这 道 题 做 错 了 吗,out-of-level tokens: 道

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+假期,jiàqī,HSK 3,1,你的假期打算去哪里旅游？,Nǐ de jiàqī dǎsuàn qù nǎlǐ lǚyóu?,Where do you plan to travel during your vacation?,holiday; vacation; break,question,你 的 假期 打算 去 哪里 旅游,
+假期,jiàqī,HSK 3,2,你在假期里过得开心吗？,Nǐ zài jiàqī lǐ guò de kāixīn ma?,Did you have a happy time during your vacation?,holiday; vacation; break,question,你 在 假期 里 过 得 开心 吗,
+假期,jiàqī,HSK 3,3,假期结束后就要考试了。,Jiàqī jiéshù hòu jiù yào kǎoshì le.,There will be exams right after the vacation ends.,holiday; vacation; break,statement,假期 结束 后 就 要 考试 了,
+假期,jiàqī,HSK 3,4,这个假期你去了哪些地方？,Zhè ge jiàqī nǐ qù le nǎxiē dìfang?,Which places did you go to this vacation?,holiday; vacation; break,question,这 个 假期 你 去 了 哪些 地方,
+假期,jiàqī,HSK 3,5,假期里街上的人比较少。,Jiàqī lǐ jiē shàng de rén bǐjiào shǎo.,There are relatively fewer people on the streets during the holiday.,holiday; vacation; break,statement,假期 里 街 上 的 人 比较 少,
+假期,jiàqī,HSK 3,6,我们一家人去外地过假期。,Wǒmen yì jiā rén qù wàidì guò jiàqī.,Our family went to another place to spend the holiday.,holiday; vacation; break,statement,我们 一 家 人 去 外地 过 假期,
+假期,jiàqī,HSK 3,7,假期过得总是特别快。,Jiàqī guò de zǒngshì tèbié kuài.,Vacations always pass by particularly fast.,holiday; vacation; break,statement,假期 过 得 总是 特别 快,
+假期,jiàqī,HSK 3,8,放假期的时候不要太晚睡。,Fàng jiàqī de shíhòu bú yào tài wǎn shuì.,Don't go to bed too late during the vacation.,holiday; vacation; break,suggestion,放 假期 的 时候 不 要 太 晚 睡,
+假期,jiàqī,HSK 3,9,假期里我们要多注意身体健康。,Jiàqī lǐ wǒmen yào duō zhùyì shēntǐ jiànkāng.,We should pay more attention to our health during the vacation.,holiday; vacation; break,suggestion,假期 里 我们 要 多 注意 身体 健康,
+假期,jiàqī,HSK 3,10,快乐的假期总是过得特别快。,Kuàilè de jiàqī zǒng shì guò de tèbié kuài.,Happy vacations always pass by exceptionally fast.,holiday; vacation; break,statement,快乐 的 假期 总是 过 得 特别 快,
+假期,jiàqī,HSK 3,11,假期结束以后就要考试了。,Jiàqī jiéshù yǐhòu jiù yào kǎoshì le.,There will be an exam after the vacation ends.,holiday; vacation; break,statement,假期 结束 以后 就 要 考试 了,
+假期,jiàqī,HSK 3,12,这个假期里天气一直很好。,Zhège jiàqī lǐ tiānqì yìzhí hěn hǎo.,The weather has been very good throughout this holiday.,holiday; vacation; break,statement,这 个 假期 里 天气 一直 很 好,
+假期,jiàqī,HSK 3,13,这个假期我准备在家看书。,Zhè ge jiàqī wǒ zhǔnbèi zài jiā kànshū.,This vacation I plan to stay home and read books.,holiday; vacation; break,statement,这 个 假期 我 准备 在 家 看书,out-of-level tokens: 看书
+假期,jiàqī,HSK 3,14,暑假是一个很长的假期。,Shǔjià shì yí ge hěn cháng de jiàqī.,Summer vacation is a very long holiday.,holiday; vacation; break,statement,暑假 是 一 个 很 长 的 假期,out-of-level tokens: 暑假
+假期,jiàqī,HSK 3,15,同学们都期待着假期到来。,Tóngxuémen dōu qīdài zhe jiàqī dàolái.,All the students are looking forward to the holiday.,holiday; vacation; break,statement,同学 们 都 期待 着 假期 到来,"out-of-level tokens: 期待, 到来"

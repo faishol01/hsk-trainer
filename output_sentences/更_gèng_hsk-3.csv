@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+更,gèng,HSK 3,1,今天的风比昨天更大。,Jīntiān de fēng bǐ zuótiān gèng dà.,Today's wind is even stronger than yesterday's.,even more,statement,今天 的 风 比 昨天 更 大,
+更,gèng,HSK 3,2,多吃水果对身体更好。,Duō chī shuǐguǒ duì shēntǐ gèng hǎo.,Eating more fruit is even better for your health.,even more,statement,多 吃 水果 对 身体 更 好,
+更,gèng,HSK 3,3,这本书我觉得很有意思，那本更有意思。,"Zhè běn shū wǒ juéde hěn yǒu yìsi, nà běn gèng yǒu yìsi.","I think this book is interesting, and that one is even more interesting.",even more,statement,这 本 书 我 觉得 很 有意思 那 本 更 有意思,
+更,gèng,HSK 3,4,汉语越学越有意思，也更难了。,"Hànyǔ yuè xué yuè yǒu yìsi, yě gèng nán le.","Chinese becomes more interesting the more you study it, and also even harder.",even more,statement,汉语 越 学 越 有意思 也 更 难 了,
+更,gèng,HSK 3,5,夏天比春天更热。,Xiàtiān bǐ chūntiān gèng rè.,Summer is even hotter than spring.,even more,statement,夏天 比 春天 更 热,
+更,gèng,HSK 3,6,跑步让我觉得身体更健康。,Pǎobù ràng wǒ juéde shēntǐ gèng jiànkāng.,Running makes me feel that my body is even healthier.,even more,statement,跑步 让 我 觉得 身体 更 健康,
+更,gèng,HSK 3,7,如果你早一点来，就能看更长时间。,"Rúguǒ nǐ zǎo yìdiǎn lái, jiù néng kàn gèng cháng shíjiān.","If you came a bit earlier, you could watch for an even longer time.",even more,complex,如果 你 早 一点 来 就 能 看 更 长 时间,
+更,gèng,HSK 3,8,这件衣服颜色更好看。,Zhè jiàn yīfu yánsè gèng hǎokàn.,This piece of clothing has an even better-looking color.,even more,statement,这 件 衣服 颜色 更 好看,
+更,gèng,HSK 3,9,我们要对工作更认真才行。,Wǒmen yào duì gōngzuò gèng rènzhēn cái xíng.,We must be even more serious about our work to make it work.,even more,statement,我们 要 对 工作 更 认真 才 行,
+更,gèng,HSK 3,10,多听多说能帮我们学得更快。,Duō tīng duō shuō néng bāng wǒmen xué de gèng kuài.,Listening and speaking more can help us learn even faster.,even more,statement,多 听 多 说 能 帮 我们 学 得 更 快,
+更,gèng,HSK 3,11,下雨天开车要更小心。,Xià yǔ tiān kāichē yào gèng xiǎoxīn.,Driving on rainy days requires being even more careful.,even more,statement,下 雨 天 开车 要 更 小心,
+更,gèng,HSK 3,12,这本书比那本更有意思。,Zhè běn shū bǐ nà běn gèng yǒu yìsi.,This book is even more interesting than that one.,even more,statement,这 本 书 比 那 本 更 有 意思,
+更,gèng,HSK 3,13,只要努力练习，汉语就会更好。,"Zhǐyào nǔlì liànxí, hànyǔ jiù huì gèng hǎo.","As long as you practice hard, your Chinese will get even better.",even more,statement,只要 努力 练习 汉语 就 会 更 好,
+更,gèng,HSK 3,14,只要多练习，汉语就会更好。,"Zhǐyào duō liànxí, hànyǔ jiù huì gèng hǎo.","As long as you practice more, your Chinese will be even better.",even more,complex,只要 多 练习 汉语 就 会 更 好,
+更,gèng,HSK 3,15,只要努力，你就能做得更好。,"Zhǐyào nǔlì, nǐ jiù néng zuò de gèng hǎo.","As long as you work hard, you can do even better.",even more,statement,只要 努力 你 就 能 zuò 得 更 好,out-of-level tokens: zuò

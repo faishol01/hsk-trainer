@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+口,kǒu,HSK 1,1,这个大狗的口很大。,Zhège dà gǒu de kǒu hěn dà.,This big dog's mouth is very big.,mouth,statement,这个 大 狗 的 口 很 大,
+口,kǒu,HSK 1,2,弟弟的口里有一块面包。,Dìdi de kǒu lǐ yǒu yī kuài miànbāo.,There is a piece of bread in younger brother's mouth.,mouth,statement,弟弟 的 口 里 有 一 块 面包,
+口,kǒu,HSK 1,3,你的口怎么了？,Nǐ de kǒu zěnme le?,What happened to your mouth?,mouth,question,你 的 口 怎么 了,
+口,kǒu,HSK 1,4,医生看了一下他的口。,Yīshēng kàn le yīxià tā de kǒu.,The doctor took a look at his mouth.,mouth,statement,医生 看 了 一下 他 的 口,
+口,kǒu,HSK 1,5,猫的口里有一点东西。,Māo de kǒu lǐ yǒu yīdiǎn dōngxī.,There is a little something in the cat's mouth.,mouth,statement,猫 的 口 里 有 一点儿 东西,
+口,kǒu,HSK 1,6,那个孩子的口很小。,Nàge háizi de kǒu hěn xiǎo.,That child's mouth is very small.,mouth,statement,那个 孩子 的 口 很 小,
+口,kǒu,HSK 1,7,狗的口里是什么？,Gǒu de kǒu lǐ shì shénme?,What is in the dog's mouth?,mouth,question,狗 的 口 里 是 什么,
+口,kǒu,HSK 1,8,医生看了看他的口。,Yīshēng kànle kàn tā de kǒu.,The doctor took a look at his mouth.,mouth,statement,医生 看 了 看 他 的 口,
+口,kǒu,HSK 1,9,那个男生的口很大。,Nàge nánshēng de kǒu hěn dà.,That male student's mouth is very big.,mouth,statement,那个 男 学生 的 口 很 大,
+口,kǒu,HSK 1,10,她的口有一点冷。,Tā de kǒu yǒu yīdiǎn lěng.,Her mouth feels a little cold.,mouth,statement,她 的 口 有 一点儿 冷,
+口,kǒu,HSK 1,11,小朋友的口真漂亮。,Xiǎopéngyǒu de kǒu zhēn piàoliang.,The child's mouth is really pretty.,mouth,statement,小朋友 的 口 真 漂亮,
+口,kǒu,HSK 1,12,爸爸的口里有水。,Bàba de kǒu lǐ yǒu shuǐ.,There is water in Dad's mouth.,mouth,statement,爸爸 的 口 里 有 水,
+口,kǒu,HSK 1,13,他的口里有些什么呢？,Tā de kǒu lǐ yǒu xiē shénme ne?,What is in his mouth?,mouth,question,他 的 口 里 有 些 什么 呢,
+口,kǒu,HSK 1,14,他的口里有很多水。,Tā de kǒu lǐ yǒu hěnduō shuǐ.,There is a lot of water in his mouth.,mouth,statement,他 的 口 里 有 很多 水,out-of-level tokens: 很多
+口,kǒu,HSK 1,15,小猫的口非常小。,Xiǎomāo de kǒu fēicháng xiǎo.,The kitten's mouth is extremely small.,mouth,statement,小猫 的 口 非常 小,out-of-level tokens: 小猫

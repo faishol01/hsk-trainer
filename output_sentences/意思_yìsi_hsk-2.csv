@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+意思,yìsi,HSK 2,1,这个词是什么意思？,Zhè gè cí shì shénme yìsi?,What does this word mean?,meaning,question,这 个 词 是 什么 意思,
+意思,yìsi,HSK 2,2,请告诉我这个汉字的意思。,Qǐng gàosù wǒ zhè gè hànzì de yìsi.,Please tell me the meaning of this Chinese character.,meaning,statement,请 告诉 我 这 个 汉字 的 意思,
+意思,yìsi,HSK 2,3,中文的名字都有好意思吗？,Zhōngwén de míngzi dōu yǒu hǎo yìsi ma?,Do all Chinese names have good meanings?,meaning,question,中文 的 名字 都 有 好 意思 吗,
+意思,yìsi,HSK 2,4,你知道那个词的意思吗？,Nǐ zhīdào nà gè cí de yìsi ma?,Do you know the meaning of that word?,meaning,question,你 知道 那 个 词 的 意思 吗,
+意思,yìsi,HSK 2,5,这本书里面有很多新意思。,Zhè běn shū lǐmiàn yǒu hěn duō xīn yìsi.,There are many new ideas inside this book.,idea,statement,这 本 书 里面 有 很 多 新 意思,
+意思,yìsi,HSK 2,6,他有一个好意思想告诉大家。,Tā yǒu yí gè hǎo yìsi xiǎng gàosù dàjiā.,He has a good idea he wants to tell everyone.,idea,statement,他 有 一 个 好 意思 想 告诉 大家,
+意思,yìsi,HSK 2,7,学习汉语能懂很多新意思。,Xuéxí hànyǔ néng dǒng hěn duō xīn yìsi.,Learning Chinese can help you understand many new ideas.,idea,statement,学习 汉语 能 懂 很 多 新 意思,
+意思,yìsi,HSK 2,8,你想说的是什么意思呢？,Nǐ xiǎng shuō de shì shénme yìsi ne?,What is the meaning of what you want to say?,meaning,question,你 想 说 的 是 什么 意思 呢,
+意思,yìsi,HSK 2,9,我有一个新意思想告诉大家。,Wǒ yǒu yí gè xīn yìsi xiǎng gàosù dàjiā.,I have a new idea I want to tell everyone.,idea,statement,我 有 一 个 新 意思 想 告诉 大家,
+意思,yìsi,HSK 2,10,老师，请问这个词是什么意思？,"Lǎoshī, qǐngwèn zhège cí shì shénme yìsi?","Teacher, may I ask what this word means?",meaning,question,老师 请问 这个 词 是 什么 意思,
+意思,yìsi,HSK 2,11,汉字的名字都有好意思吗？,Hànzì de míngzì dōu yǒu hǎo yìsi ma?,Do Chinese names all have good meanings?,meaning,question,汉字 的 名字 都 有 好 意思 吗,
+意思,yìsi,HSK 2,12,我不懂这句话的意思。,Wǒ bù dǒng zhè jù huà de yìsi.,I don't understand the meaning of this sentence.,meaning,negation,我 不 懂 这 句 话 的 意思,"out-of-level tokens: 句, 话"
+意思,yìsi,HSK 2,13,老师，请问这句话是什么意思？,"Lǎoshī, qǐngwèn zhè jù huà shì shénme yìsi?","Teacher, may I ask what this sentence means?",meaning,question,老师 请问 这 句 话 是 什么 意思,"out-of-level tokens: 句, 话"
+意思,yìsi,HSK 2,14,妈妈说的话我明白意思。,Māma shuō de huà wǒ míngbái yìsi.,I understand the meaning of what mom said.,meaning,statement,妈妈 说 的 话 我 明白 意思,"out-of-level tokens: 话, 明白"
+意思,yìsi,HSK 2,15,老师教我们写字的深意思。,Lǎoshī jiāo wǒmen xiězì de shēn yìsi.,The teacher teaches us the deep meaning of writing characters.,meaning,statement,老师 教 我们 写字 的 深 意思,"out-of-level tokens: 写字, 深"

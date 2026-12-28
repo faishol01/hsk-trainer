@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+出去,chūqù,HSK 2,1,外面很热，别出去了。,"Wàimiàn hěn rè, bié chūqù le.","It's very hot outside, don't go out.",to go out,negation,外面 很 热 别 出去 了,
+出去,chūqù,HSK 2,2,我想和朋友一起出去玩。,Wǒ xiǎng hé péngyǒu yìqǐ chūqù wán.,I want to go out and play with friends.,to go out,statement,我 想 和 朋友 一起 出去 玩,
+出去,chūqù,HSK 2,3,老师让大家现在出去一下。,Lǎoshī ràng dàjiā xiànzài chūqù yíxià.,The teacher asked everyone to go out for a moment.,to go out,statement,老师 让 大家 现在 出去 一下,
+出去,chūqù,HSK 2,4,今天晚上我们出去走走吧。,Jīntiān wǎnshang wǒmen chūqù zǒu zǒu ba.,Let's go out for a walk this evening.,to go out,suggestion,今天 晚上 我们 出去 走 走 吧,
+出去,chūqù,HSK 2,5,弟弟拿着书包跑出去了。,Dìdi ná zhe shūbāo pǎo chūqù le.,Younger brother ran out holding his schoolbag.,to leave,statement,弟弟 拿 着 书包 跑 出去 了,
+出去,chūqù,HSK 2,6,你下午想不想出去买东西？,Nǐ xiàwǔ xiǎng bù xiǎng chūqù mǎi dōngxi?,Do you want to go out shopping this afternoon?,to go out,question,你 下午 想 不 想 出去 买 东西,
+出去,chūqù,HSK 2,7,天气这么好，我们出去吧。,"Tiānqì zhème hǎo, wǒmen chūqù ba.","The weather is so good, let's go out.",to go out,suggestion,天气 这么 好 我们 出去 吧,
+出去,chūqù,HSK 2,8,飞机很快就要飞出去了。,Fēijī hěn kuài jiù yào fēi chūqù le.,The plane is going to fly out very soon.,to leave,statement,飞机 很 快 就 要 飞 出去 了,
+出去,chūqù,HSK 2,9,外面天气很好，我们出去走走吧。,"Wàimiàn tiānqì hěn hǎo, wǒmen chūqù zǒu zǒu ba.","The weather outside is very good, let's go out for a walk.",to go out,suggestion,外面 天气 很 好 我们 出去 走 走 吧,
+出去,chūqù,HSK 2,10,弟弟拿着书包高兴地跑出去了。,Dìdi ná zhe shūbāo gāoxìng de pǎo chūqù le.,Younger brother happily ran out holding his schoolbag.,to leave,statement,弟弟 拿 着 书包 高兴 地 跑 出去 了,
+出去,chūqù,HSK 2,11,老师让大家现在到外面去。,Lǎoshī ràng dàjiā xiànzài dào wàimiàn qù.,The teacher asked everyone to go outside now.,to go out,statement,老师 让 大家 现在 到 外面 去,
+出去,chūqù,HSK 2,12,我和朋友一起出去吃晚饭。,Wǒ hé péngyou yìqǐ chūqù chī wǎnfàn.,I went out with a friend to eat dinner.,to go out,statement,我 和 朋友 一起 出去 吃 晚饭,
+出去,chūqù,HSK 2,13,外面天气很好，我们出去走走。,"Wàimiàn tiānqì hěn hǎo, wǒmen chūqù zǒu zǒu.","The weather outside is great, let's go out for a walk.",to go out,suggestion,外面 天气 很 好 我们 出去 走 走,
+出去,chūqù,HSK 2,14,你今天晚上想不想出去吃晚饭？,Nǐ jīntiān wǎnshang xiǎng bu xiǎng chūqù chī wǎnfàn?,Do you want to go out for dinner tonight?,to go out,question,你 今天 晚上 想 不 想 出去 吃 晚饭,
+出去,chūqù,HSK 2,15,你为什么要出去吃饭呢？,Nǐ wèishénme yào chūqù chīfàn ne?,Why do you want to go out to eat?,to go out,question,你 为什么 要 出去 吃饭 呢,out-of-level tokens: 吃饭

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+做,zuò,HSK 1,1,爸爸今天不做午饭。,Bàba jīntiān bù zuò wǔfàn.,Dad is not making lunch today.,to make,negation,爸爸 今天 不 做 午饭,
+做,zuò,HSK 1,2,你会做中国菜吗？,Nǐ huì zuò Zhōngguó cài ma?,Can you make Chinese dishes?,to make,question,你 会 做 中国 菜 吗,
+做,zuò,HSK 1,3,你在做什么呢？,Nǐ zài zuò shénme ne?,What are you doing?,to do,question,你 在 做 什么 呢,
+做,zuò,HSK 1,4,这件衣服是谁做的？,Zhè jiàn yīfu shì shéi zuò de?,Who made this piece of clothing?,to make,question,这 件 衣服 是 谁 做 的,
+做,zuò,HSK 1,5,老师在学校里工作。,Lǎoshī zài xuéxiào lǐ gōngzuò.,The teacher works in the school.,to do,statement,老师 在 学校 里 工作,
+做,zuò,HSK 1,6,商店里不做这个。,Shūndiàn lǐ bù zuò zhège.,The store doesn't make this.,to make,negation,商店 里 不 做 这个,
+做,zuò,HSK 1,7,你在公司做什么？,Nǐ zài gōngsī zuò shénme?,What do you do at the company?,to do,question,你 在 公司 做 什么,
+做,zuò,HSK 1,8,你会做中国茶吗？,Nǐ huì zuò zhōngguó chá ma?,Can you make Chinese tea?,to make,question,你 会 做 中国 茶 吗,
+做,zuò,HSK 1,9,老师叫我们做什么？,Lǎoshī jiào wǒmen zuò shénme?,What did the teacher ask us to do?,to do,question,老师 叫 我们 做 什么,
+做,zuò,HSK 1,10,你在公司做什么工作？,Nǐ zài gōngsī zuò shénme gōngzuò?,What work do you do at the company?,to do,question,你 在 公司 做 什么 工作,
+做,zuò,HSK 1,11,哥哥今天不做晚饭。,Gēge jīntiān bú zuò wǎnfàn.,Older brother is not making dinner today.,to make,negation,哥哥 今天 不 做 晚饭,
+做,zuò,HSK 1,12,妈妈在厨房做晚饭。,Māma zài chúfáng zuò wǎnfàn.,Mom is making dinner in the kitchen.,to make,statement,妈妈 在 厨房 做 晚饭,out-of-level tokens: 厨房
+做,zuò,HSK 1,13,姐姐在家里做饭。,Jiějie zài jiālǐ zuò fàn.,Older sister is cooking at home.,to do,statement,姐姐 在 家里 做 饭,out-of-level tokens: 家里
+做,zuò,HSK 1,14,学生们在做练习。,Xuéshēngmen zài zuò liànxí.,The students are doing exercises.,to do,statement,学生们 在 做 练习,"out-of-level tokens: 学生们, 练习"
+做,zuò,HSK 1,15,我有很多事情要做。,Wǒ yǒu hěnduō shìqíng yào zuò.,I have a lot of things to do.,to do,statement,我 有 很多 事情 要 做,"out-of-level tokens: 很多, 事情"

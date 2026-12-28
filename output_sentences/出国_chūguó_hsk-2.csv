@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+出国,chūguó,HSK 2,1,他今年想出国看一看。,Tā jīnnián xiǎng chūguó kàn yí kàn.,He wants to go abroad to take a look this year.,to go abroad,statement,他 今年 想 出国 看 一 看,
+出国,chūguó,HSK 2,2,姐姐明天就要出国了。,Jiějie míngtiān jiù yào chūguó le.,Older sister is going abroad tomorrow.,to go abroad,statement,姐姐 明天 就 要 出国 了,
+出国,chūguó,HSK 2,3,你什么时候去出国？,Nǐ shénme shíhou qù chūguó?,When are you going abroad?,to go abroad,question,你 什么 时候 去 出国,
+出国,chūguó,HSK 2,4,妈妈不想让我出国。,Māma bù xiǎng ràng wǒ chūguó.,Mom doesn't want to let me go abroad.,to go abroad,negation,妈妈 不 想 让 我 出国,
+出国,chūguó,HSK 2,5,我和朋友一起出国。,Wǒ hé péngyou yìqǐ chūguó.,I am going abroad together with my friend.,to go abroad,statement,我 和 朋友 一起 出国,
+出国,chūguó,HSK 2,6,他坐飞机出国了。,Tā zuò fēijī chūguó le.,He went abroad by airplane.,to go abroad,statement,他 坐 飞机 出国 了,
+出国,chūguó,HSK 2,7,你喜欢出国旅游吗？,Nǐ xǐhuan chūguó lǚyóu ma?,Do you like traveling abroad?,to go abroad,question,你 喜欢 出国 旅游 吗,
+出国,chūguó,HSK 2,8,这是他第一次出国。,Zhè shì tā dì yī cì chūguó.,This is his first time going abroad.,to go abroad,statement,这 是 他 第 一 次 出国,
+出国,chūguó,HSK 2,9,老师希望我去出国。,Lǎoshī xīwàng wǒ qù chūguó.,The teacher hopes I can go abroad.,to go abroad,statement,老师 希望 我 去 出国,
+出国,chūguó,HSK 2,10,你为什么想出国？,Nǐ wèishénme xiǎng chūguó?,Why do you want to go abroad?,to go abroad,question,你 为什么 想 出国,
+出国,chūguó,HSK 2,11,虽然很远，但是他还是出国了。,"Suīrán hěn yuǎn, dànshì tā háishi chūguó le.","Although it is very far, he still went abroad.",to go abroad,complex,虽然 很 远 但是 他 还是 出国 了,
+出国,chūguó,HSK 2,12,我明年打算出国旅游。,Wǒ míngnián dǎsuàn chūguó lǚyóu.,I plan to go abroad for travel next year.,to go abroad,statement,我 明年 打算 出国 旅游,out-of-level tokens: 打算
+出国,chūguó,HSK 2,13,哥哥准备去外国留学。,Gēge zhǔnbèi qù wàiguó liúxué.,My older brother is preparing to study abroad.,to go abroad,statement,哥哥 准备 去 外国 留学,out-of-level tokens: 留学
+出国,chūguó,HSK 2,14,他们全家都出国了。,Tāmen quánjiā dōu chūguó le.,Their whole family has gone abroad.,to go abroad,statement,他们 全 家 都 出国 了,out-of-level tokens: 全
+出国,chūguó,HSK 2,15,弟弟还小，不能出国。,"Dìdi hái xiǎo, bù néng chūguó.",Younger brother is still small and cannot go abroad.,to go abroad,complex,弟弟 还 小 不能 出国,out-of-level tokens: 不能

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+买,mǎi,HSK 1,1,我要去超市买苹果。,Wǒ yào qù chāo shì mǎi píng guǒ.,I want to go to the supermarket to buy apples.,to buy,statement,我 要 去 超市 买 苹果,
+买,mǎi,HSK 1,2,你想买什么东西？,Nǐ xiǎng mǎi shén me dōng xi?,What things do you want to buy?,to buy,question,你 想 买 什么 东西,
+买,mǎi,HSK 1,3,弟弟不想买那本书。,Dì di bù xiǎng mǎi nà běn shū.,Younger brother doesn't want to buy that book.,to buy,negation,弟弟 不 想 买 那 本 书,
+买,mǎi,HSK 1,4,哥哥去书店买汉语书。,Gē ge qù shū diàn mǎi hàn yǔ shū.,Older brother goes to the bookstore to buy Chinese books.,to buy,statement,哥哥 去 书店 买 汉语 书,
+买,mǎi,HSK 1,5,你在哪儿买的手机？,Nǐ zài nǎ r mǎi de shǒu jī?,Where did you buy the mobile phone?,to buy,question,你 在 哪儿 买 的 手机,
+买,mǎi,HSK 1,6,妹妹买了一件漂亮衣服。,Mèi mei mǎi le yí jiàn piào liang yī fu.,Younger sister bought a pretty piece of clothing.,to purchase,statement,妹妹 买 了 一 件 漂亮 衣服,
+买,mǎi,HSK 1,7,老师喜欢买中国茶。,Lǎo shī xǐ huan mǎi zhōng guó chá.,The teacher likes to buy Chinese tea.,to buy,statement,老师 喜欢 买 中国 茶,
+买,mǎi,HSK 1,8,今天下午我去买水。,Jīn tiān xià wǔ wǒ qù mǎi shuǐ.,This afternoon I am going to buy water.,to buy,statement,今天 下午 我 去 买 水,
+买,mǎi,HSK 1,9,那个杯子太贵了，我不买。,"Nà ge bēi zi tài guì le, wǒ bù mǎi.","That cup is too expensive, I am not buying it.",to buy,negation,那个 杯子 太 贵 了 我 不 买,
+买,mǎi,HSK 1,10,你今天买菜了吗？,Nǐ jīn tiān mǎi cài le ma?,Did you buy groceries today?,to purchase,question,你 今天 买 菜 了 吗,
+买,mǎi,HSK 1,11,我们去商店买牛奶。,Wǒ men qù shāng diàn mǎi niú nǎi.,Let's go to the shop to buy milk.,to buy,statement,我们 去 商店 买 牛奶,
+买,mǎi,HSK 1,12,妈妈今天下午买了很多菜。,Māma jīntiān xiàwǔ mǎile hěn duō cài.,Mom bought a lot of groceries this afternoon.,to purchase,statement,妈妈 今天 下午 买 了 很 多 菜,
+买,mǎi,HSK 1,13,你在哪儿买的新电脑？,Nǐ zài nǎr mǎi de xīn diànnǎo?,Where did you buy your new computer?,to buy,question,你 在 哪儿 买 的 新 电脑,
+买,mǎi,HSK 1,14,妈妈今天买了很多菜。,Mā ma jīn tiān mǎi le hěn duō cài.,Mom bought a lot of groceries today.,to purchase,statement,妈妈 今天 买 了 很多 菜,out-of-level tokens: 很多
+买,mǎi,HSK 1,15,爸爸买了一辆新车。,Bà ba mǎi le yí liàng xīn chē.,Dad bought a new car.,to purchase,statement,爸爸 买 了 一 辆 新 车,out-of-level tokens: 辆

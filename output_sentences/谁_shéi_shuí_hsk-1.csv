@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+谁,shéi/shuí,HSK 1,1,请问，这是谁的包子？,"Qǐngwèn, zhè shì shéi de bāozi?","Excuse me, whose steamed bun is this?",whose,question,请问 ， 这 是 谁 的 包子 ？,
+谁,shéi/shuí,HSK 1,2,老师，这件衣服是谁买的？,"Lǎoshī, zhè jiàn yīfu shì shéi mǎi de?","Teacher, who bought this piece of clothing?",who,question,老师 ， 这 件 衣服 是 谁 买 的 ？,
+谁,shéi/shuí,HSK 1,3,房间里有两个人，他是谁？,"Fángjiān lǐ yǒu liǎng gè rén, tā shì shéi?","There are two people in the room, who is he?",who,question,房间 里 有 两 个 人 ， 他 是 谁 ？,
+谁,shéi/shuí,HSK 1,4,学校里认识你的人是谁？,Xuéxiào lǐ rènshi nǐ de rén shì shéi?,Who is the person at school who knows you?,who,question,学校 里 认识 你 的 人 是 谁 ？,
+谁,shéi/shuí,HSK 1,5,桌子上的手机是谁的？,Zhuōzi shàng de shǒujī shì shéi de?,Whose mobile phone is on the table?,whose,question,桌子 上 的 手机 是 谁 的 ？,
+谁,shéi/shuí,HSK 1,6,中午想吃什么？谁知道？,Zhōngwǔ xiǎng chī shénme? Shéi zhīdào?,What do you want to eat at noon? Who knows?,who,question,中午 想 吃 什么 ？ 谁 知道 ？,
+谁,shéi/shuí,HSK 1,7,明天去医院看病，你和谁去？,"Míngtiān qù yīyuàn kànbìng, nǐ hé shéi qù?","Going to the hospital to see a doctor tomorrow, who are you going with?",who,question,明天 去 医院 看病 ， 你 和 谁 去 ？,
+谁,shéi/shuí,HSK 1,8,这本好看的书是谁的？,Zhè běn hǎokàn de shū shì shéi de?,Whose good-looking book is this?,whose,question,这 本 好看 的 书 是 谁 的,
+谁,shéi/shuí,HSK 1,9,今天晚上谁做饭？,Jīntiān wǎnshang shéi zuò fàn?,Who is cooking dinner tonight?,who,question,今天 晚上 谁 做饭,
+谁,shéi/shuí,HSK 1,10,那只漂亮的猫是谁的？,Nà zhǐ piàoliang de māo shì shéi de?,Whose pretty cat is that?,whose,question,那 只 漂亮 的 猫 是 谁 的,
+谁,shéi/shuí,HSK 1,11,那个吃苹果的人是谁？,Nà ge chī píngguǒ de rén shì shéi?,Who is that person eating an apple?,who,question,那个 吃 苹果 的 人 是 谁,
+谁,shéi/shuí,HSK 1,12,今天下午谁去商店？,Jīntiān xiàwǔ shéi qù shāngdiàn?,Who is going to the store this afternoon?,who,question,今天 下午 谁 去 商店,
+谁,shéi/shuí,HSK 1,13,那个坐在桌子旁边的人是谁？,Nàge zuò zài zhuōzi pángbiān de rén shì shéi?,Who is that person sitting next to the table?,who,question,那个 坐 在 桌子 旁边 的 人 是 谁 ？,out-of-level tokens: 旁边
+谁,shéi/shuí,HSK 1,14,你今天晚上想和谁一起吃饭？,Nǐ jīntiān wǎnshang xiǎng hé shéi yìqǐ chī fàn?,Who would you like to have dinner with tonight?,who,question,你 今天 晚上 想 和 谁 一起 吃 饭 ？,out-of-level tokens: 一起
+谁,shéi/shuí,HSK 1,15,这本好看的书到底是谁的？,Zhè běn hǎokàn de shū dàodǐ shì shéi de?,"Whose good book is this, after all?",whose,question,这 本 好看 的 书 到底 是 谁 的 ？,out-of-level tokens: 到底

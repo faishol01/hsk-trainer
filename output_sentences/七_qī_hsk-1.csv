@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+七,qī,HSK 1,1,我买了一本七块钱的书。,Wǒ mǎi le yì běn qī kuài qián de shū.,I bought a book for seven yuan.,seven,statement,我 买 了 一 本 七 块 钱 的 书,
+七,qī,HSK 1,2,房间里有七个人。,Fángjiān lǐ yǒu qī gè rén.,There are seven people in the room.,seven,statement,房间 里 有 七 个 人,
+七,qī,HSK 1,3,今天是七月七日。,Jīntiān shì qī yuè qī rì.,Today is July seventh.,seven,statement,今天 是 七 月 七 日,
+七,qī,HSK 1,4,桌子上有七个杯子。,Zhuōzi shàng yǒu qī gè bēizi.,There are seven cups on the table.,seven,statement,桌子 上 有 七 个 杯子,
+七,qī,HSK 1,5,他今年七岁了。,Tā jīnnián qī suì le.,He is seven years old this year.,seven,statement,他 今年 七 岁 了,
+七,qī,HSK 1,6,妈妈买了七个苹果。,Māma mǎi le qī gè píngguǒ.,Mom bought seven apples.,seven,statement,妈妈 买 了 七 个 苹果,
+七,qī,HSK 1,7,星期七是不对的，星期日是对的。,"Xīngqī qī shì bú duì de, xīngqī rì shì duì de.","Xingqi-qi is wrong, Xingqi-ri is correct.",seven,statement,星期 七 是 不 对 的 星期 日 是 对 的,
+七,qī,HSK 1,8,学校里有七个商店。,Xuéxiào lǐ yǒu qī gè shāngdiàn.,There are seven shops in the school.,seven,statement,学校 里 有 七 个 商店,
+七,qī,HSK 1,9,我有七个好朋友。,Wǒ yǒu qī gè hǎo péngyǒu.,I have seven good friends.,seven,statement,我 有 七 个 好 朋友,
+七,qī,HSK 1,10,他写了七个汉字。,Tā xiě le qī gè hànzì.,He wrote seven Chinese characters.,seven,statement,他 写 了 七 个 汉字,
+七,qī,HSK 1,11,椅子上有七只小狗。,Yǐzi shàng yǒu qī zhī xiǎo gǒu.,There are seven puppies on the chair.,seven,statement,椅子 上 有 七 只 小 狗,
+七,qī,HSK 1,12,这件衣服七十块钱。,Zhè jiàn yīfú qīshí kuài qián.,This piece of clothing costs seventy yuan.,seven,statement,这 件 衣服 七十 块 钱,
+七,qī,HSK 1,13,明天是七月六日。,Míngtiān shì qī yuè liù rì.,Tomorrow is July sixth.,seven,statement,明天 是 七 月 六 日,
+七,qī,HSK 1,14,现在是七点半。,Xiànzài shì qī diǎn bàn.,Now it is seven thirty.,seven,statement,现在 是 七 点 半,
+七,qī,HSK 1,15,现在是七点钟。,Xiànzài shì qī diǎn zhōng.,It is seven o'clock now.,seven,statement,现在 是 七 点 钟,out-of-level tokens: 钟

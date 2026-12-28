@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+可以,kěyǐ,HSK 1,1,我可以去你的房间吗？,Wǒ kěyǐ qù nǐ de fángjiān ma?,May I go to your room?,can; may,question,我 可以 去 你 的 房间 吗,
+可以,kěyǐ,HSK 1,2,这件衣服你可以穿。,Zhè jiàn yīfú nǐ kěyǐ chuān.,You can wear this piece of clothing.,can; may,statement,这 件 衣服 你 可以 穿,
+可以,kěyǐ,HSK 1,3,这里不可以吃东西。,Zhèlǐ bù kěyǐ chī dōngxī.,You cannot eat things here.,can; may,negation,这里 不 可以 吃 东西,
+可以,kěyǐ,HSK 1,4,明天下午我可以去学校。,Míngtiān xiàwǔ wǒ kěyǐ qù xuéxiào.,I can go to school tomorrow afternoon.,can; may,statement,明天 下午 我 可以 去 学校,
+可以,kěyǐ,HSK 1,5,那本书你可以看一看。,Nà běn shū nǐ kěyǐ kàn yí kàn.,You can take a look at that book.,can; may,statement,那 本 书 你 可以 看 一 看,
+可以,kěyǐ,HSK 1,6,今天天气很好，我们可以去。,"Jīntiān tiānqì hěn hǎo, wǒmen kěyǐ qù.","Today the weather is very good, we can go.",can; may,statement,今天 天气 很 好 我们 可以 去,
+可以,kěyǐ,HSK 1,7,这个汉字你可以写吗？,Zhè gè hànzì nǐ kěyǐ xiě ma?,Can you write this Chinese character?,can; may,question,这个 汉字 你 可以 写 吗,
+可以,kěyǐ,HSK 1,8,妈妈，我可以吃苹果吗？,"Māma, wǒ kěyǐ chī píngguǒ ma?","Mom, may I eat an apple?",can; may,question,妈妈 我 可以 吃 苹果 吗,
+可以,kěyǐ,HSK 1,9,你买的苹果可以吃吗？,Nǐ mǎi de píngguǒ kěyǐ chī ma?,Can the apples you bought be eaten?,can; may,question,你 买 的 苹果 可以 吃 吗,
+可以,kěyǐ,HSK 1,10,请问我可以在这里喝水吗？,Qǐngwèn wǒ kěyǐ zài zhèlǐ hē shuǐ ma?,"Excuse me, may I drink water here?",can; may,question,请问 我 可以 在 这里 喝 水 吗,
+可以,kěyǐ,HSK 1,11,你会写这个汉字吗？我觉得可以。,Nǐ huì xiě zhè gè hànzì ma? Wǒ juéde kěyǐ.,Can you write this Chinese character? I think you can.,can; may,statement,你 会 写 这 个 汉字 吗 我 觉得 可以,
+可以,kěyǐ,HSK 1,12,桌子上的水果你可以吃。,Zhuōzi shàng de shuǐguǒ nǐ kěyǐ chī.,You may eat the fruit on the table.,can; may,statement,桌子 上 的 水果 你 可以 吃,
+可以,kěyǐ,HSK 1,13,桌子上的苹果你可以吃。,Zhuōzi shàng de píngguǒ nǐ kěyǐ chī.,You may eat the apples on the table.,can; may,statement,桌子 上 的 苹果 你 可以 吃,
+可以,kěyǐ,HSK 1,14,现在你可以跟我回家。,Xiànzài nǐ kěyǐ gēn wǒ huí jiā.,Now you can go home with me.,can; may,statement,现在 你 可以 跟 我 回 家,out-of-level tokens: 跟
+可以,kěyǐ,HSK 1,15,请问我可以用一下手机吗？,Qǐngwèn wǒ kěyǐ yòng yíxià shǒujī ma?,May I use the cell phone for a moment?,can; may,question,请问 我 可以 用 一下 手机 吗,out-of-level tokens: 用

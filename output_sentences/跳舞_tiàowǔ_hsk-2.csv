@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+跳舞,tiàowǔ,HSK 2,1,你看，他们在前面跳舞呢。,"Nǐ kàn, tāmen zài qiánmiàn tiàowǔ ne.","Look, they are dancing in the front.",to dance,statement,你 看 他们 在 前面 跳舞 呢,
+跳舞,tiàowǔ,HSK 2,2,学跳舞是一件很有意思的事。,Xué tiàowǔ shì yí jiàn hěn yǒu yìsi de shì.,Learning to dance is a very interesting thing.,to dance,statement,学 跳舞 是 一 件 很 有意思 的 事,
+跳舞,tiàowǔ,HSK 2,3,你想不想学跳舞？我教你。,Nǐ xiǎng bù xiǎng xué tiàowǔ? Wǒ jiāo nǐ.,Do you want to learn to dance? I'll teach you.,to dance,question,你 想 不 想 学 跳舞 我 教 你,
+跳舞,tiàowǔ,HSK 2,4,星期天晚上我们一起去跳舞吧。,Xīngqītiān wǎnshang wǒmen yīqǐ qù tiàowǔ ba.,Let's go dancing together on Sunday night.,to dance,suggestion,星期天 晚上 我们 一起 去 跳舞 吧,
+跳舞,tiàowǔ,HSK 2,5,你什么时候开始学跳舞的？,Nǐ shénme shíhou kāishǐ xué tiàowǔ de?,When did you start learning to dance?,to dance,question,你 什么 时候 开始 学 跳舞 的,
+跳舞,tiàowǔ,HSK 2,6,今天太累了，我不想去跳舞。,"Jīntiān tài lèi le, wǒ bù xiǎng qù tiàowǔ.","Today is too tiring, I don't want to go dancing.",to dance,negation,今天 太 累 了 我 不 想 去 跳舞,
+跳舞,tiàowǔ,HSK 2,7,她们在学校里快乐地跳舞呢。,Tāmen zài xuéxiào lǐ kuàilè de tiàowǔ ne.,They are happily dancing at school.,to dance,statement,她们 在 学校 里 快乐 地 跳舞 呢,
+跳舞,tiàowǔ,HSK 2,8,晚上我们一起去跳舞吧。,Wǎnshang wǒmen yīqǐ qù tiàowǔ ba.,Let's go dancing together tonight.,to dance,suggestion,晚上 我们 一起 去 跳舞 吧,
+跳舞,tiàowǔ,HSK 2,9,妹妹每天下午都在跳舞。,Mèimei měitiān xiàwǔ dōu zài tiàowǔ.,Younger sister is dancing every afternoon.,to dance,statement,妹妹 每 天 下午 都 在 跳舞,
+跳舞,tiàowǔ,HSK 2,10,你是什么时候开始跳舞的？,Nǐ shì shénme shíhou kāishǐ tiàowǔ de?,When did you start dancing?,to dance,question,你 是 什么 时候 开始 跳舞 的,
+跳舞,tiàowǔ,HSK 2,11,她们在房间里快乐地跳舞。,Tāmen zài fángjiān lǐ kuàilè de tiàowǔ.,They are dancing happily in the room.,to dance,statement,她们 在 房间 里 快乐 地 跳舞,
+跳舞,tiàowǔ,HSK 2,12,我妹妹非常喜欢唱歌和跳舞。,Wǒ mèimei fēicháng xǐhuan chànggē hé tiàowǔ.,My younger sister likes singing and dancing very much.,to dance,statement,我 妹妹 非常 喜欢 唱歌 和 跳舞,out-of-level tokens: 唱歌
+跳舞,tiàowǔ,HSK 2,13,你会跳这种中国舞吗？,Nǐ huì tiào zhè zhǒng zhōngguó wǔ ma?,Can you dance this kind of Chinese dance?,to dance,question,你 会 跳 这 种 中国 舞 吗,"out-of-level tokens: 跳, 种, 舞"
+跳舞,tiàowǔ,HSK 2,14,晚会上大家一起快乐地跳舞。,Wǎnhuì shàng dàjiā yìqǐ kuàilè de tiàowǔ.,Everyone happily danced together at the party.,to dance,statement,晚会 上 大家 一起 快乐 地 跳舞,out-of-level tokens: 晚会
+跳舞,tiàowǔ,HSK 2,15,奶奶每天晚上去外面跳舞。,Nǎinai měitiān wǎnshang qù wàimiàn tiàowǔ.,Grandma goes outside to dance every evening.,to dance,statement,奶奶 每天 晚上 去 外面 跳舞,out-of-level tokens: 每天

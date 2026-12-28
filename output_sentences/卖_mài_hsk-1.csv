@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+卖,mài,HSK 1,1,那家商店卖苹果吗？,Nà jiā shāng diàn mài píng guǒ ma?,Does that shop sell apples?,to sell,question,那 家 商店 卖 苹果 吗,
+卖,mài,HSK 1,2,那个饭店卖好吃的包子。,Nà ge fàn diàn mài hǎo chī de bāo zi.,That restaurant sells delicious steamed buns.,to sell,statement,那个 饭店 卖 好吃 的 包子,
+卖,mài,HSK 1,3,中国商店今天卖水果吗？,Zhōng guó shāng diàn jīn tiān mài shuǐ guǒ ma?,Do Chinese shops sell fruit today?,to sell,question,中国 商店 今天 卖 水果 吗,
+卖,mài,HSK 1,4,他们在这儿卖手机。,Tā men zài zhè r mài shǒu jī.,They sell mobile phones here.,to sell,statement,他们 在 这儿 卖 手机,
+卖,mài,HSK 1,5,哥哥的电脑不卖。,Gē ge de diàn nǎo bú mài.,Older brother's computer is not for sale.,to sell,negation,哥哥 的 电脑 不 卖,
+卖,mài,HSK 1,6,这件新衣服卖五十块。,Zhè jiàn xīn yī fu mài wǔ shí kuài.,This new piece of clothing sells for fifty yuan.,to sell,statement,这 件 新 衣服 卖 五十 块,
+卖,mài,HSK 1,7,你在哪儿买书，谁卖给你？,"Nǐ zài nǎr mǎi shū, shéi mài gěi nǐ?","Where do you buy books, and who sells them to you?",to sell,question,你 在 哪儿 买 书 谁 卖 给 你,
+卖,mài,HSK 1,8,那个饭店卖好吃的饺子吗？,Nàge fàndiàn mài hǎochī de jiǎozi ma?,Does that restaurant sell delicious dumplings?,to sell,question,那个 饭店 卖 好吃 的 饺子 吗,
+卖,mài,HSK 1,9,今天外面有很多人卖苹果。,Jīntiān wàimiàn yǒu hěn duō rén mài píngguǒ.,Today there are many people selling apples outside.,to sell,statement,今天 外边 有 很 多 人 卖 苹果,
+卖,mài,HSK 1,10,那家商店卖漂亮的衣服。,Nà jiā shāngdiàn mài piàoliang de yīfu.,That store sells beautiful clothes.,to sell,statement,那 家 商店 卖 漂亮 的 衣服,
+卖,mài,HSK 1,11,中国朋友在这儿卖手机。,Zhōngguó péngyǒu zài zhèr mài shǒujī.,Chinese friends sell mobile phones here.,to sell,statement,中国 朋友 在 这儿 卖 手机,
+卖,mài,HSK 1,12,哥哥的手机很贵，他不想卖。,"Gēge de shǒujī hěn guì, tā bù xiǎng mài.",Older brother's phone is very expensive; he does not want to sell it.,to sell,statement,哥哥 的 手机 很 贵 他 不 想 卖,
+卖,mài,HSK 1,13,学校旁边的店卖面条儿吗？,Xuéxiào pángbiān de diàn mài miàntiáor ma?,Does the shop beside the school sell noodles?,to sell,question,学校 边 的 店 卖 面条儿 吗,
+卖,mài,HSK 1,14,这家书店卖很多汉语书。,Zhè jiā shū diàn mài hěn duō hàn yǔ shū.,This bookstore sells many Chinese books.,to sell,statement,这 家 书店 卖 很多 汉语 书,out-of-level tokens: 很多
+卖,mài,HSK 1,15,妈妈去超市卖旧衣服吗？,Mā ma qù chāo shì mài jiù yī fu ma?,Is Mom going to the supermarket to sell old clothes?,to sell,question,妈妈 去 超市 卖 旧 衣服 吗,out-of-level tokens: 旧

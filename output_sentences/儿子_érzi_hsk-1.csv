@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+儿子,érzi,HSK 1,1,这是我的大儿子。,Zhè shì wǒ de dà érzi.,This is my eldest son.,son,statement,这 是 我 的 大 儿子,
+儿子,érzi,HSK 1,2,我儿子喜欢吃苹果。,Wǒ érzi xǐhuan chī píngguǒ.,My son likes to eat apples.,son,statement,我 儿子 喜欢 吃 苹果,
+儿子,érzi,HSK 1,3,你的儿子几岁了？,Nǐ de érzi jǐ suì le?,How old is your son?,son,question,你 的 儿子 几 岁 了,
+儿子,érzi,HSK 1,4,我儿子今天很高兴。,Wǒ érzi jītiān hěn gāoxìng.,My son is very happy today.,son,statement,我 儿子 今天 很 高兴,
+儿子,érzi,HSK 1,5,我儿子会说汉语。,Wǒ érzi huì shuō Hànyǔ.,My son can speak Chinese.,son,statement,我 儿子 会 说 汉语,
+儿子,érzi,HSK 1,6,妈妈和儿子在买东西。,Māma hé érzi zài mǎi dōngxi.,Mom and son are buying things.,son,statement,妈妈 和 儿子 在 买 东西,
+儿子,érzi,HSK 1,7,我儿子不吃米饭。,Wǒ érzi bù chī mǐfàn.,My son does not eat rice.,son,negation,我 儿子 不 吃 米饭,
+儿子,érzi,HSK 1,8,这是我儿子写的字。,Zhè shì wǒ érzi xiě de zì.,This is the handwriting written by my son.,son,statement,这 是 我 儿子 写 的 字,
+儿子,érzi,HSK 1,9,你儿子在哪儿工作？,Nǐ érzi zài nǎr gōngzuò?,Where does your son work?,son,question,你 儿子 在 哪儿 工作,
+儿子,érzi,HSK 1,10,我儿子在看电视。,Wǒ érzi zài kàn diànshì.,My son is watching television.,son,statement,我 儿子 在 看 电视,
+儿子,érzi,HSK 1,11,我儿子想去中国。,Wǒ érzi xiǎng qù Zhōngguó.,My son wants to go to China.,son,statement,我 儿子 想 去 中国,
+儿子,érzi,HSK 1,12,我和儿子在书店买书。,Wǒ hé érzi zài shūdiàn mǎi shū.,My son and I are buying books in the bookstore.,son,statement,我 和 儿子 在 书店 买 书,
+儿子,érzi,HSK 1,13,你的儿子会写汉字吗？,Nǐ de érzi huì xiě hànzì ma?,Can your son write Chinese characters?,son,question,你 的 儿子 会 写 汉字 吗,
+儿子,érzi,HSK 1,14,李老师的儿子在学校学习。,Lǐ lǎoshī de érzi zài xuéxiào xuéxí.,Teacher Li's son studies at school.,son,statement,李 老师 的 儿子 在 学校 学习,out-of-level tokens: 李
+儿子,érzi,HSK 1,15,王先生的儿子是个医生。,Wáng xiānshēng de érzi shì gè yīshēng.,Mr. Wang's son is a doctor.,son,statement,王 先生 的 儿子 是 个 医生,out-of-level tokens: 王

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+汉语,Hànyǔ,HSK 1,1,我喜欢学习汉语。,Wǒ xǐhuan xuéxí Hànyǔ.,I like studying Chinese.,Chinese language,statement,我 喜欢 学习 汉语,
+汉语,Hànyǔ,HSK 1,2,你会说汉语吗？,Nǐ huì shuō Hànyǔ ma?,Can you speak Chinese?,Chinese language,question,你 会 说 汉语 吗,
+汉语,Hànyǔ,HSK 1,3,这本书是汉语书。,Zhè běn shū shì Hànyǔ shū.,This book is a Chinese book.,Chinese language,statement,这 本 书 是 汉语 书,
+汉语,Hànyǔ,HSK 1,4,他在学校里学汉语。,Tā zài xuéxiào lǐ xué Hànyǔ.,He is learning Chinese at school.,Chinese language,statement,他 在 学校 里 学 汉语,
+汉语,Hànyǔ,HSK 1,5,我的汉语老师很好。,Wǒ de Hànyǔ lǎoshī hěn hǎo.,My Chinese teacher is very good.,Chinese language,statement,我 的 汉语 老师 很 好,
+汉语,Hànyǔ,HSK 1,6,今天下午有汉语课吗？,Jīntiān xiàwǔ yǒu Hànyǔ kè ma?,Is there a Chinese class this afternoon?,Chinese language,question,今天 下午 有 汉语 课 吗,
+汉语,Hànyǔ,HSK 1,7,中国朋友在说汉语。,Zhōngguó péngyou zài shuō Hànyǔ.,Chinese friends are speaking Chinese.,Chinese language,statement,中国 朋友 在 说 汉语,
+汉语,Hànyǔ,HSK 1,8,听汉语广播很高兴。,Tīng Hànyǔ guǎngbō hěn gāoxìng.,Listening to Chinese broadcast is very happy.,Chinese language,statement,听 汉语 很 高兴,
+汉语,Hànyǔ,HSK 1,9,你会写汉语名字吗？,Nǐ huì xiě Hànyǔ míngzi ma?,Can you write your Chinese name?,Chinese language,question,你 会 写 汉语 名字 吗,
+汉语,Hànyǔ,HSK 1,10,你的汉语老师叫什么名字？,Nǐ de Hànyǔ lǎoshī jiào shénme míngzi?,What is your Chinese teacher's name?,Chinese language,question,你 的 汉语 老师 叫 什么 名字,
+汉语,Hànyǔ,HSK 1,11,这本书是我的汉语书。,Zhè běn shū shì wǒ de Hànyǔ shū.,This book is my Chinese book.,Chinese language,statement,这 本 书 是 我 的 汉语 书,
+汉语,Hànyǔ,HSK 1,12,他会说一点儿汉语。,Tā huì shuō yìdiǎnr Hànyǔ.,He can speak a little Chinese.,Chinese language,statement,他 会 说 一点儿 汉语,
+汉语,Hànyǔ,HSK 1,13,李老师教我们汉语。,Lǐ lǎoshī jiāo wǒmen Hànyǔ.,Teacher Li teaches us Chinese.,Chinese language,statement,李老师 教 我们 汉语,out-of-level tokens: 教
+汉语,Hànyǔ,HSK 1,14,汉字和汉语都很难。,Hànzì hé Hànyǔ dōu hěn nán.,Chinese characters and Chinese are both very hard.,Chinese language,statement,汉字 和 汉语 都 很 难,out-of-level tokens: 难
+汉语,Hànyǔ,HSK 1,15,朋友们在家听汉语歌。,péngyoumen zài jiā tīng Hànyǔ gē.,Friends are listening to Chinese songs at home.,Chinese language,statement,朋友们 在 家 听 汉语 歌,out-of-level tokens: 朋友们

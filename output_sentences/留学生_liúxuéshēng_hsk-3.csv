@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+留学生,liúxuéshēng,HSK 3,1,我和那几个留学生是朋友。,Wǒ hé nà jǐ gè liúxuéshēng shì péngyǒu.,I am friends with those international students.,international student,statement,我 和 那 几 个 留学生 是 朋友,
+留学生,liúxuéshēng,HSK 3,2,那个留学生汉语说得很好。,Nàge liúxuéshēng Hànyǔ shuō de hěn hǎo.,That international student speaks Chinese very well.,international student,statement,那个 留学生 汉语 说 得 很 好,
+留学生,liúxuéshēng,HSK 3,3,你是这里的留学生吗？,Nǐ shì zhèlǐ de liúxuéshēng ma?,Are you an international student here?,international student,question,你 是 这里 的 留学生 吗,
+留学生,liúxuéshēng,HSK 3,4,今天老师给留学生上课。,Jīntiān lǎoshī gěi liúxuéshēng shàngkè.,Today the teacher is giving a class to the international students.,international student,statement,今天 老师 给 留学生 上课,
+留学生,liúxuéshēng,HSK 3,5,留学生们都很喜欢中国菜。,Liúxuéshēngmen dōu hěn xǐhuān Zhōngguó cài.,All the international students like Chinese food very much.,international student,statement,留学生 们 都 很 喜欢 中国 菜,
+留学生,liúxuéshēng,HSK 3,6,他不是留学生，他是老师。,"Tā bú shì liúxuéshēng, tā shì lǎoshī.","He is not an international student, he is a teacher.",international student,negation,他 不 是 留学生 他 是 老师,
+留学生,liúxuéshēng,HSK 3,7,那个留学生周末去买东西了。,Nàge liúxuéshēng zhōumò qù mǎi dōngxī le.,That international student went shopping over the weekend.,international student,statement,那个 留学生 周末 去 买 东西 了,
+留学生,liúxuéshēng,HSK 3,8,他是刚来的留学生。,Tā shì gāng lái de liúxuéshēng.,He is an international student who just arrived.,international student,statement,他 是 刚 来 的 留学生,
+留学生,liúxuéshēng,HSK 3,9,那些留学生在练习汉语。,Nàxiē liúxuéshēng zài liànxí hànyǔ.,Those international students are practicing Chinese.,international student,statement,那些 留学生 在 练习 汉语,
+留学生,liúxuéshēng,HSK 3,10,学校为留学生准备了房间。,Xuéxiào wèi liúxuéshēng zhǔnbèi le fángjiān.,The school prepared rooms for the international students.,international student,statement,学校 为 留学生 准备 了 房间,
+留学生,liúxuéshēng,HSK 3,11,那个留学生正在练习汉字。,Nà gè liúxuéshēng zhèngzài liànxí hànzì.,That international student is practicing Chinese characters.,international student,statement,那个 留学生 正在 练习 汉字,
+留学生,liúxuéshēng,HSK 3,12,我们和留学生一起吃晚饭。,Wǒmen hé liúxuéshēng yìqǐ chī wǎnfàn.,We eat dinner together with the international students.,international student,statement,我们 和 留学生 一起 吃 晚饭,
+留学生,liúxuéshēng,HSK 3,13,大学里有很多外国留学生。,Dàxué lǐ yǒu hěnduō wàiguó liúxuéshēng.,There are many foreign international students in the university.,international student,statement,大学 里 有 很多 外国 留学生,out-of-level tokens: 很多
+留学生,liúxuéshēng,HSK 3,14,学校为留学生准备了宿舍。,Xuéxiào wèi liúxuéshēng zhǔnbèi le sùshè.,The school prepared dormitories for international students.,international student,statement,学校 为 留学生 准备 了 宿舍,out-of-level tokens: 宿舍
+留学生,liúxuéshēng,HSK 3,15,他是从美国来的留学生。,Tā shì cóng Měiguó lái de liúxuéshēng.,He is an international student from the United States.,international student,statement,他 是 从 美国 来 的 留学生,out-of-level tokens: 美国

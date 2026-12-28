@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+下雨,xià yǔ,HSK 1,1,今天下午下雨了。,Jīntiān xiàwǔ xià yǔ le.,It rained this afternoon.,to rain,statement,今天 下午 下雨 了,
+下雨,xià yǔ,HSK 1,2,明天会下雨吗？,Míngtiān huì xià yǔ ma?,Will it rain tomorrow?,to rain,question,明天 会 下雨 吗,
+下雨,xià yǔ,HSK 1,3,天气不好，下雨了。,"Tiānqì bù hǎo, xià yǔ le.",The weather is bad; it has started to rain.,to rain,statement,天气 不 好 下雨 了,
+下雨,xià yǔ,HSK 1,4,今天下雨不去了。,Jīntiān xià yǔ bú qù le.,"It is raining today, so we won't go.",to rain,statement,今天 下雨 不 去 了,
+下雨,xià yǔ,HSK 1,5,你喜欢下雨天吗？,Nǐ xǐhuan xiàyǔtiān ma?,Do you like rainy days?,to rain,question,你 喜欢 下雨 天 吗,
+下雨,xià yǔ,HSK 1,6,下午不会下雨吧。,Xiàwǔ bú huì xià yǔ ba.,It probably won't rain in the afternoon.,to rain,suggestion,下午 不 会 下雨 吧,
+下雨,xià yǔ,HSK 1,7,下雨了，请穿衣服。,"Xià yǔ le, qǐng chuān yīfu.",It's raining; please put on clothes.,to rain,suggestion,下雨 了 请 穿 衣服,
+下雨,xià yǔ,HSK 1,8,早上不大会下雨吗？,Zǎoshang bú dà huì xià yǔ ma?,Won't it likely rain in the morning?,to rain,question,早上 不 大 会 下雨 吗,
+下雨,xià yǔ,HSK 1,9,你看，今天下雨了。,"Nǐ kàn, jīntiān xià yǔ le.","Look, it is raining today.",to rain,statement,你 看 今天 下雨 了,
+下雨,xià yǔ,HSK 1,10,明天中午下雨吗？,Míngtiān zhōngwǔ xià yǔ ma?,Will it rain tomorrow noon?,to rain,question,明天 中午 下雨 吗,
+下雨,xià yǔ,HSK 1,11,外面正在下雨。,Wàimiàn zhèngzài xià yǔ.,It is raining outside.,to rain,statement,外边 正在 下雨,
+下雨,xià yǔ,HSK 1,12,今天晚上会下雨吗？,Jīntiān wǎnshang huì xià yǔ ma?,Will it rain tonight?,to rain,question,今天 晚上 会 下雨 吗,
+下雨,xià yǔ,HSK 1,13,昨天没有下雨。,Zuótiān méiyǒu xià yǔ.,It did not rain yesterday.,to rain,negation,昨天 没有 下雨,
+下雨,xià yǔ,HSK 1,14,现在外面正在下雨。,Xiànzài wàimiàn zhèngzài xià yǔ.,It is raining outside right now.,to rain,statement,现在 外面 正在 下雨,out-of-level tokens: 外面
+下雨,xià yǔ,HSK 1,15,下雨天不能去踢球。,Xiàyǔtiān bù néng qù tī qiú.,Can't go play ball on a rainy day.,to rain,statement,下雨 天 不 能 去 踢球,out-of-level tokens: 踢球

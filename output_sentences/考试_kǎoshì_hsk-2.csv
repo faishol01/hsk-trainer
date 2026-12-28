@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+考试,kǎoshì,HSK 2,1,同学们都在准备明天的考试。,Tóngxuémen dōu zài zhǔnbèi míngtiān de kǎoshì.,All the students are preparing for tomorrow's exam.,to take an exam,statement,同学 们 都 在 准备 明天 的 考试,
+考试,kǎoshì,HSK 2,2,弟弟不想去学校考试。,Dìdi bù xiǎng qù xuéxiào kǎoshì.,Younger brother does not want to go to school to take an exam.,to take an exam,negation,弟弟 不 想 去 学校 考试,
+考试,kǎoshì,HSK 2,3,下午我们要去电脑教室考试。,Xiàwǔ wǒmen yào qù diànnǎo jiàoshì kǎoshì.,This afternoon we are going to the computer classroom to take an exam.,to take an exam,statement,下午 我们 要 去 电脑 教室 考试,
+考试,kǎoshì,HSK 2,4,他每次考试都能得第一名。,Tā měi cì kǎoshì dōu néng dé dì yī míng.,He can get first place in every exam.,to take an exam,statement,他 每 次 考试 都 能 得 第 一 名,
+考试,kǎoshì,HSK 2,5,你昨天晚上几点开始考试的？,Nǐ zuótiān wǎnshang jǐ diǎn kāishǐ kǎoshì de?,What time did you start taking the exam last night?,to take an exam,question,你 昨天 晚上 几 点 开始 考试 的,
+考试,kǎoshì,HSK 2,6,弟弟不喜欢去学校考试。,Dìdi bù xǐhuan qù xuéxiào kǎoshì.,Younger sister's younger brother doesn't like going to school to take exams.,to take an exam,negation,弟弟 不 喜欢 去 学校 考试,
+考试,kǎoshì,HSK 2,7,我们明天要在大教室考试。,Wǒmen míngtiān yào zài dà jiàoshì kǎoshì.,We are going to have an exam in the big classroom tomorrow.,to take an exam,statement,我们 明天 要 在 大 教室 考试,
+考试,kǎoshì,HSK 2,8,别说话，大家现在开始考试。,"Bié shuōhuà, dàjiā xiànzài kāishǐ kǎoshì.","Don't talk, everyone start taking the exam now.",to take an exam,suggestion,别 说话 大家 现在 开始 考试,
+考试,kǎoshì,HSK 2,9,哥哥今天去公司面试考试。,Gēge jīntiān qù gōngsī miànshì kǎoshì.,Older brother went to the company for an interview test today.,to take an exam,statement,哥哥 今天 去 公司 考试,
+考试,kǎoshì,HSK 2,10,妹妹不想在家里线上考试。,Mèimei bù xiǎng zài jiālǐ xiànshàng kǎoshì.,Younger sister doesn't want to take online exams at home.,to take an exam,negation,妹妹 不 想 在 家 里 考试,
+考试,kǎoshì,HSK 2,11,同学们正在准备考试。,Tóngxuémen zhèngzài zhǔnbèi kǎoshì.,The students are taking an exam right now.,to take an exam,statement,同学 们 正在 准备 考试,
+考试,kǎoshì,HSK 2,12,大家现在开始考试吧。,Djiā xiànzài kāishǐ kǎoshì ba.,"Everyone, begin taking the exam now.",to take an exam,suggestion,大家 现在 开始 考试 吧,
+考试,kǎoshì,HSK 2,13,他每次都能很好地考试。,Tā měi cì dōu néng hěn hǎo de kǎoshì.,He is able to take exams very well every time.,to take an exam,statement,他 每 次 都 能 很 好 地 考试,
+考试,kǎoshì,HSK 2,14,明天下午我们要去教室考试。,Míngtiān xiàwǔ wǒmen yào qù jiàoshì kǎoshì.,Tomorrow afternoon we are going to the classroom to take an exam.,to take an exam,statement,明天 下午 我们 要 去 教室 考试,
+考试,kǎoshì,HSK 2,15,我明天有一个中文考试。,Wǒ míngtiān yǒu yīgè zhōngwén kǎoshì.,I have a Chinese exam tomorrow.,to take an exam,statement,我 明天 有 一个 中文 考试,out-of-level tokens: 一个

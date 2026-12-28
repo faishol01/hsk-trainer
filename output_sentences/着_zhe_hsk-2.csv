@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+着,zhe,HSK 2,1,门开着呢。,Mén kāi zhe ne.,The door is open.,ongoing state,statement,门 开 着 呢,
+着,zhe,HSK 2,2,他穿着一件新衣服。,Tā chuān zhe yí jiàn xīn yīfu.,He is wearing a new piece of clothing.,ongoing action,statement,他 穿 着 件 新 衣服,
+着,zhe,HSK 2,3,老师站着说话。,Lǎoshī zhàn zhe shuōhuà.,The teacher is standing while speaking.,ongoing action,statement,老师 站 着 说话,
+着,zhe,HSK 2,4,外面下着雨呢。,Wàimiàn xià zhe yǔ ne.,It is raining outside.,ongoing action,statement,外面 下 着 雨 呢,
+着,zhe,HSK 2,5,孩子们笑着跑过来。,Háizi men xiào zhe pǎo guòlái.,The children came running while smiling.,ongoing action,,孩子 们 笑 着 跑 过来,
+着,zhe,HSK 2,6,她看着我笑。,Tā kàn zhe wǒ xiào.,She looked at me and smiled.,ongoing action,,她 看 着 我 笑,
+着,zhe,HSK 2,7,电脑开着呢。,Diànnǎo kāi zhe ne.,The computer is on.,ongoing state,statement,电脑 开 着 呢,
+着,zhe,HSK 2,8,大家听着老师说。,Djiàjiā tīng zhe lǎoshī shuō.,Everyone is listening to the teacher speak.,ongoing action,,大家 听 着 老师 说,
+着,zhe,HSK 2,9,她走着去学校上课。,Tā zǒuzhe qù xuéxiào shàngkè.,She walks to school to attend class.,particle indicating ongoing action,statement,她 走 着 去 学校 上课,
+着,zhe,HSK 2,10,弟弟拿着一本书在看。,dìdi ná zhe yì běn shū zài kàn.,Younger brother is holding a book and reading.,ongoing action,statement,弟弟 拿 着 一 本 书 在 看,
+着,zhe,HSK 2,11,大家听着老师说话。,dàjiā tīng zhe lǎoshī shuōhuà.,Everyone is listening to the teacher speak.,ongoing action,statement,大家 听 着 老师 说话,
+着,zhe,HSK 2,12,妹妹笑著跑了进来。,mèimei xiào zhe pǎo le jìn lái.,Younger sister ran in while smiling.,ongoing action,statement,妹妹 笑 着 跑 了 进 来,
+着,zhe,HSK 2,13,桌子上放着一杯茶。,Zhuōzi shang fàng zhe yì bēi chá.,A cup of tea is placed on the table.,ongoing state,statement,桌子 上面 放 着 杯 茶,"out-of-level tokens: 放, 杯"
+着,zhe,HSK 2,14,她手里拿着一把伞。,Tā shǒu li ná zhe yì bǎ sǎn.,She is holding an umbrella in her hand.,ongoing action,,她 手 里 拿 着 把 伞,"out-of-level tokens: 把, 伞"
+着,zhe,HSK 2,15,灯还亮着呢。,Dēng hái liàng zhe ne.,The light is still on.,ongoing state,statement,灯 还 亮 着 呢,"out-of-level tokens: 灯, 亮"

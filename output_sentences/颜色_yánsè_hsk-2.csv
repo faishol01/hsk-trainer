@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+颜色,yánsè,HSK 2,1,你喜欢什么颜色的衣服？,Nǐ xǐhuan shénme yánsè de yīfu?,What color clothes do you like?,color,question,你 喜欢 什么 颜色 的 衣服,
+颜色,yánsè,HSK 2,2,这件衣服的颜色很好看。,Zhè jiàn yīfu de yánsè hěn hǎokàn.,The color of this piece of clothing is very nice.,color,statement,这 件 衣服 的 颜色 很 好看,
+颜色,yánsè,HSK 2,3,猫的眼睛是什么颜色的？,Māo de yǎnjīng shì shénme yánsè de?,What color are the cat's eyes?,color,question,猫 的 眼睛 是 什么 颜色 的,
+颜色,yánsè,HSK 2,4,这家店的衣服颜色真多。,Zhè jiā diàn de yīfu yánsè zhēn duō.,This shop's clothes have really many colors.,color,statement,这 家 店 的 衣服 颜色 真 多,
+颜色,yánsè,HSK 2,5,我想买一个白色颜色的杯子。,Wǒ xiǎng mǎi yí gè báisè yánsè de bēizi.,I want to buy a white-colored cup.,color,statement,我 想 买 一 个 白色 颜色 的 杯子,
+颜色,yánsè,HSK 2,6,桌子上的花是什么颜色的？,Zhuōzi shàng de huā shì shénme yánsè de?,What color is the flower on the table?,color,question,桌子 上 的 花 是 什么 颜色 的,
+颜色,yánsè,HSK 2,7,这只小狗的颜色非常漂亮。,Zhè zhǐ xiǎo gǒu de yánsè fēicháng piàoliang.,This little dog's color is extremely pretty.,color,statement,这 只 小 狗 的 颜色 非常 漂亮,
+颜色,yánsè,HSK 2,8,你喜欢什么颜色的汉字？,Nǐ xǐhuan shénme yánsè de hànzì?,What color of Chinese characters do you like?,color,question,你 喜欢 什么 颜色 的 汉字,
+颜色,yánsè,HSK 2,9,你想要什么颜色的笔？,Nǐ xiǎng yào shénme yánsè de bǐ?,What color pen do you want?,color,question,你 想 要 什么 颜色 的 笔,
+颜色,yánsè,HSK 2,10,红色的苹果看起来很好吃。,Hóngsè de píngguǒ kàn qǐlái hěn hǎochī.,Red apples look very delicious.,color,statement,红色 的 苹果 看 起来 很 好吃,
+颜色,yánsè,HSK 2,11,我不喜欢这个颜色的书包。,Wǒ bù xǐhuan zhège yánsè de shūbāo.,I don't like this color schoolbag.,color,negation,我 不 喜欢 这 个 颜色 的 书包,
+颜色,yánsè,HSK 2,12,妹妹买了一双红颜色的鞋。,Mèimei mǎi le yì shuāng hóng yánsè de xié.,Younger sister bought a pair of red shoes.,color,statement,妹妹 买 了 一 双 红 颜色 的 鞋,"out-of-level tokens: 双, 红, 鞋"
+颜色,yánsè,HSK 2,13,老师喜欢那种颜色的书包。,Lǎoshī xǐhuan nà zhǒng yánsè de shūbāo.,The teacher likes that color of schoolbag.,color,statement,老师 喜欢 那 种 颜色 的 书包,out-of-level tokens: 种
+颜色,yánsè,HSK 2,14,天空是什么颜色的？,Tiānkōng shì shénme yánsè de?,What color is the sky?,color,question,天空 是 什么 颜色 的,out-of-level tokens: 天空
+颜色,yánsè,HSK 2,15,苹果有很多不同的颜色。,Píngguǒ yǒu hěn duō bùtóng de yánsè.,Apples have many different colors.,color,statement,苹果 有 很 多 不同 的 颜色,out-of-level tokens: 不同

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+怎么办,zěnme bàn,HSK 3,1,我的手机坏了，怎么办？,"Wǒ de shǒujī huài le, zěnme bàn?","My cell phone is broken, what should I do?",what to do,question,我 的 手机 坏 了 怎么办,
+怎么办,zěnme bàn,HSK 3,2,如果下雨了，我们怎么办？,"Rúguǒ xià yǔ le, wǒmen zěnme bàn?","If it rains, what will we do?",what to do,question,如果 下雨 了 我们 怎么办,
+怎么办,zěnme bàn,HSK 3,3,老师不在，我不知道怎么办。,"Lǎoshī bú zài, wǒ bù zhīdào zěnme bàn.","The teacher is not here, I don't know what to do.",what to do,statement,老师 不 在 我 不 知道 怎么办,
+怎么办,zěnme bàn,HSK 3,4,这个难题，大家不知道怎么办。,"Zhège nántí, dàjiā bù zhīdào zěnme bàn.","Regarding this difficult problem, everyone doesn't know how to handle it.",how to handle,statement,这个 难题 大家 不 知道 怎么办,
+怎么办,zěnme bàn,HSK 3,5,作业写不完，这可怎么办？,"Zuòyè xiě bù wán, zhè kě zěnme bàn?","I can't finish my homework, what should I do?",what to do,question,作业 写 不 完 这 可 怎么办,
+怎么办,zěnme bàn,HSK 3,6,地图丢了，我们现在怎么办？,"Dìtú diū le, wǒmen xiànzài zěnme bàn?","The map is lost, what do we do now?",what to do,question,地图 丢 了 我们 现在 怎么办,
+怎么办,zěnme bàn,HSK 3,7,汉语太难了，学不会怎么办？,"Hànyǔ tài nán le, xué bú huì zěnme bàn?","Chinese is too difficult, what if I can't learn it?",what to do,question,汉语 太 难 了 学 不 会 怎么办,
+怎么办,zěnme bàn,HSK 3,8,东西买多了，拿不动怎么办？,"Dōngxī mǎi duō le, ná bú dòng zěnme bàn?","Bought too many things, what to do if I can't carry them?",what to do,question,东西 买 多 了 拿 不 动 怎么办,
+怎么办,zěnme bàn,HSK 3,9,经理问我工作出了问题怎么办。,Jīnglǐ wèn wǒ gōngzuò chū le wèntí zěnme bàn.,The manager asked me how to handle problems arising in work.,how to handle,statement,经理 问 我 工作 出 了 问题 怎么办,
+怎么办,zěnme bàn,HSK 3,10,如果车坏了，大家知道怎么办吗？,"Rúguǒ chē huài le, dàjiā zhīdào zěnme bàn ma?","If the car breaks down, does everyone know how to handle it?",how to handle,question,如果 车 坏 了 大家 知道 怎么办 吗,
+怎么办,zěnme bàn,HSK 3,11,电脑突然坏了，大家知道怎么办吗？,"Diànnǎo tūrán huài le, dàjiā zhīdào zěnme bàn ma?","The computer suddenly broke, does everyone know how to handle it?",how to handle,question,电脑 突然 坏 了 ， 大家 知道 怎么办 吗 ？,
+怎么办,zěnme bàn,HSK 3,12,钱包丢了，这可怎么办呢？,"Qiánbāo diū le, zhè kě zěnme bàn ne?","My wallet is lost, what on earth should I do now?",what to do,question,钱包 丢 了 这 可 怎么办 呢,out-of-level tokens: 钱包
+怎么办,zěnme bàn,HSK 3,13,遇到危险时，要想办法怎么办。,"Yùdào wēixiǎn shí, yào xiǎng bànfǎ zěnme bàn.","When encountering danger, one must think of ways to handle it.",how to handle,statement,遇到 危险 时 要 想 办法 怎么办,out-of-level tokens: 危险
+怎么办,zěnme bàn,HSK 3,14,飞机晚点三小时，旅客怎么办？,"Fēijī wǎndiǎn sān xiǎoshí, lǚkè zěnme bàn?","The plane is delayed by three hours, what should the passengers do?",what to do,question,飞机 晚点 三 小时 旅客 怎么办,out-of-level tokens: 旅客
+怎么办,zěnme bàn,HSK 3,15,钥匙忘在屋里了，怎么办？,"Yàoshi wàng zài wūli le, zěnme bàn?","The keys were forgotten inside the room, what to do?",what to do,question,钥匙 忘 在 屋里 了 怎么办,"out-of-level tokens: 钥匙, 屋里"

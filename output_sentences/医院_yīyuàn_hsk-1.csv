@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+医院,yīyuàn,HSK 1,1,爸爸今天去了医院。,Bàba jīntiān qù le yīyuàn.,Dad went to the hospital today.,hospital,statement,爸爸 今天 去 了 医院,
+医院,yīyuàn,HSK 1,2,那个医院很大也很新。,Nà gè yīyuàn hěn dà yě hěn xīn.,That hospital is very big and also very new.,hospital,statement,那 个 医院 很 大 也 很 新,
+医院,yīyuàn,HSK 1,3,医生在医院工作。,Yīshēng zài yīyuàn gōngzuò.,The doctor works at the hospital.,hospital,statement,医生 在 医院 工作,
+医院,yīyuàn,HSK 1,4,你怎么去医院？,Nǐ zěnme qù yīyuàn?,How are you going to the hospital?,hospital,question,你 怎么 去 医院,
+医院,yīyuàn,HSK 1,5,我不喜欢去医院看病。,Wǒ bù xǐhuan qù yīyuàn kànbìng.,I don't like going to the hospital to see a doctor.,hospital,negation,我 不 喜欢 去 医院 看病,
+医院,yīyuàn,HSK 1,6,妈妈现在在医院休息。,Māma xiànzài zài yīyuàn xiūxi.,Mom is resting at the hospital now.,hospital,statement,妈妈 现在 在 医院 休息,
+医院,yīyuàn,HSK 1,7,请问医院在哪里？,Qǐngwèn yīyuàn zài nǎlǐ?,"Excuse me, where is the hospital?",hospital,question,请问 医院 在 哪里,
+医院,yīyuàn,HSK 1,8,坐出租车去医院要多少钱？,Zuò chūzūchē qù yīyuàn yào duōshǎo qián?,How much does it cost to take a taxi to the hospital?,hospital,question,坐 出租车 去 医院 要 多少 钱,
+医院,yīyuàn,HSK 1,9,这家医院的医生很好。,Zhè jiā yīyuàn de yīshēng hěn hǎo.,The doctors at this hospital are very good.,hospital,statement,这 家 医院 的 医生 很 好,
+医院,yīyuàn,HSK 1,10,明天早上我要去医院。,Míngtiān zǎoshang wǒ yào qù yīyuàn.,Tomorrow morning I need to go to the hospital.,hospital,statement,明天 早上 我 要 去 医院,
+医院,yīyuàn,HSK 1,11,他不在家，他去了医院。,"Tā bú zài jiā, tā qù le yīyuàn.","He is not at home, he went to the hospital.",hospital,complex,他 不 在 家 他 去 了 医院,
+医院,yīyuàn,HSK 1,12,你在哪个医院工作？,Nǐ zài nǎ ge yīyuàn gōngzuò?,Which hospital do you work at?,hospital,question,你 在 哪 个 医院 工作,
+医院,yīyuàn,HSK 1,13,她生病去了医院。,Tā shēngbìng qù le yīyuàn.,She got sick and went to the hospital.,hospital,statement,她 生病 去 了 医院,
+医院,yīyuàn,HSK 1,14,朋友生病了，我要去医院。,"Péngyou shēngbìng le, wǒ yào qù yīyuàn.","My friend is sick, I need to go to the hospital.",hospital,statement,朋友 生病 了 我 要 去 医院,
+医院,yīyuàn,HSK 1,15,学校前面有一家医院。,Xuéxiào qiánmiàn yǒu yì jiā yīyuàn.,There is a hospital in front of the school.,hospital,statement,学校 前面 有 一 家 医院,out-of-level tokens: 前面

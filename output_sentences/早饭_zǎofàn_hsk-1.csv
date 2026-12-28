@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+早饭,zǎofàn,HSK 1,1,我今天早上吃了面包和牛奶。,Wǒ jīntiān zǎoshang chī le miànbāo hé niúnǎi.,I ate bread and milk for breakfast this morning.,breakfast,statement,我 今天 早上 吃 了 面包 和 牛奶,
+早饭,zǎofàn,HSK 1,2,你今天吃早饭了吗？,Nǐ jīntiān chī zǎofàn le ma?,Did you eat breakfast today?,breakfast,question,你 今天 吃 早饭 了 吗,
+早饭,zǎofàn,HSK 1,3,妈妈做的早饭很好吃。,Māma zuò de zǎofàn hěn hǎochī.,The breakfast mom makes is delicious.,breakfast,statement,妈妈 做 的 早饭 很 好吃,
+早饭,zǎofàn,HSK 1,4,我早上不吃早饭去上学。,Wǒ zǎoshang bù chī zǎofàn qù shàngxué.,I go to school in the morning without eating breakfast.,breakfast,statement,我 早上 不 吃 早饭 去 上学,
+早饭,zǎofàn,HSK 1,5,哥哥去商店买早饭了。,Gēge qù shāngdiàn mǎi zǎofàn le.,Older brother went to the store to buy breakfast.,breakfast,statement,哥哥 去 商店 买 早饭 了,
+早饭,zǎofàn,HSK 1,6,吃早饭的时间到了。,Chī zǎofàn de shíjiān dào le.,The time to eat breakfast has arrived.,breakfast,statement,吃 早饭 的 时间 到 了,
+早饭,zǎofàn,HSK 1,7,我们在饭店吃早饭。,Wǒmen zài fàndiàn chī zǎofàn.,We eat breakfast at the restaurant.,breakfast,statement,我们 在 饭店 吃 早饭,
+早饭,zǎofàn,HSK 1,8,中国人的早饭有很多吃的。,Zhōngguó rén de zǎofàn yǒu hěn duō chī de.,Chinese people have many things to eat for breakfast.,breakfast,statement,中国 人 的 早饭 有 很 多 吃 的,
+早饭,zǎofàn,HSK 1,9,妹妹不爱吃鸡蛋做早饭。,Mèimei bú ài chī jīdàn zuò zǎofàn.,Younger sister doesn't like eating eggs for breakfast.,breakfast,statement,妹妹 不 爱 吃 鸡蛋 做 早饭,
+早饭,zǎofàn,HSK 1,10,你早上想吃什么早饭？,Nǐ zǎoshang xiǎng chī shénme zǎofàn?,What breakfast do you want to eat in the morning?,breakfast,question,你 早上 想 吃 什么 早饭,
+早饭,zǎofàn,HSK 1,11,今天早上的早饭真便宜。,Jīntiān zǎoshang de zǎofàn zhēn piányi.,This morning's breakfast is really cheap.,breakfast,statement,今天 早上 的 早饭 真 便宜,
+早饭,zǎofàn,HSK 1,12,老师正在吃早饭。,Lǎoshī zhèngzài chī zǎofàn.,The teacher is eating breakfast right now.,breakfast,statement,老师 正在 吃 早饭,
+早饭,zǎofàn,HSK 1,13,早饭吃包子和茶很好。,Zǎofàn chī bāozi hé chá hěn hǎo.,It is good to eat steamed buns and tea for breakfast.,breakfast,statement,早饭 吃 包子 和 茶 很 好,
+早饭,zǎofàn,HSK 1,14,你喜欢吃什么东西做早饭？,Nǐ xǐhuan chī shénme dōngxi zuò zǎofàn?,What do you like to eat for breakfast?,breakfast,question,你 喜欢 吃 什么 东西 做 早饭,
+早饭,zǎofàn,HSK 1,15,爸爸在厨房做早饭。,Bàba zài chúfáng zuò zǎofàn.,Dad is making breakfast in the kitchen.,breakfast,statement,爸爸 在 厨房 做 早饭,out-of-level tokens: 厨房

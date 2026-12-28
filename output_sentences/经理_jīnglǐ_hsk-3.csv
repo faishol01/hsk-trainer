@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+经理,jīnglǐ,HSK 3,1,我们的经理非常热情。,Wǒmen de jīnglǐ fēicháng rèqíng.,Our manager is very enthusiastic.,manager,statement,我们 的 经理 非常 热情,
+经理,jīnglǐ,HSK 3,2,那家公司的经理很年轻。,Nà jiā gōngsī de jīnglǐ hěn niánqīng.,The manager of that company is very young.,manager,statement,那 家 公司 的 经理 很 年轻,
+经理,jīnglǐ,HSK 3,3,请问经理现在在办公室吗？,Qǐngwèn jīnglǐ xiànzài zài bàngōngshì ma?,"Excuse me, is the manager in the office now?",manager,question,请问 经理 现在 在 办公室 吗,
+经理,jīnglǐ,HSK 3,4,新来的经理是个女的。,Xīn lái de jīnglǐ shì gè nǚ de.,The newly arrived manager is a woman.,manager,statement,新 来 的 经理 是 个 女 的,
+经理,jīnglǐ,HSK 3,5,公司经理今天不在办公室。,Gōngsī jīnglǐ jīntiān bú zài bàngōngshì.,The company manager is not in the office today.,manager,negation,公司 经理 今天 不 在 办公室,
+经理,jīnglǐ,HSK 3,6,请问经理现在有时间吗？,Qǐngwèn jīnglǐ xiànzài yǒu shíjiān ma?,May I ask if the manager has time right now?,manager,question,请问 经理 现在 有 时间 吗,
+经理,jīnglǐ,HSK 3,7,新经理明天要来公司上班。,Xīn jīnglǐ míngtiān yào lái gōngsī shàngbān.,The new manager is coming to work at the company tomorrow.,manager,statement,新 经理 明天 要 来 公司 上班,
+经理,jīnglǐ,HSK 3,8,那位经理看起来很年轻。,Nà wèi jīnglǐ kàn qǐlái hěn niánqīng.,That manager looks very young.,manager,statement,那 位 经理 看 起来 很 年轻,
+经理,jīnglǐ,HSK 3,9,听说明天经理要请客。,Tīngshuō míngtiān jīnglǐ yào qǐngkè.,I heard the manager is treating us tomorrow.,manager,statement,听说 明天 经理 要 请客,
+经理,jīnglǐ,HSK 3,10,我们公司的经理人很好。,Wǒmen gōngsī de jīnglǐ rén hěn hǎo.,Our company's manager is a very nice person.,manager,statement,我们 公司 的 经理 人 很 好,
+经理,jīnglǐ,HSK 3,11,那个年轻的经理在打电话。,Nàge niánqīng de jīnglǐ zài dǎ diànhuà.,That young manager is making a phone call.,manager,statement,那个 年轻 的 经理 在 打 电话,
+经理,jīnglǐ,HSK 3,12,请问你们的总经理在吗？,Qǐngwèn nǐmen de zǒng jīnglǐ zài ma?,May I ask if your general manager is here?,director,question,请问 你们 的 总 经理 在 吗,
+经理,jīnglǐ,HSK 3,13,这位女经理工作非常认真。,Zhè wèi nǚ jīnglǐ gōngzuò fēicháng rènzhēn.,This female manager is very serious about her work.,manager,statement,这 位 女 经理 工作 非常 认真,
+经理,jīnglǐ,HSK 3,14,王经理正在办公室开会。,Wáng jīnglǐ zhèngzài bàngōngshì kāihuì.,Manager Wang is having a meeting in the office.,manager,statement,王经理 正在 办公室 开会,out-of-level tokens: 王经理
+经理,jīnglǐ,HSK 3,15,李经理昨天去了北京。,Lǐ jīnglǐ zuótiān qù le Běijīng.,Director Li went to Beijing yesterday.,director,statement,李经理 昨天 去 了 北京,"out-of-level tokens: 李经理, 北京"

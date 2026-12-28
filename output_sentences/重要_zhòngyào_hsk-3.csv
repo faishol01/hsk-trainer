@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+重要,zhòngyào,HSK 3,1,健康比什么都重要。,Jiànkāng bǐ shénme dōu zhòngyào.,Health is more important than anything else.,important,statement,健康 比 什么 都 重要,
+重要,zhòngyào,HSK 3,2,学习汉语对我很重要。,Xuéxí hànyǔ duì wǒ hěn zhòngyào.,Learning Chinese is very important to me.,important,statement,学习 汉语 对 我 很 重要,
+重要,zhòngyào,HSK 3,3,考试前复习非常重要。,Kǎoshì qián fùxí fēicháng zhòngyào.,Reviewing before the exam is very important.,important,statement,考试 前 复习 非常 重要,
+重要,zhòngyào,HSK 3,4,有什么重要的事情吗？,Yǒu shénme zhòngyào de shìqing ma?,Is there anything important?,important,question,有 什么 重要 的 事情 吗,
+重要,zhòngyào,HSK 3,5,朋友比钱更重要。,péngyou bǐ qián gèng zhòngyào.,Friends are more important than money.,important,statement,朋友 比 钱 更 重要,
+重要,zhòngyào,HSK 3,6,你觉得什么最重要？,Nǐ juéde shénme zuì zhòngyào?,What do you think is the most important?,important,question,你 觉得 什么 最 重要,
+重要,zhòngyào,HSK 3,7,安全出门是最重要的事情。,Ānquán chūmén shì zuì zhòngyào de shìqing.,Safe travel is the most important thing.,important,statement,安全 出门 是 最 重要 的 事情,
+重要,zhòngyào,HSK 3,8,快乐的生活比钱更重要。,Kuàilè de shēnghuó bǐ qián gèng zhòngyào.,A happy life is more important than money.,important,statement,快乐 的 生活 比 钱 更 重要,
+重要,zhòngyào,HSK 3,9,旅游时照顾好自己很重要。,Lǚyóu shí zhàogù hǎo zìjǐ hěn zhòngyào.,It is important to take good care of yourself when traveling.,important,statement,旅游 时 照顾 好 自己 很 重要,
+重要,zhòngyào,HSK 3,10,明天的会议非常重要，别迟到。,"Míngtiān de huìyì fēicháng zhòngyào, bié chídào.","Tomorrow's meeting is very important, don't be late.",important,suggestion,明天 的 会议 非常 重要 别 迟到,
+重要,zhòngyào,HSK 3,11,这个问题对我们公司很重要。,Zhè ge wèntí duì wǒmen gōngsī hěn zhòngyào.,This question is very important to our company.,important,statement,这 个 问题 对 我们 公司 很 重要,
+重要,zhòngyào,HSK 3,12,在学汉语时，多听多说很重要。,"Zài xué hànyǔ shí, duō tīng duō shuō hěn zhòngyào.","When learning Chinese, listening and speaking more is very important.",important,statement,在 学 汉语 时 多 听 多 说 很 重要,
+重要,zhòngyào,HSK 3,13,今天有一个重要的会议。,Jīntiān yǒu yí gè zhòngyào de huìyì.,There is an important meeting today.,important,statement,今天 有 一个 重要 的 会议,out-of-level tokens: 一个
+重要,zhòngyào,HSK 3,14,这是一件非常重要的事情。,Zhè shì yí jiàn fēicháng zhòngyào de shìqing.,This is a very important matter.,important,statement,这 是 一件 非常 重要 的 事情,out-of-level tokens: 一件
+重要,zhòngyào,HSK 3,15,请记下这个重要的话题。,Qǐng jì xià zhè gè zhòngyào de huàtí.,Please write down this important topic.,important,suggestion,请 记 下 这个 重要 的 话题,out-of-level tokens: 话题

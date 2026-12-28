@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+起床,qǐchuáng,HSK 1,1,你今天几点起床？,Nǐ jīntiān jǐ diǎn qǐchuáng?,What time did you get up today?,to get up,question,你 今天 几 点 起床,
+起床,qǐchuáng,HSK 1,2,我昨天七点半起床。,Wǒ zuótiān qī diǎn bàn qǐchuáng.,I got up at half past seven yesterday.,to get up,statement,我 昨天 七 点 半 起床,
+起床,qǐchuáng,HSK 1,3,星期天我不想早起床。,Xīngqītiān wǒ bù xiǎng zǎo qǐchuáng.,I don't want to get up early on Sunday.,to get up,negation,星期天 我 不 想 早 起床,
+起床,qǐchuáng,HSK 1,4,你什么时候起床呢？,Nǐ shénme shíhou qǐchuáng ne?,When do you get up?,to get up,question,你 什么 时候 起床 呢,
+起床,qǐchuáng,HSK 1,5,今天天气很冷，我不想起床。,"Jīntiān tiānqì hěn lěng, wǒ bù xiǎng qǐchuáng.","The weather is very cold today, I don't want to get up.",to get up,complex,今天 天气 很 冷 我 不 想 起床,
+起床,qǐchuáng,HSK 1,6,弟弟早上六点起床。,Dìdi zǎoshang liù diǎn qǐchuáng.,Younger brother gets up at six in the morning.,to get up,statement,弟弟 早上 六 点 起床,
+起床,qǐchuáng,HSK 1,7,我今天不想起床。,Wǒ jīntiān bù xiǎng qǐchuáng.,I don't want to get up today.,to get up,negation,我 今天 不 想 起床,
+起床,qǐchuáng,HSK 1,8,昨天你几点起床的？,Zuótiān nǐ jǐ diǎn qǐchuáng de?,What time did you get up yesterday?,to get up,question,昨天 你 几 点 起床 的,
+起床,qǐchuáng,HSK 1,9,天气很冷，我不想起床。,"Tiānqì hěn lěng, wǒ bù xiǎng qǐchuáng.",The weather is very cold; I don't want to get up.,to get up,negation,天气 很 冷 我 不 想 起床,
+起床,qǐchuáng,HSK 1,10,你现在起床了吗？,Nǐ xiànzài qǐchuáng le ma?,Have you gotten up now?,to get up,question,你 现在 起床 了 吗,
+起床,qǐchuáng,HSK 1,11,妹妹今天不想起床。,Mèimei jīntiān bù xiǎng qǐchuáng.,Younger sister does not want to get up today.,to get up,statement,妹妹 今天 不 想 起床,
+起床,qǐchuáng,HSK 1,12,你昨天几点起床的？,Nǐ zuótiān jǐ diǎn qǐchuáng de?,What time did you get up yesterday?,to get up,question,你 昨天 几 点 起床 的,
+起床,qǐchuáng,HSK 1,13,我每天早上六点起床。,Wǒ měitiān zǎoshang liù diǎn qǐchuáng.,I get up at six every morning.,to get up,statement,我 每天 早上 六 点 起床,out-of-level tokens: 每天
+起床,qǐchuáng,HSK 1,14,弟弟今天起得很晚。,Dìdi jīntiān qǐ de hěn wǎn.,Younger brother got up very late today.,to get up,statement,弟弟 今天 起 得 很 晚,"out-of-level tokens: 起, 得"
+起床,qǐchuáng,HSK 1,15,妈妈早上五点就起床了。,Māmā zǎoshang wǔ diǎn jiù qǐchuáng le.,Mom got up as early as five in the morning.,to get up,statement,妈妈 早上 五 点 就 起床 了,out-of-level tokens: 就

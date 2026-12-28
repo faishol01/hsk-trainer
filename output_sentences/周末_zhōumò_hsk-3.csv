@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+周末,zhōumò,HSK 3,1,你周末有什么打算吗？,Nǐ zhōumò yǒu shénme dǎsuàn ma?,What are your plans for the weekend?,weekend,question,你 周末 有 什么 打算 吗,
+周末,zhōumò,HSK 3,2,周末的公园人非常多。,Zhōumò de gōngyuán rén fēicháng duō.,There are a lot of people in the park on weekends.,weekend,statement,周末 的 公园 人 非常 多,
+周末,zhōumò,HSK 3,3,这个周末天气真好啊！,Zhège zhōumò tiānqì zhēn hǎo a!,The weather is really nice this weekend!,weekend,statement,这个 周末 天气 真 好 啊,
+周末,zhōumò,HSK 3,4,周末我得去医院看朋友。,Zhōumò wǒ děi qù yīyuàn kàn péngyǒu.,I have to visit a friend at the hospital this weekend.,weekend,statement,周末 我 得 去 医院 看 朋友,
+周末,zhōumò,HSK 3,5,你上个周末去哪儿了？,Nǐ shàng gè zhōumò qù nǎr le?,Where did you go last weekend?,weekend,question,你 上 个 周末 去 哪儿 了,
+周末,zhōumò,HSK 3,6,下个周末我们去买衣服。,Xià gè zhōumò wǒmen qù mǎi yīfu.,Next weekend we are going to buy clothes.,weekend,statement,下 个 周末 我们 去 买 衣服,
+周末,zhōumò,HSK 3,7,弟弟周末在房间里玩游戏。,Dìdi zhōumò zài fángjiān lǐ wán yóuxì.,Younger brother plays games in his room on weekends.,weekend,statement,弟弟 周末 在 房间 里 玩 游戏,
+周末,zhōumò,HSK 3,8,老师周末不来学校上班。,Lǎoshī zhōumò bù lái xuéxiào shàngbān.,Teachers don't come to school to work on weekends.,weekend,negation,老师 周末 不 来 学校 上班,
+周末,zhōumò,HSK 3,9,爷爷周末去公园跑步了。,Yéye zhōumò qù gōngyuán pǎobù le.,Grandpa went running in the park over the weekend.,weekend,statement,爷爷 周末 去 公园 跑步 了,
+周末,zhōumò,HSK 3,10,希望你有一个快乐的周末！,Xīwàng nǐ yǒu yí gè kuàilè de zhōumò!,Hope you have a happy weekend!,weekend,statement,希望 你 有 一 个 快乐 的 周末,
+周末,zhōumò,HSK 3,11,你准备怎么过这个周末？,Nǐ zhǔnbèi zěnme guò zhège zhōumò?,How are you planning to spend this weekend?,weekend,question,你 准备 怎么 过 这个 周末,
+周末,zhōumò,HSK 3,12,今年周末我想去旅游。,Jīnnián zhōumò wǒ xiǎng qù lǚyóu.,I want to go traveling this weekend.,weekend,statement,今年 周末 我 想 去 旅游,
+周末,zhōumò,HSK 3,13,周末别在家睡觉。,Zhōumò bié zài jiā shuìjiào.,Don't sleep at home all weekend.,weekend,suggestion,周末 别 在 家 睡觉,
+周末,zhōumò,HSK 3,14,我们周末去爬山吧。,Wǒmen zhōumò qù páshān ba.,Let's go mountain climbing this weekend.,weekend,suggestion,我们 周末 去 爬山 吧,out-of-level tokens: 爬山
+周末,zhōumò,HSK 3,15,他周末常常在家看书。,Tā zhōumò chángcháng zài jiā kànshū.,He often reads books at home on weekends.,weekend,statement,他 周末 常常 在 家 看书,out-of-level tokens: 看书

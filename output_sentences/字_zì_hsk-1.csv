@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+字,zì,HSK 1,1,我认识这个汉字。,Wǒ rènshi zhè gè hànzì.,I recognize this Chinese character.,character,statement,我 认识 这 个 汉字,
+字,zì,HSK 1,2,老师写了很多字。,Lǎoshī xiě le hěn duō zì.,The teacher wrote many characters.,character,statement,老师 写 了 很 多 字,
+字,zì,HSK 1,3,请读一下这个字。,Qǐng dú yíxià zhè gè zì.,Please read this character for a moment.,character,suggestion,请 读 一下 这 个 字,
+字,zì,HSK 1,4,你认识几个字？,Nǐ rènshi jǐ gè zì?,How many characters do you know?,character,question,你 认识 几 个 字,
+字,zì,HSK 1,5,这个字我不会写。,Zhè gè zì wǒ bú huì xiě.,I cannot write this character.,character,negation,这 个 字 我 不 会 写,
+字,zì,HSK 1,6,这个字怎么读？,Zhège zì zěnme dú?,How do you read this character?,character,question,这 个 字 怎么 读,
+字,zì,HSK 1,7,他写的字非常漂亮。,Tā xiě de zì fēicháng piàoliang.,The characters he writes are extremely pretty.,character,statement,他 写 的 字 非常 漂亮,
+字,zì,HSK 1,8,这本书里有很多字。,Zhè běn shū lǐ yǒu hěn duō zì.,There are many words in this book.,word,statement,这 本 书 里 有 很 多 字,
+字,zì,HSK 1,9,你今天学了几个字？,Nǐ jītiān xué le jǐ gè zì?,How many characters did you learn today?,character,question,你 今天 学 了 几 个 字,
+字,zì,HSK 1,10,这个名字有三个字。,Zhège míngzì yǒu sān gè zì.,This name has three characters.,character,statement,这 个 名字 有 三 个 字,
+字,zì,HSK 1,11,老师，请再读一个字。,"Lǎoshī, qǐng zài dú yí gè zì.","Teacher, please read one more character.",character,suggestion,老师 请 再 读 一 个 字,
+字,zì,HSK 1,12,这个字是什么意思？,Zhè gè zì shì shénme yìsi?,What does this character mean?,character,question,这 个 字 是 什么 意思,out-of-level tokens: 意思
+字,zì,HSK 1,13,这个字太难了。,Zhè gè zì tài nán le.,This character is too difficult.,character,statement,这 个 字 太 难 了,out-of-level tokens: 难
+字,zì,HSK 1,14,书上有很多生字。,Shū shàng yǒu hěn duō shēngzì.,There are many new characters in the book.,character,statement,书 上 有 很 多 生字,out-of-level tokens: 生字
+字,zì,HSK 1,15,学生在认真写字。,Xuésheng zài rènzhēn xiě zì.,The student is writing characters attentively.,character,statement,学生 在 认真 写 字,out-of-level tokens: 认真

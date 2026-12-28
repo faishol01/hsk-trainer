@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+房间,fángjiān,HSK 1,1,这是我的房间。,Zhè shì wǒ de fángjiān.,This is my room.,room,statement,这 是 我 的 房间,
+房间,fángjiān,HSK 1,2,我的房间很大很漂亮。,Wǒ de fángjiān hěn dà hěn piàoliang.,My room is very big and pretty.,room,statement,我 的 房间 很 大 很 漂亮,
+房间,fángjiān,HSK 1,3,弟弟在房间里睡觉。,Dìdi zài fángjiān lǐ shuìjiào.,Younger brother is sleeping in the room.,room,statement,弟弟 在 房间 里 睡觉,
+房间,fángjiān,HSK 1,4,你的房间里有什么？,Nǐ de fángjiān lǐ yǒu shénme?,What is in your room?,room,question,你 的 房间 里 有 什么,
+房间,fángjiān,HSK 1,5,猫在我的房间外面。,Māo zài wǒ de fángjiān wàimiàn.,The cat is outside my room.,room,statement,猫 在 我 的 房间 外边,
+房间,fángjiān,HSK 1,6,家里一共有三个房间。,Jiālǐ yīgòng yǒu sān gè fángjiān.,There are three rooms in the home in total.,room,statement,家 里 有 三 个 房间,
+房间,fángjiān,HSK 1,7,你喜欢这个房间吗？,Nǐ xǐhuan zhè gè fángjiān ma?,Do you like this room?,room,question,你 喜欢 这个 房间 吗,
+房间,fángjiān,HSK 1,8,我们学校有几个大房间？,Wǒmen xuéxiào yǒu jǐ gè dà fángjiān?,How many big rooms does our school have?,room,question,我们 学校 有 几 个 大 房间,
+房间,fángjiān,HSK 1,9,这个房间的桌子真漂亮。,Zhège fángjiān de zhuōzi zhēn piàoliang.,The table in this room is really pretty.,room,statement,这个 房间 的 桌子 真 漂亮,
+房间,fángjiān,HSK 1,10,老师的房间非常干净漂亮。,Lǎoshī de fángjiān fēicháng gānjìng piàoliang.,The teacher's room is extremely clean and pretty.,room,statement,老师 的 房间 非常 漂亮,
+房间,fángjiān,HSK 1,11,这个房间没有电脑。,Zhè gè fángjiān méiyǒu diànnǎo.,This room does not have a computer.,room,negation,这个 房间 没有 电脑,
+房间,fángjiān,HSK 1,12,妈妈在房间里看书。,Māma zài fángjiān lǐ kàn shū.,Mom is reading a book in the room.,room,statement,妈妈 在 房间 里 看书,out-of-level tokens: 看书
+房间,fángjiān,HSK 1,13,请进我的房间坐吧。,Qǐng jìn wǒ de fángjiān zuò ba.,Please come into my room and sit.,room,suggestion,请 进 我 的 房间 坐 吧,out-of-level tokens: 进
+房间,fángjiān,HSK 1,14,那个房间里有一张桌子。,Nà gè fángjiān lǐ yǒu yī zhāng zhuōzi.,There is a table in that room.,room,statement,那个 房间 里 有 一 张 桌子,out-of-level tokens: 张
+房间,fángjiān,HSK 1,15,爸爸的房间很干净。,Bàba de fángjiān hěn gānjìng.,Dad's room is very clean.,room,statement,爸爸 的 房间 很 干净,out-of-level tokens: 干净

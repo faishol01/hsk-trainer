@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+体育馆,tǐyùguǎn,HSK 3,1,我们今天下午去体育馆打球。,Wǒmen jīntiān xiàwǔ qù tǐyùguǎn dǎ qiú.,We are going to the gymnasium to play ball this afternoon.,gymnasium,statement,我们 今天 下午 去 体育馆 打 球,
+体育馆,tǐyùguǎn,HSK 3,2,你怎么知道体育馆怎么走？,Nǐ zěnme zhīdào tǐyùguǎn zěnme zǒu?,How do you know how to get to the gymnasium?,gymnasium,question,你 怎么 知道 体育馆 怎么 走,
+体育馆,tǐyùguǎn,HSK 3,3,周末的体育馆里有很多人。,Zhōumò de tǐyùguǎn lǐ yǒu hěn duō rén.,There are many people inside the gymnasium on the weekend.,gymnasium,statement,周末 的 体育馆 里 有 很 多 人,
+体育馆,tǐyùguǎn,HSK 3,4,他们正在体育馆里踢足球。,Tāmen zhèngzài tǐyùguǎn lǐ tī zúqiú.,They are playing soccer inside the gymnasium.,sports hall,statement,他们 正在 体育馆 里 踢 足球,
+体育馆,tǐyùguǎn,HSK 3,5,请问附近有哪几个体育馆？,Qǐngwèn fùjìn yǒu nǎ jǐ gè tǐyùguǎn?,"Excuse me, which gymnasiums are nearby?",gymnasium,question,请问 附近 有 哪 几 个 体育馆,
+体育馆,tǐyùguǎn,HSK 3,6,学校的体育馆里面很干净。,Xuéxiào de tǐyùguǎn lǐmiàn hěn gānjìng.,The interior of the school gymnasium is very clean.,gymnasium,statement,学校 的 体育馆 里面 很 干净,
+体育馆,tǐyùguǎn,HSK 3,7,妈妈让我去体育馆接弟弟。,Māma ràng wǒ qù tǐyùguǎn jiē dìdi.,Mom asked me to go to the gymnasium to pick up younger brother.,gymnasium,statement,妈妈 让 我 去 体育馆 接 弟弟,
+体育馆,tǐyùguǎn,HSK 3,8,我们去体育馆看羽毛球比赛吧。,Wǒmen qù tǐyùguǎn kàn yǔmáoqiú bǐsài ba.,Let's go to the sports hall to watch the badminton match.,sports hall,suggestion,我们 去 体育馆 看 羽毛球 比赛 吧,
+体育馆,tǐyùguǎn,HSK 3,9,他们几个在体育馆门口等车呢。,Tāmen jǐ gè zài tǐyùguǎn ménkǒu děng chē ne.,Several of them are waiting for a car at the entrance of the gymnasium.,gymnasium,statement,他们 几 个 在 体育馆 门口 等 车 呢,
+体育馆,tǐyùguǎn,HSK 3,10,你能告诉我去体育馆怎么走吗？,Nǐ néng gàosu wǒ qù tǐyùguǎn zěnme zǒu ma?,Can you tell me how to get to the gymnasium?,gymnasium,question,你 能 告诉 我 去 体育馆 怎么 走 吗,
+体育馆,tǐyùguǎn,HSK 3,11,为了身体健康他每天去体育馆跑步。,Wèile shēntǐ jiànkāng tā měi tiān qù tǐyùguǎn pǎobù.,"For his health, he goes to the sports hall every day to run.",sports hall,statement,为了 身体 健康 他 每 天 去 体育馆 跑步,
+体育馆,tǐyùguǎn,HSK 3,12,新开的体育馆离我家很近。,Xīn kāi de tǐyùguǎn lí wǒ jiā hěn jìn.,The newly opened sports hall is very close to my home.,sports hall,statement,新 开 的 体育馆 离 我 家 很 近,
+体育馆,tǐyùguǎn,HSK 3,13,离我家不远有一个体育馆。,Lí wǒ jiā bù yuǎn yǒu yí gè tǐyùguǎn.,Not far from my home there is a gymnasium.,gymnasium,statement,离 我 家 不 远 有 í 个 体育馆,out-of-level tokens: í
+体育馆,tǐyùguǎn,HSK 3,14,市中心新建了一个大体育馆。,Shì zhōngxīn xīn jiàn le yí gè dà tǐyùguǎn.,A large gymnasium was newly built in the city center.,gymnasium,statement,市 中心 新 建 了 í 个 大 体育馆,"out-of-level tokens: 中心, 建, í"
+体育馆,tǐyùguǎn,HSK 3,15,比赛就在前面的体育馆举行。,Bǐsài jiù zài qiánmian de tǐyùguǎn jǔxíng.,The competition will be held at the gymnasium ahead.,gymnasium,statement,比赛 就 在 前面 的 体育馆 举行,out-of-level tokens: 举行

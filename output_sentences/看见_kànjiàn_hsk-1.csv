@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+看见,kànjiàn,HSK 1,1,我看见一只小猫。,Wǒ kànjiàn yī zhī xiǎo māo.,I see a little cat.,to see; to spot,statement,我 看见 一 只 小 猫,
+看见,kànjiàn,HSK 1,2,你看见我的书了吗？,Nǐ kànjiàn wǒ de shū le ma?,Did you see my book?,to see; to spot,question,你 看见 我 的 书 了 吗,
+看见,kànjiàn,HSK 1,3,我在学校看见了老师。,Wǒ zài xuéxiào kànjiàn le lǎoshī.,I saw the teacher at school.,to see; to spot,statement,我 在 学校 看见 了 老师,
+看见,kànjiàn,HSK 1,4,大家看见他都很高兴。,Dàjiā kànjiàn tā dōu hěn gāoxìng.,Everyone was very happy to see him.,to see; to spot,statement,大家 看见 他 都 很 高兴,
+看见,kànjiàn,HSK 1,5,你在那里看见什么了？,Nǐ zài nàlǐ kànjiàn shénme le?,What did you see over there?,to see; to spot,question,你 在 那里 看见 什么 了,
+看见,kànjiàn,HSK 1,6,请问你看见我的手机了吗？,Qǐngwèn nǐ kànjiàn wǒ de shǒujī le ma?,"Excuse me, have you seen my mobile phone?",to see; to spot,question,请问 你 看见 我 的 手机 了 吗,
+看见,kànjiàn,HSK 1,7,我在商店看见了朋友。,Wǒ zài shāngdiàn kànjiàn le péngyou.,I saw a friend at the store.,to see; to spot,statement,我 在 商店 看见 了 朋友,
+看见,kànjiàn,HSK 1,8,姐姐看见桌子上有苹果。,Jiějie kànjiàn zhuōzi shàng yǒu píngguǒ.,Older sister saw that there were apples on the table.,to see; to spot,statement,姐姐 看见 桌子 上 有 苹果,
+看见,kànjiàn,HSK 1,9,你今天看见我的书了吗？,Nǐ jīntiān kànjiàn wǒ de shū le ma?,Did you see my book today?,to see; to spot,question,你 今天 看见 我 的 书 了 吗,
+看见,kànjiàn,HSK 1,10,学生们看见老师很高兴。,Xuéshengmen kànjiàn lǎoshī hěn gāoxìng.,The students were very happy to see the teacher.,to see; to spot,statement,学生 们 看见 老师 很 高兴,
+看见,kànjiàn,HSK 1,11,妈妈在房间里看见一只猫。,Māma zài fángjiān lǐ kànjiàn yì zhī māo.,Mom saw a cat inside the room.,to see; to spot,statement,妈妈 在 房间 里 看见 一 只 猫,
+看见,kànjiàn,HSK 1,12,你昨天在哪里看见他了？,Nǐ zuótiān zài nǎlǐ kànjiàn tā le?,Where did you see him yesterday?,to see; to spot,question,你 昨天 在 哪里 看见 他 了,
+看见,kànjiàn,HSK 1,13,请问你看见我的杯子吗？,Qǐngwèn nǐ kànjiàn wǒ de bēizi ma?,"Excuse me, did you see my cup?",to see; to spot,question,请问 你 看见 我 的 杯子 吗,
+看见,kànjiàn,HSK 1,14,大家看见他都说你好。,Dàjiā kànjiàn tā dōu shuō nǐ hǎo.,Everyone said hello when they saw him.,to see; to spot,statement,大家 看见 他 都 说 你 好,
+看见,kànjiàn,HSK 1,15,妈妈看见了桌上的苹果。,Māma kànjiàn le zhuō shàng de píngguǒ.,Mom saw the apple on the table.,to see; to spot,statement,妈妈 看见 了 桌 上 的 苹果,out-of-level tokens: 桌

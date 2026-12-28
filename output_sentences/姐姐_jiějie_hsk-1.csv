@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+姐姐,jiějie,HSK 1,1,我有一个姐姐。,Wǒ yǒu yī gè jiějie.,I have an older sister.,older sister,statement,我 有 一 个 姐姐,
+姐姐,jiějie,HSK 1,2,姐姐在学校工作。,Jiějie zài xuéxiào gōngzuò.,Older sister works at the school.,older sister,statement,姐姐 在 学校 工作,
+姐姐,jiějie,HSK 1,3,这是我姐姐的手机。,Zhè shì wǒ jiějie de shǒujī.,This is my older sister's cell phone.,older sister,statement,这 是 我 姐姐 的 手机,
+姐姐,jiějie,HSK 1,4,姐姐今天很忙。,Jiějie jīntiān hěn máng.,Older sister is very busy today.,older sister,statement,姐姐 今天 很 忙,
+姐姐,jiějie,HSK 1,5,姐姐喜欢喝茶。,Jiějie xǐhuan hē chá.,Older sister likes to drink tea.,older sister,statement,姐姐 喜欢 喝 茶,
+姐姐,jiějie,HSK 1,6,你的姐姐会做饭吗？,Nǐ de jiějie huì zuòfàn ma?,Can your older sister cook?,older sister,question,你 的 姐姐 会 做饭 吗,
+姐姐,jiějie,HSK 1,7,姐姐去看医生了。,Jiějie qù kàn yīshēng le.,Older sister went to see a doctor.,older sister,statement,姐姐 去 看 医生 了,
+姐姐,jiějie,HSK 1,8,我和姐姐是同学。,Wǒ hé jiějie shì tóngxué.,My older sister and I are classmates.,older sister,statement,我 和 姐姐 是 同学,
+姐姐,jiějie,HSK 1,9,姐姐在房间里读书。,Jiějie zài fángjiān lǐ dúshū.,Older sister is reading in the room.,older sister,statement,姐姐 在 房间 里 读书,
+姐姐,jiějie,HSK 1,10,姐姐明天去中国。,Jiějie míngtiān qù Zhōngguó.,Older sister is going to China tomorrow.,older sister,statement,姐姐 明天 去 中国,
+姐姐,jiějie,HSK 1,11,这是姐姐做的菜。,Zhè shì jiějie zuò de cài.,This is the dish made by older sister.,older sister,statement,这 是 姐姐 做 的 菜,
+姐姐,jiějie,HSK 1,12,姐姐不在家休息。,Jiějie bù zài jiā xiūxi.,Older sister is not resting at home.,older sister,negation,姐姐 不 在 家 休息,
+姐姐,jiějie,HSK 1,13,姐姐在房间里看中文书。,Jiějie zài fángjiān lǐ kàn zhōngwén shū.,My older sister is reading a Chinese book in the room.,older sister,statement,姐姐 在 房间 里 看 中文 书,
+姐姐,jiějie,HSK 1,14,姐姐买了一台电脑。,Jiějie mǎi le yī tái diànnǎo.,Older sister bought a computer.,older sister,statement,姐姐 买 了 一 台 电脑,out-of-level tokens: 台
+姐姐,jiějie,HSK 1,15,姐姐的汉字写得很好。,Jiějie de hànzì xiě de hěn hǎo.,Older sister writes Chinese characters very well.,older sister,statement,姐姐 的 汉字 写 得 很 好,out-of-level tokens: 得

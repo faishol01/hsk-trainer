@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+还,huán,HSK 3,1,我明天一定把书还给你。,Wǒ míngtiān yídìng bǎ shū huán gěi nǐ.,I will definitely return the book to you tomorrow.,to return,statement,我 明天 一定 把 书 还 给 你,
+还,huán,HSK 3,2,妈妈让我把钱还给叔叔。,Māma ràng wǒ bǎ qián huán gěi shūshu.,Mom asked me to return the money to the uncle.,to give back,statement,妈妈 让 我 把 钱 还 给 叔叔,
+还,huán,HSK 3,3,这是你的卡，我今天还你。,"Zhè shì nǐ de kǎ, wǒ jīntiān huán nǐ.","This is your card, I am returning it to you today.",to return,statement,这 是 你 的 卡 我 今天 还 你,
+还,huán,HSK 3,4,你用完电脑以后要记得还。,Nǐ yòng wán diànnǎo yǐhòu yào jìde huán.,Remember to return the computer after you finish using it.,to return,suggestion,你 用 完 电脑 以后 要 记得 还,
+还,huán,HSK 3,5,我从图书馆借的书已经还了。,Wǒ cóng túshūguǎn jiè de shū yǐjīng huán le.,The book I borrowed from the library has already been returned.,to return,statement,我 从 图书馆 借 的 书 已经 还 了,
+还,huán,HSK 3,6,他昨天把借我的钱还上了。,Tā zuótiān bǎ jiè wǒ de qián huán shàng le.,He paid back the money he borrowed from me yesterday.,to give back,statement,他 昨天 把 借 我 的 钱 还 上 了,
+还,huán,HSK 3,7,这笔钱我下个月一定还你。,Zhè bǐ qián wǒ xià gè yuè yídìng huán nǐ.,I will definitely return this money to you next month.,to return,statement,这 笔 钱 我 下 个 月 一定 还 你,
+还,huán,HSK 3,8,如果你不用了，请把笔还他。,"Rúguǒ nǐ bú yòng le, qǐng bǎ bǐ huán tā.","If you are not using it anymore, please return the pen to him.",to return,suggestion,如果 你 不 用 了 请 把 笔 还 他,
+还,huán,HSK 3,9,谢谢你帮我，我怎么还你呢？,"Xièxie nǐ bāng wǒ, wǒ zěnme huán nǐ ne?","Thank you for helping me, how can I repay you?",to give back,question,谢谢 你 帮 我 我 怎么 还 你 呢,
+还,huán,HSK 3,10,你什么时候把书还给图书馆？,Nǐ shénme shíhou bǎ shū huán gěi túshūguǎn?,When will you return the book to the library?,to return,question,你 什么 时候 把 书 还 给 图书馆,
+还,huán,HSK 3,11,照片你看完以后要记得还我。,Zhàopiàn nǐ kàn wán yǐhòu yào jìde huán wǒ.,Remember to return the photos to me after you finish looking at them.,to return,suggestion,照片 你 看 完 以后 要 记得 还 我,
+还,huán,HSK 3,12,这块手表是我从哥哥那里借的，明天必须还他。,"Zhè kuài shǒubiǎo shì wǒ cóng gēge nàli jiè de, míngtiān bìxū huán tā.",This watch is borrowed from my older brother; I must return it to him tomorrow.,to return,complex,这 块 手表 是 我 从 哥哥 那里 借 的 明天 必须 还 他,
+还,huán,HSK 3,13,我下个月一定把这笔钱还上。,Wǒ xià gè yuè yídìng bǎ zhè bǐ qián huán shàng.,I will definitely pay this money back next month.,to give back,statement,我 下 个 月 一定 把 这 笔 钱 还 上,
+还,huán,HSK 3,14,请问这本书什么时候还？,Qǐngwèn zhè běn shū shénme shíhou huán?,"Excuse me, when should this book be returned?",to return,question,请问 这 本 书 什么时候 还,out-of-level tokens: 什么时候
+还,huán,HSK 3,15,哥哥去商店把雨伞还了。,Gēge qù shāngdiàn bǎ yǔsǎn huán le.,Older brother went to the shop and returned the umbrella.,to return,statement,哥哥 去 商店 把 雨伞 还 了,out-of-level tokens: 雨伞

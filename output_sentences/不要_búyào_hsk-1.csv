@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+不要,búyào,HSK 1,1,我不要吃这个苹果。,Wǒ búyào chī zhège píngguǒ.,I don't want to eat this apple.,don't want,negation,我 不要 吃 这 个 苹果,
+不要,búyào,HSK 1,2,妈妈说不要看电视。,Māma shuō búyào kàn diànshì.,Mom said don't watch TV.,don't,suggestion,妈妈 说 不要 看 电视,
+不要,búyào,HSK 1,3,弟弟不要喝牛奶。,Dìdi búyào hē niúnǎi.,Younger brother doesn't want to drink milk.,don't want,negation,弟弟 不要 喝 牛奶,
+不要,búyào,HSK 1,4,上课的时候不要说话。,Shàngkè de shíhou búyào shuōhuà.,Don't talk during class.,don't,suggestion,上课 的 时候 不要 说话,
+不要,búyào,HSK 1,5,买衣服不要买太贵的东西。,Mǎi yīfu búyào mǎi tài guì de dōngxi.,"When buying clothes, don't buy things that are too expensive.",don't,suggestion,买 衣服 不要 买 太 贵 的 东西,
+不要,búyào,HSK 1,6,下雨了，你不要去商店。,"Xià yǔ le, nǐ búyào qù shāngdiàn.","It's raining, don't go to the store.",don't,suggestion,下雨 了 你 不要 去 商店,
+不要,búyào,HSK 1,7,爸爸不要喝茶。,Bàba búyào hē chá.,Dad doesn't want to drink tea.,don't want,negation,爸爸 不要 喝 茶,
+不要,búyào,HSK 1,8,老师说下午不要睡觉。,Lǎoshī shuō xiàwǔ búyào shuìjiào.,The teacher said don't sleep in the afternoon.,don't,suggestion,老师 说 下午 不要 睡觉,
+不要,búyào,HSK 1,9,姐姐不要吃米饭。,Jiějie búyào chī mǐfàn.,Older sister doesn't want to eat rice.,don't want,negation,姐姐 不要 吃 米饭,
+不要,búyào,HSK 1,10,这件衣服太贵，我不要。,"Zhè jiàn yīfu tài guì, wǒ búyào.","This piece of clothing is too expensive, I don't want it.",don't want,negation,这 件 衣服 太 贵 我 不要,
+不要,búyào,HSK 1,11,这家饭店的菜太贵，我不要。,"Zhè jiā fàndiàn de cài tài guì, wǒ bú yào.",The dishes at this restaurant are too expensive; I don't want them.,don't want,statement,这 家 饭店 的 菜 太 贵 我 不要,
+不要,búyào,HSK 1,12,上课的时候，学生不要说话。,"Shàngkè de shíhou, xuésheng bú yào shuōhuà.","During class, students must not talk.",don't,statement,上课 的 时候 学生 不要 说话,
+不要,búyào,HSK 1,13,妈妈，今天晚上我不要吃面条儿。,"Māmā, jīntiān wǎnshang wǒ bú yào chī miàntiǎor.","Mom, I don't want to eat noodles tonight.",don't want,statement,妈妈 今天 晚上 我 不要 吃 面条儿,
+不要,búyào,HSK 1,14,天气很热，你不要喝冷水。,"Tiānqì hěn rè, nǐ bú yào hē lěng shuǐ.",The weather is very hot; don't drink cold water.,don't,suggestion,天气 很 热 你 不要 喝 冷 水,
+不要,búyào,HSK 1,15,生病了就不要吃冷东西。,Shēngbìng le jiù búyào chī lěng dōngxi.,"If you are sick, don't eat cold things.",don't,suggestion,生病 了 就 不要 吃 冷 东西,out-of-level tokens: 就

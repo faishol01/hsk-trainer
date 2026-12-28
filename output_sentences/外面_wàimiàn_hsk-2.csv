@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+外面,wàimiàn,HSK 2,1,外面在下雨。,Wàimiàn zài xiàyǔ.,It is raining outside.,outside,statement,外面 在 下雨,
+外面,wàimiàn,HSK 2,2,外面天气很冷。,Wàimiàn tiānqì hěn lěng.,The weather outside is very cold.,outside,statement,外面 天气 很 冷,
+外面,wàimiàn,HSK 2,3,是谁在外面说话？,Shì shuí zài wàimiàn shuōhuà?,Who is talking outside?,outside,question,是 谁 在 外面 说话,
+外面,wàimiàn,HSK 2,4,不要去外面玩。,Bú yào qù wàimiàn wán.,Don't go play outside.,outside,negation,不要 去 外面 玩,
+外面,wàimiàn,HSK 2,5,妈妈在外面买菜。,Māmā zài wàimiàn mǎi cài.,Mom is buying groceries outside.,outside,statement,妈妈 在 外面 买 菜,
+外面,wàimiàn,HSK 2,6,外面有很多车。,Wàimiàn yǒu hěn duō chē.,There are many cars outside.,outside,statement,外面 有 很 多 车,
+外面,wàimiàn,HSK 2,7,外面很热，请喝水。,"Wàimiàn hěn rè, qǐng hē shuǐ.","It's very hot outside, please drink some water.",outside,suggestion,外面 热 请 喝 水,
+外面,wàimiàn,HSK 2,8,爸爸的手机在外面。,Bàba de shǒujī zài wàimiàn.,Dad's cell phone is outside.,outside,statement,爸爸 的 手机 在 外面,
+外面,wàimiàn,HSK 2,9,老师站在教室外面。,Lǎoshī zhàn zài jiàoshì wàimiàn.,The teacher is standing outside the classroom.,outside,statement,老师 站 在 教室 外面,
+外面,wàimiàn,HSK 2,10,外面的人是谁？,Wàimiàn de rén shì shuí?,Who is the person outside?,outside,question,外面 的 人 是 谁,
+外面,wàimiàn,HSK 2,11,我想去外面旅游。,Wǒ xiǎng qù wàimiàn lǚyóu.,I want to go travel outside.,outdoors,statement,我 想 去 外面 旅游,
+外面,wàimiàn,HSK 2,12,是谁在教室外面说话？,Shì shéi zài jiàoshì wàimiàn shuōhuà?,Who is talking outside the classroom?,outside,question,是 谁 在 教室 外面 说话,
+外面,wàimiàn,HSK 2,13,外面有很多人在说话。,Wàimiàn yǒu hěn duō rén zài shuōhuà.,There are many people talking outside.,outside,statement,外面 有 很 多 人 在 说话,
+外面,wàimiàn,HSK 2,14,今天外面冷不冷？,Jīntiān wàimiàn lěng bù lěng?,Is it cold outside today?,outside,question,今天 外面 冷 不 冷,
+外面,wàimiàn,HSK 2,15,我们去外面吃饭吧。,Wǒmen qù wàimiàn chīfàn ba.,Let's go eat outside.,outdoors,suggestion,我们 去 外面 吃饭 吧,out-of-level tokens: 吃饭

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+尝,cháng,HSK 3,1,弟弟尝了一口冰激凌。,Dìdi cháng le yī kǒu bīngjīlíng.,Younger brother tasted a bite of ice cream.,to taste,statement,弟弟 尝 了 一 口 冰激凌,
+尝,cháng,HSK 3,2,她尝了尝桌上的咖啡。,Tā cháng le cháng zhuō shàng de kāfēi.,She tried the coffee on the table.,to try,statement,她 尝 了 尝 桌子 上 的 咖啡,
+尝,cháng,HSK 3,3,请你尝一尝这个苹果。,Qǐng nǐ cháng yī cháng zhè gè píngguǒ.,Please try this apple.,to try,suggestion,请 你 尝 一 尝 这 个 苹果,
+尝,cháng,HSK 3,4,妈妈让我尝一口蛋糕。,Māma ràng wǒ cháng yī kǒu dàngāo.,Mom asked me to taste a bite of cake.,to taste,statement,妈妈 让 我 尝 一 口 蛋糕,
+尝,cháng,HSK 3,5,妹妹尝了尝热牛奶。,Mèimei cháng le cháng rè niúnǎi.,Younger sister tasted the hot milk.,to try,statement,妹妹 尝 了 尝 热 牛奶,
+尝,cháng,HSK 3,6,你去尝一尝那碗面条儿。,Nǐ qù cháng yī cháng nà wǎn miàntiáor.,Go and taste that bowl of noodles.,to taste,suggestion,你 去 尝 一 尝 那 碗 面条儿,
+尝,cháng,HSK 3,7,朋友请我尝中国菜。,Péngyǒu qǐng wǒ cháng zhōngguó cài.,A friend invited me to taste Chinese food.,to taste,statement,朋友 请 我 尝 中国 菜,
+尝,cháng,HSK 3,8,我想尝一下这种绿茶。,Wǒ xiǎng cháng yīxià zhè zhǒng lǜchá.,I want to try this kind of green tea.,to try,statement,我 想 尝 一下 这 种 绿茶,
+尝,cháng,HSK 3,9,爸爸尝了尝买的西瓜。,Bàba cháng le cháng mǎi de xīguā.,Dad tasted the watermelon he bought.,to taste,statement,爸爸 尝 了 尝 买 的 西瓜,
+尝,cháng,HSK 3,10,你帮我尝一下甜不甜。,Nǐ bāng wǒ cháng yīxià tián bù tián.,Help me taste if it is sweet.,to taste,suggestion,你 帮 我 尝 一下 甜 不 甜,
+尝,cháng,HSK 3,11,妈妈让我尝一口新鲜的西瓜。,Māma ràng wǒ cháng yì kǒu xīnxiān de xīguā.,Mom let me taste a bite of the fresh watermelon.,to taste,statement,妈妈 让 我 尝 一 口 新鲜 的 西瓜,
+尝,cháng,HSK 3,12,你快尝尝这个中国菜。,Nǐ kuài chángchang zhè gè zhōngguó cài.,You quickly taste this Chinese dish.,to taste,suggestion,你 快 尝尝 这 个 中国 菜,out-of-level tokens: 尝尝
+尝,cháng,HSK 3,13,我想尝一下妈妈做的汤。,Wǒ xiǎng cháng yīxià māmā zuò de tāng.,I want to taste the soup made by mom.,to taste,statement,我 想 尝 一下 妈妈 做 的 汤,out-of-level tokens: 汤
+尝,cháng,HSK 3,14,这个苹果很好吃，你尝尝。,"Zhè gè píngguǒ hěn hǎochī, nǐ chángchang.","This apple is delicious, you taste it.",to taste,suggestion,这 个 苹果 很 好吃 你 尝尝,out-of-level tokens: 尝尝
+尝,cháng,HSK 3,15,服务员，我想尝尝甜点。,"Fúwùyuán, wǒ xiǎng chángchang tiándiǎn.","Waiter, I want to taste the dessert.",to taste,statement,服务员 我 想 尝尝 甜点,"out-of-level tokens: 服务员, 尝尝, 甜点"

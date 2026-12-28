@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+后年,hòunián,HSK 3,1,我们后年去中国旅游。,Wǒmen hòunián qù Zhōngguó lǚyóu.,We are going to China to travel the year after next.,the year after next,statement,我们 后年 去 中国 旅游,
+后年,hòunián,HSK 3,2,弟弟后年就要上大学了。,Dìdi hòunián jiù yào shàng dàxué le.,Younger brother will go to university the year after next.,the year after next,statement,弟弟 后年 就 要 上 大学 了,
+后年,hòunián,HSK 3,3,爸爸后年准备换一辆新车。,Bàba hòunián zhǔnbèi huàn yī liàng xīn chē.,Dad is preparing to change to a new car the year after next.,the year after next,statement,爸爸 后年 准备 换 一 辆 新 车,
+后年,hòunián,HSK 3,4,他们打算后年结婚。,Tāmen dǎsuàn hòunián jiéhūn.,They plan to get married the year after next.,the year after next,statement,他们 打算 后年 结婚,
+后年,hòunián,HSK 3,5,你后年还在这个公司工作吗？,Nǐ hòunián hái zài zhège gōngsī gōngzuò ma?,Will you still be working at this company the year after next?,the year after next,question,你 后年 还 在 这 个 公司 工作 吗,
+后年,hòunián,HSK 3,6,爷爷后年就七十岁了。,Yéye hòunián jiù qīshí suì le.,Grandpa will be seventy years old the year after next.,the year after next,statement,爷爷 后年 就 七十 岁 了,
+后年,hòunián,HSK 3,7,你后年有什么新打算？,Nǐ hòunián yǒu shénme xīn dǎsuan?,What new plans do you have for the year after next?,the year after next,question,你 后年 有 什么 新 打算,
+后年,hòunián,HSK 3,8,你觉得后年我们的生活会有什么变化？,Nǐ juéde hòunián wǒmen de shēnghuó huì yǒu shénme biànhuà?,What changes do you think our lives will have the year after next?,the year after next,question,你 觉得 后年 我们 的 生活 会 有 什么 变化,
+后年,hòunián,HSK 3,9,妹妹后年就要去外国留学了。,Mèimei hòunián jiù yào qù wàiguó liúxué le.,Younger sister is going to study abroad in the year after next.,the year after next,statement,妹妹 后年 就 要 去 外国 留学 了,
+后年,hòunián,HSK 3,10,你后年这个时候在做什么呢？,Nǐ hòunián zhè ge shíhòu zài zuò shénme ne?,What will you be doing at this time the year after next?,the year after next,question,你 后年 这 个 时候 在 做 什么 呢,
+后年,hòunián,HSK 3,11,哥哥打算后年买一辆新汽车。,Gēge dǎsuàn hòunián mǎi yí liàng xīn qìchē.,Older brother plans to buy a new car the year after next.,the year after next,statement,哥哥 打算 后年 买 一 辆 新 汽车,
+后年,hòunián,HSK 3,12,妹妹后年开始学画画。,Mèimei hòunián kāishǐ xué huàhuà.,Younger sister will start learning painting the year after next.,the year after next,statement,妹妹 后年 开始 学 画画,out-of-level tokens: 画画
+后年,hòunián,HSK 3,13,这家医院后年能建好吗？,Zhè jiā yīyuàn hòunián néng jiàn hǎo ma?,Can this hospital be finished building the year after next?,the year after next,question,这 家 医院 后年 能 建 好 吗,out-of-level tokens: 建
+后年,hòunián,HSK 3,14,这条地铁后年能通车吗？,Zhè tiáo dìtiě hòunián néng tōngchē ma?,Can this subway line open to traffic the year after next?,the year after next,question,这 条 地铁 后年 能 通车 吗,out-of-level tokens: 通车
+后年,hòunián,HSK 3,15,这座城市后年要开运动会。,Zhè zuò chéngshì hòunián yào kāi yùndònghuì.,This city is going to hold a sports meeting the year after next.,the year after next,statement,这 座 城市 后年 要 开 运动会,out-of-level tokens: 座

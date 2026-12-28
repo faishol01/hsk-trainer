@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+国,guó,HSK 1,1,中国是一个大国。,Zhōngguó shì yí gè dà guó.,China is a big country.,country; nation,statement,中国 是 一 个 大 国,
+国,guó,HSK 1,2,你是哪个国的人？,Nǐ shì nǎge guó de rén?,Which country are you from?,country; nation,question,你 是 哪个 国 的 人,
+国,guó,HSK 1,3,我爱我的国。,Wǒ ài wǒ de guó.,I love my country.,country; nation,statement,我 爱 我 的 国,
+国,guó,HSK 1,4,那个国有很多中国人。,Nàge guó yǒu hěn duō zhōngguó rén.,That country has many Chinese people.,country; nation,statement,那个 国 有 很 多 中国 人,
+国,guó,HSK 1,5,我的国很大。,Wǒ de guó hěn dà.,My country is very big.,country; nation,statement,我 的 国 很 大,
+国,guó,HSK 1,6,大国和小国都是朋友。,Dà guó hé xiǎo guó dōu shì péngyou.,Big countries and small countries are all friends.,country; nation,statement,大 国 和 小 国 都 是 朋友,
+国,guó,HSK 1,7,哪个国的水果好吃？,Nǎge guó de shuǐguǒ hǎochī?,Which country's fruits are delicious?,country; nation,question,哪个 国 的 水果 好吃,
+国,guó,HSK 1,8,我们国的天气很好。,Wǒmen guó de tiānqì hěn hǎo.,The weather in our country is very good.,country; nation,statement,我们 国 的 天气 很 好,
+国,guó,HSK 1,9,这是我的国吗？,Zhè shì wǒ de guó ma?,Is this my country?,country; nation,question,这 是 我 的 国 吗,
+国,guó,HSK 1,10,这个国很大。,Zhège guó hěn dà.,This country is very big.,country; nation,statement,这 个 国 很 大,
+国,guó,HSK 1,11,外国的朋友来了。,Wàiguó de péngyou lái le.,Foreign friends have arrived.,country; nation,statement,外 国 的 朋友 来 了,
+国,guó,HSK 1,12,他去了很多外国。,Tā qù le hěn duō wàiguó.,He has been to many foreign countries.,country; nation,statement,他 去 了 很 多 外国,out-of-level tokens: 外国
+国,guó,HSK 1,13,各个国都有学校。,Gè gè guó dōu yǒu xuéxiào.,Every country has schools.,country; nation,statement,各 个 国 都 有 学校,out-of-level tokens: 各
+国,guó,HSK 1,14,中国是个美丽的国。,Zhōngguó shì měilì de guó.,China is a beautiful country.,country; nation,statement,中国 是 美丽 的 国,out-of-level tokens: 美丽
+国,guó,HSK 1,15,学习不同国的语言。,Xuéxí bùtóng guó de yǔyán.,Learn languages of different countries.,country; nation,statement,学习 不同 国 的 语言,"out-of-level tokens: 不同, 语言"

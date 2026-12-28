@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+房子,fángzi,HSK 3,1,这间房子非常干净。,Zhè jiàn fángzi fēicháng gānjìng.,This house is extremely clean.,house,statement,这 间 房子 非常 干净,
+房子,fángzi,HSK 3,2,搬进新房子让我很高兴。,Bān jìn xīn fángzi ràng wǒ hěn gāoxìng.,Moving into a new house makes me very happy.,house,statement,搬 进 新 房子 让 我 很 高兴,
+房子,fángzi,HSK 3,3,爸爸上楼去看房子了。,Bàba shàng lóu qù kàn fángzi le.,Dad went upstairs to check out the house.,house,statement,爸爸 上 楼 去 看 房子 了,
+房子,fángzi,HSK 3,4,这房子里面非常安静。,Zhè fángzi lǐmiàn fēicháng ānjìng.,The inside of this house is very quiet.,house,statement,这 房子 里面 非常 安静,
+房子,fángzi,HSK 3,5,我们打算明年换房子。,Wǒmen dǎsuàn míngnián huàn fángzi.,We plan to change houses next year.,house,statement,我们 打算 明年 换 房子,
+房子,fángzi,HSK 3,6,爷爷的房子在公园旁边。,Yéye de fángzi zài gōngyuán pángbiān.,Grandpa's house is next to the park.,house,statement,爷爷 的 房子 在 公园 旁边,
+房子,fángzi,HSK 3,7,妈妈把房子打扫得很干净。,Māma bǎ fángzi dǎsǎo de hěn gānjìng.,Mom cleaned the house very clean.,house,statement,妈妈 把 房子 打扫 得 很 干净,
+房子,fángzi,HSK 3,8,姐姐的房子离公司很近。,Jiějie de fángzi lí gōngsī hěn jìn.,Older sister's house is very close to the company.,house,statement,姐姐 的 房子 离 公司 很 近,
+房子,fángzi,HSK 3,9,叔叔的房子前面有一个花园。,Shūshu de fángzi qiánmiàn yǒu yí gè huāyuán.,There is a garden in front of uncle's house.,house,statement,叔叔 的 房子 前面 有 一 个 花园,
+房子,fángzi,HSK 3,10,奶奶住的房子非常安静。,Nǎinai zhù de fángzi fēicháng ānjìng.,The house grandma lives in is very quiet.,house,statement,奶奶 住 的 房子 非常 安静,
+房子,fángzi,HSK 3,11,妈妈正在打扫新房子。,Māma zhèngzài dǎsǎo xīn fángzi.,Mother is cleaning the new house right now.,house,statement,妈妈 正在 打扫 新 房子,
+房子,fángzi,HSK 3,12,我想在市里买一套房子。,Wǒ xiǎng zài shì lǐ mǎi yí tào fángzi.,I want to buy a house in the city.,house,statement,我 想 在 市 里 买 一 套 房子,out-of-level tokens: 套
+房子,fángzi,HSK 3,13,他们的房子前面有一个花园。,Tāmen de fángzi qiánmiàn yǒu yí gè huāyuán.,There is a garden in front of their house.,house,statement,他们 的 房子 前面 有 一个 花园,out-of-level tokens: 一个
+房子,fángzi,HSK 3,14,这栋房子已经很旧了。,Zhè dòng fángzi yǐjīng hěn jiù le.,This building is already very old.,building,statement,这 栋 房子 已经 很 旧 了,out-of-level tokens: 栋
+房子,fángzi,HSK 3,15,你喜欢什么样的房子？,Nǐ xǐhuān shénmeyàng de fángzi?,What kind of house do you like?,house,question,你 喜欢 什么样 的 房子,out-of-level tokens: 什么样

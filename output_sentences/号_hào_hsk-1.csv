@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+号,hào,HSK 1,1,今天几月几号？,Jīntiān jǐ yuè jǐ hào?,What is the date today?,date; number,question,今天 几 月 几 号,
+号,hào,HSK 1,2,今天是十月十号。,Jīntiān shì shí yuè shí hào.,Today is October 10th.,date; number,statement,今天 是 十 月 十 号,
+号,hào,HSK 1,3,你的房间是几号？,Nǐ de fángjiān shì jǐ hào?,What number is your room?,number,question,你 的 房间 是 几 号,
+号,hào,HSK 1,4,我的房间是六号。,Wǒ de fángjiān shì liù hào.,My room is number six.,number,statement,我 的 房间 是 六 号,
+号,hào,HSK 1,5,明天是九月八号。,Míngtiān shì jiǔ yuè bā hào.,Tomorrow is September 8th.,date; number,statement,明天 是 九 月 八 号,
+号,hào,HSK 1,6,那个出租车是多少号？,Nà gè chūzūchē shì duōshǎo hào?,What number is that taxi?,number,question,那个 出租车 是 多少 号,
+号,hào,HSK 1,7,今天是十一月一号。,Jīntiān shì shíyī yuè yī hào.,Today is November 1st.,date; number,statement,今天 是 十一 月 一 号,
+号,hào,HSK 1,8,那个衣服是三号吗？,Nà gè yīfu shì sān hào ma?,Is that piece of clothing size number 3?,number,question,那个 衣服 是 三 号 吗,
+号,hào,HSK 1,9,火车是八号吗？,Huǒchē shì bā hào ma?,Is the train number 8?,number,question,火车 是 八 号 吗,
+号,hào,HSK 1,10,飞机是四号飞机吗？,Fēijī shì sì hào fēijī ma?,Is the airplane flight number 4?,number,question,飞机 是 四 号 飞机 吗,
+号,hào,HSK 1,11,今天是十月八号吗？,Jīntiān shì shí yuè bā hào ma?,Is today October 8th?,date; number,question,今天 是 十 月 八 号 吗,
+号,hào,HSK 1,12,我的手机是这个号。,Wǒ de shǒujī shì zhège hào.,My mobile phone is this number.,number,statement,我 的 手机 是 这个 号,
+号,hào,HSK 1,13,爸爸的车是多少号？,Bàba de chē shì duōshao hào?,What number is Dad's car?,number,question,爸爸 的 车 是 多少 号,
+号,hào,HSK 1,14,明天是五月六号。,Míngtiān shì wǔ yuè liù hào.,Tomorrow is May 6th.,date; number,statement,明天 是 五 月 六 号,
+号,hào,HSK 1,15,商店在八号商店旁边。,Shāngdiàn zài bā hào shāngdiàn pángbiān.,The shop is beside shop number 8.,number,statement,商店 在 八 号 商店 旁边,out-of-level tokens: 旁边

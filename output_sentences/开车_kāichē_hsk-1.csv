@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+开车,kāichē,HSK 1,1,你会开车吗？,Nǐ huì kāichē ma?,Can you drive a car?,to drive a car,question,你 会 开车 吗,
+开车,kāichē,HSK 1,2,他昨天晚上学开车了。,Tā zuótiān wǎnshang xué kāichē le.,He learned to drive last night.,to drive a car,statement,他 昨天 晚上 学 开车 了,
+开车,kāichē,HSK 1,3,朋友来的时候是开车来的。,Péngyou lái de shíhou shì kāichē lái de.,"When my friend came, they drove here.",to drive a car,statement,朋友 来 的 时候 是 开车 来 的,
+开车,kāichē,HSK 1,4,他昨天开车去了一家医院。,Tā zuótiān kāichē qù le yī jiā yīyuàn.,He drove to a hospital yesterday.,to drive a car,statement,他 昨天 开车 去 了 一 家 医院,
+开车,kāichē,HSK 1,5,妈妈不会开车，她坐出租车。,"Māma bú huì kāichē, tā zuò chūzūchē.",Mom doesn't know how to drive; she takes a taxi.,to drive a car,statement,妈妈 不 会 开车 她 坐 出租车,
+开车,kāichē,HSK 1,6,老师开车去商店买苹果。,Lǎoshī kāichē qù shāngdiàn mǎi píngguǒ.,The teacher drives to the store to buy apples.,to drive a car,statement,老师 开车 去 商店 买 苹果,
+开车,kāichē,HSK 1,7,爸爸下午开车去公司。,Bàba xiàwǔ kāichē qù gōngsī.,Dad drives to the company in the afternoon.,to drive a car,statement,爸爸 下午 开车 去 公司,
+开车,kāichē,HSK 1,8,你爸爸会开车吗？,Nǐ bàba huì kāichē ma?,Can your dad drive a car?,to drive a car,question,你 爸爸 会 开车 吗,
+开车,kāichē,HSK 1,9,他昨天开车去了商店。,Tā zuótiān kāichē qù le shāngdiàn.,He drove to the store yesterday.,to drive a car,statement,他 昨天 开车 去 了 商店,
+开车,kāichē,HSK 1,10,朋友明天开车来我家。,péngyǒu míngtiān kāichē lái wǒ jiā.,My friend is driving to my home tomorrow.,to drive a car,statement,朋友 明天 开车 来 我 家,
+开车,kāichē,HSK 1,11,老师不会开车，他坐车。,"Lǎoshī bú huì kāichē, tā zuò chē.",The teacher doesn't know how to drive; he takes a vehicle.,to drive a car,statement,老师 不 会 开车 ， 他 坐 车,
+开车,kāichē,HSK 1,12,你在哪里学的开车？,Nǐ zài nǎlǐ xué de kāichē?,Where did you learn to drive?,to drive a car,question,你 在 哪里 学 的 开车,
+开车,kāichē,HSK 1,13,爸爸每天早上开车去上班。,Bàba měitiān zǎoshang kāichē qù shàngbān.,Dad drives to work every morning.,to drive a car,statement,爸爸 每天 早上 开车 去 上班,out-of-level tokens: 每天
+开车,kāichē,HSK 1,14,哥哥今天自己开车去学校。,Gēge jīntiān zìjǐ kāichē qù xuéxiào.,Older brother is driving to school by himself today.,to drive a car,statement,哥哥 今天 自己 开车 去 学校,out-of-level tokens: 自己
+开车,kāichē,HSK 1,15,请不要一边走路一边开车。,Qǐng bùyào yībiān zǒulù yībiān kāichē.,Please do not walk and drive at the same time.,to drive a car,suggestion,请 不要 一边 走路 一边 开车,"out-of-level tokens: 一边, 走路, 一边"

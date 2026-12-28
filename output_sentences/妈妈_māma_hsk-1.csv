@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+妈妈,māma,HSK 1,1,妈妈买了很多个苹果。,Māma mǎi le hěn duō gè píngguǒ.,Mom bought a lot of apples.,mother,statement,妈妈 买 了 很 多 个 苹果,
+妈妈,māma,HSK 1,2,那是我的妈妈吗？,Nà shì wǒ de māma ma?,Is that my mother?,mother,question,那 是 我 的 妈妈 吗,
+妈妈,māma,HSK 1,3,妈妈今天很高兴。,Māma jīntiān hěn gāoxìng.,Mom is very happy today.,mother,statement,妈妈 今天 很 高兴,
+妈妈,māma,HSK 1,4,我和妈妈去商店。,Wǒ hé māma qù shāngdiàn.,Mom and I go to the store.,mother,statement,我 和 妈妈 去 商店,
+妈妈,māma,HSK 1,5,你的妈妈是医生吗？,Nǐ de māma shì yīshēng ma?,Is your mother a doctor?,mother,question,你 的 妈妈 是 医生 吗,
+妈妈,māma,HSK 1,6,妈妈不吃这个苹果。,Māma bù chī zhège píngguǒ.,Mom doesn't eat this apple.,mother,negation,妈妈 不 吃 这个 苹果,
+妈妈,māma,HSK 1,7,妈妈给女儿买衣服。,Māma gěi nǚ'ér mǎi yīfú.,Mom buys clothes for her daughter.,mother,statement,妈妈 给 女儿 买 衣服,
+妈妈,māma,HSK 1,8,妈妈正在做早饭。,Māma zhèngzài zuò zǎofàn.,Mom is making breakfast right now.,mother,statement,妈妈 正在 做 早饭,
+妈妈,māma,HSK 1,9,妈妈的工作很忙。,Māma de gōngzuò hěn máng.,Mom's work is very busy.,mother,statement,妈妈 的 工作 很 忙,
+妈妈,māma,HSK 1,10,妈妈喜欢喝茶。,Māma xǐhuān hē chá.,Mom likes to drink tea.,mother,statement,妈妈 喜欢 喝 茶,
+妈妈,māma,HSK 1,11,这是妈妈的手机。,Zhè shì māma de shǒujī.,This is mom's cell phone.,mother,statement,这 是 妈妈 的 手机,
+妈妈,māma,HSK 1,12,妈妈叫我去喝水。,Māma jiào wǒ qù hē shuǐ.,Mom told me to go drink water.,mother,statement,妈妈 叫 我 去 喝 水,
+妈妈,māma,HSK 1,13,妈妈昨天不在家。,Māma zuótiān bú zài jiā.,Mom was not home yesterday.,mother,negation,妈妈 昨天 不 在 家,
+妈妈,māma,HSK 1,14,那是我的好妈妈。,Nà shì wǒ de hǎo māma.,That is my good mother.,mother,statement,那 是 我 的 好 妈妈,
+妈妈,māma,HSK 1,15,我妈妈在家里做饭呢。,Wǒ māma zài jiālǐ zuò fàn ne.,My mom is cooking at home.,mother,statement,我 妈妈 在 家里 做饭 呢,out-of-level tokens: 家里

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+上班,shàngbān,HSK 1,1,爸爸今天去公司上班。,Bàba jīntiān qù gōngsī shàngbān.,Dad is going to the company to work today.,to go to work,statement,爸爸 今天 去 公司 上班,
+上班,shàngbān,HSK 1,2,妈妈坐出租车去上班。,Māma zuò chūzūchē qù shàngbān.,Mom takes a taxi to go to work.,to go to work,statement,妈妈 坐 出租车 去 上班,
+上班,shàngbān,HSK 1,3,你明天几点去上班？,Nǐ míngtiān jǐ diǎn qù shàngbān?,What time are you going to work tomorrow?,to go to work,question,你 明天 几 点 去 上班,
+上班,shàngbān,HSK 1,4,哥哥今天不去看病，他上班。,"Gēge jīntiān bú qù kànbìng, tā shàngbān.",Older brother is not going to see a doctor today; he is going to work.,to go to work,statement,哥哥 今天 不 去 看病 他 上班,
+上班,shàngbān,HSK 1,5,老师现在去学校上班。,Lǎoshī xiànzài qù xuéxiào shàngbān.,The teacher is going to school to work now.,to go to work,statement,老师 现在 去 学校 上班,
+上班,shàngbān,HSK 1,6,星期六和星期日不上班。,Xīngqīliù hé xīngqīrì bú shàngbān.,People do not go to work on Saturday and Sunday.,to go to work,statement,星期六 和 星期日 不 上班,
+上班,shàngbān,HSK 1,7,他在那个大公司上班。,Tā zài nàge dà gōngsī shàngbān.,He works at that big company.,to go to work,statement,他 在 那个 大 公司 上班,
+上班,shàngbān,HSK 1,8,姐姐的男朋友今天上班。,Jiějie de nánpéngyou jīntiān shàngbān.,Older sister's boyfriend is going to work today.,to go to work,statement,姐姐 的 男朋友 今天 上班,
+上班,shàngbān,HSK 1,9,你爸爸在哪儿上班？,Nǐ bàba zài nǎr shàngbān?,Where does your dad work?,to go to work,question,你 爸爸 在 哪儿 上班,
+上班,shàngbān,HSK 1,10,下午三点半去公司上班。,Xiàwǔ sān diǎn bàn qù gōngsī shàngbān.,Go to the company to start work at half past three in the afternoon.,to start work,statement,下午 三 点 半 去 公司 上班,
+上班,shàngbān,HSK 1,11,我今天七点半去上班。,Wǒ jīntiān qī diǎn bàn qù shàngbān.,I'm going to work at seven thirty today.,to go to work,statement,我 今天 七 点 半 去 上班,
+上班,shàngbān,HSK 1,12,姐姐几点开车去上班？,Jiějie jǐ diǎn kāichē qù shàngbān?,What time does older sister drive to work?,to go to work,question,姐姐 几 点 开车 去 上班,
+上班,shàngbān,HSK 1,13,我今天很忙，要早点上班。,"Wǒ jīntiān hěn máng, yào zǎodiǎn shàngbān.",I am very busy today and need to go to work a bit early.,to go to work,statement,我 今天 很 忙 要 早点 上班,out-of-level tokens: 早点
+上班,shàngbān,HSK 1,14,王先生坐火车去上班。,Wáng xiānsheng zuò huǒchē qù shàngbān.,Mr. Wang takes the train to go to work.,to go to work,statement,王 先生 坐 火车 去 上班,out-of-level tokens: 王
+上班,shàngbān,HSK 1,15,她生病了，今天不能上班。,"Tā shēngbìng le, jīntiān bùnéng shàngbān.",She is sick and cannot go to work today.,to go to work,negation,她 生病 了 今天 不能 上班,out-of-level tokens: 不能

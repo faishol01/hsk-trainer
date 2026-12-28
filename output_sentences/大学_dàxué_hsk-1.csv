@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+大学,dàxué,HSK 1,1,这家大学非常大。,Zhè jiā dàxué fēicháng dà.,This university is extremely large.,university,statement,这 家 大学 非常 大,
+大学,dàxué,HSK 1,2,你的大学在哪里？,Nǐ de dàxué zài nǎlǐ?,Where is your university?,university,question,你 的 大学 在 哪里,
+大学,dàxué,HSK 1,3,姐姐在大学学习中文。,Jiějie zài dàxué xuéxí zhōngwén.,Older sister studies Chinese at university.,university,statement,姐姐 在 大学 学习 中文,
+大学,dàxué,HSK 1,4,明年我要去大学读书。,Míngnián wǒ yào qù dàxué dúshū.,Next year I am going to study at university.,university,statement,明年 我 要 去 大学 读书,
+大学,dàxué,HSK 1,5,中国有很多好大学。,Zhōngguó yǒu hěn duō hǎo dàxué.,China has many good universities.,university,statement,中国 有 很 多 好 大学,
+大学,dàxué,HSK 1,6,这是我的大学同学。,Zhè shì wǒ de dàxué tóngxué.,This is my university classmate.,university,statement,这 是 我 的 大学 同学,
+大学,dàxué,HSK 1,7,你喜欢大学的学习吗？,Nǐ xǐhuan dàxué de xuéxí ma?,Do you like university studies?,university,question,你 喜欢 大学 的 学习 吗,
+大学,dàxué,HSK 1,8,明天我去大学看朋友。,Míngtiān wǒ qù dàxué kàn péngyou.,Tomorrow I am going to the university to see a friend.,university,statement,明天 我 去 大学 看 朋友,
+大学,dàxué,HSK 1,9,那家大学有很多学生。,Nà jiā dàxué yǒu hěn duō xuésheng.,That university has many students.,university,statement,那 家 大学 有 很 多 学生,
+大学,dàxué,HSK 1,10,你在哪个大学读书？,Nǐ zài nǎ ge dàxué dúshū?,Which university do you study at?,university,question,你 在 哪 个 大学 读书,
+大学,dàxué,HSK 1,11,姐姐的大学很漂亮。,Jiějiě de dàxué hěn piàoliang.,Older sister's university is very pretty.,university,statement,姐姐 的 大学 很 漂亮,
+大学,dàxué,HSK 1,12,明天我去大学找他。,Míngtiān wǒ qù dàxué zhǎo tā.,Tomorrow I am going to the university to find him.,university,statement,明天 我 去 大学 找 他,
+大学,dàxué,HSK 1,13,姐姐下个月去大学读书。,Jiě jie xià gè yuè qù dà xué dú shū.,Elder sister is going to university to study next month.,university,statement,姐姐 下 个 月 去 大学 读书,
+大学,dàxué,HSK 1,14,我在北京读大学。,Wǒ zài Běijīng dú dàxué.,I am studying at a university in Beijing.,university,statement,我 在 北京 读 大学,out-of-level tokens: 北京
+大学,dàxué,HSK 1,15,哥哥是一个大学生。,Gēge shì yí gè dàxuéshēng.,Older brother is a university student.,university,statement,哥哥 是 一个 大学生,out-of-level tokens: 一个

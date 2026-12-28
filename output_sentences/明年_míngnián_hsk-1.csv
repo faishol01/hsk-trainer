@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+明年,míngnián,HSK 1,1,明年我去看你。,Míngnián wǒ qù kàn nǐ.,Next year I will go to see you.,next year,statement,明年 我 去 看 你,
+明年,míngnián,HSK 1,2,弟弟明年去大学读书。,Dìdi míngnián qù dàxué dúshū.,My younger brother will go to university to study next year.,next year,statement,弟弟 明年 去 大学 读书,
+明年,míngnián,HSK 1,3,你明年买新车吗？,Nǐ míngnián mǎi xīn chē ma?,Are you buying a new car next year?,next year,question,你 明年 买 新 车 吗,
+明年,míngnián,HSK 1,4,她明年不在这个公司工作。,Tā míngnián bú zài zhège gōngsī gōngzuò.,She will not work at this company next year.,next year,negation,她 明年 不 在 这个 公司 工作,
+明年,míngnián,HSK 1,5,明年你会汉语吗？,Nǐ míngnián huì hànyǔ ma?,Will you know Chinese next year?,next year,question,你 明年 会 汉语 吗,
+明年,míngnián,HSK 1,6,明年的天气怎么样？,Míngnián de tiānqì zěnmeyàng?,How will the weather be next year?,next year,question,明年 的 天气 怎么样,
+明年,míngnián,HSK 1,7,明年我想去商店买手机。,Míngnián wǒ xiǎng qù shāngdiàn mǎi shǒujī.,Next year I want to go to the store to buy a cell phone.,next year,statement,明年 我 想 去 商店 买 手机,
+明年,míngnián,HSK 1,8,明年再见吧！,Míngnián zàijiàn ba!,See you next year!,next year,suggestion,明年 再见 吧,
+明年,míngnián,HSK 1,9,姐姐明年去大学读书。,Jiě jie míng nián qù dà xué dú shū.,Older sister will go to university to study next year.,next year,statement,姐姐 明年 去 大学 读书,
+明年,míngnián,HSK 1,10,你们明年买新电脑吗？,Nǐ men míng nián mǎi xīn diàn nǎo ma?,Are you going to buy a new computer next year?,next year,question,你们 明年 买 新 电脑 吗,
+明年,míngnián,HSK 1,11,明年的天气会很冷吗？,Míng nián de tiān qì huì hěn lěng ma?,Will the weather be very cold next year?,next year,question,明年 的 天气 会 很 冷 吗,
+明年,míngnián,HSK 1,12,明年我去看电影。,Míngnián wǒ qù kàn diànyǐng.,Next year I am going to see a movie.,next year,statement,明年 我 去 看 电影,
+明年,míngnián,HSK 1,13,我们明年去中国旅游。,Wǒmen míngnián qù zhōngguó lǚyóu.,We are going to China to travel next year.,next year,statement,我们 明年 、去 中国 旅游,out-of-level tokens: 旅游
+明年,míngnián,HSK 1,14,去年很热，明年会更热。,"Qùnián hěn rè, míngnián huì gèng rè.","Last year was hot, next year will be even hotter.",next year,statement,去年 很 热 明年 会 更 热,out-of-level tokens: 更
+明年,míngnián,HSK 1,15,爸爸说明年要买大房子。,Bàba shuō míngnián yào mǎi dà fángzi.,Dad said he wants to buy a big house next year.,next year,statement,爸爸 说 明年 要 买 大 房子,out-of-level tokens: 房子

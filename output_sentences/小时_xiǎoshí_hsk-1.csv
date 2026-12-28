@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+小时,xiǎoshí,HSK 1,1,哥哥开车三个小时了。,Gēge kāichē sān gè xiǎoshí le.,Older brother has been driving for three hours.,hour,statement,哥哥 开车 三 个 小时 了,
+小时,xiǎoshí,HSK 1,2,我坐了两个小时的飞机。,Wǒ zuò le liǎng gè xiǎoshí de fēijī.,I flew for two hours.,hour,statement,我 坐 了 两 个 小时 的 飞机,
+小时,xiǎoshí,HSK 1,3,他在房间里学习一个小时。,Tā zài fángjiān lǐ xuéxí yī gè xiǎoshí.,He studies in the room for one hour.,hour,statement,他 在 房间 里 学习 一 个 小时,
+小时,xiǎoshí,HSK 1,4,我们看电影看了一个小时。,Wǒmen kàn diànyǐng kàn le yī gè xiǎoshí.,We watched the movie for one hour.,hour,statement,我们 看 电影 看 了 一 个 小时,
+小时,xiǎoshí,HSK 1,5,医生说要休息几个小时。,Yīshēng shuō yào xiūxí jǐ gè xiǎoshí.,The doctor said to rest for a few hours.,hour,statement,医生 说 要 休息 几 个 小时,
+小时,xiǎoshí,HSK 1,6,这本汉语书我看了半个小时。,Zhè běn hànyǔ shū wǒ kàn le bàn gè xiǎoshí.,I read this Chinese book for half an hour.,hour,,这 本 汉语 书 我 看 了 半 个 小时,
+小时,xiǎoshí,HSK 1,7,老师说话说了一个小时。,Lǎoshī shuōhuà shuō le yī gè xiǎoshí.,The teacher spoke for an hour.,hour,statement,老师 说话 说 了 一 个 小时,
+小时,xiǎoshí,HSK 1,8,她不在学校学习一个小时。,Tā bú zài xuéxiào xuéxí yī gè xiǎoshí.,She does not study at school for an hour.,hour,negation,她 不 在 学校 学习 一 个 小时,
+小时,xiǎoshí,HSK 1,9,下午我们去看朋友一个小时。,Xiàwǔ wǒmen qù kàn péngyou yī gè xiǎoshí.,In the afternoon we will go see a friend for an hour.,hour,statement,下午 我们 去 看 朋友 一 个 小时,
+小时,xiǎoshí,HSK 1,10,爸爸做饭做了一个小时。,Bàba zuòfàn zuò le yī gè xiǎoshí.,Dad cooked for one hour.,hour,statement,爸爸 做饭 做 了 一 个 小时,
+小时,xiǎoshí,HSK 1,11,坐飞机只要几个小时？,Zuò fēijī zhǐ yào jǐ gè xiǎoshí?,How many hours does it take to take a plane?,hour,question,坐 飞机 只 要 几 个 小时,
+小时,xiǎoshí,HSK 1,12,我学习了一个小时。,Wǒ xuéxí le yī gè xiǎoshí.,I studied for an hour.,hour,statement,我 学习 了 一个 小时,out-of-level tokens: 一个
+小时,xiǎoshí,HSK 1,13,他们在学校等了一个小时。,Tāmen zài xuéxiào děng le yī gè xiǎoshí.,They waited at the school for an hour.,hour,statement,他们 在 学校 等 了 一个 小时,"out-of-level tokens: 等, 一个"
+小时,xiǎoshí,HSK 1,14,看电视一个小时太多了。,Kàn diànshì yī gè xiǎoshí tài duō le.,Watching TV for an hour is too much.,hour,statement,看 电视 一个 小时 太 多 了,out-of-level tokens: 一个
+小时,xiǎoshí,HSK 1,15,做饭要用一个小时吗？,Zuòfàn yào yòng yī gè xiǎoshí ma?,Does cooking take an hour?,hour,question,做饭 要 用 一个 小时 吗,"out-of-level tokens: 用, 一个"

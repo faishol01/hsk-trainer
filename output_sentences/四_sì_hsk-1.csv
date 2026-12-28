@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+四,sì,HSK 1,1,桌子上有四个苹果。,Zhuōzi shàng yǒu sì gè píngguǒ.,There are four apples on the table.,four,statement,桌子 上 有 四 个 苹果,
+四,sì,HSK 1,2,我家有四口人。,Wǒ jiā yǒu sì kǒu rén.,There are four people in my family.,four,statement,我 家 有 四 口 人,
+四,sì,HSK 1,3,今天星期四。,Jīntiān xīngqīsì.,Today is Thursday.,four,statement,今天 星期四,
+四,sì,HSK 1,4,那个书店有四本书。,Nàge shūdiàn yǒu sì běn shū.,That bookstore has four books.,four,statement,那个 书店 有 四 本 书,
+四,sì,HSK 1,5,学校里有四栋楼。,Xuéxiào lǐ yǒu sì dòng lóu.,There are four buildings in the school.,four,statement,学校 里 有 四 个,
+四,sì,HSK 1,6,弟弟今年四岁了。,Dìdi jīnnián sì suì le.,Younger brother is four years old this year.,four,statement,弟弟 今年 四 岁 了,
+四,sì,HSK 1,7,房间里有四个人。,Fángjiān lǐ yǒu sì gè rén.,There are four people in the room.,four,statement,房间 里 有 四 个 人,
+四,sì,HSK 1,8,第四个杯子很漂亮。,Dì-sì gè bēizi hěn piàoliang.,The fourth cup is very pretty.,four,statement,第 四 个 杯子 很 漂亮,
+四,sì,HSK 1,9,我有四个好朋友。,Wǒ yǒu sì gè hǎo péngyou.,I have four good friends.,four,statement,我 有 四 个 好 朋友,
+四,sì,HSK 1,10,我们学校有四百个老师。,Wǒmen xuéxiào yǒu sì bǎi gè lǎoshī.,Our school has four hundred teachers.,four,statement,我们 学校 有 四 百 个 老师,
+四,sì,HSK 1,11,今天星期四，明天星期五。,"Jītiān xīngqīsì, míngtiān xīngqīwǔ.","Today is Thursday, tomorrow is Friday.",four,statement,今天 星期四 明天 星期五,
+四,sì,HSK 1,12,现在是四点钟。,Xiànzài shì sì diǎn zhōng.,Now it is four o'clock.,four,statement,现在 是 四 点 钟,out-of-level tokens: 钟
+四,sì,HSK 1,13,我买了一件四百块的衣服。,Wǒ mǎi le yí jiàn sì bǎi kuài de yīfu.,I bought a piece of clothing worth four hundred yuan.,four,statement,我 买 了 一件 四 百 块 的 衣服,out-of-level tokens: 一件
+四,sì,HSK 1,14,猫生了四只小猫。,Māo shēng le sì zhī xiǎo māo.,The cat gave birth to four kittens.,four,statement,猫 生 了 四 只 小猫,"out-of-level tokens: 生, 小猫"
+四,sì,HSK 1,15,这杯茶四块钱。,Zhè bēi chá sì kuài qián.,This cup of tea costs four yuan.,four,statement,这 杯 茶 四 块 钱,out-of-level tokens: 杯

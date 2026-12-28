@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+肉,ròu,HSK 2,1,我今天不想吃肉。,Wǒ jīntiān bù xiǎng chī ròu.,I don't want to eat meat today.,meat,negation,我 今天 不 想 吃 肉,
+肉,ròu,HSK 2,2,这家店的肉很好吃。,Zhè jiā diàn de ròu hěn hǎochī.,The meat at this restaurant is delicious.,meat,statement,这 家 店 的 肉 很 好吃,
+肉,ròu,HSK 2,3,你喜欢吃什么肉？,Nǐ xǐhuan chī shénme ròu?,What kind of meat do you like to eat?,meat,question,你 喜欢 吃 什么 肉,
+肉,ròu,HSK 2,4,中午我们吃包子和肉吧。,Zhōngwǔ wǒmen chī bāozi hé ròu ba.,Let's eat buns and meat for lunch.,meat,suggestion,中午 我们 吃 包子 和 肉 吧,
+肉,ròu,HSK 2,5,医生说要少吃肉。,Yīshēng shuō yào shǎo chī ròu.,The doctor says to eat less meat.,meat,statement,医生 说 要 少 吃 肉,
+肉,ròu,HSK 2,6,超市里的肉很便宜。,Chāoshì lǐ de ròu hěn piányi.,The meat in the supermarket is cheap.,meat,statement,超市 里 的 肉 很 便宜,
+肉,ròu,HSK 2,7,桌子上的菜有肉吗？,Zhuōzi shàng de cài yǒu ròu ma?,Is there meat in the dishes on the table?,meat,question,桌子 上 的 菜 有 肉 吗,
+肉,ròu,HSK 2,8,爸爸做的肉很好吃。,Bàba zuò de ròu hěn hǎochī.,The meat dad cooks is delicious.,meat,statement,爸爸 做 的 肉 很 好吃,
+肉,ròu,HSK 2,9,这块肉一点儿也不贵。,Zhè kuài ròu yìdiǎnr yě bú guì.,This piece of meat is not expensive at all.,meat,statement,这 块 肉 一点儿 也 不 贵,
+肉,ròu,HSK 2,10,哥哥今天中午不吃肉。,Gēge jīntiān zhōngwǔ bù chī ròu.,Older brother is not eating meat this noon.,meat,statement,哥哥 今天 中午 不 吃 肉,
+肉,ròu,HSK 2,11,这个菜里面有很多肉。,Zhège cài lǐmiàn yǒu hěn duō ròu.,There is a lot of meat in this dish.,meat,statement,这个 菜 里面 有 很 多 肉,
+肉,ròu,HSK 2,12,爸爸说今天晚饭吃肉。,Bàba shuō jītiān wǎnfàn chī ròu.,Dad said we are eating meat for dinner today.,meat,statement,爸爸 说 今天 晚饭 吃 肉,
+肉,ròu,HSK 2,13,你在超市买肉了吗？,Nǐ zài chāoshì mǎi ròu le ma?,Did you buy meat at the supermarket?,meat,question,你 在 超市 买 肉 了 吗,
+肉,ròu,HSK 2,14,妈妈买了很多牛肉。,Māma mǎi le hěn duō niúròu.,Mom bought a lot of beef.,meat (compound),statement,妈妈 买 了 很 多 牛肉,out-of-level tokens: 牛肉
+肉,ròu,HSK 2,15,冰箱里还有一些肉。,Bīngxiāng lǐ hái yǒu yìxiē ròu.,There is still some meat in the fridge.,meat,statement,冰箱 里 还 有 一些 肉,out-of-level tokens: 冰箱

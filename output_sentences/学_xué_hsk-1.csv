@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+学,xué,HSK 1,1,你在学什么？,Nǐ zài xué shénme?,What are you studying?,to study; to learn,question,你 在 学 什么,
+学,xué,HSK 1,2,你想学开车吗？,Nǐ xiǎng xué kāichē ma?,Do you want to learn to drive?,to study; to learn,question,你 想 学 开车 吗,
+学,xué,HSK 1,3,你是在哪儿学做饭的？,Nǐ shì zài nǎr xué zuòfàn de?,Where did you learn to cook?,to study; to learn,question,你 是 在 哪儿 学 做饭 的,
+学,xué,HSK 1,4,小明在房间里学电脑。,Xiǎomíng zài fángjiān lǐ xué diànnǎo.,Xiaoming is learning computers in the room.,to study; to learn,statement,小明 在 房间 里 学 电脑,
+学,xué,HSK 1,5,妹妹在学校里学汉语。,Mèimei zài xuéxiào lǐ xué hànyǔ.,Younger sister studies Chinese at school.,to study; to learn,statement,妹妹 在 学校 里 学 汉语,
+学,xué,HSK 1,6,你喜欢学汉字吗？,Nǐ xǐhuan xué hànzì ma?,Do you like learning Chinese characters?,to study; to learn,question,你 喜欢 学 汉字 吗,
+学,xué,HSK 1,7,老师，这个字怎么学？,"Lǎoshī, zhège zì zěnme xué?","Teacher, how do you learn this character?",to study; to learn,question,老师 这个 字 怎么 学,
+学,xué,HSK 1,8,你是在哪儿学开车的？,Nǐ shì zài nǎr xué kāichē de?,Where did you learn to drive?,to study; to learn,question,你 是 在 哪儿 学 开车 的,
+学,xué,HSK 1,9,我不想学这个东西。,Wǒ bù xiǎng xué zhège dōngxī.,I don't want to learn this thing.,to study; to learn,negation,我 不 想 学 这个 东西,
+学,xué,HSK 1,10,哥哥去大学学什么？,Gēge qù dàxué xué shénme?,What is older brother going to study at university?,to study; to learn,question,哥哥 去 大学 学 什么,
+学,xué,HSK 1,11,你的女儿在大学学什么？,Nǐ de nǚ'ér zài dàxué xué shénme?,What is your daughter studying at university?,to study,question,你 的 女儿 在 大学 学 什么,
+学,xué,HSK 1,12,这个汉字我不会写也不会学。,Zhè ge hànzì wǒ bú huì xiě yě bú huì xué.,I can neither write nor study this Chinese character.,to study,negation,这 个 汉字 我 不 会 写 也 不 会 学,
+学,xué,HSK 1,13,你在学校学了多少个字？,Nǐ zài xuéxiào xué le duōshǎo ge zì?,How many characters did you learn at school?,to learn,question,你 在 学校 学 了 多少 个 字,
+学,xué,HSK 1,14,我喜欢学中文。,Wǒ xǐhuan xué zhōngwén.,I like to study Chinese.,to study; to learn,statement,我 语 喜欢 学 中文,out-of-level tokens: 语
+学,xué,HSK 1,15,他每天去学校学汉字。,Tā měitiān qù xuéxiào xué hànzì.,He goes to school every day to learn Chinese characters.,to study; to learn,statement,他 每天 去 学校 学 汉字,out-of-level tokens: 每天

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+感冒,gǎnmào,HSK 3,1,天气冷了，我有点感冒。,"Tiānqì lěng le, wǒ yǒu diǎn gǎnmào.","The weather has turned cold, and I have a slight cold.",to have a cold,statement,天气 冷 了 我 有 点 感冒,
+感冒,gǎnmào,HSK 3,2,如果你感冒了，就要多喝水。,"Rúguǒ nǐ gǎnmào le, jiù yào duō hē shuǐ.","If you catch a cold, you need to drink more water.",to catch a cold,complex,如果 你 感冒 了 就 要 多 喝 水,
+感冒,gǎnmào,HSK 3,3,最近天气不好，很多人都感冒了。,"Zuìjìn tiānqì bù hǎo, hěn duō rén dōu gǎnmào le.","The weather hasn't been good lately, and many people have caught colds.",to catch a cold,statement,最近 天气 不 好 很 多 人 都 感冒 了,
+感冒,gǎnmào,HSK 3,4,医生说我只是感冒，不用担心。,"Yīshēng shuō wǒ zhǐ shì gǎnmào, bú yòng dānxīn.","The doctor said I just have a cold, no need to worry.",to have a cold,statement,医生 说 我 只 是 感冒 不 用 担心,
+感冒,gǎnmào,HSK 3,5,你穿得太少了，小心感冒。,"Nǐ chuān de tài shǎo le, xiǎoxīn gǎnmào.","You are wearing too little, be careful not to catch a cold.",to catch a cold,suggestion,你 穿 得 太 少 了 小心 感冒,
+感冒,gǎnmào,HSK 3,6,我有点感冒，今天不能去上班了。,"Wǒ yǒu diǎn gǎnmào, jīntiān bù néng qù shàngbān le.",I have a slight cold and cannot go to work today.,to have a cold,statement,我 有 点 感冒 今天 不 能 去 上班 了,
+感冒,gǎnmào,HSK 3,7,吃药以后，我的感冒好多了。,"Chī yào yǐhòu, wǒ de gǎnmào hǎo duō le.","After taking medicine, my cold is much better.",to have a cold,statement,吃 药 以后 我 的 感冒 好 多 了,
+感冒,gǎnmào,HSK 3,8,你怎么又感冒了？要多注意身体。,Nǐ zěnme yòu gǎnmào le? Yào duō zhùyì shēntǐ.,Why did you catch a cold again? You need to take better care of your health.,to catch a cold,question,你 怎么 又 感冒 了 要 多 注意 身体,
+感冒,gǎnmào,HSK 3,9,只要多锻炼，就不容易感冒。,"Zhǐyào duō duànliàn, jiù bù róngyì gǎnmào.","As long as you exercise more, you won't easily catch a cold.",to catch a cold,statement,只要 多 锻炼 就 不 容易 感冒,
+感冒,gǎnmào,HSK 3,10,你要多穿衣服，别感冒了。,"Nǐ yào duō chuān yīfu, bié gǎnmào le.",You need to wear more clothes so you don't catch a cold.,to catch a cold,suggestion,你 要 多 穿 衣服 别 感冒 了,
+感冒,gǎnmào,HSK 3,11,这几天天气冷，很多人都感冒了。,"Zhè jǐ tiān tiānqì lěng, hěn duō rén dōu gǎnmào le.","The weather has been cold these past few days, and many people have caught colds.",to catch a cold,statement,这 几 天 天气 冷 很 多 人 都 感冒 了,
+感冒,gǎnmào,HSK 3,12,妈妈给我吃了药，感冒好多了。,"Māma gěi wǒ chī le yào, gǎnmào hǎo duō le.","Mom gave me medicine to take, and my cold is much better.",to have a cold,statement,妈妈 给 我 吃 了 药 感冒 好 多 了,
+感冒,gǎnmào,HSK 3,13,外面风很大，出门小心感冒。,"Wàimiàn fēng hěn dà, chūmén xiǎoxīn gǎnmào.","The wind outside is very strong, be careful not to catch a cold when going out.",to catch a cold,suggestion,外面 风 很 大 出门 小心 感冒,
+感冒,gǎnmào,HSK 3,14,他生病感冒了，今天没去上学。,"Tā shēngbìng gǎnmào le, jīntiān méi qù shàngxué.",He caught a cold and didn't go to school today.,to catch a cold,statement,他 生病 感冒 了 今天 没 去 上学,
+感冒,gǎnmào,HSK 3,15,妹妹昨天淋雨了，今天有点感冒。,"Mèimei zuótiān lín yǔ le, jīntiān yǒu diǎn gǎnmào.",Younger sister got caught in the rain yesterday and has a slight cold today.,to have a cold,statement,妹妹 昨天 淋雨 了 今天 有 点 感冒,out-of-level tokens: 淋雨

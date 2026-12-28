@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+高,gāo,HSK 2,1,你今天为什么这么高兴？,Nǐ jīntiān wèishénme zhème gāoxìng?,Why are you so happy today?,happy; cheerful,question,你 今天 为什么 这么 高兴,
+高,gāo,HSK 2,2,认识你我非常高兴。,Rènshi nǐ wǒ fēicháng gāoxìng.,I am extremely happy to know you.,happy; cheerful,statement,认识 你 我 非常 高兴,
+高,gāo,HSK 2,3,老师今天高兴不高兴？,Lǎoshī jīntiān gāoxìng bù gāoxìng?,Is the teacher happy today or not?,happy; cheerful,question,老师 今天 高兴 不 高兴,
+高,gāo,HSK 2,4,妈妈买新衣服了，她很高兴。,"Māma mǎi xīn yīfu le, tā hěn gāoxìng.","Mom bought new clothes, she is very happy.",happy; cheerful,statement,妈妈 买 新 衣服 了 她 很 高兴,
+高,gāo,HSK 2,5,考试得了第一名，他真高兴。,"Kǎoshì dé le dì yī míng, tā zhēn gāoxìng.","He got first place in the exam, he is really happy.",happy; cheerful,statement,考试 得 了 第 一 名 他 真 高兴,
+高,gāo,HSK 2,6,弟弟今天吃到了苹果，很高兴。,"Dìdi jīntiān chī dào le píngguǒ, hěn gāoxìng.",Younger brother ate an apple today and was very happy.,happy; cheerful,statement,弟弟 今天 吃 到 了 苹果 很 高兴,
+高,gāo,HSK 2,7,能帮你的忙，我很高兴。,"Néng bāng nǐ de máng, wǒ hěn gāoxìng.",I am very happy to be able to help you.,happy; cheerful,statement,能 帮 你 的 帮忙 我 很 高兴,
+高,gāo,HSK 2,8,今天过生日，我很高兴。,"Jīntiān guò shēngrì, wǒ hěn gāoxìng.","Today is my birthday, I am very happy.",happy; cheerful,statement,今天 过 生日 我 很 高兴,
+高,gāo,HSK 2,9,你今天考试考得好，高兴吗？,"Nǐ jīntiān kǎoshì kǎo de hǎo, gāoxìng ma?","You did well on your exam today, are you happy?",happy; cheerful,question,你 今天 考试 考 得 好 高兴 吗,
+高,gāo,HSK 2,10,妹妹穿上新衣服，高兴得笑了。,"Mèimei chuān shàng xīn yīfu, gāoxìng de xiào le.",Younger sister put on new clothes and smiled happily.,happy; cheerful,statement,妹妹 穿 上 新 衣服 高兴 得 笑 了,
+高,gāo,HSK 2,11,老师今天为什么这么高兴呢？,Lǎoshī jīntiān wèishénme zhème gāoxìng ne?,Why is the teacher so happy today?,happy; cheerful,question,老师 今天 为什么 这么 高兴 呢,
+高,gāo,HSK 2,12,听到这个好消息，大家都很高兴。,"Tīng dào zhège hǎo xiāoxi, dàjiā dōu hěn gāoxìng.","Hearing this good news, everyone is very happy.",happy; cheerful,statement,听 到 这 个 好 消息 大家 都 很 高兴,out-of-level tokens: 消息
+高,gāo,HSK 2,13,爸爸今天看起来很高兴。,Bàba jīntiān kànqǐlái hěn gāoxìng.,Dad looks very cheerful today.,happy; cheerful,statement,爸爸 今天 看起来 很 高兴,out-of-level tokens: 看起来
+高,gāo,HSK 2,14,祝你生日快乐，天天高兴！,"Zhù nǐ shēngrì kuàilè, tiāntiān gāoxìng!",Wish you a happy birthday and cheerfulness every day!,happy; cheerful,statement,祝 你 生日 快乐 天天 高兴,"out-of-level tokens: 祝, 天天"
+高,gāo,HSK 2,15,孩子们在公园里玩得很高兴。,Háizimen zài gōngyuán lǐ wán de hěn gāoxìng.,The children are playing very happily in the park.,happy; cheerful,statement,孩子 们 在 公园 里 玩 得 很 高兴,out-of-level tokens: 公园

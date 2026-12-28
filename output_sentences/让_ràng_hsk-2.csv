@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+让,ràng,HSK 2,1,妈妈让我去买苹果。,Māma ràng wǒ qù mǎi píngguǒ.,Mom asked me to go buy apples.,to let; to allow,statement,妈妈 让 我 去 买 苹果,
+让,ràng,HSK 2,2,老师不让我上课说话。,Lǎoshī bú ràng wǒ shàngkè shuōhuà.,The teacher doesn't let me talk in class.,to let; to allow,negation,老师 不 让 我 上课 说话,
+让,ràng,HSK 2,3,你为什么不让他去？,Nǐ wèishénme bú ràng tā qù?,Why don't you let him go?,to let; to allow,question,你 为什么 不 让 他 去,
+让,ràng,HSK 2,4,请让我在前面走。,Qǐng ràng wǒ zài qiánmiàn zǒu.,Please let me walk in front.,to let; to allow,suggestion,请 让 我 在 前面 走,
+让,ràng,HSK 2,5,爸爸让我多喝水。,Bàba ràng wǒ duō hē shuǐ.,Dad tells me to drink more water.,to let; to allow,statement,爸爸 让 我 多 喝 水,
+让,ràng,HSK 2,6,别让孩子在外面玩。,Bié ràng háizi zài wàimiàn wán.,Don't let the child play outside.,to let; to allow,suggestion,别 让 孩子 在 外面 玩,
+让,ràng,HSK 2,7,这个电影让人很高兴。,Zhège diànyǐng ràng rén hěn gāoxìng.,This movie makes people very happy.,to let; to allow,statement,这个 电影 让 人 很 高兴,
+让,ràng,HSK 2,8,谁让你吃这个的？,Shéi ràng nǐ chī zhège de?,Who allowed you to eat this?,to let; to allow,question,谁 让 你 吃 这个 的,
+让,ràng,HSK 2,9,请让一下，谢谢你。,"Qǐng ràng yíxià, xièxie nǐ.","Please make way for a moment, thank you.",to let; to allow,suggestion,请 让 一下 谢谢 你,
+让,ràng,HSK 2,10,天气冷让人不想出门。,Tiānqì lěng ràng rén bù xiǎng chūmén.,Cold weather makes people not want to go out.,to let; to allow,statement,天气 冷 让 人 不 想 出门,
+让,ràng,HSK 2,11,老师让大家写汉字。,Lǎoshī ràng dàjiā xiě hànzì.,The teacher has everyone write Chinese characters.,to let; to allow,statement,老师 让 大家 写 汉字,
+让,ràng,HSK 2,12,是谁让你做这个的？,Shì shuí ràng nǐ zuò zhège de?,Who allowed you to do this?,to let; to allow,question,是 谁 让 你 做 这个 的,
+让,ràng,HSK 2,13,天气热让人想吃水果。,Tiānqì rè ràng rén xiǎng chī shuǐguǒ.,Hot weather makes people want to eat fruit.,to let; to allow,statement,天气 热 让 人 想 吃 水果,
+让,ràng,HSK 2,14,别让孩子在外面跑步。,Bié ràng háizi zài wàimiàn pǎobù.,Don't let the child run outside.,to let; to allow,negation,别 让 孩子 在 外面 跑步,
+让,ràng,HSK 2,15,医生让我好好休息。,Yīshēng ràng wǒ hǎohǎo xiūxi.,The doctor tells me to rest well.,to let; to allow,statement,医生 让 我 好好 休息,out-of-level tokens: 好好

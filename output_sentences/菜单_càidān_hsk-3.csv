@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+菜单,càidān,HSK 3,1,这家饭店的菜单有很多好吃的。,Zhè jiā fàndiàn de càidān yǒu hěn duō hǎochī de.,This restaurant's menu has a lot of delicious food.,menu,statement,这 家 饭店 的 菜单 有 很 多 好吃 的,
+菜单,càidān,HSK 3,2,请问你们的菜单在哪里？,Qǐngwèn nǐmen de càidān zài nǎlǐ?,"Excuse me, where is your menu?",menu,question,请问 你们 的 菜单 在 哪里,
+菜单,càidān,HSK 3,3,这本菜单写的字太小了。,Zhè běn càidān xiě de zì tài xiǎo le.,The characters written on this menu are too small.,menu,statement,这 本 菜单 写 的 字 太 小 了,
+菜单,càidān,HSK 3,4,你从菜单上选一个喜欢的菜吧。,Nǐ cóng càidān shàng xuǎn yí gè xǐhuan de cài ba.,Choose a dish you like from the menu.,menu,suggestion,你 从 菜单 上 选 一 个 喜欢 的 菜 吧,
+菜单,càidān,HSK 3,5,我们看了一会儿菜单，决定吃面条儿。,"Wǒmen kàn le yí huìr càidān, juédìng chī miàntiǎor.",We looked at the menu for a while and decided to eat noodles.,menu,statement,我们 看 了 一会儿 菜单 决定 吃 面条儿,
+菜单,càidān,HSK 3,6,桌子上的菜单是谁放的？,Zhuōzi shàng de càidān shì shuí fàng de?,Who put the menu on the table?,menu,question,桌子 上 的 菜单 是 谁 放 的,
+菜单,càidān,HSK 3,7,这家饭店的菜单经常换。,Zhè jiā fàndiàn de càidān jīngcháng huàn.,This restaurant's menu changes frequently.,menu,statement,这 家 饭店 的 菜单 经常 换,
+菜单,càidān,HSK 3,8,请问这张菜单可以带走吗？,Qǐngwèn zhè zhāng càidān kěyǐ dài zǒu ma?,May I ask if this menu can be taken away?,menu,question,请问 这 张 菜单 可以 带 走 吗,
+菜单,càidān,HSK 3,9,这家饭店的菜单上面有很多好吃的菜。,Zhè jiā fàndiàn de càidān shàngmiàn yǒu hěn duō hǎochī de cài.,There are many delicious dishes on the menu of this restaurant.,menu,statement,这 家 饭店 的 菜单 上面 有 很 多 好吃 的 菜,
+菜单,càidān,HSK 3,10,你看一看菜单，想吃什么就点什么。,"Nǐ kàn yí kàn càidān, xiǎng chī shénme jiù diǎn shénme.",Take a look at the menu and order whatever you want to eat.,menu,suggestion,你 看 一 看 菜单 想 吃 什么 就 点 什么,
+菜单,càidān,HSK 3,11,新菜单里有很多南方的新鲜水果饮料。,Xīn càidān lǐ yǒu hěn duō nánfāng de xīnxiān shuǐguǒ yǐnliào.,There are many fresh southern fruit drinks in the new menu.,menu,statement,新 菜单 里 有 很 多 南方 的 新鲜 水果 饮料,
+菜单,càidān,HSK 3,12,桌子上的那本菜单是谁刚刚放的？,Zhuōzi shàng de nà běn càidān shì shuí gānggāng fàng de?,Who just placed that menu on the table?,menu,question,桌子 上 的 那 本 菜单 是 谁 刚刚 放 的,
+菜单,càidān,HSK 3,13,请问这张小菜单可以带回家吗？,Qǐngwèn zhè zhāng xiǎo càidān kěyǐ dài huí jiā ma?,May I take this small menu home with me?,menu,question,请问 这 张 小 菜单 可以 带 回 家 吗,
+菜单,càidān,HSK 3,14,服务员，请给我们看一下菜单。,"Fúwùyuán, qǐng gěi wǒmen kàn yí xià càidān.","Waiter, please let us look at the menu.",menu,question,服务员 请 给 我们 看 一 下 菜单,out-of-level tokens: 服务员
+菜单,càidān,HSK 3,15,我看了一会儿菜单才点菜。,Wǒ kàn le yí huìr càidān cái diǎn cài.,I looked at the menu for a while before ordering food.,menu,statement,我 看 了 一会儿 菜单 才 点菜,out-of-level tokens: 点菜

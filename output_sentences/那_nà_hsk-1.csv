@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+那,nà,HSK 1,1,那本书是我的。,Nà běn shū shì wǒ de.,That book is mine.,that,statement,那 本 书 是 我 的,
+那,nà,HSK 1,2,我想去那儿买衣服。,Wǒ xiǎng qù nàr mǎi yīfu.,I want to go there to buy clothes.,that,statement,我 想 去 那儿 买 衣服,
+那,nà,HSK 1,3,那个人是谁？,Nà gè rén shì shuí?,Who is that person?,that,question,那 个 人 是 谁,
+那,nà,HSK 1,4,那杯子很好看。,Nà bēizi hěn hǎokàn.,That cup looks very nice.,that,statement,那 杯子 很 好看,
+那,nà,HSK 1,5,那是我的猫吗？,Nà shì wǒ de māo ma?,Is that my cat?,that,question,那 是 我 的 猫 吗,
+那,nà,HSK 1,6,那不是你的车。,Nà bú shì nǐ de chē.,That is not your car.,that,negation,那 不 是 你 的 车,
+那,nà,HSK 1,7,那桌子上有水。,Nà zhuōzi shàng yǒu shuǐ.,There is water on that table.,that,statement,那 桌子 上 有 水,
+那,nà,HSK 1,8,那是他的儿子。,Nà shì tā de érzi.,That is his son.,that,statement,那 是 他 的 儿子,
+那,nà,HSK 1,9,那学校很大。,Nà xuéxiào hěn dà.,That school is very big.,that,statement,那 学校 很 大,
+那,nà,HSK 1,10,那是我的房间。,Nà shì wǒ de fángjiān.,That is my room.,that,statement,那 是 我 的 房间,
+那,nà,HSK 1,11,我不认识那个人是谁。,Wǒ bú rènshi nà gè rén shì shuí.,I don't know who that person is.,that,negation,我 不 认识 那个 人 是 谁,
+那,nà,HSK 1,12,我不认识那个人。,Wǒ bù rènshi nà ge rén.,I don't know that person.,that,negation,我 不 认识 那个 人,
+那,nà,HSK 1,13,妈妈在那边做饭吗？,Māma zài nàbiān zuòfàn ma?,Is mom cooking over there?,that,question,妈妈 在 那边 做饭 吗,
+那,nà,HSK 1,14,你看那里的天气真好。,Nǐ kàn nàlǐ de tiānqì zhēn hǎo.,"Look, the weather there is really nice.",that,statement,你 看 那里 的 天气 真 好,
+那,nà,HSK 1,15,那是我的手机。,Nà shì wǒ de shǒujī.,That is my mobile phone.,that,statement,那  shì 我 的 手机,out-of-level tokens: shì

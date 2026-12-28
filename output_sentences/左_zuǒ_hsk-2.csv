@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+左,zuǒ,HSK 2,1,请往左看一看。,Qǐng wǎng zuǒ kàn yí kàn.,Please look to the left.,left,suggestion,请 往 左 看 一 看,
+左,zuǒ,HSK 2,2,左边那个人是我哥哥。,Zuǒbian nà ge rén shì gēge.,The person on the left is my older brother.,left,statement,左边 那个 人 是 哥哥,
+左,zuǒ,HSK 2,3,车要开到左边去。,Chē yào kāi dào zuǒbian qù.,The car needs to drive to the left.,left,statement,车 要 开 到 左边 去,
+左,zuǒ,HSK 2,4,学校在商店的左边。,Xuéxiào zài shāngdiàn de zuǒbiān.,The school is to the left of the shop.,left,statement,学校 在 商店 的 左边,
+左,zuǒ,HSK 2,5,桌子左边有一只猫。,Zhuōzi zuǒbiān yǒu yì zhī māo.,There is a cat to the left of the table.,left,statement,桌子 左边 有 一 只 猫,
+左,zuǒ,HSK 2,6,妈妈坐在我的左边。,Māma zuò zài wǒ de zuǒbiān.,Mom sits on my left side.,left,statement,妈妈 坐 在 我 的 左边,
+左,zuǒ,HSK 2,7,左边的那个杯子是我的。,Zuǒbiān nà ge bēizi shì wǒ de.,The cup on the left is mine.,left,statement,左边 那个 杯子 是 我 的,
+左,zuǒ,HSK 2,8,请往左走，不要走右边。,"Qǐng wǎng zuǒ zǒu, bú yào zǒu yòubiān.",Please walk to the left; do not walk to the right.,left,suggestion,请 往 左 走 不 要 走 右边,
+左,zuǒ,HSK 2,9,哥哥坐在我左边写汉字。,Gēge zuò zài wǒ zuǒbian xiě hànzì.,Older brother sits on my left writing Chinese characters.,left,statement,哥哥 坐 在 我 左边 写 汉字,
+左,zuǒ,HSK 2,10,商店在学校的左边，很近。,"Shāngdiàn zài xuéxiào de zuǒbian, hěn jìn.","The store is to the left of the school, very close.",left,statement,商店 在 学校 的 左边 ， 很 近,
+左,zuǒ,HSK 2,11,左边的那个杯子是弟弟的。,Zuǒbian de nà ge bēizi shì dìdi de.,That cup on the left belongs to younger brother.,left,statement,左边 的 那个 杯子 是 弟弟 的,
+左,zuǒ,HSK 2,12,妈妈的手里拿着左边的苹果。,Māma de shǒu lǐ názhe zuǒbian de píngguǒ.,Mother is holding the apple on the left in her hand.,left,statement,妈妈 的 手 里 拿 着 左边 的 苹果,
+左,zuǒ,HSK 2,13,你的左手拿的是什么？,Nǐ de zuǒshǒu ná de shì shénme?,What are you holding in your left hand?,left,question,你 的 左手 拿 的 是 什么,out-of-level tokens: 左手
+左,zuǒ,HSK 2,14,我们在路口向左转。,Wǒmen zài lùkǒu xiàng zuǒ zhuǎn.,We turn left at the intersection.,left,statement,我们 在 路口 向 左 转,"out-of-level tokens: 路口, 向, 转"
+左,zuǒ,HSK 2,15,请把书放在左边。,Qǐng bǎ shū fàng zài zuǒbiān.,Please put the book on the left.,left,suggestion,请 把 书 放 在 左边,"out-of-level tokens: 把, 放"

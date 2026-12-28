@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+我,wǒ,HSK 1,1,我是中国来的学生。,Wǒ shì Zhōngguó lái de xuésheng.,I am a student from China.,I,statement,我 是 中国 来 的 学生,
+我,wǒ,HSK 1,2,你喜欢我做的菜吗？,Nǐ xǐhuan wǒ zuò de cài ma?,Do you like the dishes I made?,me,question,你 喜欢 我 做 的 菜 吗,
+我,wǒ,HSK 1,3,今天下午我去买苹果。,Jīntiān xiàwǔ wǒ qù mǎi píngguǒ.,I will go buy apples this afternoon.,I,statement,今天 下午 我 去 买 苹果,
+我,wǒ,HSK 1,4,爸爸妈妈都很爱我。,Bàba māma dōu hěn ài wǒ.,Both dad and mom love me very much.,me,statement,爸爸 妈妈 都 很 爱 我,
+我,wǒ,HSK 1,5,我的名字叫小红。,Wǒ de míngzi jiào Xiǎo Hóng.,My name is Xiaohong.,I / my,statement,我 的 名字 叫 小红,
+我,wǒ,HSK 1,6,明天早上我不去学校。,Míngtiān zǎoshang wǒ bú qù xuéxiào.,I am not going to school tomorrow morning.,I,negation,明天 早上 我 不 去 学校,
+我,wǒ,HSK 1,7,那是我的新手机吗？,Nà shì wǒ de xīn shǒujī ma?,Is that my new mobile phone?,I / my,question,那 是 我 的 新 手机 吗,
+我,wǒ,HSK 1,8,我觉得这本书非常好看。,Wǒ juéde zhè běn shū fēicháng hǎokàn.,I think this book is extremely good-looking.,I,statement,我 觉得 这 本 书 非常 好看,
+我,wǒ,HSK 1,9,我不认识那个男孩子。,Wǒ bú rènshi nà gè nán háizi.,I do not know that boy.,I,negation,我 不 认识 那 个 男 孩子,
+我,wǒ,HSK 1,10,我是汉语老师的朋友。,Wǒ shì hànyǔ lǎoshī de péngyou.,I am a friend of the Chinese teacher.,I,statement,我 是 汉语 老师 的 朋友,
+我,wǒ,HSK 1,11,爸爸和妈妈都很爱我。,Bàba hé māmā dōu hěn ài wǒ.,Both Dad and Mom love me very much.,me,statement,爸爸 和 妈妈 都 很 爱 我,
+我,wǒ,HSK 1,12,老师昨天给了我一本书。,Lǎoshī zuótiān gěi le wǒ yī běn shū.,The teacher gave me a book yesterday.,me,statement,老师 昨天 给 了 我 一 本 书,
+我,wǒ,HSK 1,13,我觉得这个菜非常好吃。,Wǒ juéde zhège cài fēicháng hǎochī.,I think this dish is extremely delicious.,I,statement,我 觉得 这个 菜 非常 好吃,
+我,wǒ,HSK 1,14,请问你在找我吗？,Qǐngwèn nǐ zài zhǎo wǒ ma?,May I ask if you are looking for me?,me,question,请问 你 在 找 我 吗,
+我,wǒ,HSK 1,15,老师叫我去办公室。,Lǎoshī jiào wǒ qù bàngōngshì.,The teacher told me to go to the office.,me,statement,老师 叫 我 去 办公室,out-of-level tokens: 办公室

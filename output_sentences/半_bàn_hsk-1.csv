@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+半,bàn,HSK 1,1,桌子上有半个苹果。,Zhuōzi shàng yǒu bàn gè píngguǒ.,There is half an apple on the table.,half (with measure word),statement,桌子 上 有 半 个 苹果,
+半,bàn,HSK 1,2,现在是八点半。,Xiànzài shì bā diǎn bàn.,It is half past eight now.,half (time),statement,现在 是 八 点 半,
+半,bàn,HSK 1,3,今天下午两点半见。,Jīntiān xiàwǔ liǎng diǎn bàn jiàn.,See you at half past two this afternoon.,half (time),statement,今天 下午 两 点 半 见,
+半,bàn,HSK 1,4,汉语书我看了一半。,Hànyǔ shū wǒ kàn le yí bàn.,I have read half of the Chinese book.,half,statement,汉语 书 我 看 了 一半,
+半,bàn,HSK 1,5,那本书你读了一半吗？,Nà běn shū nǐ dú le yí bàn ma?,Did you read half of that book?,half,question,那 本 书 你 读 了 一半 吗,
+半,bàn,HSK 1,6,他工作了四年半。,Tā gōngzuò le sì nián bàn.,He has worked for four and a half years.,half (time),statement,他 工作 了 四 年 半,
+半,bàn,HSK 1,7,那个苹果你吃了一半。,Nà gè píngguǒ nǐ chī le yí bàn.,You ate half of that apple.,half,statement,那 个 苹果 你 吃 了 一半,
+半,bàn,HSK 1,8,我看了半本书。,Wǒ kàn le bàn běn shū.,I read half a book.,half,statement,我 看 了 半 本 书,
+半,bàn,HSK 1,9,现在是十点半。,Xiànzài shì shí diǎn bàn.,Now it is half past ten.,half (time),statement,现在 是 十 点 半,
+半,bàn,HSK 1,10,爸爸五点半回家。,Bàba wǔ diǎn bàn huí jiā.,Dad goes home at half past five.,half (time),statement,爸爸 五 点 半 回 家,
+半,bàn,HSK 1,11,上午九点半上课。,Shàngwǔ jiǔ diǎn bàn shàngkè.,Class starts at half past nine in the morning.,half (time),statement,上午 九 点 半 上课,
+半,bàn,HSK 1,12,我学汉语学了一年半。,Wǒ xué hànyǔ xué le yì nián bàn.,I have studied Chinese for a year and a half.,half (time),statement,我 学 汉语 学 了 一 年 半,
+半,bàn,HSK 1,13,妹妹睡了半个小时。,Mèimei shuì le bàn gè xiǎoshí.,Younger sister slept for half an hour.,half (time),statement,妹妹 睡 了 半 个 小时,
+半,bàn,HSK 1,14,桌子上有半块面包。,Zhuōzi shàng yǒu bàn kuài miànbāo.,There is half a piece of bread on the table.,half,statement,桌子 上 有 半 块 面包,
+半,bàn,HSK 1,15,我喝了一杯半牛奶。,Wǒ hē le yī bēi bàn niúnǎi.,I drank a glass and a half of milk.,half (with measure word),statement,我 喝 了 一 杯 半 牛奶,out-of-level tokens: 杯

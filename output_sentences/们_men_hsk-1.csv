@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+们,men,HSK 1,1,我们今天下午去商店买东西。,Wǒmen jīntiān xiàwǔ qù shāngdiàn mǎi dōngxī.,We are going to the shop to buy things this afternoon.,plural marker for pronouns,statement,我们 今天 下午 去 商店 买 东西,
+们,men,HSK 1,2,你们明天晚上想吃什么？,Nǐmen míngtiān wǎnshang xiǎng chī shénme?,What would you all like to eat tomorrow evening?,plural marker for pronouns,question,你们 明天 晚上 想 吃 什么,
+们,men,HSK 1,3,他们都是我的好朋友。,Tāmen dōu shì wǒ de hǎo péngyǒu.,They are all my good friends.,plural marker for pronouns,statement,他们 都 是 我 的 好 朋友,
+们,men,HSK 1,4,她们正在房间里唱歌。,Tāmen zhèngzài fángjiān lǐ chàng gē.,They are singing in the room.,plural marker for pronouns,statement,她们 正在 房间 里 唱 歌,
+们,men,HSK 1,5,它们都是桌子上的书。,Tāmen dōu shì zhuōzi shàng de shū.,They are all books on the table.,plural marker for pronouns,statement,它们 都 是 桌子 上 的 书,
+们,men,HSK 1,6,我们现在去看电影吧。,Wǒmen xiànzài qù kàn diànyǐng ba.,Let's go watch a movie now.,plural marker for pronouns,suggestion,我们 现在 去 看 电影 吧,
+们,men,HSK 1,7,你们学校有多少学生？,Nǐmen xuéxiào yǒu duōshǎo xuésheng?,How many students are there in your school?,plural marker for pronouns,question,你们 学校 有 多少 学生,
+们,men,HSK 1,8,他们都在商店买衣服。,Tāmen dōu zài shāngdiàn mǎi yīfu.,They are all buying clothes at the store.,plural marker for pronouns,statement,他们 都 在 商店 买 衣服,
+们,men,HSK 1,9,老师们今天工作很忙。,Lǎoshīmen jīntiān gōngzuò hěn máng.,The teachers are very busy working today.,plural marker for nouns,statement,老师 们 今天 工作 很 忙,
+们,men,HSK 1,10,学生们在学校里读书。,Xuéshengment zài xuéxiào lǐ dú shū.,The students are reading books in the school.,plural marker for nouns,statement,学生 们 在 学校 里 读 书,
+们,men,HSK 1,11,朋友们晚上来我家吃饭。,Péngyoumen wǎnshang lái wǒ jiā chī fàn.,Friends are coming to my house for dinner in the evening.,plural marker for nouns,statement,朋友 们 晚上 来 我 家 吃 饭,
+们,men,HSK 1,12,医生们在医院里工作。,Yīshēngmen zài yīyuàn lǐ gōngzuò.,The doctors are working in the hospital.,plural marker for nouns,statement,医生 们 在 医院 里 工作,
+们,men,HSK 1,13,哥哥们都不在家吃饭。,Gēgemen dōu bú zài jiā chī fàn.,The older brothers are not eating at home.,plural marker for nouns,negation,哥哥 们 都 不 在 家 吃 饭,
+们,men,HSK 1,14,老师们正在学校里喝茶。,Lǎoshīmen zhèngzài xuéxiào lǐ hē chá.,The teachers are drinking tea at school.,plural marker for nouns,statement,老师们 正在 学校 里 喝 茶,out-of-level tokens: 老师们
+们,men,HSK 1,15,同学们都喜欢看电影。,Tóngxuémen dōu xǐhuān kàn diànyǐng.,The students all like watching movies.,plural marker for nouns,statement,同学们 都 喜欢 看 电影,out-of-level tokens: 同学们

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+快要,kuàiyào,HSK 2,1,外面快要下雨了。,Wàimiàn kuàiyào xiàyǔ le.,It is about to rain outside.,about to,statement,外面 快要 下雨 了,
+快要,kuàiyào,HSK 2,2,火车快要开了，快走吧。,"Huǒchē kuàiyào kāi le, kuài zǒu ba.","The train is about to leave, walk fast.",on the verge of,suggestion,火车 快要 开 了 快 走 吧,
+快要,kuàiyào,HSK 2,3,考试快要开始了。,Kǎoshì kuàiyào kāishǐ le.,The exam is about to start.,about to,statement,考试 快要 开始 了,
+快要,kuàiyào,HSK 2,4,弟弟快要长高了。,Dìdi kuàiyào zhǎng gāo le.,My younger brother is about to grow taller.,about to,statement,弟弟 快要 长 高 了,
+快要,kuàiyào,HSK 2,5,中午十二点快要到了。,Zhōngwǔ shí'èr diǎn kuàiyào dào le.,Twelve o'clock noon is about to arrive.,about to,statement,中午 十二 点 快要 到 了,
+快要,kuàiyào,HSK 2,6,我的生日快要到了。,Wǒ de shēngrì kuàiyào dào le.,My birthday is about to arrive.,about to,statement,我 的 生日 快要 到 了,
+快要,kuàiyào,HSK 2,7,汉语课快要下课了。,Hànyǔ kè kuàiyào xiàkè le.,The Chinese class is about to be over.,on the verge of,statement,汉语 课 快要 下课 了,
+快要,kuàiyào,HSK 2,8,妈妈快要做好饭了。,Māma kuàiyào zuò hǎo fàn le.,Mom is about to finish making food.,about to,statement,妈妈 快要 做 好 饭 了,
+快要,kuàiyào,HSK 2,9,我们快要走到学校了。,Wǒmen kuàiyào zǒu dào xuéxiào le.,We are about to walk to the school.,about to,statement,我们 快要 走 到 学校 了,
+快要,kuàiyào,HSK 2,10,我们快要走到电影院门口了。,Wǒmen kuàiyào zǒu dào diànyǐngyuàn ménkǒu le.,We are about to walk to the cinema entrance.,about to,statement,我们 快要 走 到 电影院 门口 了,
+快要,kuàiyào,HSK 2,11,爸爸快要从公司回来了。,Bàba kuàiyào cóng gōngsī huílái le.,Dad is about to come back from the company.,about to,statement,爸爸 快要 从 公司 回来 了,
+快要,kuàiyào,HSK 2,12,今年的汉语考试快要到了。,Jīnnián de hànyǔ kǎoshì kuàiyào dào le.,This year's Chinese exam is about to arrive.,about to,statement,今年 的 汉语 考试 快要 到 了,
+快要,kuàiyào,HSK 2,13,爸爸快要下班回家了。,Bàba kuàiyào xiàbān huíjiā le.,Dad is about to get off work and come home.,about to,statement,爸爸 快要 下班 回家 了,out-of-level tokens: 回家
+快要,kuàiyào,HSK 2,14,电影快要结束了。,Diànyǐng kuàiyào jiéshù le.,The movie is about to end.,on the verge of,statement,电影 快要 结束 了,out-of-level tokens: 结束
+快要,kuàiyào,HSK 2,15,春天快要到了。,Chūntiān kuàiyào dào le.,Spring is about to arrive.,about to,statement,春天 快要 到 了,out-of-level tokens: 春天

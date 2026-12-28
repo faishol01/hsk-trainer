@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+裤子,kùzi,HSK 2,1,这件衣服和裤子很好看。,Zhè jiàn yīfu hé kùzi hěn hǎokàn.,This piece of clothing and these pants look very nice.,trousers,statement,这 件 衣服 和 裤子 很 好看,
+裤子,kùzi,HSK 2,2,哥哥买了两条新裤子。,Gēge mǎi le liǎng tiáo xīn kùzi.,Older brother bought two pairs of new pants.,pants,statement,哥哥 买 了 两 条 新 裤子,
+裤子,kùzi,HSK 2,3,这条裤子穿起来很舒服。,Zhè tiáo kùzi chuān qǐlái hěn shūfu.,This pair of pants is very comfortable to wear.,trousers,statement,这 条 裤子 穿 起来 很 舒服,
+裤子,kùzi,HSK 2,4,商店里的裤子很便宜。,Shāngdiàn lǐ de kùzi hěn piányi.,The pants in the store are very cheap.,trousers,statement,商店 里 的 裤子 很 便宜,
+裤子,kùzi,HSK 2,5,你的裤子是什么颜色的？,Nǐ de kùzi shì shénme yánsè de?,What color are your pants?,pants,question,你 的 裤子 是 什么 颜色 的,
+裤子,kùzi,HSK 2,6,我找不到我的黑色裤子了。,Wǒ zhǎo bú dào wǒ de hēisè kùzi le.,I can't find my black pants anymore.,trousers,negation,我 找 不 到 我 的 黑色 裤子 了,
+裤子,kùzi,HSK 2,7,弟弟的裤子太小了。,Dìdi de kùzi tài xiǎo le.,Younger brother's pants are too small.,trousers,statement,弟弟 的 裤子 太 小 了,
+裤子,kùzi,HSK 2,8,天气热了，我想买裤子。,"Tiānqì rè le, wǒ xiǎng mǎi kùzi.","The weather has gotten hot, I want to buy pants.",trousers,statement,天气 热 了 我 想 买 裤子,
+裤子,kùzi,HSK 2,9,爸爸今天穿了一条新裤子。,Bàba jīntiān chuān le yì tiáo xīn kùzi.,Dad is wearing a pair of new pants today.,trousers,statement,爸爸 今天 穿 了 一 条 新 裤子,
+裤子,kùzi,HSK 2,10,我在商店里买了两条新裤子。,Wǒ zài shāngdiàn lǐ mǎi le liǎng tiáo xīn kùzi.,I bought two new pairs of trousers in the store.,pants,statement,我 在 商店 里 买 了 两 条 新 裤子,
+裤子,kùzi,HSK 2,11,请问红色的裤子在哪个房间卖？,Qǐngwèn hóngsè de kùzi zài nǎge fángjiān mài?,"Excuse me, which room sells the red trousers?",trousers,question,请问 红色 的 裤子 在 哪个 房间 卖,
+裤子,kùzi,HSK 2,12,裤子太长了，我想换一条。,"Kùzi tài cháng le, wǒ xiǎng huàn yì tiáo.","The pants are too long, I want to change to another pair.",pants,statement,裤子 太 长 了 我 想 换 一 条,out-of-level tokens: 换
+裤子,kùzi,HSK 2,13,妈妈帮我洗了脏裤子。,Māma bāng wǒ xǐ le zāng kùzi.,Mom helped me wash the dirty pants.,pants,statement,妈妈 帮 我 洗 了 脏 裤子,out-of-level tokens: 脏
+裤子,kùzi,HSK 2,14,这件衣服配那条裤子。,Zhè jiàn yīfu pèi nà tiáo kùzi.,This piece of clothing matches that pair of pants.,pants,statement,这 件 衣服 配 那 条 裤子,out-of-level tokens: 配
+裤子,kùzi,HSK 2,15,请问这里有男式裤子吗？,Qǐngwèn zhèli yǒu nánshì kùzi ma?,"Excuse me, are there men's pants here?",pants,question,请问 这里 有 男式 裤子 吗,out-of-level tokens: 男式

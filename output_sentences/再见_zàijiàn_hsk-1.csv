@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+再见,zàijiàn,HSK 1,1,老师，再见！,"Lǎoshī, zàijiàn!","Goodbye, teacher!",goodbye,statement,老师 再见,
+再见,zàijiàn,HSK 1,2,妈妈，我去学校了，再见！,"Māma, wǒ qù xuéxiào le, zàijiàn!","Mom, I am going to school, goodbye!",goodbye,statement,妈妈 我 去 学校 了 再见,
+再见,zàijiàn,HSK 1,3,明天见，再见！,"Míngtiān jiàn, zàijiàn!","See you tomorrow, goodbye!",see you,statement,明天 见 再见,
+再见,zàijiàn,HSK 1,4,朋友对我说再见。,Péngyou duì wǒ shuō zàijiàn.,The friend said goodbye to me.,goodbye,statement,朋友 对 我 说 再见,
+再见,zàijiàn,HSK 1,5,爸爸去工作了，再见！,"Bàba qù gōngzuò le, zàijiàn!","Dad went to work, goodbye!",goodbye,statement,爸爸 去 工作 了 再见,
+再见,zàijiàn,HSK 1,6,下课了，同学们再见。,"Xiàkè le, tóngxuémen zàijiàn.","Class is over, goodbye classmates.",goodbye,statement,下课 了 同学 们 再见,
+再见,zàijiàn,HSK 1,7,哥哥，再见！,"Gēge, zàijiàn!","Goodbye, older brother!",goodbye,statement,哥哥 再见,
+再见,zàijiàn,HSK 1,8,医生，谢谢你，再见！,"Yīshēng, xièxie nǐ, zàijiàn!","Doctor, thank you, goodbye!",goodbye,statement,医生 谢谢 你 再见,
+再见,zàijiàn,HSK 1,9,下午好，再见！,"Xiàwǔ hǎo, zàijiàn!","Good afternoon, goodbye!",goodbye,statement,下午 好 再见,
+再见,zàijiàn,HSK 1,10,明天下午再见吧。,Míngtiān xiàwǔ zàijiàn ba.,Let's say goodbye for tomorrow afternoon / See you tomorrow afternoon.,see you,suggestion,明天 下午 再见 吧,
+再见,zàijiàn,HSK 1,11,商店里的叔叔说再见。,Shāngdiàn lǐ de shūshu shuō zàijiàn.,The uncle in the store said goodbye.,goodbye,statement,商店 里 的 说 再见,
+再见,zàijiàn,HSK 1,12,姐姐买好衣服说再见。,Jiějie mǎi hǎo yīfu shuō zàijiàn.,Older sister finished buying clothes and said goodbye.,goodbye,statement,姐姐 买 好 衣服 说 再见,
+再见,zàijiàn,HSK 1,13,同学们，我们明天见，再见！,"Tóngxuémen, wǒmen míngtiān jiàn, zàijiàn!","Classmates, see you tomorrow, goodbye!",goodbye,suggestion,同学 们 我们 明天 见 再见,
+再见,zàijiàn,HSK 1,14,我们很高兴地说再见。,Wǒmen hěn gāoxìng de shuō zàijiàn.,We happily said goodbye.,goodbye,statement,我们 很 高兴 地 说 再见,out-of-level tokens: 地
+再见,zàijiàn,HSK 1,15,再见，祝你今天高兴。,"Zàijiàn, zhù nǐ jīntiān gāoxìng.","Goodbye, I wish you a happy day.",goodbye,statement,再见 祝 你 今天 高兴,out-of-level tokens: 祝

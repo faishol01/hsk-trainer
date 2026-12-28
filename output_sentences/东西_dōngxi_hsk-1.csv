@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+东西,dōngxi,HSK 1,1,我在商店买了很多东西。,Wǒ zài shāngdiàn mǎi le hěn duō dōngxi.,I bought a lot of things at the store.,thing,statement,我 在 商店 买 了 很 多 东西,
+东西,dōngxi,HSK 1,2,这个东西多少钱？,Zhège dōngxi duōshǎo qián?,How much is this thing?,thing,question,这 个 东西 多少 钱,
+东西,dōngxi,HSK 1,3,桌子上的东西是谁的？,Zhuōzi shàng de dōngxi shì shuí de?,Whose things are on the table?,thing,question,桌子 上 的 东西 是 谁 的,
+东西,dōngxi,HSK 1,4,这些东西都是我的。,Zhèxiē dōngxi dōu shì wǒ de.,All of these things are mine.,thing,statement,这些 东西 都 是 我 的,
+东西,dōngxi,HSK 1,5,猫在找什么东西呢？,Māo zài zhǎo shénme dōngxi ne?,What is the cat looking for?,thing,question,猫 在 找 什么 东西 呢,
+东西,dōngxi,HSK 1,6,哥哥买了很多学习的东西。,Gēge mǎi le hěn duō xuéxí de dōngxi.,Older brother bought a lot of study supplies.,stuff,statement,哥哥 买 了 很 多 学习 的 东西,
+东西,dōngxi,HSK 1,7,那边的东西很便宜。,Nàbiān de dōngxi hěn piányi.,The things over there are very cheap.,thing,statement,那边 的 东西 很 便宜,
+东西,dōngxi,HSK 1,8,爸爸喜欢买新的东西。,Bàba xǐhuan mǎi xīn de dōngxi.,Dad likes to buy new things.,thing,statement,爸爸 喜欢 买 新 的 东西,
+东西,dōngxi,HSK 1,9,房间里的东西真多。,Fángjiān lǐ de dōngxi zhēn duō.,There are really a lot of things in the room.,thing,statement,房间 里 的 东西 真 多,
+东西,dōngxi,HSK 1,10,你在超市买什么东西？,Nǐ zài chāoshì mǎi shénme dōngxi?,What things are you buying at the supermarket?,thing,question,你 在 超市 买 什么 东西,
+东西,dōngxi,HSK 1,11,这个小东西真好看。,Zhège xiǎo dōngxi zhēn hǎokàn.,This little thing is really nice-looking.,thing,statement,这个 小 东西 真 好看,
+东西,dōngxi,HSK 1,12,那里的东西一点儿也不贵。,Nàlǐ de dōngxi yìdiǎnr yě bù guì.,The things there are not expensive at all.,thing,statement,那里 的 东西 一点儿 也 不 贵,
+东西,dōngxi,HSK 1,13,妈妈在厨房做很好吃的东西。,Māma zài chúfáng zuò hěn hǎochī de dōngxi.,Mom is making delicious food in the kitchen.,stuff,statement,妈妈 在 厨房 做 很 好吃 的 东西,out-of-level tokens: 厨房
+东西,dōngxi,HSK 1,14,请不要吃别人的东西。,Qǐng bù yào chī biérén de dōngxi.,Please do not eat other people's things.,thing,suggestion,请 不要 吃 别人 的 东西,out-of-level tokens: 别人
+东西,dōngxi,HSK 1,15,箱子里装了什么东西？,Xiāngzi lǐ zhuāng le shénme dōngxi?,What things are packed inside the box?,thing,question,箱子 里 装 了 什么 东西,"out-of-level tokens: 箱子, 装"

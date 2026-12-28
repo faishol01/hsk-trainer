@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+时间,shíjiān,HSK 1,1,你明天有时间吗？,Nǐ míngtiān yǒu shíjiān ma?,Do you have time tomorrow?,time,question,你 明天 有 时间 吗,
+时间,shíjiān,HSK 1,2,下午你有时间去买东西吗？,Xiàwǔ nǐ yǒu shíjiān qù mǎi dōngxi ma?,Do you have time to go shopping this afternoon?,time,question,下午 你 有 时间 去 买 东西 吗,
+时间,shíjiān,HSK 1,3,请问现在是什么时间？,Qǐngwèn xiànzài shì shénme shíjiān?,"Excuse me, what time is it now?",time,question,请问 现在 是 什么 时间,
+时间,shíjiān,HSK 1,4,我有很多时间学习。,Wǒ yǒu hěn duō shíjiān xuéxí.,I have a lot of time to study.,time,statement,我 有 很 多 时间 学习,
+时间,shíjiān,HSK 1,5,明天我有时间去看你。,Míngtiān wǒ yǒu shíjiān qù kàn nǐ.,I will have time to see you tomorrow.,time,statement,明天 我 有 时间 去 看 你,
+时间,shíjiān,HSK 1,6,你有什么时间做饭？,Nǐ yǒu shénme shíjiān zuòfàn?,When do you have time to cook?,time,question,你 有 什么 时间 做饭,
+时间,shíjiān,HSK 1,7,你下午有时间吗？,Nǐ xiàwǔ yǒu shíjiān ma?,Do you have time this afternoon?,time,question,你 下午 有 时间 吗,
+时间,shíjiān,HSK 1,8,明天我有很多时间休息。,Míngtiān wǒ yǒu hěn duō shíjiān xiūxi.,Tomorrow I have a lot of time to rest.,time,statement,明天 我 有 很 多 时间 休息,
+时间,shíjiān,HSK 1,9,今天晚上我有时间看书。,Jīntiān wǎnshang wǒ yǒu shíjiān kànshū.,I have time to read tonight.,time,statement,今天 晚上 我 有 时间 读书,
+时间,shíjiān,HSK 1,10,今天晚上你有时间吗？,Jītiān wǎnshang nǐ yǒu shíjiān ma?,Do you have time tonight?,time,question,今天 晚上 你 有 时间 吗,
+时间,shíjiān,HSK 1,11,大家有一点儿时间休息。,Dàjiā yǒu yìdiǎnr shíjiān xiūxi.,Everyone has a little time to rest.,time,statement,大家 有 一点儿 时间 休息,
+时间,shíjiān,HSK 1,12,下午去商店买东西有时间吗？,Xiàwǔ qù shāngdiàn mǎi dōngxi yǒu shíjiān ma?,Do you have time to go shopping at the store this afternoon?,time,question,下午 去 商店 买 东西 有 时间 吗,
+时间,shíjiān,HSK 1,13,我今天没有时间。,Wǒ jīntiān méiyǒu shíjiān.,I don't have time today.,time,negation,我 今天 没有 时间,
+时间,shíjiān,HSK 1,14,学习汉语需要时间。,Xuéxí hànyǔ xūyào shíjiān.,Learning Chinese takes time.,time,statement,学习 汉语 需要 时间,out-of-level tokens: 需要
+时间,shíjiān,HSK 1,15,现在没有时间看电影。,Xiànzài méiyǒu shíjiān kàn diànyǐng.,There is no time to watch a movie now.,time,negation,现在 没有 时间 看 电影,

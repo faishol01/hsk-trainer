@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+口,kǒu,HSK 1,1,他一口吃了一块面包。,Tā yī kǒu chī le yī kuài miànbāo.,He ate a piece of bread in one mouthful.,classifier for mouthfuls,statement,他 一 口 吃 了 一 块 面包,
+口,kǒu,HSK 1,2,妈妈喝了一口热茶。,Māma hē le yī kǒu rè chá.,Mom drank a mouthful of hot tea.,classifier for mouthfuls,statement,妈妈 喝 了 一 口 热 茶,
+口,kǒu,HSK 1,3,我吃了一口大苹果。,Wǒ chī le yī kǒu dà píngguǒ.,I took a bite of the big apple.,classifier for mouthfuls,statement,我 吃 了 一 口 大 苹果,
+口,kǒu,HSK 1,4,请你吃一口饺子吧。,Qǐng nǐ chī yī kǒu jiǎozi ba.,Please take a bite of the dumpling.,classifier for mouthfuls,suggestion,请 你 吃 一 口 饺子 吧,
+口,kǒu,HSK 1,5,老师喝了一口水休息。,Lǎoshī hē le yī kǒu shuǐ xiūxi.,The teacher drank a mouthful of water to rest.,classifier for mouthfuls,statement,老师 喝 了 一 口 水 休息,
+口,kǒu,HSK 1,6,你吃一口这个菜吗？,Nǐ chī yī kǒu zhège cài ma?,Will you take a bite of this dish?,classifier for mouthfuls,question,你 吃 一 口 这个 菜 吗,
+口,kǒu,HSK 1,7,我喝了一口热牛奶。,Wǒ hē le yī kǒu rè niúnǎi.,I drank a mouthful of hot milk.,classifier for mouthfuls,statement,我 喝 了 一 口 热 牛奶,
+口,kǒu,HSK 1,8,哥哥吃了一口大包子。,Gēge chī le yī kǒu dà bāozi.,Older brother took a bite of the big steamed bun.,classifier for mouthfuls,statement,哥哥 吃 了 一 口 大 包子,
+口,kǒu,HSK 1,9,请你喝一口热牛奶。,Qǐng nǐ hē yī kǒu rè niúnǎi.,Please drink a mouthful of hot milk.,classifier for mouthfuls,suggestion,请 你 喝 一 口 热 牛奶,
+口,kǒu,HSK 1,10,弟弟喝了一口水。,Dìdi hēle yī kǒu shuǐ.,Younger brother drank a mouthful of water.,classifier for mouthfuls,statement,弟弟 喝 了 一 口 水,
+口,kǒu,HSK 1,11,老师吃了一口面包。,Lǎoshī chīle yī kǒu miànbāo.,The teacher ate a mouthful of bread.,classifier for mouthfuls,statement,老师 吃 了 一 口 面包,
+口,kǒu,HSK 1,12,他喝了一口茶。,Tā hēle yī kǒu chá.,He drank a mouthful of tea.,classifier for mouthfuls,statement,他 喝 了 一 口 茶,
+口,kǒu,HSK 1,13,女儿吃了一口米饭。,Nǚ'ér chīle yī kǒu mǐfàn.,Daughter ate a mouthful of rice.,classifier for mouthfuls,statement,女儿 吃 了 一 口 米饭,
+口,kǒu,HSK 1,14,弟弟一口喝完牛奶了。,Dìdi yī kǒu hē wán niúnǎi le.,Younger brother finished drinking the milk in one gulp.,classifier for mouthfuls,statement,弟弟 一 口 喝 完 牛奶 了,out-of-level tokens: 完
+口,kǒu,HSK 1,15,他吃了一口香甜的面条儿。,Tā chī le yī kǒu xiāngtián de miàntiáor.,He took a mouthful of delicious noodles.,classifier for mouthfuls,statement,他 吃 了 一 口 香甜 的 面条儿,out-of-level tokens: 香甜

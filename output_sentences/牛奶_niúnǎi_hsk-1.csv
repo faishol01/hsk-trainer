@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+牛奶,niúnǎi,HSK 1,1,商店里的牛奶很便宜。,Shāngdiàn lǐ de niúnǎi hěn piányi.,The milk in the shop is very cheap.,milk,statement,商店 里 的 牛奶 很 便宜,
+牛奶,niúnǎi,HSK 1,2,妈妈买了很多牛奶。,Māma mǎi le hěn duō niúnǎi.,Mom bought a lot of milk.,milk,statement,妈妈 买 了 很 多 牛奶,
+牛奶,niúnǎi,HSK 1,3,妹妹喜欢喝热牛奶。,Mèimei xǐhuān hē rè niúnǎi.,Younger sister likes to drink warm milk.,milk,statement,妹妹 喜欢 喝 热 牛奶,
+牛奶,niúnǎi,HSK 1,4,我不喜欢喝牛奶。,Wǒ bù xǐhuān hē niúnǎi.,I don't like drinking milk.,milk,negation,我 不 喜欢 喝 牛奶,
+牛奶,niúnǎi,HSK 1,5,猫很喜欢喝牛奶。,Māo hěn xǐhuān hē niúnǎi.,Cats really like drinking milk.,milk,statement,猫 很 喜欢 喝 牛奶,
+牛奶,niúnǎi,HSK 1,6,早饭吃面包和牛奶。,Zǎofàn chī miànbāo hé niúnǎi.,Have bread and milk for breakfast.,milk,statement,早饭 吃 面包 和 牛奶,
+牛奶,niúnǎi,HSK 1,7,你今天买牛奶了吗？,Nǐ jīntiān mǎi niúnǎi le ma?,Did you buy milk today?,milk,question,你 今天 买 牛奶 了 吗,
+牛奶,niúnǎi,HSK 1,8,桌子上的牛奶是谁买的？,Zhuōzi shàng de niúnǎi shì shéi mǎi de?,Whose milk is on the table?,milk,question,桌子 上 的 牛奶 是 谁 买 的,
+牛奶,niúnǎi,HSK 1,9,弟弟不爱喝牛奶，他喜欢喝水。,"Dìdi bú ài hē niúnǎi, tā xǐhuan hē shuǐ.",Younger brother doesn't like to drink milk; he likes to drink water.,milk,statement,弟弟 不 爱 喝 牛奶 他 喜欢 喝 水,
+牛奶,niúnǎi,HSK 1,10,早饭吃面包和热牛奶可以吗？,Zǎofàn chī miànbāo hé rè niúnǎi kěyǐ ma?,Can we have bread and hot milk for breakfast?,milk,question,早饭 吃 面包 和 热 牛奶 可以 吗,
+牛奶,niúnǎi,HSK 1,11,你喜欢喝冷牛奶吗？,Nǐ xǐhuan hē lěng niúnǎi ma?,Do you like to drink cold milk?,milk,question,你 喜欢 喝 冷 牛奶 吗,
+牛奶,niúnǎi,HSK 1,12,超市里的牛奶很贵。,Chāoshì lǐ de niúnǎi hěn guì.,The milk in the supermarket is very expensive.,milk,statement,超市 里 的 牛奶 很 贵,
+牛奶,niúnǎi,HSK 1,13,我每天早上喝一杯牛奶。,Wǒ měitiān zǎoshang hē yì bēi niúnǎi.,I drink a cup of milk every morning.,milk,statement,我 每天 早上 喝 一 杯 牛奶,"out-of-level tokens: 每天, 杯"
+牛奶,niúnǎi,HSK 1,14,桌子上有两瓶牛奶。,Zhuōzi shàng yǒu liǎng píng niúnǎi.,There are two bottles of milk on the table.,milk,statement,桌子 上 有 两 瓶 牛奶,out-of-level tokens: 瓶
+牛奶,niúnǎi,HSK 1,15,冰箱里还有牛奶吗？,Bīngxiāng lǐ hái yǒu niúnǎi ma?,Is there still milk in the fridge?,milk,question,冰箱 里 还 有 牛奶 吗,out-of-level tokens: 冰箱

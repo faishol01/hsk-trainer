@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+看,kàn,HSK 1,1,我在看一本汉语书。,Wǒ zài kàn yī běn hànyǔ shū.,I am reading a Chinese book.,to read,statement,我 正在 看 一 本 汉语 书,
+看,kàn,HSK 1,2,妈妈在电视上看电影。,Māma zài diànshì shàng kàn diànyǐng.,Mom is watching a movie on television.,to look / watch,statement,妈妈 在 电视 上 看 电影,
+看,kàn,HSK 1,3,医生正在看病。,Yīshēng zhèngzài kànbìng.,The doctor is seeing a patient.,to see/treat patients,statement,医生 正在 看病,
+看,kàn,HSK 1,4,你喜欢看什么书？,Nǐ xǐhuan kàn shénme shū?,What kind of books do you like to read?,to read,question,你 喜欢 看 什么 书,
+看,kàn,HSK 1,5,我想去看我的中国朋友。,Wǒ xiǎng qù kàn wǒ de zhōngguó péngyou.,I want to go visit my Chinese friend.,to visit,statement,我 想 去 看 我 的 中国 朋友,
+看,kàn,HSK 1,6,妹妹喜欢看漂亮的衣服。,Mèimei xǐhuan kàn piàoliang de yīfu.,Younger sister likes looking at pretty clothes.,to look,statement,妹妹 喜欢 看 漂亮 的 衣服,
+看,kàn,HSK 1,7,明天下午去看电影吧。,Míngtiān xiàwǔ qù kàn diànyǐng ba.,Let's go watch a movie tomorrow afternoon.,to watch,suggestion,明天 下午 去 看 电影 吧,
+看,kàn,HSK 1,8,她生病了，在家看医生。,"Tā shēngbìng le, zài jiā kàn yīshēng.",She is sick and seeing a doctor at home.,to see a doctor,statement,她 生病 了 在 家 看 医生,
+看,kàn,HSK 1,9,你看见我的手机了吗？,Nǐ kànjiàn wǒ de shǒujī le ma?,Have you seen my mobile phone?,to see,question,你 看见 我 的 手机 了 吗,
+看,kàn,HSK 1,10,老师去医院看生病的同学。,Lǎoshī qù yīyuàn kàn shēngbìng de tóngxué.,The teacher went to the hospital to visit the sick classmate.,to visit,statement,老师 去 医院 看 生病 的 同学,
+看,kàn,HSK 1,11,你在看什么东西？,Nǐ zài kàn shénme dōngxi?,What thing are you looking at?,to look,question,你 在 看 什么 东西,
+看,kàn,HSK 1,12,星期天我们去看电影。,Xīngqītiān wǒmen qù kàn diànyǐng.,We are going to watch a movie on Sunday.,to watch,statement,星期天 我们 去 看 电影,
+看,kàn,HSK 1,13,下午我去医院看妈妈。,Xiàwǔ wǒ qù yīyuàn kàn māma.,I am going to the hospital to visit mom in the afternoon.,to visit,statement,下午 我 去 医院 看 妈妈,
+看,kàn,HSK 1,14,请看黑板上的汉字。,Qǐng kàn hēibǎn shàng de hànzì.,Please look at the Chinese characters on the blackboard.,to look,suggestion,请 看 黑板 上 的 汉字,out-of-level tokens: 黑板
+看,kàn,HSK 1,15,爸爸每天晚上看报纸。,Bàba měitiān wǎnshang kàn bàozhǐ.,Dad reads the newspaper every evening.,to read,statement,爸爸 每天 晚上 看 报纸,"out-of-level tokens: 每天, 报纸"

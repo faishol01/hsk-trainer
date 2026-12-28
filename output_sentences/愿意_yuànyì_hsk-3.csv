@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+愿意,yuànyì,HSK 3,1,你愿意和我一起去喝咖啡吗？,Nǐ yuànyì hé wǒ yīqǐ qù hē kāfēi ma?,Are you willing to go drink coffee with me?,to be willing,question,你 愿意 和 我 一起 去 喝 咖啡 吗,
+愿意,yuànyì,HSK 3,2,他非常愿意帮助班里的同学。,Tā fēicháng yuànyì bāngzhù bān lǐ de tóngxué.,He is very willing to help classmates in the class.,to be willing,statement,他 非常 愿意 帮助 班 里 的 同学,
+愿意,yuànyì,HSK 3,3,如果你不愿意，我们可以换个方法。,"Rúguǒ nǐ bù yuànyì, wǒmen kěyǐ huàn gè fāngfǎ.","If you are not willing, we can change to another method.",not to be willing,complex,如果 你 不 愿意 我们 可以 换 个 方法,
+愿意,yuànyì,HSK 3,4,妹妹不愿意吃太多甜的蛋糕。,Mèimei bú yuànyì chī tài duō tián de dàngāo.,Younger sister is unwilling to eat too much sweet cake.,to be willing,negation,妹妹 不 愿意 吃 太 多 甜 的 蛋糕,
+愿意,yuànyì,HSK 3,5,大家都愿意听这位老师讲历史。,Djiā dōu yuànyì tīng zhè wèi lǎoshī jiǎng lìshǐ.,Everyone is willing to listen to this teacher talk about history.,to be willing,statement,大家 都 愿意 听 这 位 老师 讲 历史,
+愿意,yuànyì,HSK 3,6,只要你愿意，我们马上就可以出发。,"Zhǐyào nǐ yuànyì, wǒmen mǎshàng jiù kěyǐ chūfā.","As long as you are willing, we can set off immediately.",to be willing,complex,只要 你 愿意 我们 马上 就 可以 出发,
+愿意,yuànyì,HSK 3,7,虽然路很远，但他还是愿意走路去。,"Suīrán lù hěn yuǎn, dàn tā háishi yuànyì zǒulù qù.","Although the road is very far, he is still willing to walk there.",to be willing,complex,虽然 路 很 远 但 他 还是 愿意 走路 去,
+愿意,yuànyì,HSK 3,8,他不愿意回答这个问题。,Tā bú yuànyì huídá zhège wèntí.,He is not willing to answer this question.,to be willing,negation,他 不 愿意 回答 这个 问题,
+愿意,yuànyì,HSK 3,9,大家都愿意和聪明的人做朋友。,Dàjiā dōu yuànyì hé cōngmíng de rén zuò péngyou.,Everyone is willing to make friends with smart people.,to be willing,statement,大家 都 愿意 和 聪明 的 人 做 朋友,
+愿意,yuànyì,HSK 3,10,只要你愿意，我们一起搬家。,"Zhǐyào nǐ yuànyì, wǒmen yìqǐ bānjiā.","As long as you are willing, we will move together.",to be willing,complex,只要 你 愿意 我们 一起 搬家,
+愿意,yuànyì,HSK 3,11,他不愿意把自己的伞借给别人。,Tā bú yuànyì bǎ zìjǐ de sǎn jiè gěi biérén.,He is not willing to lend his umbrella to others.,not to be willing,negation,他 不 愿意 把 自己 的 伞 借 给 别人,
+愿意,yuànyì,HSK 3,12,你今天晚上愿意去买菜吗？,Nǐ jīntiān wǎnshang yuànyì qù mǎi cài ma?,Are you willing to go buy groceries tonight?,to be willing,question,你 今天 晚上 愿意 去 买菜 吗,out-of-level tokens: 买菜
+愿意,yuànyì,HSK 3,13,经理问我是否愿意去外地工作。,Jīnglǐ wèn wǒ shìfǒu yuànyì qù wàidì gōngzuò.,The manager asked me whether I am willing to go work in another place.,to be willing,statement,经理 问 我 是否 愿意 去 外地 工作,out-of-level tokens: 是否
+愿意,yuànyì,HSK 3,14,小狗非常愿意跟小朋友玩游戏。,Xiǎogǒu fēicháng yuànyì gēn xiǎopéngyǒu wán yóuxì.,The puppy is very willing to play games with children.,to be willing,statement,小狗 非常 愿意 跟 小 朋友 玩 游戏,out-of-level tokens: 小狗
+愿意,yuànyì,HSK 3,15,老师问谁愿意在课堂上朗读课文。,Lǎoshī wèn shuí yuànyì zài kètáng shàng lǎngdú kèwén.,The teacher asked who is willing to read the text aloud in class.,to be willing,statement,老师 问 谁 愿意 在 课堂 上 朗读 课文,"out-of-level tokens: 课堂, 朗读"

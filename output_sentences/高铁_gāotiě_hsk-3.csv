@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+高铁,gāotiě,HSK 3,1,中国的高铁又快又舒服。,Zhōngguó de gāotiě yòu kuài yòu shūfu.,China's bullet trains are both fast and comfortable.,bullet train,statement,中国 的 高铁 又 快 又 舒服,
+高铁,gāotiě,HSK 3,2,高铁站离我们学校很近。,Gāotiě zhàn lí wǒmen xuéxiào hěn jìn.,The high-speed railway station is very close to our school.,high-speed railway,statement,高铁 站 离 我们 学校 很 近,
+高铁,gāotiě,HSK 3,3,从这里到那儿坐高铁要几个小时？,Cóng zhèlǐ dào nàr zuò gāotiě yào jǐ gè xiǎoshí?,How many hours does it take to get from here to there by high-speed rail?,high-speed railway,question,从 这里 到 那儿 坐 高铁 要 几 个 小时,
+高铁,gāotiě,HSK 3,4,买高铁票可以在网上买。,Mǎi gāotiě piào kěyǐ zài wǎngshàng mǎi.,You can buy high-speed train tickets online.,high-speed railway,statement,买 高铁 票 可以 在 网上 买,
+高铁,gāotiě,HSK 3,5,坐高铁比坐飞机方便一些。,Zuò gāotiě bǐ zuò fēijī fāngbiàn yìxiē.,Taking the high-speed train is a bit more convenient than taking a plane.,high-speed railway,statement,坐 高铁 比 坐 飞机 方便 一些,
+高铁,gāotiě,HSK 3,6,爸爸经常坐高铁去外地开会。,Bàba jīngcháng zuò gāotiě qù wàidì kāihuì.,Dad frequently takes the high-speed train to other cities for meetings.,high-speed railway,statement,爸爸 经常 坐 高铁 去 外地 开会,
+高铁,gāotiě,HSK 3,7,我们去高铁站接爷爷和奶奶。,Wǒmen qù gāotiě zhàn jiē yéye hé nǎinai.,We are going to the high-speed rail station to pick up grandpa and grandma.,high-speed railway,statement,我们 去 高铁 站 接 爷爷 和 奶奶,
+高铁,gāotiě,HSK 3,8,因为有了高铁，回家变得更快了。,"Yīnwèi yǒu le gāotiě, huí jiā biàn de gèng kuài le.","Because of the high-speed rail, going home has become much faster.",high-speed railway,complex,因为 有 了 高铁 回 家 变 得 更 快 了,
+高铁,gāotiě,HSK 3,9,坐高铁旅游是很多人的选择。,Zuò gāotiě lǚyóu shì hěn duō rén de xuǎnzé.,Traveling by high-speed rail is the choice of many people.,high-speed railway,statement,坐 高铁 旅游 是 很 多 人 的 选择,
+高铁,gāotiě,HSK 3,10,我们一家人坐高铁去旅游。,Wǒmen yì jiā rén zuò gāotiě qù lǚyóu.,Our family is taking the high-speed train to go traveling.,high-speed railway,statement,我们 一 家 人 坐 高铁 去 旅游,
+高铁,gāotiě,HSK 3,11,高铁票可以在手机上买吗？,Gāotiě piào kěyǐ zài shǒujī shàng mǎi ma?,Can high-speed train tickets be bought on a mobile phone?,high-speed railway,question,高铁 票 可以 在 手机 上 买 吗,
+高铁,gāotiě,HSK 3,12,弟弟在高铁站外面等我们。,Dìdi zài gāotiě zhàn wàimiàn děng wǒmen.,Younger brother is waiting for us outside the bullet train station.,high-speed railway,statement,弟弟 在 高铁 站 外面 等 我们,
+高铁,gāotiě,HSK 3,13,坐高铁去上海非常快。,Zuò gāotiě qù Shànghǎi fēicháng kuài.,Taking the high-speed rail to Shanghai is extremely fast.,high-speed railway,statement,坐 高铁 去 上海 非常 快,out-of-level tokens: 上海
+高铁,gāotiě,HSK 3,14,我们打算坐高铁去北京旅游。,Wǒmen dǎsuàn zuò gāotiě qù Běijīng lǚyóu.,We plan to take the high-speed train to travel to Beijing.,high-speed railway,statement,我们 打算 坐 高铁 去 北京 旅游,out-of-level tokens: 北京
+高铁,gāotiě,HSK 3,15,这条高铁路线今年刚开通。,Zhè tiáo gāotiě lùxiàn jīnnián gāng kāitōng.,This high-speed railway line just opened this year.,high-speed railway,statement,这 条 高铁 路线 今年 刚 开通,"out-of-level tokens: 路线, 开通"

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+正,zhèng,HSK 2,1,妈妈正做饭呢。,Māma zhèng zuòfàn ne.,Mom is currently cooking.,in the process of,statement,妈妈 正 做饭 呢,
+正,zhèng,HSK 2,2,弟弟正看电视呢。,Dìdi zhèng kàn diànshì ne.,Younger brother is watching TV right now.,in the process of,,弟弟 正 看 电视 呢,
+正,zhèng,HSK 2,3,外面正下雨呢。,Wàimiàn zhèng xiàyǔ ne.,It is currently raining outside.,in the process of,,外面 正 下雨 呢,
+正,zhèng,HSK 2,4,朋友正买机票呢。,Péngyou zhèng mǎi jīpiào ne.,The friend is currently buying plane tickets.,in the process of,,朋友 正 买 机票 呢,
+正,zhèng,HSK 2,5,医生正看病呢。,Yīshēng zhèng kànbìng ne.,The doctor is seeing patients right now.,in the process of,,医生 正 看病 呢,
+正,zhèng,HSK 2,6,爸爸正开车上班。,Bàba zhèng kāichē shàngbān.,Dad is driving to work right now.,in the process of,,爸爸 正 开车 上班,
+正,zhèng,HSK 2,7,姐姐正写汉字呢。,Jiějie zhèng xiě hànzì ne.,Elder sister is writing Chinese characters.,in the process of,,姐姐 正 写 汉字 呢,
+正,zhèng,HSK 2,8,哥哥正跑步呢。,Gēge zhèng pǎobù ne.,Older brother is currently running.,in the process of,,哥哥 正 跑步 呢,
+正,zhèng,HSK 2,9,老师正准备考试。,Lǎoshī zhèng zhǔnbèi kǎoshì.,The teacher is preparing for the exam.,in the process of,,老师 正 准备 考试,
+正,zhèng,HSK 2,10,猫正睡觉呢。,Māo zhèng shuìjiào ne.,The cat is sleeping right now.,in the process of,,猫 正 睡觉 呢,
+正,zhèng,HSK 2,11,他正打电话呢。,Tā zhèng dǎ diànhuà ne.,He is currently making a phone call.,in the process of,,他 正 打电话 呢,
+正,zhèng,HSK 2,12,她正喝茶呢。,Tā zhèng hē chá ne.,She is currently drinking tea.,in the process of,,她 正 喝 茶 呢,
+正,zhèng,HSK 2,13,同学们正上课呢。,Tóngxuémen zhèng shàngkè ne.,The classmates are having class right now.,in the process of; currently,statement,同学 们 正 上课 呢,
+正,zhèng,HSK 2,14,学生们正准备考试呢。,xuéshēngmen zhèng zhǔnbèi kǎoshì ne.,The students are currently preparing for the exam.,in the process of; currently,statement,学生 们 正 准备 考试 呢,
+正,zhèng,HSK 2,15,他正吃饭呢。,Tā zhèng chīfàn ne.,He is eating right now.,in the process of,statement,他 正 吃饭 呢,out-of-level tokens: 吃饭

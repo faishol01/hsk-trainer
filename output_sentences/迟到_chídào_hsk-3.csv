@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+迟到,chídào,HSK 3,1,上班千万不要迟到。,Shàngbān qiānwàn bú yào chídào.,Be sure not to be late for work.,to be late; to arrive late,suggestion,上班 千万 不 要 迟到,
+迟到,chídào,HSK 3,2,你怎么今天开会又迟到了？,Nǐ zěnme jīntiān kāihuì yòu chídào le?,Why were you late for the meeting again today?,to be late; to arrive late,question,你 怎么 今天 开会 又 迟到 了,
+迟到,chídào,HSK 3,3,如果迟到了，老师会生气的。,"Rúguǒ chídào le, lǎoshī huì shēngqì de.","If you are late, the teacher will be angry.",to be late; to arrive late,complex,如果 迟到 了 老师 会 生气 的,
+迟到,chídào,HSK 3,4,今天下雨，希望大家别迟到。,"Jīntiān xià yǔ, xīwàng dàjiā bié chídào.","It's raining today, hope everyone won't be late.",to be late; to arrive late,suggestion,今天 下 雨 希望 大家 别 迟到,
+迟到,chídào,HSK 3,5,考试的时候千万不能迟到。,Kǎoshì de shíhou qiānwàn bù néng chídào.,You must not be late when taking an exam.,to be late; to arrive late,statement,考试 的 时候 千万 不 能 迟到,
+迟到,chídào,HSK 3,6,对不起，我来晚了，让你迟到了吗？,"Duìbuqǐ, wǒ lái wǎn le, ràng nǐ chídào le ma?","Sorry I came late, did it cause you to be late?",to be late; to arrive late,question,对不起 我 来 晚 了 让 你 迟到 了 吗,
+迟到,chídào,HSK 3,7,坐地铁就不会害怕路上迟到。,Zuò dìtiě jiù bú huì hàipà lùshang chídào.,Taking the subway means you won't fear being late on the road.,to be late; to arrive late,statement,坐 地铁 就 不 会 害怕 路上 迟到,
+迟到,chídào,HSK 3,8,火车马上就要开了，我们快迟到了！,"Huǒchē mǎshàng jiù yào kāi le, wǒmen kuài chídào le!","The train is about to leave, we are going to be late!",to be late; to arrive late,exclamation,火车 马上 就 要 开 了 我们 快 迟到 了,
+迟到,chídào,HSK 3,9,看电影可不能迟到，马上就要开始了。,"Kàn diànyǐng kě bù néng chídào, mǎshàng jiù yào kāishǐ le.","You really can't be late for the movie, it's about to start.",to be late; to arrive late,suggestion,看 电影 可 不 能 迟到 马上 就 要 开始 了,
+迟到,chídào,HSK 3,10,我们快点走吧，一会儿要迟到了。,"Wǒmen kuài diǎn zǒu ba, yíhuìr yào chídào le.","Let's walk faster, we are going to be late in a moment.",to be late; to arrive late,suggestion,我们 快 点 走 吧 一会儿 要 迟到 了,
+迟到,chídào,HSK 3,11,你为什么每次开会总是迟到呢？,Nǐ wèishénme měi cì kāihuì zǒngshì chídào ne?,Why are you always late every time there is a meeting?,to be late; to arrive late,question,你 为什么 每 次 开会 总是 迟到 呢,
+迟到,chídào,HSK 3,12,如果飞机晚点，我们接人就会迟到。,"Rúguǒ fēijī wǎndiǎn, wǒmen jiē rén jiù huì chídào.","If the plane is delayed, we will be late to pick someone up.",to be late; to arrive late,complex,如果 飞机 晚点 我们 接 人 就 会 迟到,
+迟到,chídào,HSK 3,13,你怎么又迟到了？快先进教室吧。,Nǐ zěnme yòu chídàole? Kuài xiān jìn jiàoshì ba.,Why are you late again? Go into the classroom quickly first.,to be late; to arrive late,question,你 怎么 又 迟到 了 快 先 进 教室 吧,
+迟到,chídào,HSK 3,14,我今天早上差点儿迟到了。,Wǒ jīntiān zǎoshang chàdiǎnr chídào le.,I almost arrived late this morning.,to be late; to arrive late,statement,我 今天 早上 差点儿 迟到 了,out-of-level tokens: 差点儿
+迟到,chídào,HSK 3,15,因为堵车，他上学迟到了。,"Yīnwèi dǔchē, tā shàngxué chídào le.","Because of traffic jams, he arrived late for school.",to be late; to arrive late,statement,因为 堵车 他 上学 迟到 了,out-of-level tokens: 堵车

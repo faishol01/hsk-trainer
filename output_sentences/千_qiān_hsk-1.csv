@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+千,qiān,HSK 1,1,这个电脑三千块。,Zhège diànnǎo sān qiān kuài.,This computer is three thousand yuan.,thousand,statement,这 个 电脑 三 千 块,
+千,qiān,HSK 1,2,学校里有一千个学生。,Xuéxiào lǐ yǒu yì qiān gè xuésheng.,There are one thousand students in the school.,thousand,statement,学校 里 有 一 千 个 学生,
+千,qiān,HSK 1,3,超市里有一千人吗？,Chāoshì lǐ yǒu yì qiān rén ma?,Are there one thousand people in the supermarket?,thousand,question,超市 里 有 一 千 人 吗,
+千,qiān,HSK 1,4,那本书有九千个汉字。,Nà běn shū yǒu jiǔ qiān gè hànzì.,That book has nine thousand Chinese characters.,thousand,statement,那 本 书 有 九 千 个 汉字,
+千,qiān,HSK 1,5,买个电脑要八千块吗？,Mǎi gè diànnǎo yào bā qiān kuài ma?,Does buying a computer cost eight thousand yuan?,thousand,question,买 个 电脑 要 八 千 块 吗,
+千,qiān,HSK 1,6,他买了一千个苹果吗？,Tā mǎi le yì qiān gè píngguǒ ma?,Did he buy one thousand apples?,thousand,question,他 买 了 一 千 个 苹果 吗,
+千,qiān,HSK 1,7,那个手机要四千元。,Nàge shǒujī yào sì qiān yuán.,That mobile phone costs four thousand yuan.,thousand,statement,那个 手机 要 四 千 元,
+千,qiān,HSK 1,8,这家公司有两千人。,Zhè jiā gōngsī yǒu liǎng qiān rén.,This company has two thousand people.,thousand,statement,这 家 公司 有 两 千 人,
+千,qiān,HSK 1,9,学校里有六千个学生。,Xuéxiào lǐ yǒu liù qiān gè xuésheng.,There are six thousand students in the school.,thousand,statement,学校 里 有 六 千 个 学生,
+千,qiān,HSK 1,10,商店里有两千个苹果。,Shāngdiàn lǐ yǒu liǎng qiān gè píngguǒ.,There are two thousand apples in the store.,thousand,statement,商店 里 有 两 千 个 苹果,
+千,qiān,HSK 1,11,那本书里有一千个字。,Nà běn shū lǐ yǒu yì qiān gè zì.,There are one thousand characters in that book.,thousand,statement,那 本 书 里 有 一 千 个 字,
+千,qiān,HSK 1,12,大学里有五千个学生。,Dàxué lǐ yǒu wǔ qiān gè xuésheng.,There are five thousand students in the university.,thousand,statement,大学 里 有 五 千 个 学生,
+千,qiān,HSK 1,13,汉语书里有一千个字。,Hànyǔ shū lǐ yǒu yì qiān gè zì.,There are one thousand characters in the Chinese book.,thousand,statement,汉语 书 里 有 一 千 个 字,
+千,qiān,HSK 1,14,买车要花几千块钱。,Mǎi chē yào huā jǐ qiān kuài qián.,Buying a car takes several thousand yuan.,thousand,statement,买 车 要 花 几 千 块 钱,out-of-level tokens: 花
+千,qiān,HSK 1,15,中国有五千年的历史。,Zhōngguó yǒu wǔ qiān nián de lìshǐ.,China has a history of five thousand years.,thousand,statement,中国 有 五 千 年 的 历史,out-of-level tokens: 历史

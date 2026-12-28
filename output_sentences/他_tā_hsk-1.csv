@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+他,tā,HSK 1,1,他是我的中文老师。,Tā shì wǒ de zhōngwén lǎoshī.,He is my Chinese teacher.,he,statement,他 是 我 的 中文 老师,
+他,tā,HSK 1,2,他在学校学习汉语。,Tā zài xuéxiào xuéxí hànyǔ.,He studies Chinese at school.,he,statement,他 在 学校 学习 汉语,
+他,tā,HSK 1,3,现在他在家里休息。,Xiànzài tā zài jiāli xiūxī.,Now he is resting at home.,he,statement,现在 他 在 家 里 休息,
+他,tā,HSK 1,4,他买了很多苹果。,Tā mǎi le hěn duō píngguǒ.,He bought a lot of apples.,he,statement,他 买 了 很 多 苹果,
+他,tā,HSK 1,5,这个杯子是他的吗？,Zhège bēizi shì tā de ma?,Is this cup his?,him,question,这个 杯子 是 他 的 吗,
+他,tā,HSK 1,6,那本书不是他的。,Nà běn shū bú shì tā de.,That book is not his.,him,negation,那 本 书 不 是 他 的,
+他,tā,HSK 1,7,我们都认识他。,Wǒmen dōu rènshi tā.,We all know him.,him,statement,我们 都 认识 他,
+他,tā,HSK 1,8,他喜欢喝热茶。,Tā xǐhuān hē rè chá.,He likes to drink hot tea.,he,statement,他 喜欢 喝 热 茶,
+他,tā,HSK 1,9,那个医生是他的爸爸。,Nàge yīshēng shì tā de bàba.,That doctor is his dad.,him,statement,那个 医生 是 他 的 爸爸,
+他,tā,HSK 1,10,他会说一点儿汉语。,Tā huì shuō yìdiǎnr hànyǔ.,He can speak a little Chinese.,he,statement,他 会 说 一点儿 汉语,
+他,tā,HSK 1,11,那个学生的名字叫什么？,Nà gè xuéshēng de míngzi jiào shénme?,What is the name of that student?,he,question,那个 学生 的 名字 叫 什么,
+他,tā,HSK 1,12,今天下午他在家休息。,Jīntiān xiàwǔ tā zài jiā xiūxi.,He is resting at home this afternoon.,he,statement,今天 下午 他 在 家 休息,
+他,tā,HSK 1,13,同学们都很喜欢他。,Tóngxuémen dōu hěn xǐhuan tā.,All the classmates like him very much.,him,statement,同学 们 都 很 喜欢 他,
+他,tā,HSK 1,14,明天他要去医院看病。,Míngtiān tā yào qù yīyuàn kànbìng.,He is going to the hospital to see a doctor tomorrow.,he,statement,明天 他 要 去 医院 看病,
+他,tā,HSK 1,15,明天他去北京工作。,Míngtiān tā qù Běijīng gōngzuò.,He is going to Beijing to work tomorrow.,he,statement,明天 他 去 北京 工作,out-of-level tokens: 北京

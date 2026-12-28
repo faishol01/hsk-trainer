@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+觉得,juéde,HSK 1,1,我觉得这个苹果很好吃。,Wǒ juéde zhè ge píngguǒ hěn hǎochī.,I think this apple is delicious.,to think,statement,我 觉得 这个 苹果 很 好吃,
+觉得,juéde,HSK 1,2,你觉得今天天气怎么样？,Nǐ juéde jīntiān tiānqì zěnmeyàng?,How do you feel about today's weather?,to feel,question,你 觉得 今天 天气 怎么样,
+觉得,juéde,HSK 1,3,妈妈觉得那件衣服很漂亮。,Māma juéde nà jiàn yīfu hěn piàoliang.,Mom thinks that piece of clothing is very pretty.,to think,statement,妈妈 觉得 那 件 衣服 很 漂亮,
+觉得,juéde,HSK 1,4,你觉得那个电影好看吗？,Nǐ juéde nà ge diànyǐng hǎokàn ma?,Do you think that movie is good to watch?,to think,question,你 觉得 那个 电影 好看 吗,
+觉得,juéde,HSK 1,5,大家觉得这个菜怎么样？,Dàjiā juéde zhè ge cài zěnmeyàng?,What does everyone think of this dish?,to think,question,大家 觉得 这个 菜 怎么样,
+觉得,juéde,HSK 1,6,爸爸觉得这个工作很好。,Bàba juéde zhè ge gōngzuò hěn hǎo.,Dad thinks this job is very good.,to think,statement,爸爸 觉得 这个 工作 很 好,
+觉得,juéde,HSK 1,7,你觉得明天会下雨吗？,Nǐ juéde míngtiān huì xiàyǔ ma?,Do you think it will rain tomorrow?,to think,question,你 觉得 明天 会 下雨 吗,
+觉得,juéde,HSK 1,8,你觉得买哪个杯子好？,Nǐ juéde mǎi nǎ ge bēizi hǎo?,Which cup do you think is good to buy?,to think,question,你 觉得 买 哪个 杯子 好,
+觉得,juéde,HSK 1,9,姐姐觉得今天的茶很热。,Jiějie juéde jīntiān de chá hěn rè.,Older sister feels that today's tea is very hot.,to feel,statement,姐姐 觉得 今天 的 茶 很 热,
+觉得,juéde,HSK 1,10,你觉得这件衣服怎么样？,Nǐ juéde zhè jiàn yīfu zěnmeyàng?,What do you think of this piece of clothing?,to think,question,你 觉得 这 件 衣服 怎么样,
+觉得,juéde,HSK 1,11,大家觉得明天的天气会冷吗？,Djiā juéde míngtiān de tiānqì huì lěng ma?,Do you all think tomorrow's weather will be cold?,to think,question,大家 觉得 明天 的 天气 会 冷 吗,
+觉得,juéde,HSK 1,12,老师觉得这本书很好看。,Lǎoshī juéde zhè běn shū hěn hǎokàn.,The teacher thinks this book is very good to read.,to think,statement,老师 觉得 这 本 书 很 好看,
+觉得,juéde,HSK 1,13,妹妹觉得今天很热。,Mèimei juéde jīntiān hěn rè.,Younger sister feels it is very hot today.,to feel,statement,妹妹 觉得 今天 很 热,
+觉得,juéde,HSK 1,14,他觉得今天有点儿冷。,Tā juéde jīntiān yǒu diǎnr lěng.,He feels a little cold today.,to feel,statement,他 觉得 今天 有点儿 冷,
+觉得,juéde,HSK 1,15,老师觉得汉语非常难。,Lǎoshī juéde hànyǔ fēicháng nán.,The teacher thinks Chinese is extremely difficult.,to think,statement,老师 觉得 汉语 非常 难,out-of-level tokens: 难

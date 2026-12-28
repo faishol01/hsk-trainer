@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+不行,bùxíng,HSK 3,1,今天下雨，去公园不行。,"Jīntiān xià yǔ, qù gōngyuán bùxíng.","It's raining today, going to the park won't do.",not good,statement,今天 下雨 去 公园 不行,
+不行,bùxíng,HSK 3,2,你现在回去，这样可不行。,"Nǐ xiànzài huíqù, zhèyàng kě bùxíng.","You are going back now, this is not good.",in poor condition,statement,你 现在 回去 这样 可 不行,
+不行,bùxíng,HSK 3,3,这个电脑太旧了，现在不行。,"Zhège diànnǎo tài jiù le, xiànzài bùxíng.","This computer is too old, it's no good now.",in poor condition,statement,这个 电脑 太 旧 了 现在 不行,
+不行,bùxíng,HSK 3,4,天气这么冷，穿太少可不行。,"Tiānqì zhème lěng, chuān tài shǎo kě bùxíng.","The weather is so cold, wearing too little won't do.",not good,statement,天气 这么 冷 穿 太 少 可 不行,
+不行,bùxíng,HSK 3,5,考试不努力，成绩怎么能行？,"Kǎoshì bù nǔlì, chéngjì zěnme néng xíng?","Not working hard for exams, how can that do?",not good,question,考试 不 努力 成绩 怎么 能 行,
+不行,bùxíng,HSK 3,6,时间已经很晚了，这样不行。,"Shíjiān yǐjīng hěn wǎn le, zhèyàng bùxíng.","The time is already very late, this is not good.",in poor condition,statement,时间 已经 很 晚 了 这样 不行,
+不行,bùxíng,HSK 3,7,生病了不去医院可不行。,Shēngbìng le bú qù yīyuàn kě bùxíng.,Being sick and not going to the hospital won't do.,not good,statement,生病 了 不 去 医院 可 不行,
+不行,bùxíng,HSK 3,8,这辆车太旧了，开着不行。,"Zhè liàng chē tài jiù le, kāi zhe bùxíng.","This car is too old, driving it is in poor condition.",in poor condition,statement,这 辆 车 太 旧 了 开 着 不行,
+不行,bùxíng,HSK 3,9,今天有重要会议，迟到不行。,"Jīntiān yǒu zhòngyào huìyì, chídào bùxíng.","There is an important meeting today, being late won't do.",not good,statement,今天 有 重要 会议 迟到 不行,
+不行,bùxíng,HSK 3,10,这双鞋穿的时间太长了，走路不行。,"Zhè shuāng xié chuān de shíjiān tài cháng le, zǒulù bùxíng.",These shoes have been worn too long; walking in them is no good.,not good,statement,这 双 鞋 穿 得 时间 太 长 了 走路 不行,
+不行,bùxíng,HSK 3,11,路上车太多，骑自行车去可不行。,"Lùshang chē tài duō, qí zìxíngchē qù kě bùxíng.",There are too many cars on the road; going by bicycle simply won't work.,not good,complex,路 上 车 太 多 骑 自行车 去 可 不行,
+不行,bùxíng,HSK 3,12,身体要是经常累，那可不行。,"Shēntǐ yàoshi jīngcháng lèi, nà kě bùxíng.","If the body is often tired, that simply won't do.",not good,statement,身体 要是 经常 累 那 可 不行,out-of-level tokens: 要是
+不行,bùxíng,HSK 3,13,作业没做完，出去玩可不行。,"Zuòyè méi zuò wán, chūqù wán kě bùxíng.","Homework isn't finished, going out to play won't do.",not good,statement,作业 没 做 完 出去 玩 可 不行,
+不行,bùxíng,HSK 3,14,手机没电了，等下可不行。,"Shǒujī méi diàn le, děng xià kě bùxíng.","The phone has no battery, waiting a bit longer won't do.",in poor condition,statement,手机 没 电 了 等 下 可 不行,
+不行,bùxíng,HSK 3,15,买东西不看价格可不行。,Mǎi dōngxī bú kàn jiàgé kě bùxíng.,Buying things without looking at prices won't do.,not good,statement,买 东西 不 看 价格 可 不行,out-of-level tokens: 价格

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+猫,māo,HSK 1,1,这只猫非常漂亮。,Zhè zhī māo fēicháng piàoliang.,This cat is extremely pretty.,cat,statement,这 只 猫 非常 漂亮,
+猫,māo,HSK 1,2,那是谁家的猫？,Nà shì shuí jiā de māo?,Whose cat is that?,cat,question,那 是 谁 家 的 猫,
+猫,māo,HSK 1,3,妹妹很喜欢小猫。,Mèimei hěn xǐhuan xiǎo māo.,Younger sister likes kittens very much.,cat,statement,妹妹 很 喜欢 小 猫,
+猫,māo,HSK 1,4,桌子上有一只猫。,Zhuōzi shàng yǒu yī zhī māo.,There is a cat on the table.,cat,statement,桌子 上 有 一 只 猫,
+猫,māo,HSK 1,5,你看见我的猫了吗？,Nǐ kànjiàn wǒ de māo le ma?,Have you seen my cat?,cat,question,你 看见 我 的 猫 了 吗,
+猫,māo,HSK 1,6,猫在房间里玩。,Māo zài fángjiān lǐ wán.,The cat is playing in the room.,cat,statement,猫 在 房间 里 玩,
+猫,māo,HSK 1,7,他买了两只猫。,Tā mǎi le liǎng zhī māo.,He bought two cats.,cat,statement,他 买 了 两 只 猫,
+猫,māo,HSK 1,8,桌子上有一只大猫。,Zhuōzi shàng yǒu yì zhī dà māo.,There is a big cat on the table.,cat,statement,桌子 上 有 一 只 大 猫,
+猫,māo,HSK 1,9,猫正在房间里喝水。,Māo zhèngzài fángjiān lǐ hē shuǐ.,The cat is drinking water in the room.,cat,statement,猫 正在 房间 里 喝 水,
+猫,māo,HSK 1,10,我也想买两只猫。,Wǒ yě xiǎng mǎi liǎng zhī māo.,I also want to buy two cats.,cat,statement,我 也 想 买 两 只 猫,
+猫,māo,HSK 1,11,那是不是你的猫？,Nà shì bú shì nǐ de māo?,Is that your cat or not?,cat,question,那 是 不 是 你 的 猫,
+猫,māo,HSK 1,12,我家里有一只白猫。,Wǒ jiālǐ yǒu yī zhī bái māo.,There is a white cat in my home.,cat,statement,我 家里 有 一 只 白 猫,"out-of-level tokens: 家里, 白"
+猫,māo,HSK 1,13,小猫在椅子下面睡觉。,Xiǎo māo zài yǐzi xiàmiàn shuìjiào.,The kitten is sleeping under the chair.,cat,statement,小 猫 在 椅子 下面 睡觉,out-of-level tokens: 下面
+猫,māo,HSK 1,14,你喜欢狗还是猫？,Nǐ xǐhuan gǒu háishi māo?,Do you like dogs or cats?,cat,question,你 喜欢 狗 还是 猫,out-of-level tokens: 还是
+猫,māo,HSK 1,15,这只猫会喝牛奶。,Zhè zhī māo huì hē niúnǎi.,This cat can drink milk.,cat,statement,这 只 猫 会 hē 牛奶,out-of-level tokens: hē

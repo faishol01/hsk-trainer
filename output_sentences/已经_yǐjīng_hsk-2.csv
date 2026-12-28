@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+已经,yǐjīng,HSK 2,1,他已经去机场了。,Tā yǐjīng qù jīchǎng le.,He has already gone to the airport.,already,statement,他 已经 去 机场 了,
+已经,yǐjīng,HSK 2,2,弟弟已经吃完饭了。,Dìdi yǐjīng chī wán fàn le.,Younger brother has already finished eating.,already,statement,弟弟 已经 吃 完 饭 了,
+已经,yǐjīng,HSK 2,3,我买的书已经到了。,Wǒ mǎi de shū yǐjīng dào le.,The books I bought have already arrived.,already,statement,我 买 的 书 已经 到 了,
+已经,yǐjīng,HSK 2,4,妈妈已经开始做饭了。,Māma yǐjīng kāishǐ zuòfàn le.,Mom has already started cooking.,already,statement,妈妈 已经 开始 做饭 了,
+已经,yǐjīng,HSK 2,5,你已经看这本书了吗？,Nǐ yǐjīng kàn zhè běn shū le ma?,Have you already read this book?,already,question,你 已经 看 这 本 书 了 吗,
+已经,yǐjīng,HSK 2,6,今天已经很晚了。,Jīntiān yǐjīng hěn wǎn le.,Today is already very late.,already,statement,今天 已经 很 晚 了,
+已经,yǐjīng,HSK 2,7,学生们已经进教室了。,Xuéshengmen yǐjīng jìn jiàoshì le.,The students have already entered the classroom.,already,statement,学生 们 已经 进 教室 了,
+已经,yǐjīng,HSK 2,8,他们已经认识两年了。,Tāmen yǐjīng rènshi liǎng nián le.,They have already known each other for two years.,already,statement,他们 已经 认识 两 年 了,
+已经,yǐjīng,HSK 2,9,老师已经回家休息了。,Lǎoshī yǐjīng huí jiā xiūxi le.,The teacher has already gone home to rest.,already,statement,老师 已经 回 家 休息 了,
+已经,yǐjīng,HSK 2,10,这块手表已经坏了。,Zhè kuài shǒubiǎo yǐjīng huài le.,This watch is already broken.,already,statement,这 块 手表 已经 坏 了,
+已经,yǐjīng,HSK 2,11,大家已经坐好准备上课了。,Dàjiā yǐjīng zuò hǎo zhǔnbèi shàngkè le.,Everyone is already seated and ready for class.,already,statement,大家 已经 坐 好 准备 上课 了,
+已经,yǐjīng,HSK 2,12,妹妹已经会写汉字了。,Mèimei yǐjīng huì xiě hànzì le.,Younger sister can already write Chinese characters.,already,statement,妹妹 已经 会 写 汉字 了,
+已经,yǐjīng,HSK 2,13,那本书你已经看完了吗？,Nà běn shū nǐ yǐjīng kàn wán le ma?,Have you already finished reading that book?,already,question,那 本 书 你 已经 看 完 了 吗,
+已经,yǐjīng,HSK 2,14,这件衣服我已经洗过了。,Zhè jiàn yīfu wǒ yǐjīng xǐ guò le.,I have already washed this piece of clothing.,already,statement,这 件 衣服 我 已经 洗 过 了,
+已经,yǐjīng,HSK 2,15,外面的雨已经停了。,Wàimiàn de yǔ yǐjīng tíng le.,The rain outside has already stopped.,already,statement,外面 的 雨 已经 停 了,out-of-level tokens: 停

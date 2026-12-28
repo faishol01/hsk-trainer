@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+走,zǒu,HSK 2,1,我们现在就走吧。,Wǒmen xiànzài jiù zǒu ba.,Let's go right now.,to go,suggestion,我们 现在 就 走 吧,
+走,zǒu,HSK 2,2,这条路不好走。,Zhè tiáo lù bù hǎo zǒu.,This road is not easy to walk on.,to walk,statement,这 条 路 不 好 走,
+走,zǒu,HSK 2,3,大家一起走吧。,Dàjiā yìqǐ zǒu ba.,Let's go together.,to go,suggestion,大家 一起 走 吧,
+走,zǒu,HSK 2,4,前面那个人是谁？,Qiánmiàn nà ge rén shì shuí?,Who is that person walking ahead?,to walk,question,前面 那个 人 是 谁,
+走,zǒu,HSK 2,5,爸爸经常走着回家。,Bàba jīngcháng zǒuzhe huí jiā.,Dad often walks home.,to walk,statement,爸爸 经常 走 着 回 家,
+走,zǒu,HSK 2,6,时间不早了，我们走。,"Shíjiān bù zǎo le, wǒmen zǒu.","It's getting late, let's go.",to go,suggestion,时间 不 早 了 我们 走,
+走,zǒu,HSK 2,7,你怎么还不走？,Nǐ zěnme hái bù zǒu?,Why aren't you leaving yet?,to go,question,你 怎么 还 不 走,
+走,zǒu,HSK 2,8,妈妈去超市买东西了。,Māma qù chāoshì mǎi dōngxī le.,Mom has gone to the supermarket to buy things.,to go,statement,妈妈 去 超市 买 东西 了,
+走,zǒu,HSK 2,9,明天我跟你一起走。,Míngtiān wǒ gēn nǐ yìqǐ zǒu.,I will go with you tomorrow.,to go,statement,明天 我 跟 你 一起 走,
+走,zǒu,HSK 2,10,电影已经看完了，弟弟现在想走。,"Diànyǐng yǐjīng kàn wán le, dìdi xiànzài xiǎng zǒu.",The movie is already finished; younger brother wants to leave now.,to go,statement,电影 已经 看 完 了 弟弟 现在 想 走,
+走,zǒu,HSK 2,11,外边下雨了，我们快走吧。,"Wàibian xià yǔ le, wǒmen kuài zǒu ba.","It's raining outside, let's go quickly.",to go,suggestion,外边 下雨 了 ， 我们 快 走 吧,
+走,zǒu,HSK 2,12,这件衣服太贵了，我不买，走！,"Zhè jiàn yīfu tài guì le, wǒ bù mǎi, zǒu!","This piece of clothing is too expensive, I'm not buying it, let's go!",to go,statement,这 件 衣服 太 贵 了 ， 我 不 买 ， 走,
+走,zǒu,HSK 2,13,他每天走着去上班。,Tā měitiān zǒuzhe qù shàngbān.,He walks to work every day.,to walk,statement,他 每天 走 着 去 上班,out-of-level tokens: 每天
+走,zǒu,HSK 2,14,你在哪里？我走啦。,Nǐ zài nǎlǐ? Wǒ zǒu la.,Where are you? I'm leaving.,to go,statement,你 在 哪里 我 走 啦,out-of-level tokens: 啦
+走,zǒu,HSK 2,15,快点儿走，别迟到。,"Kuài diǎnr zǒu, bié chídào.","Walk faster, don't be late.",to walk,suggestion,快 点儿 走 别 迟到,"out-of-level tokens: 点儿, 迟到"

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+不客气,bú kèqi,HSK 1,1,谢谢你，不客气。,"Xièxie nǐ, bú kèqi.",Thank you. You're welcome.,you're welcome,statement,谢谢 你 不客气,
+不客气,bú kèqi,HSK 1,2,妈妈说买东西要不客气吗？,Māma shuō mǎi dōngxi yào bú kèqi ma?,Did Mom say to be polite when buying things?,polite,question,妈妈 说 买 东西 要 不客气 吗,
+不客气,bú kèqi,HSK 1,3,朋友来家，我们非常不客气。,"Péngyou lái jiā, wǒmen fēicháng bú kèqi.","Friends came home, and we made ourselves right at home.",polite,statement,朋友 来 家 我们 非常 不客气,
+不客气,bú kèqi,HSK 1,4,哥哥喝水，对弟弟说不客气。,"Gēge hē shuǐ, duì dìdi shuō bú kèqi.",Older brother drank water and told younger brother you're welcome.,you're welcome,statement,哥哥 喝 水 对 弟弟 说 不客气,
+不客气,bú kèqi,HSK 1,5,今天天气好，大家说话真不客气。,"Jīntiān tiānqì hǎo, dàjiā shuōhuà zhēn bú kèqi.","The weather is nice today, everyone is really straightforward in speaking.",polite,statement,今天 天气 好 大家 说话 真 不客气,
+不客气,bú kèqi,HSK 1,6,买苹果的时候，请不客气一点儿。,"Mǎi píngguǒ de shíhou, qǐng bú kèqi yìdiǎnr.","When buying apples, please be a bit polite.",polite,suggestion,买 苹果 的 时候 请 不客气 一点儿,
+不客气,bú kèqi,HSK 1,7,爸爸给妈妈买书，妈妈说不客气。,"Bàba gěi māmā mǎi shū, māmā shuō bú kèqi.","Dad bought a book for Mom, and Mom said you're welcome.",you're welcome,statement,爸爸 给 妈妈 买 书 妈妈 说 不客气,
+不客气,bú kèqi,HSK 1,8,去商店买东西，我们要不客气。,"Qù shāngdiàn mǎi dōngxī, wǒmen yào bú kèqi.","Going to the store to buy things, we should be polite.",polite,statement,去 商店 买 东西 我们 要 不客气,
+不客气,bú kèqi,HSK 1,9,吃中国菜的时候，大家不客气。,"Chī Zhōngguó cài de shíhou, dàjiā bú kèqi.","When eating Chinese dishes, everyone is polite.",polite,statement,吃 中国 菜 的 时候 大家 不客气,
+不客气,bú kèqi,HSK 1,10,妹妹喝水，我对她说不客气。,"Mèimei hē shuǐ, wǒ duì tā shuō bú kèqi.","Younger sister drank water, and I said you're welcome to her.",you're welcome,statement,妹妹 喝 水 我 对 她 说 不客气,
+不客气,bú kèqi,HSK 1,11,谢谢你买的水果，不客气。,"Xièxie nǐ mǎi de shuǐguǒ, bú kèqi.",Thank you for the fruit you bought. You're welcome.,you're welcome,statement,谢谢 你 买 的 水果 不客气,
+不客气,bú kèqi,HSK 1,12,不用谢，不客气。,"Bú yòng xiè, bú kèqi.","No need to thank me, you're welcome.",you're welcome,statement,不用谢 不客气,out-of-level tokens: 不用谢
+不客气,bú kèqi,HSK 1,13,老师说不用客气，不客气。,"Lǎoshī shuō bú yòng kèqi, bú kèqi.","The teacher said no need to be polite, you're welcome.",polite,statement,老师 说 不用 客气 不客气,"out-of-level tokens: 不用, 客气"
+不客气,bú kèqi,HSK 1,14,吃苹果的时候，别不客气。,"Chī píngguǒ de shíhou, bié bú kèqi.","When eating apples, don't stand on ceremony.",polite,suggestion,吃 苹果 的 时候 别 不客气,out-of-level tokens: 别
+不客气,bú kèqi,HSK 1,15,爸爸买茶，老板说不客气。,"Bàba mǎi chá, lǎobǎn shuō bú kèqi.","Dad bought tea, and the boss said you're welcome.",you're welcome,statement,爸爸 买 茶 老板 说 不客气,out-of-level tokens: 老板

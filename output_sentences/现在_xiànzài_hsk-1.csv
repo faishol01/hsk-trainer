@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+现在,xiànzài,HSK 1,1,你现在在做什么？,Nǐ xiànzài zài zuò shénme?,What are you doing now?,now,question,你 现在 在 做 什么,
+现在,xiànzài,HSK 1,2,现在是十点半。,Xiànzài shì shí diǎn bàn.,It is half past ten now.,now,statement,现在 是 十 点 半,
+现在,xiànzài,HSK 1,3,爸爸现在去上班了。,Bàba xiànzài qù shàngbān le.,Dad is going to work now.,now,statement,爸爸 现在 去 上班 了,
+现在,xiànzài,HSK 1,4,天气现在非常热。,Tiānqì xiànzài fēicháng rè.,The weather is very hot now.,now,statement,天气 现在 非常 热,
+现在,xiànzài,HSK 1,5,你现在想喝茶吗？,Nǐ xiànzài xiǎng hē chá ma?,Do you want to drink tea now?,now,question,你 现在 想 喝 茶 吗,
+现在,xiànzài,HSK 1,6,我们现在去看电影吧。,Wǒmen xiànzài qù kàn diànyǐng ba.,Let's go watch a movie now.,now,suggestion,我们 现在 去 看 电影 吧,
+现在,xiànzài,HSK 1,7,老师现在在学校吗？,Lǎoshī xiànzài zài xuéxiào ma?,Is the teacher at school now?,now,question,老师 现在 在 学校 吗,
+现在,xiànzài,HSK 1,8,中国现在是下午。,Zhōngguó xiànzài shì xiàwǔ.,It is afternoon in China now.,now,statement,中国 现在 是 下午,
+现在,xiànzài,HSK 1,9,妈妈现在做晚饭呢。,Māma xiànzài zuò wǎnfàn ne.,Mom is making dinner now.,now,statement,妈妈 现在 做 晚饭 呢,
+现在,xiànzài,HSK 1,10,你的朋友现在在哪里？,Nǐ de péngyou xiànzài zài nǎlǐ?,Where is your friend now?,now,question,你 的 朋友 现在 在 哪里,
+现在,xiànzài,HSK 1,11,你现在想吃什么？,Nǐ xiànzài xiǎng chī shénme?,What do you want to eat now?,now,question,你 现在 想 吃 什么,
+现在,xiànzài,HSK 1,12,妈妈现在不在家。,Māma xiànzài bú zài jiā.,Mom is not at home right now.,at present,negation,妈妈 现在 不 在 家,
+现在,xiànzài,HSK 1,13,中国现在是什么天气？,Zhōngguó xiànzài shì shénme tiānqì?,What is the weather like in China right now?,current,question,中国 现在 是 什么 天气,
+现在,xiànzài,HSK 1,14,我们现在去书店买书吧。,Wǒmen xiànzài qù shūdiàn mǎi shū ba.,Let's go to the bookstore to buy books now.,now,suggestion,我们 现在 去 书店 买 书 吧,
+现在,xiànzài,HSK 1,15,现在几点钟？,Xiànzài jǐ diǎn zhōng?,What time is it now?,now,question,现在 几点 钟,"out-of-level tokens: 几点, 钟"

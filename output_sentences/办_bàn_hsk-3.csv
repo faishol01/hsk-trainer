@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+办,bàn,HSK 3,1,去银行怎么办卡？,Qù yínháng zěnme bàn kǎ?,How do you apply for a card at the bank?,to handle; to do,question,去 银行 怎么 办 卡,
+办,bàn,HSK 3,2,这件事应该怎么处理？,Zhè jiàn shì yìnggāi zěnme bàn?,How should this matter be handled?,to handle; to do,question,这 件 事 应该 怎么 办,
+办,bàn,HSK 3,3,学校今年要办运动会。,Xuéxiào jīnnián yào bàn yùndònghuì.,The school is going to hold a sports meeting this year.,to handle; to do,statement,学校 今年 要 办 运动会,
+办,bàn,HSK 3,4,我不知道这件事情怎么去办。,Wǒ bù zhīdào zhè jiàn shìqing zěnme qù bàn.,I don't know how to handle this matter.,to handle; to do,statement,我 不 知道 这 件 事情 怎么 去 办,
+办,bàn,HSK 3,5,这件事很难办，让我再想想。,"Zhè jiàn shì hěn nán bàn, ràng wǒ zài xiǎng xiǎng.","This matter is hard to handle, let me think about it again.",to handle; to do,statement,这 件 事 很 难 办 让 我 再 想 想,
+办,bàn,HSK 3,6,我们学校今年要办运动会。,Wǒmen xuéxiào jīnnián yào bàn yùndònghuì.,Our school is going to hold a sports meeting this year.,to handle; to do,statement,我们 学校 今年 要 办 运动会,
+办,bàn,HSK 3,7,去医院看病应该怎么去办？,Qù yīyuàn kànbìng yīnggāi zěnme qù bàn?,How should one go about seeing a doctor at the hospital?,to handle; to do,question,去 医院 看病 应该 怎么 去 办,
+办,bàn,HSK 3,8,朋友的生日晚会你打算怎么办？,péngyou de shēngrì wǎnhuì nǐ dǎsuàn zěnme bàn?,How do you plan to organize your friend's birthday party?,to handle; to do,question,朋友 的 生日 晚会 你 打算 怎么 办,
+办,bàn,HSK 3,9,如果你不会办，我可以帮你。,"Rúguǒ nǐ bú huì bàn, wǒ kěyǐ bāng nǐ.","If you don't know how to handle it, I can help you.",to handle; to do,complex,如果 你 不 会 办 我 可以 帮 你,
+办,bàn,HSK 3,10,明天去银行怎么办卡？,Míngtiān qù yínháng zěnme bàn kǎ?,How do I apply for a bank card when I go to the bank tomorrow?,to handle; to do,question,明天 去 银行 怎么 办 卡,
+办,bàn,HSK 3,11,护照丢了应该怎么去办？,Hùzhào diū le yīnggāi zěnme qù bàn?,What should I do if my passport is lost?,to handle; to do,question,护照 丢 了 应该 怎么 去 办,
+办,bàn,HSK 3,12,我想去办公室办点儿事情。,Wǒ xiǎng qù bàngōngshì bàn diǎnr shìqing.,I want to go to the office to handle some business.,to handle; to do,statement,我 想 去 办公室 办 点儿 事情,out-of-level tokens: 点儿
+办,bàn,HSK 3,13,出国留学的手续办好了吗？,Chūguó liúxué de shǒuxù bàn hǎo le ma?,Have the procedures for studying abroad been completed?,to handle; to do,question,出国 留学 的 手续 办 好 了 吗,out-of-level tokens: 手续
+办,bàn,HSK 3,14,公司明天要办一个重要的会议。,Gōngsī míngtiān yào bàn yí gè zhòngyào de huìyì.,The company is going to hold an important meeting tomorrow.,to handle; to do,statement,公司 明天 要 办 一个 重要 的 会议,out-of-level tokens: 一个
+办,bàn,HSK 3,15,签证的事你办得怎么样了？,Qiānzhèng de shì nǐ bàn de zěnmeyàng le?,How is your visa matter coming along?,to handle; to do,question,签证 的 事 你 办 得 怎么样 了,out-of-level tokens: 签证

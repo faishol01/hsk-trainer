@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+晚,wǎn,HSK 1,1,今天回家太晚了。,Jīntiān huí jiā tài wǎn le.,Returning home today is too late.,late,statement,今天 回 家 太 晚 了,
+晚,wǎn,HSK 1,2,他昨天晚上回家很晚。,Tā zuótiān wǎnshang huí jiā hěn wǎn.,He returned home very late last night.,late,statement,他 昨天 晚上 回 家 很 晚,
+晚,wǎn,HSK 1,3,现在很晚了，不要去。,"Xiànzài hěn wǎn le, bùyào qù.",It's very late now; do not go.,late,suggestion,现在 很 晚 了 不要 去,
+晚,wǎn,HSK 1,4,明天去商店，可以吗？不晚。,"Míngtiān qù shāngdiàn, kěyǐ ma? Bù wǎn.","Go to the store tomorrow, okay? It's not late.",late,question,明天 去 商店 可以 吗 不 晚,
+晚,wǎn,HSK 1,5,医生工作到很晚。,Yīshēng gōngzuò dào hěn wǎn.,The doctor works until very late.,late,statement,医生 工作 到 很 晚,
+晚,wǎn,HSK 1,6,你看，十点很晚了。,"Nǐ kàn, shí diǎn hěn wǎn le.","Look, ten o'clock is very late.",late,statement,你 看 十 点 很 晚 了,
+晚,wǎn,HSK 1,7,学习汉语一点儿也不晚。,Xuéxí hànyǔ yìdiǎnr yě bù wǎn.,Studying Chinese is not late at all.,late,statement,学习 汉语 一点儿 也 不 晚,
+晚,wǎn,HSK 1,8,现在学做饭晚不晚？,Xiànzài xué zuòfàn wǎn bù wǎn?,Is it late to learn how to cook now?,late,question,现在 学 做饭 晚 不 晚,
+晚,wǎn,HSK 1,9,电影十点半，不晚。,"Diànyǐng shí diǎn bàn, bù wǎn.",The movie is at half past ten; it's not late.,late,statement,电影 十 点 半 不 晚,
+晚,wǎn,HSK 1,10,现在十点，太晚了。,"Xiànzài shí diǎn, tài wǎn le.","It is ten o'clock now, too late.",late,statement,现在 十 点 太 晚 了,
+晚,wǎn,HSK 1,11,他昨天睡觉很晚。,Tā zuótiān shuìjiào hěn wǎn.,He went to sleep very late yesterday.,late,statement,他 昨天 睡觉 很 晚,
+晚,wǎn,HSK 1,12,现在去看电影晚吗？,Xiànzài qù kàn diànyǐng wǎn ma?,Is it late to go watch a movie now?,late,question,现在 去 看 电影 晚 吗,
+晚,wǎn,HSK 1,13,爸爸今天下班很晚。,Bàba jīntiān xiàbān hěn wǎn.,Dad got off work very late today.,late,statement,爸爸 今天 下班 很 晚,
+晚,wǎn,HSK 1,14,现在去看电影会不会太晚？,Xiànzài qù kàn diànyǐng huì bú huì tài wǎn?,Would it be too late to go see a movie now?,late,question,现在 去 看 电影 会 不 会 太 晚,
+晚,wǎn,HSK 1,15,现在不晚，快上车。,"Xiànzài bù wǎn, kuài shàngchē.",It's not late now; hurry up and get in the car.,late,statement,现在 不 晚 快 上车,"out-of-level tokens: 快, 上车"

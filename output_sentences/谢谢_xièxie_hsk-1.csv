@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+谢谢,xièxie,HSK 1,1,谢谢你的热茶。,Xièxie nǐ de rè chá.,Thank you for your hot tea.,thank you,statement,谢谢 你 的 热 茶,
+谢谢,xièxie,HSK 1,2,李老师，谢谢您。,"Lǐ lǎoshī, xièxie nín.","Teacher Li, thank you.",thank you,statement,李老师 谢谢 您,
+谢谢,xièxie,HSK 1,3,谢谢你的苹果，真好吃。,"Xièxie nǐ de píngguǒ, zhēn hǎochī.","Thank you for your apple, it's really delicious.",thank you,statement,谢谢 你 的 苹果 真 好吃,
+谢谢,xièxie,HSK 1,4,谢谢你们来看我。,Xièxie nǐmen lái kàn wǒ.,Thank you all for coming to see me.,thank you,statement,谢谢 你们 来 看 我,
+谢谢,xièxie,HSK 1,5,谢谢你买的漂亮衣服。,Xièxie nǐ mǎi de piàoliang yīfu.,Thank you for the pretty clothes you bought.,thank you,statement,谢谢 你 买 的 漂亮 衣服,
+谢谢,xièxie,HSK 1,6,谢谢医生，我好多了。,"Xièxie yīshēng, wǒ hǎo duō le.","Thank you doctor, I am much better.",thank you,statement,谢谢 医生 我 好 多 了,
+谢谢,xièxie,HSK 1,7,谢谢你的电话。,Xièxie nǐ de diànhuà.,Thank you for your phone call.,thanks,statement,谢谢 你 的 电话,
+谢谢,xièxie,HSK 1,8,谢谢你的书，很好看。,"Xièxie nǐ de shū, hěn hǎokàn.","Thank you for your book, it is very interesting.",thanks,statement,谢谢 你 的 书 很 好看,
+谢谢,xièxie,HSK 1,9,谢谢大家来我家。,Xièxie dàjiā lái wǒ jiā.,Thank you everyone for coming to my home.,thank you,statement,谢谢 大家 来 我 家,
+谢谢,xièxie,HSK 1,10,谢谢你的好苹果。,Xiè xie nǐ de hǎo píng guǒ.,Thank you for your good apples.,thank you,statement,谢谢 你 的 好 苹果,
+谢谢,xièxie,HSK 1,11,谢谢您来学校看我。,Xiè xie nín lái xué xiào kàn wǒ.,Thank you for coming to school to see me.,thank you,statement,谢谢 您 来 学校 看 我,
+谢谢,xièxie,HSK 1,12,谢谢你的漂亮新椅子。,Xiè xie nǐ de piào liang xīn yǐ zi.,Thanks for your beautiful new chair.,thanks,statement,谢谢 你 的 漂亮 新 椅子,
+谢谢,xièxie,HSK 1,13,谢谢你买的漂亮新椅子。,Xièxie nǐ mǎi de piàoliang xīn yǐzi.,Thank you for buying the beautiful new chair.,thank you,statement,谢谢 你 买 的 漂亮 新 椅子,
+谢谢,xièxie,HSK 1,14,谢谢你帮我找手机。,Xièxie nǐ bāng wǒ zhǎo shǒujī.,Thank you for helping me look for my cell phone.,thank you,statement,谢谢 你 帮 我 找 手机,out-of-level tokens: 帮
+谢谢,xièxie,HSK 1,15,妈妈，谢谢您做的好饭。,"Māma, xièxie nín zuò de hǎo fàn.","Mom, thank you for the good meal you made.",thank you,statement,妈妈 谢谢 您 做 的 好饭,out-of-level tokens: 好饭

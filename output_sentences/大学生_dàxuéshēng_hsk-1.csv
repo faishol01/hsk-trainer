@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+大学生,dàxuéshēng,HSK 1,1,那个大学生在看书。,Nà gè dàxuéshēng zài kàn shū.,That college student is reading a book.,college student,statement,那个 大学生 在 看 书,
+大学生,dàxuéshēng,HSK 1,2,大学生喜欢喝茶。,Dàxuéshēng xǐhuān hē chá.,College students like to drink tea.,college student,statement,大学生 喜欢 喝 茶,
+大学生,dàxuéshēng,HSK 1,3,这个大学生会说汉语。,Zhè gè dàxuéshēng huì shuō Hànyǔ.,This college student can speak Chinese.,college student,statement,这个 大学生 会 说 汉语,
+大学生,dàxuéshēng,HSK 1,4,我的哥哥是大学生。,Wǒ de gēge shì dàxuéshēng.,My older brother is a college student.,college student,statement,我 的 哥哥 是 大学生,
+大学生,dàxuéshēng,HSK 1,5,那个女大学生买了一本书。,Nà gè nǚ dàxuéshēng mǎi le yī běn shū.,That female college student bought a book.,college student,statement,那个 女 大学生 买 了 一 本 书,
+大学生,dàxuéshēng,HSK 1,6,大学生的汉语很好。,Dàxuéshēng de Hànyǔ hěn hǎo.,The college student's Chinese is very good.,college student,statement,大学生 的 汉语 很 好,
+大学生,dàxuéshēng,HSK 1,7,大学生在学校学习。,Dàxuéshēng zài xuéxiào xuéxí.,College students study at school.,college student,statement,大学生 在 学校 学习,
+大学生,dàxuéshēng,HSK 1,8,大学生的房间很漂亮。,Dàxuéshēng de fángjiān hěn piàoliang.,The college student's room is very pretty.,college student,statement,大学生 的 房间 很 漂亮,
+大学生,dàxuéshēng,HSK 1,9,那个男大学生爱吃苹果。,Nà gè nán dàxuéshēng ài chī píngguǒ.,That male college student loves eating apples.,college student,statement,那 个 男 大学生 爱 吃 苹果,
+大学生,dàxuéshēng,HSK 1,10,我的弟弟是一个大学生。,Wǒ de dìdi shì yī gè dàxuéshēng.,My younger brother is a college student.,college student,statement,我 的 弟弟 是 一 个 大学生,
+大学生,dàxuéshēng,HSK 1,11,那个大学生会做中国菜。,Nà gè dàxuéshēng huì zuò zhōngguó cài.,That college student can cook Chinese food.,college student,statement,那 个 大学生 会 做 中国 菜,
+大学生,dàxuéshēng,HSK 1,12,这个大学生有很多朋友。,Zhè gè dàxuéshēng yǒu hěn duō péngyǒu.,This college student has many friends.,college student,statement,这 个 大学生 有 很 多 朋友,
+大学生,dàxuéshēng,HSK 1,13,那个男大学生正在看电视。,Nàge nán dàxuéshēng zhèngzài kàn diànshì.,That male college student is watching TV.,college student,statement,那个 男 大学生 正在 看 电视,
+大学生,dàxuéshēng,HSK 1,14,这个女大学生会说汉语。,Zhège nǚ dàxuéshēng huì shuō hànyǔ.,This female college student can speak Chinese.,college student,statement,这个 女 大学生 会 说 汉语,
+大学生,dàxuéshēng,HSK 1,15,我是一个中国大学生。,Wǒ shì yī gè Zhōngguó dàxuéshēng.,I am a Chinese college student.,college student,statement,我 是 一个 中国 大学生,out-of-level tokens: 一个

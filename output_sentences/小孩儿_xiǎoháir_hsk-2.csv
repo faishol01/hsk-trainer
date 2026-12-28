@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+小孩儿,xiǎoháir,HSK 2,1,小孩儿在外面踢足球。,Xiǎoháir zài wàimiàn tī zúqiú.,The children are playing soccer outside.,child,statement,小孩儿 在 外面 踢 足球,
+小孩儿,xiǎoháir,HSK 2,2,这个小孩儿喜欢喝牛奶。,Zhège xiǎoháir xǐhuan hē niúnǎi.,This child likes to drink milk.,child,statement,这个 小孩儿 喜欢 喝 牛奶,
+小孩儿,xiǎoháir,HSK 2,3,商店里有小孩儿的衣服。,Shāngdiàn lǐ yǒu xiǎoháir de yīfu.,There are children's clothes in the store.,child,statement,商店 里 有 小孩儿 的 衣服,
+小孩儿,xiǎoháir,HSK 2,4,那个小孩儿今年五岁了。,Nàge xiǎoháir jīnnián wǔ suì le.,That child is five years old this year.,child,statement,那个 小孩儿 今年 五 岁 了,
+小孩儿,xiǎoháir,HSK 2,5,路上有很多小孩儿在走路。,Lùshang yǒu hěn duō xiǎoháir zài zǒulù.,There are many kids walking on the road.,kid,statement,路上 有 很 多 小孩儿 在 走路,
+小孩儿,xiǎoháir,HSK 2,6,医生正在给小孩儿看病。,Yīshēng zhèngzài gěi xiǎoháir kànbìng.,The doctor is seeing a child patient.,child,statement,医生 正在 给 小孩儿 看病,
+小孩儿,xiǎoháir,HSK 2,7,小孩儿吃完饭就去睡觉了。,Xiǎoháir chī wán fàn jiù qù shuìjiào le.,The child went to sleep right after eating.,child,statement,小孩儿 吃 完 饭 就 去 睡觉 了,
+小孩儿,xiǎoháir,HSK 2,8,桌子上有小孩儿爱吃的水果。,Zhuōzi shàng yǒu xiǎoháir ài chī de shuǐguǒ.,There is fruit that kids love to eat on the table.,kid,statement,桌子 上 有 小孩儿 爱 吃 的 水果,
+小孩儿,xiǎoháir,HSK 2,9,这个小孩儿今年已经八岁了。,Zhège xiǎoháir jīnnián yǐjīng bā suì le.,This child is already eight years old this year.,child,statement,这个 小孩儿 今年 已经 八 岁 了,
+小孩儿,xiǎoháir,HSK 2,10,请问您找哪个小孩儿的学生？,Qǐngwèn nín zhǎo nǎge xiǎoháir de xuésheng?,"Excuse me, which child student are you looking for?",child,question,请问 您 找 哪个 小孩儿 的 学生,
+小孩儿,xiǎoháir,HSK 2,11,外面的雪太大，小孩儿别出门。,"Wàimiàn de xuě tài dà, xiǎoháir bié chūmén.",The snow outside is too heavy; kids shouldn't go out.,kid,suggestion,外面 的 雪 太 大 小孩儿 别 出门,
+小孩儿,xiǎoháir,HSK 2,12,老师教小孩儿写汉字。,Lǎoshī jiào xiǎoháir xiě hànzì.,The teacher teaches kids how to write Chinese characters.,kid,statement,老师 教 小孩儿 写 汉字,
+小孩儿,xiǎoháir,HSK 2,13,这个小孩儿最爱喝茶了。,Zhè ge xiǎoháir zuì ài hē chá le.,This kid loves drinking tea the most.,kid,statement,这个 小孩儿 最 爱 喝 茶 了,
+小孩儿,xiǎoháir,HSK 2,14,那个小孩儿真可爱。,Nàge xiǎoháir zhēn kě'ài.,That child is really cute.,child,statement,那个 小孩儿 真 可爱,out-of-level tokens: 可爱
+小孩儿,xiǎoháir,HSK 2,15,公园里有很多小孩儿。,Gōngyuán lǐ yǒu hěn duō xiǎoháir.,There are many kids in the park.,kid,statement,公园 里 有 很 多 小孩儿,out-of-level tokens: 公园

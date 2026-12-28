@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+发生,fāshēng,HSK 3,1,这种事情怎么会发生呢？,Zhè zhǒng shìqing zěnme huì fāshēng ne?,How could this kind of thing happen?,to happen,question,这 种 事情 怎么 会 发生 呢,
+发生,fāshēng,HSK 3,2,城市的发展会发生很多变化。,Chéngshì de fāzhǎn huì fāshēng hěn duō biànhuà.,Many changes will take place in the development of the city.,to take place,statement,城市 的 发展 会 发生 很 多 变化,
+发生,fāshēng,HSK 3,3,新学期开始后发生了很多新鲜事。,Xīn xuéqī kāishǐ hòu fāshēng le hěn duō xīnxiān shì.,Many new things happened after the new semester started.,to happen,statement,新 学期 开始 后 发生 了 很 多 新鲜 事,
+发生,fāshēng,HSK 3,4,请告诉我这件事情是怎样发生的。,Qǐng gàosù wǒ zhè jiàn shìqing shì zěnyàng fāshēng de.,Please tell me how this matter happened.,to happen,question,请 告诉 我 这 件 事情 是 怎样 发生 的,
+发生,fāshēng,HSK 3,5,外面发生什么事情了？,Wàimiàn fāshēng shénme shìqíng le?,What happened outside?,to happen,question,外面 发生 什么 事情 了,
+发生,fāshēng,HSK 3,6,以后不要再发生这种事。,Yǐhòu búyào zài fāshēng zhè zhǒng shì.,Don't let this kind of thing happen again.,to happen,suggestion,以后 不要 再 发生 这 种 事,
+发生,fāshēng,HSK 3,7,你快说发生了什么吗？,Nǐ kuài shuō fāshēngle shénme ma?,"Quickly tell me, did something happen?",to happen,question,你 快 说 发生 了 什么 吗,
+发生,fāshēng,HSK 3,8,历史上有名的故事发生了。,Lìshǐ shàng yǒumíng de gùshì fāshēngle.,A famous story in history took place.,to take place,statement,历史 上 有名 的 故事 发生 了,
+发生,fāshēng,HSK 3,9,怎么会发生这么奇怪的事？,Zěnme huì fāshēng zhème qíguài de shì?,How could such a strange thing happen?,to happen,question,怎么 会 发生 这么 奇怪 的 事,
+发生,fāshēng,HSK 3,10,办公室里刚才发生了一件事。,Bàngōngshì lǐ gāngcái fāshēng le yí jiàn shì.,Something happened in the office just now.,to happen,statement,办公室 里 刚才 发生 了 一 件 事,
+发生,fāshēng,HSK 3,11,我们不知道后面会发生什么。,Wǒmen bù zhīdào hòumiàn huì fāshēng shénme.,We don't know what will happen later.,to happen,statement,我们 不 知道 后面 会 发生 什么,
+发生,fāshēng,HSK 3,12,你家里最近发生变化了吗？,Nǐ jiā lǐ zuìjìn fāshēng biànhuà le ma?,Have there been any changes in your family recently?,to take place,question,你 家 里 最近 发生 变化 了 吗,
+发生,fāshēng,HSK 3,13,为什么会发生这么奇怪的事？,Wèishénme huì fāshēng zhème qíguài de shì?,Why did such a strange thing happen?,to happen,question,为什么 会 发生 这么 奇怪 的 事,
+发生,fāshēng,HSK 3,14,昨天晚上这里发生了一场大火。,Zuówǎn wǎnshang zhèlǐ fāshēng le yī chǎng dàhuǒ.,A big fire happened here last night.,to happen,statement,昨天 晚上 这里 发生 了 一 场 大火,"out-of-level tokens: 场, 大火"
+发生,fāshēng,HSK 3,15,你知不知道发生了什么事？,Nǐ zhī bù zhīdào fāshēng le shénme shì?,Do you know what happened?,to occur,question,你 知 不 知道 发生 了 什么 事,out-of-level tokens: 知

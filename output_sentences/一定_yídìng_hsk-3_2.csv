@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+一定,yídìng,HSK 3,1,明天我一定去机场接你。,Míngtiān wǒ yídìng qù jīchǎng jiē nǐ.,I will definitely go to the airport to pick you up tomorrow.,definitely; certainly,statement,明天 我 一定 去 机场 接 你,
+一定,yídìng,HSK 3,2,过马路时一定要小心汽车。,Guò mǎlù shí yídìng yào xiǎoxīn qìchē.,You must definitely be careful of cars when crossing the road.,definitely; certainly,suggestion,过 马路 时 一定 要 小心 汽车,
+一定,yídìng,HSK 3,3,他今天不舒服，今天不一定来上课。,"Tā jīntiān bù shūfu, jīntiān bú yídìng lái shàngkè.","He doesn't feel well today, and might not necessarily come to class today.",definitely; certainly,negation,他 今天 不 舒服 今天 不 一定 来 上课,
+一定,yídìng,HSK 3,4,谢谢你的帮助，我一定记得。,"Xièxie nǐ de bāngzhù, wǒ yídìng jìde.","Thank you for your help, I will definitely remember it.",definitely; certainly,statement,谢谢 你 的 帮助 我 一定 记得,
+一定,yídìng,HSK 3,5,放假了，我一定去旅游。,"Fàngjià le, wǒ yídìng qù lǚyóu.","Vacation is here, I will definitely go traveling.",definitely; certainly,statement,放假 了 我 一定 去 旅游,
+一定,yídìng,HSK 3,6,这本书很有意思，你一定要看。,"Zhè běn shū hěn yǒu yìsi, nǐ yídìng yào kàn.","This book is very interesting, you must definitely read it.",definitely; certainly,suggestion,这 本 书 很 有意思 你 一定 要 看,
+一定,yídìng,HSK 3,7,我下班以后一定去超市买菜。,Wǒ xiàbān yǐhòu yídìng qù chāoshì mǎi cài.,I will definitely go to the supermarket to buy groceries after get off work.,definitely; certainly,statement,我 下班 以后 一定 去 超市 买 菜,
+一定,yídìng,HSK 3,8,别担心，问题一定能解决。,"Bié dānxīn, wèntí yídìng néng jiějué.","Don't worry, the problem can definitely be solved.",definitely; certainly,statement,别 担心 问题 一定 能 解决,
+一定,yídìng,HSK 3,9,他今天生病了，不一定来上课。,"Tā jīntiān shēngbìng le, bù yídìng lái shàngkè.","He is sick today, he might not necessarily come to class.",definitely; certainly,negation,他 今天 生病 了 不 一定 来 上课,
+一定,yídìng,HSK 3,10,出门旅游一定要带好护照。,Chūmén lǚyóu yídìng yào dài hǎo hùzhào.,"When traveling out, you must definitely bring your passport.",definitely; certainly,suggestion,出门 旅游 一定 要 带 好 护照,
+一定,yídìng,HSK 3,11,今天下雨，他一定不来跑步了。,"Jīntiān xià yǔ, tā yídìng bù lái pǎobù le.","It's raining today, he definitely won't come running.",definitely; certainly,negation,今天 下雨 他 一定 不 来 跑步 了,
+一定,yídìng,HSK 3,12,这本书非常好看，你一定要读。,"Zhè běn shū fēicháng hǎokàn, nǐ yídìng yào dú.","This book is very good, you must definitely read it.",definitely; certainly,suggestion,这 本 书 非常 好看 你 一定 要 读,
+一定,yídìng,HSK 3,13,你考试前一定要好好复习。,Nǐ kǎoshì qián yídìng yào hǎohǎo fùxí.,You must definitely review well before the exam.,definitely; certainly,suggestion,你 考试 前 一定 要 好好 复习,out-of-level tokens: 好好
+一定,yídìng,HSK 3,14,这道题我一定能做出来。,Zhè dào tí wǒ yídìng néng zuò chūlái.,I can definitely work out this problem.,definitely; certainly,statement,这 道 题 我 一定 能 做 出来,out-of-level tokens: 道
+一定,yídìng,HSK 3,15,只要努力，你一定能成功。,"Zhǐyào nǔlì, nǐ yídìng néng chénggōng.","As long as you work hard, you will definitely succeed.",definitely; certainly,statement,只要 努力 你 一定 能 成功,out-of-level tokens: 成功

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+水平,shuǐpíng,HSK 3,1,你的汉语水平很高。,Nǐ de hànyǔ shuǐpíng hěn gāo.,Your Chinese level is very high.,level; standard,statement,你 的 汉语 水平 很 高,
+水平,shuǐpíng,HSK 3,2,他的网球水平一般。,Tā de wǎngqiú shuǐpíng yìbān.,His tennis level is average.,level; standard,statement,他 的 网球 水平 一般,
+水平,shuǐpíng,HSK 3,3,学习汉语需要时间提高水平。,Xuéxí hànyǔ xūyào shíjiān tígāo shuǐpíng.,Learning Chinese takes time to improve the level.,level; standard,statement,学习 汉语 需要 时间 提高 水平,
+水平,shuǐpíng,HSK 3,4,你觉得自己的水平怎么样？,Nǐ juéde zìjǐ de shuǐpíng zěnmeyàng?,What do you think of your own level?,level; standard,question,你 觉得 自己 的 水平 怎么样,
+水平,shuǐpíng,HSK 3,5,游泳水平要多练习才能提高。,yóuyǒng shuǐpíng yào duō liànxí cái néng tígāo.,Swimming level needs more practice to improve.,level; standard,statement,游泳 水平 要 多 练习 才 能 提高,
+水平,shuǐpíng,HSK 3,6,我的音乐水平不高。,Wǒ de yīnyuè shuǐpíng bù gāo.,My music level is not high.,level; standard,negation,我 的 音乐 水平 不 高,
+水平,shuǐpíng,HSK 3,7,大家的生活水平提高了很多。,Dàjiā de shēnghuó shuǐpíng tígāo le hěn duō.,Everyone's living standard has improved a lot.,level; standard,statement,大家 的 生活 水平 提高 了 很 多,
+水平,shuǐpíng,HSK 3,8,每个人的汉语水平都不同。,Měi gè rén de hànyǔ shuǐpíng dōu bù tóng.,Everyone's Chinese level is different.,level; standard,statement,每 个 人 的 汉语 水平 都 不同,
+水平,shuǐpíng,HSK 3,9,经理对我们的工作水平很满意。,Jīnglǐ duì wǒmen de gōngzuò shuǐpíng hěn mǎnyì.,The manager is very satisfied with our work standard.,level; standard,statement,经理 对 我们 的 工作 水平 很 满意,
+水平,shuǐpíng,HSK 3,10,经过努力，我的汉语水平提高了很多。,"Jīngguò nǔlì, wǒ de hànyǔ shuǐpíng tígāo le hěn duō.","Through hard work, my Chinese level has improved a lot.",level; standard,statement,经过 努力 我 的 汉语 水平 提高 了 很 多,
+水平,shuǐpíng,HSK 3,11,城市里的生活水平一直在发展。,Chéngshì lǐ de shēnghuó shuǐpíng yìzhí zài fāzhǎn.,The living standard in the city has been developing all along.,level; standard,statement,城市 里 的 生活 水平 一直 在 发展,
+水平,shuǐpíng,HSK 3,12,你觉得自己的游泳水平怎么样？,Nǐ juéde zìjǐ de yóuyǒng shuǐpíng zěnmeyàng?,How do you think your swimming skill level is?,level; standard,question,你 觉得 自己 的 游泳 水平 怎么样,
+水平,shuǐpíng,HSK 3,13,我要努力提高英语水平。,Wǒ yào nǔlì tígāo yīngyǔ shuǐpíng.,I want to work hard to improve my English level.,level; standard,statement,我 要 努力 提高 英语 水平,out-of-level tokens: 英语
+水平,shuǐpíng,HSK 3,14,这次考试能测试水平吗？,Zhè cì kǎoshì néng cèshì shuǐpíng ma?,Can this test measure our standard?,level; standard,question,这 次 考试 能 测试 水平 吗,out-of-level tokens: 测试
+水平,shuǐpíng,HSK 3,15,老师的教学水平很好。,Lǎoshī de jiàoxué shuǐpíng hěn hǎo.,The teacher's teaching standard is very good.,level; standard,statement,老师 的 教学 水平 很 好,out-of-level tokens: 教学

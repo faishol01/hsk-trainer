@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+明天,míngtiān,HSK 1,1,明天天气非常好。,Míngtiān tiānqì fēicháng hǎo.,Tomorrow's weather is exceptionally good.,tomorrow,statement,明天 天气 非常 好,
+明天,míngtiān,HSK 1,2,你明天去学校吗？,Nǐ míngtiān qù xuéxiào ma?,Are you going to school tomorrow?,tomorrow,question,你 明天 去 学校 吗,
+明天,míngtiān,HSK 1,3,明天下午我有汉语课。,Míngtiān xiàwǔ wǒ yǒu hànyǔ kè.,I have Chinese class tomorrow afternoon.,tomorrow,statement,明天 下午 我 有 汉语 课,
+明天,míngtiān,HSK 1,4,爸爸明天不去看电影。,Bàba míngtiān bú qù kàn diànyǐng.,Dad is not going to watch a movie tomorrow.,tomorrow,negation,爸爸 明天 不 去 看 电影,
+明天,míngtiān,HSK 1,5,明天妈妈要做面条儿。,Míngtiān māma yào zuò miàntiǎor.,Mom is going to make noodles tomorrow.,tomorrow,statement,明天 妈妈 要 做 面条儿,
+明天,míngtiān,HSK 1,6,明天早上见！,Míngtiān zǎoshang jiàn!,See you tomorrow morning!,tomorrow,statement,明天 早上 见,
+明天,míngtiān,HSK 1,7,你明天中午想吃什么？,Nǐ míngtiān zhōngwǔ xiǎng chī shénme?,What do you want to eat tomorrow noon?,tomorrow,question,你 明天 中午 想 吃 什么,
+明天,míngtiān,HSK 1,8,明天的飞机几点到？,Míngtiān de fēijī jǐ diǎn dào?,What time does tomorrow's plane arrive?,tomorrow,question,明天 的 飞机 几 点 到,
+明天,míngtiān,HSK 1,9,老师明天不在学校休息。,Lǎoshī míngtiān bú zài xuéxiào xiūxi.,The teacher is not resting at school tomorrow.,tomorrow,negation,老师 明天 不 在 学校 休息,
+明天,míngtiān,HSK 1,10,明天会下雨吗？,Míng tiān huì xià yǔ ma?,Will it rain tomorrow?,tomorrow,question,明天 会 下雨 吗,
+明天,míngtiān,HSK 1,11,明天的电影很好看。,Míng tiān de diàn yǐng hěn hǎo kàn.,Tomorrow's movie is very good.,tomorrow,statement,明天 的 电影 很 好看,
+明天,míngtiān,HSK 1,12,明天是谁的生日？,Míngtiān shì shuí de shēngrì?,Whose birthday is tomorrow?,tomorrow,question,明天 是 谁 的 生日,out-of-level tokens: 生日
+明天,míngtiān,HSK 1,13,明天晚上我不回家吃饭。,Míngtiān wǎnshang wǒ bù huí jiā chī fàn.,I am not returning home to eat dinner tomorrow night.,tomorrow,negation,明天 晚上 我 不 回家 吃饭,"out-of-level tokens: 回家, 吃饭"
+明天,míngtiān,HSK 1,14,明天我要买一个新杯子。,Míngtiān wǒ yào mǎi yí gè xīn bēizi.,I want to buy a new cup tomorrow.,tomorrow,statement,明天 我 要 买 一个 新 杯子,out-of-level tokens: 一个
+明天,míngtiān,HSK 1,15,明天是星期几？,Míngtiān shì xīngqī jǐ?,What day of the week is tomorrow?,tomorrow,question,明天  shì 星期 几,out-of-level tokens: shì

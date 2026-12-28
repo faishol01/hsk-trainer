@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+女朋友,nǚpéngyou,HSK 1,1,你的女朋友今天下午做什么？,Nǐ de nǚpéngyou jīntiān xiàwǔ zuò shénme?,What is your girlfriend doing this afternoon?,girlfriend,question,你 的 女朋友 今天 下午 做 什么,
+女朋友,nǚpéngyou,HSK 1,2,王先生的女朋友是个好医生。,Wáng xiānsheng de nǚpéngyou shì gè hǎo yīshēng.,Mr. Wang's girlfriend is a good doctor.,girlfriend,statement,王先生 的 女朋友 是 个 好 医生,
+女朋友,nǚpéngyou,HSK 1,3,她的女朋友喜欢喝热茶。,Tā de nǚpéngyou xǐhuan hē rè chá.,Her girlfriend likes to drink hot tea.,girlfriend,statement,她 的 女朋友 喜欢 喝 热 茶,
+女朋友,nǚpéngyou,HSK 1,4,我明天去看我的女朋友。,Wǒ míngtiān qù kàn wǒ de nǚpéngyou.,I am going to see my girlfriend tomorrow.,girlfriend,statement,我 明天 去 看 我 的 女朋友,
+女朋友,nǚpéngyou,HSK 1,5,你认识他的新女朋友吗？,Nǐ rènshi tā de xīn nǚpéngyou ma?,Do you know his new girlfriend?,girlfriend,question,你 认识 他 的 新 女朋友 吗,
+女朋友,nǚpéngyou,HSK 1,6,他们的女朋友都在学校学习。,Tāmen de nǚpéngyou dōu zài xuéxiào xuéxí.,Their girlfriends are all studying at school.,girlfriend,statement,他们 的 女朋友 都 在 学校 学习,
+女朋友,nǚpéngyou,HSK 1,7,李老师的女朋友会说汉字。,Lǐ lǎoshī de nǚpéngyou huì shuō hànzì.,Teacher Li's girlfriend can speak Chinese characters.,girlfriend,statement,李老师 的 女朋友 会 说 汉字,
+女朋友,nǚpéngyou,HSK 1,8,哥哥的女朋友是个中国学生。,Gēge de nǚpéngyou shì gè Zhōngguó xuésheng.,Older brother's girlfriend is a Chinese student.,girlfriend,statement,哥哥 的 女朋友 是 个 中国 学生,
+女朋友,nǚpéngyou,HSK 1,9,他给女朋友买了一件衣服。,Tā gěi nǚpéngyou mǎi le yí jiàn yīfu.,He bought a piece of clothing for his girlfriend.,girlfriend,statement,他 给 女朋友 买 了 一 件 衣服,
+女朋友,nǚpéngyou,HSK 1,10,那个女朋友喜欢喝热茶。,Nà gè nǚpéngyou xǐhuan hē rè chá.,That girlfriend likes to drink hot tea.,girlfriend,statement,那个 女朋友 喜欢 喝 热 茶,
+女朋友,nǚpéngyou,HSK 1,11,弟弟的女朋友今天下午来我家。,Dìdi de nǚpéngyou jītiān xiàwǔ lái wǒ jiā.,Younger brother's girlfriend is coming to my home this afternoon.,girlfriend,statement,弟弟 的 女朋友 今天 下午 来 我 家,
+女朋友,nǚpéngyou,HSK 1,12,你的女朋友喜欢吃苹果吗？,Nǐ de nǚpéngyou xǐhuan chī píngguǒ ma?,Does your girlfriend like eating apples?,girlfriend,question,你 的 女朋友 喜欢 吃 苹果 吗,
+女朋友,nǚpéngyou,HSK 1,13,她不是我的女朋友。,Tā bú shì wǒ de nǚpéngyou.,She is not my girlfriend.,girlfriend,negation,她 不 是 我 的 女朋友,
+女朋友,nǚpéngyou,HSK 1,14,我弟弟的女朋友非常喜欢喝茶。,Wǒ dìdi de nǚpéngyou fēicháng xǐhuan hē chá.,My younger brother's girlfriend likes drinking tea very much.,girlfriend,statement,我 弟弟 的 女朋友 非常 喜欢 喝 茶,
+女朋友,nǚpéngyou,HSK 1,15,他是一个很好看的女朋友吗？,Tā shì yí gè hěn hǎokàn de nǚpéngyou ma?,Is she a very pretty girlfriend?,girlfriend,question,他 是 一个 很 好看 的 女朋友 吗,out-of-level tokens: 一个

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+知道,zhīdào,HSK 1,1,我不知道这个汉字怎么写。,Wǒ bù zhīdào zhège hànzì zěnme xiě.,I don't know how to write this Chinese character.,to know,negation,我 不 知道 这个 汉字 怎么 写,
+知道,zhīdào,HSK 1,2,你知道明天的天气怎么样吗？,Nǐ zhīdào míngtiān de tiānqì zěnmeyàng ma?,Do you know what tomorrow's weather will be like?,to know,question,你 知道 明天 的 天气 怎么样 吗,
+知道,zhīdào,HSK 1,3,他知道那本书多少钱。,Tā zhīdào nà běn shū duōshǎo qián.,He knows how much that book costs.,to know,statement,他 知道 那 本 书 多少 钱,
+知道,zhīdào,HSK 1,4,我不知道她现在在哪里。,Wǒ bù zhīdào tā xiànzài zài nǎlǐ.,I don't know where she is now.,to know,negation,我 不 知道 她 现在 在 哪里,
+知道,zhīdào,HSK 1,5,你知道今天星期几吗？,Nǐ zhīdào jīntiān xīngqí jǐ ma?,Do you know what day of the week today is?,to know,question,你 知道 今天 星期 几 吗,
+知道,zhīdào,HSK 1,6,妈妈知道我喜欢吃什么菜。,Māma zhīdào wǒ xǐhuān chī shénme cài.,Mom knows what dishes I like to eat.,to know,statement,妈妈 知道 我 喜欢 吃 什么 菜,
+知道,zhīdào,HSK 1,7,大家都知道他是好学生。,Dàjiā dōu zhīdào tā shì hǎo xuésheng.,Everyone knows he is a good student.,to know,statement,大家 都 知道 他 是 好 学生,
+知道,zhīdào,HSK 1,8,我不知道他什么时候来。,Wǒ bù zhīdào tā shénme shíhou lái.,I don't know when he is coming.,to know,negation,我 不 知道 他 什么 时候 来,
+知道,zhīdào,HSK 1,9,你知道他是谁吗？,Nǐ zhīdào tā shì shuí ma?,Do you know who he is?,to know,question,你 知道 他 是 谁 吗,
+知道,zhīdào,HSK 1,10,我不知道这个字的读音。,Wǒ bù zhīdào zhè gè zì de dúyīn.,I don't know the pronunciation of this character.,to know,negation,我 不 知道 这 个 字 的,
+知道,zhīdào,HSK 1,11,老师知道我们的名字。,Lǎoshī zhīdào wǒmen de míngzi.,The teacher knows our names.,to know,statement,老师 知道 我们 的 名字,
+知道,zhīdào,HSK 1,12,你知不知道他去哪里了？,Nǐ zhī bu zhīdào tā qù nǎlǐ le?,Do you know where he went?,to know,question,你 知道 不 知道 他 去 哪里 了,
+知道,zhīdào,HSK 1,13,大家都知道明天不上课。,Dàjiā dōu zhīdào míngtiān bú shàng kè.,Everyone knows there is no class tomorrow.,to know,statement,大家 都 知道 明天 不 上课,
+知道,zhīdào,HSK 1,14,爸爸知道我喜欢吃米饭。,Bàba zhīdào wǒ xǐhuan chī mǐfàn.,Dad knows I like to eat rice.,to know,statement,爸爸 知道 我 喜欢 吃 米饭,
+知道,zhīdào,HSK 1,15,你知不知道他今天来不来？,Nǐ zhī bù zhīdào tā jīntiān lái bu lái?,Do you know whether he is coming today or not?,to know,question,你 知 不 知道 他 今天 来 不 来,out-of-level tokens: 知

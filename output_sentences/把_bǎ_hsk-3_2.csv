@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+把,bǎ,HSK 3,1,请你把门关上好吗？,Qǐng nǐ bǎ mén guān shàng hǎo ma?,Could you please close the door?,indicating disposal,request,请 你 把 门 关 上 好 吗,
+把,bǎ,HSK 3,2,我把汉字写在纸上了。,Wǒ bǎ hànzì xiě zài zhǐ shàng le.,I wrote the Chinese characters on the paper.,indicating disposal,statement,我 把 汉字 写 在 纸 上 了,
+把,bǎ,HSK 3,3,妈妈把苹果洗干净了。,Māma bǎ píngguǒ xǐ gānjìng le.,Mom washed the apples clean.,indicating disposal,statement,妈妈 把 苹果 洗 干净 了,
+把,bǎ,HSK 3,4,他把手机放在桌子上了。,Tā bǎ shǒujī fàng zài zhuōzi shàng le.,He put his mobile phone on the table.,indicating disposal,statement,他 把 手机 放 在 桌子 上 了,
+把,bǎ,HSK 3,5,请把这本字典还给老师。,Qǐng bǎ zhè běn zìdiǎn huán gěi lǎoshī.,Please return this dictionary to the teacher.,indicating disposal,request,请 把 这 本 字典 还 给 老师,
+把,bǎ,HSK 3,6,妹妹把房间打扫得很干净。,Mèimei bǎ fángjiān dǎsǎo de hěn gānjìng.,Younger sister cleaned the room very neatly.,indicating disposal,statement,妹妹 把 房间 打扫 得 很 干净,
+把,bǎ,HSK 3,7,你把这些照片发给我吧。,Nǐ bǎ zhèxiē zhàopiàn fā gěi wǒ ba.,"Send these photos to me, okay?",indicating disposal,suggestion,你 把 这些 照片 发 给 我 吧,
+把,bǎ,HSK 3,8,请把空调打开好吗？,Qǐng bǎ kōngtiáo dǎ kāi hǎo ma?,"Please turn on the air conditioner, okay?",indicating disposal,request,请 把 空调 打开 好 吗,
+把,bǎ,HSK 3,9,我把行李放在车上了。,Wǒ bǎ xínglǐ fàng zài chē shàng le.,I put my luggage in the car.,indicating disposal,statement,我 把 行李 放 在 车 上 了,
+把,bǎ,HSK 3,10,你能不能把电视声音关小？,Nǐ néng bù néng bǎ diànshì shēngyīn guān xiǎo?,Can you turn down the television sound?,indicating disposal,question,你 能 不 能 把 电视 声音 关 小,
+把,bǎ,HSK 3,11,请你把汉语书打开到第十页。,Qǐng nǐ bǎ hànyǔ shū dǎkāi dào dì shí yè.,Please open your Chinese book to page ten.,to; indicating disposal,suggestion,请 你 把 汉语 书 打开 到 第 十 页,
+把,bǎ,HSK 3,12,妹妹把新买的裙子穿上了。,Mèimei bǎ xīn mǎi de qúnzi chuān shàng le.,Younger sister put on the newly bought skirt.,to; indicating disposal,statement,妹妹 把 新 买 的 裙子 穿 上 了,
+把,bǎ,HSK 3,13,不要把衣服弄脏了。,Bú yào bǎ yīfu nòng zāng le.,Don't get your clothes dirty.,indicating disposal,negation,不要 把 衣服 弄 脏 了,out-of-level tokens: 弄
+把,bǎ,HSK 3,14,他把作业忘在家里了。,Tā bǎ zuòyè wàng zài jiālǐ le.,He left his homework at home.,indicating disposal,statement,他 把 作业 忘 在 家里 了,out-of-level tokens: 家里
+把,bǎ,HSK 3,15,厨师把鱼做得很美味。,Chúshī bǎ yú zuò de hěn měiwèi.,The chef made the fish very delicious.,indicating disposal,statement,厨师 把 鱼 做 得 很 美味,"out-of-level tokens: 厨师, 美味"

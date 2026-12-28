@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+主要,zhǔyào,HSK 3,1,我们今天主要聊这个问题。,Wǒmen jīntiān zhǔyào liáo zhège wèntí.,Today we will mainly chat about this issue.,main; primary,statement,我们 今天 主要 聊 这个 问题,
+主要,zhǔyào,HSK 3,2,商店里主要卖一些衣服和鞋。,Shāngdiàn lǐ zhǔyào mài yìxiē yīfu hé xié.,The store mainly sells some clothes and shoes.,main; primary,statement,商店 里 主要 卖 一些 衣服 和 鞋,
+主要,zhǔyào,HSK 3,3,我们班的学生主要是大学生。,Wǒmen bān de xuésheng zhǔyào shì dàxuéshēng.,The students in our class are mainly college students.,main; primary,statement,我们 班 的 学生 主要 是 大学生,
+主要,zhǔyào,HSK 3,4,这家医院主要看老年人的病。,Zhè jiā yīyuàn zhǔyào kàn lǎonián rén de bìng.,This hospital mainly treats illnesses of elderly people.,main; primary,statement,这 家 医院 主要 看 老人 的 病,
+主要,zhǔyào,HSK 3,5,我来中国主要是为了学汉语。,Wǒ lái zhōngguó zhǔyào shì wèile xué hànyǔ.,I came to China mainly to learn Chinese.,main; primary,statement,我 来 中国 主要 是 为了 学 汉语,
+主要,zhǔyào,HSK 3,6,这本书主要讲的是历史故事。,Zhè běn shū zhǔyào jiǎng de shì lìshǐ gùshi.,This book is mainly about historical stories.,main; primary,statement,这 本 书 主要 讲 的 是 历史 故事,
+主要,zhǔyào,HSK 3,7,老师上课时主要说汉语。,Lǎoshī shàngkè shí zhǔyào shuō hànyǔ.,The teacher mainly speaks Chinese during class.,main; primary,statement,老师 上课 时 主要 说 汉语,
+主要,zhǔyào,HSK 3,8,我们主要吃米饭。,Wǒmen zhǔyào chī mǐfàn.,We mainly eat rice.,main; primary,statement,我们 主要 吃 米饭,
+主要,zhǔyào,HSK 3,9,公司主要做手机。,Gōngsī zhǔyào zuò shǒujī.,The company mainly makes mobile phones.,main; primary,statement,公司 主要 做 手机,
+主要,zhǔyào,HSK 3,10,大家主要关心什么问题？,Dàjiā zhǔyào guānxīn shénme wèntí?,What issues do people care about mainly?,main; primary,question,大家 主要 关心 什么 问题,
+主要,zhǔyào,HSK 3,11,那里的天气主要下雨。,Nàlǐ de tiānqì zhǔyào xià yǔ.,The weather there is mainly rainy.,main; primary,statement,那里 的 天气 主要 下 雨,
+主要,zhǔyào,HSK 3,12,红色是主要的颜色。,Hóngsè shì zhǔyào de yánsè.,Red is the main color.,main; primary,statement,红色 是 主要 的 颜色,
+主要,zhǔyào,HSK 3,13,这本书的主要内容是什么？,Zhè běn shū de zhǔyào nèiróng shì shénme?,What is the main content of this book?,main; primary,question,这 本 书 的 主要 内容 是 什么,out-of-level tokens: 内容
+主要,zhǔyào,HSK 3,14,南方人主要吃米饭和蔬菜。,Nánfāng rén zhǔyào chī mǐfàn hé shūcài.,Southerners mainly eat rice and vegetables.,main; primary,statement,南方 人 主要 吃 米饭 和 蔬菜,out-of-level tokens: 蔬菜
+主要,zhǔyào,HSK 3,15,他的汉语水平提高了很多，主要是因为天天练习。,"Tā de hànyǔ shuǐpíng tígāo le hěnduō, zhǔyào shì yīnwèi tiāntiān liànxí.","His Chinese proficiency has improved a lot, mainly because he practices every day.",main; primary,complex,他 的 汉语 水平 提高 了 很多 主要是 因为 天天 练习,"out-of-level tokens: 很多, 主要是, 天天"

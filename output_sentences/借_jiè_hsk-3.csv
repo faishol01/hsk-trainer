@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+借,jiè,HSK 3,1,我想从图书馆借几本书。,Wǒ xiǎng cóng túshūguǎn jiè jǐ běn shū.,I want to borrow a few books from the library.,to borrow,statement,我 想 从 图书馆 借 几 本 书,
+借,jiè,HSK 3,2,你可以把手机借我用一下吗？,Nǐ kěyǐ bǎ shǒujī jiè wǒ yòng yíxià ma?,Can you lend me your mobile phone to use for a moment?,to lend,question,你 可以 把 手机 借 我 用 一下 吗,
+借,jiè,HSK 3,3,他昨天向我借了两百块钱。,Tā zuótiān xiàng wǒ jiè le liǎng bǎi kuài qián.,He borrowed two hundred yuan from me yesterday.,to borrow,statement,他 昨天 向 我 借 了 两百 块 钱,
+借,jiè,HSK 3,4,妹妹今天从我这儿借走了词典。,Mèimei jīntiān cóng wǒ zhèr jiè zǒu le cídǎn.,Younger sister borrowed the dictionary from me and left today.,to borrow,statement,妹妹 今天 从 我 这儿 借 走 了 词典,
+借,jiè,HSK 3,5,你为什么不向老师借钱呢？,Nǐ wèishénme bú xiàng lǎoshī jiè qián ne?,Why don't you borrow money from the teacher?,to borrow,question,你 为什么 不 向 老师 借 钱 呢,
+借,jiè,HSK 3,6,我不想总是跟别人借钱花。,Wǒ bù xiǎng zǒngshì gēn biérén jiè qián huā.,I don't want to always borrow money from others to spend.,to borrow,statement,我 不 想 总是 跟 别人 借 钱 花,
+借,jiè,HSK 3,7,妈妈把钱借给了需要帮助的人。,Māma bǎ qián jiè gěi le xūyào bāngzhù de rén.,Mom lent money to people who needed help.,to lend,statement,妈妈 把 钱 借 给 了 需要 帮助 的 人,
+借,jiè,HSK 3,8,他不愿意跟别人借钱花。,Tā bú yuànyì gēn biérén jiè qián huā.,He is not willing to borrow money from others to spend.,to borrow,statement,他 不 愿意 跟 别人 借 钱 花,
+借,jiè,HSK 3,9,爸爸把车借给了他的好朋友。,Bàba bǎ chē jiè gěi le tā de hǎo péngyou.,Dad lent his car to his good friend.,to lend,statement,爸爸 把 车 借 给 了 他 的 好 朋友,
+借,jiè,HSK 3,10,我可以向你借一下手机吗？,Wǒ kěyǐ xiàng nǐ jiè yíxià shǒujī ma?,May I borrow your cell phone for a moment?,to borrow,question,我 可以 向 你 借 一下 手机 吗,
+借,jiè,HSK 3,11,姐姐把汉语字典借给妹妹了。,Jiějie bǎ hànyǔ zìdiǎn jiè gěi mèimei le.,The elder sister lent the Chinese dictionary to the younger sister.,to lend,statement,姐姐 把 汉语 字典 借 给 妹妹 了,
+借,jiè,HSK 3,12,哥哥把自行车借给他的同事。,Gēge bǎ zìxíngchē jiè gěi tā de tóngshì.,Older brother lent his bicycle to his colleague.,to lend,statement,哥哥 把 自行车 借 给 他 的 同事,
+借,jiè,HSK 3,13,我昨天忘记向同学借铅笔了。,Wǒ zuótiān wàngjì xiàng tóngxué jiè qiānbǐ le.,I forgot to borrow a pencil from my classmate yesterday.,to borrow,statement,我 昨天 忘记 向 同学 借 铅笔 了,
+借,jiè,HSK 3,14,不要随便借别人的东西。,Bú yào suíbiàn jiè biérén de dōngxi.,Do not casually borrow other people's things.,to borrow,suggestion,不要 随便 借 别人 的 东西,out-of-level tokens: 随便
+借,jiè,HSK 3,15,同事把雨伞借给了我。,Tóngshì bǎ yǔsǎn jiè gěi le wǒ.,The colleague lent the umbrella to me.,to lend,statement,同事 把 雨伞 借 给 了 我,out-of-level tokens: 雨伞

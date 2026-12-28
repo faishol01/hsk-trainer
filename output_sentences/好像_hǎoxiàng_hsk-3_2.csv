@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+好像,hǎoxiàng,HSK 3,1,外面好像要下雨了，你带伞了吗？,"Wàimiàn hǎoxiàng yào xià yǔ le, nǐ dài sǎn le ma?",It seems like it's going to rain outside. Did you bring an umbrella?,it seems,question,外面 好像 要 下雨 了 你 带 伞 了 吗,
+好像,hǎoxiàng,HSK 3,2,这个问题我好像在哪里见过。,Zhège wèntí wǒ hǎoxiàng zài nǎlǐ jiàn guò.,It seems like I have seen this question somewhere before.,it seems,statement,这个 问题 我 好像 在 哪里 见 过,
+好像,hǎoxiàng,HSK 3,3,你说话的声音听起来好像很累。,Nǐ shuōhuà de shēngyīn tīng qǐlái hǎoxiàng hěn lèi.,The sound of your voice when you speak makes you seem very tired.,apparently,statement,你 说话 的 声音 听 起来 好像 很 累,
+好像,hǎoxiàng,HSK 3,4,桌子上的蛋糕好像少了一块。,Zhuōzi shàng de dàngāo hǎoxiàng shǎo le yī kuài.,The cake on the table appears to be missing a piece.,apparently,statement,桌子 上 的 蛋糕 好像 少 了 一 块,
+好像,hǎoxiàng,HSK 3,5,这件事情他好像还不知道。,Zhè jiàn shìqing tā hǎoxiàng hái bù zhīdào.,He doesn't seem to know about this matter yet.,apparently,statement,这 件 事情 他 好像 还 不 知道,
+好像,hǎoxiàng,HSK 3,6,路上的人好像比平时少了很多。,Lùshang de rén hǎoxiàng bǐ píngshí shǎo le hěn duō.,The people on the road seem to be a lot fewer than usual.,apparently,statement,路上 的 人 好像 比 平时 少 了 很 多,
+好像,hǎoxiàng,HSK 3,7,老师好像在找你的笔记本。,Lǎoshī hǎoxiàng zài zhǎo nǐ de bǐjìběn.,The teacher appears to be looking for your notebook.,apparently,statement,老师 好像 在 找 你 的 笔记本,
+好像,hǎoxiàng,HSK 3,8,她今天穿的新衣服好像很贵。,Tā jīntiān chuān de xīn yīfu hǎoxiàng hěn guì.,The new clothes she is wearing today look like they are very expensive.,it seems,statement,她 今天 穿 的 新 衣服 好像 很 贵,
+好像,hǎoxiàng,HSK 3,9,外面的天气好像要变得更冷了。,Wàimiàn de tiānqì hǎoxiàng yào biàn de gèng lěng le.,The weather outside seems to be getting colder.,it seems,statement,外面 的 天气 好像 要 变 得 更 冷 了,
+好像,hǎoxiàng,HSK 3,10,你昨天买的那本新书好像很有意思。,Nǐ zuótiān mǎi de nà běn xīn shū hǎoxiàng hěn yǒuyìsi.,The new book you bought yesterday apparently is very interesting.,apparently,statement,你 昨天 买 的 那 本 新 书 好像 很 有意思,
+好像,hǎoxiàng,HSK 3,11,那个公司的经理好像不在办公室。,Nàge gōngsī de jīnglǐ hǎoxiàng bú zài bàngōngshì.,That company's manager seems not to be in the office.,it seems,statement,那个 公司 的 经理 好像 不 在 办公室,
+好像,hǎoxiàng,HSK 3,12,冰箱里的牛奶好像被弟弟喝完了。,Bīngxiāng lǐ de niúnǎi hǎoxiàng bèi dìdi hē wán le.,The milk in the fridge apparently was finished drinking by younger brother.,apparently,statement,冰箱 里 的 牛奶 好像 被 弟弟 喝 完 了,
+好像,hǎoxiàng,HSK 3,13,他今天心情不好，好像有什么心事。,"Tā jīntiān xīnqíng bù hǎo, hǎoxiàng yǒu shénme xīnshì.",His mood is not good today; it appears he has something on his mind.,apparently,statement,他 今天 心情 不 好 好像 有 什么 心事,"out-of-level tokens: 心情, 心事"
+好像,hǎoxiàng,HSK 3,14,那个新来的学生好像很喜欢看书。,Nàge xīn lái de xuésheng hǎoxiàng hěn xǐhuan kànshū.,That new student seems to like reading books very much.,it seems,statement,那个 新 来 的 学生 好像 很 喜欢 看书,out-of-level tokens: 看书
+好像,hǎoxiàng,HSK 3,15,经理办公室里好像没有人。,Jīnglǐ bàngōngshì lǐ hǎoxiàng méiyǒu rén.,It seems there is no one inside the manager's office.,it seems,statement,经理 办公室 里 好像 没有 人,

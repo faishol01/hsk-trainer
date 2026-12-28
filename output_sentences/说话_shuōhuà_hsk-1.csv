@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+说话,shuōhuà,HSK 1,1,请不要在电影院说话。,Qǐng búyào zài diànyǐngyuàn shuōhuà.,Please don't talk in the movie theater.,to talk,negation,请 不要 在 电影院 说话,
+说话,shuōhuà,HSK 1,2,这个人说话很好听。,Zhège rén shuōhuà hěn hǎotīng.,This person speaks very nicely.,to speak,statement,这个 人 说话 很 好听,
+说话,shuōhuà,HSK 1,3,上课的时候不要说话。,Shàngkè de shíhou búyào shuōhuà.,Don't talk during class time.,to talk,negation,上课 的 时候 不要 说话,
+说话,shuōhuà,HSK 1,4,妈妈和爸爸在说话。,Māma hé bàba zài shuōhuà.,Mom and Dad are talking.,to talk,statement,妈妈 和 爸爸 在 说话,
+说话,shuōhuà,HSK 1,5,你怎么不说话了？,Nǐ zěnme bù shuōhuà le?,How come you stopped talking?,to speak,question,你 怎么 不 说话 了,
+说话,shuōhuà,HSK 1,6,谁在外面说话呢？,Shuí zài wàimiàn shuōhuà ne?,Who is talking outside?,to talk,question,谁 在 外边 说话 呢,
+说话,shuōhuà,HSK 1,7,他生病了，不想说话。,"Tā shēngbìng le, bù xiǎng shuōhuà.",He is sick and doesn't want to talk.,to talk,statement,他 生病 了 不 想 说话,
+说话,shuōhuà,HSK 1,8,你认识这个说话的人吗？,Nǐ rènshi zhège shuōhuà de rén ma?,Do you know this person who is talking?,to speak,question,你 认识 这 个 说话 的 人 吗,
+说话,shuōhuà,HSK 1,9,爸爸和朋友在电话里说话。,Bàba hé péngyǒu zài diànhuà lǐ shuōhuà.,Dad and a friend are talking on the phone.,to talk,statement,爸爸 和 朋友 在 电话 里 说话,
+说话,shuōhuà,HSK 1,10,请听老师说话。,Qǐng tīng lǎoshī shuōhuà.,Please listen to the teacher speak.,to speak,suggestion,请 听 老师 说话,
+说话,shuōhuà,HSK 1,11,你在和谁说话呢？,Nǐ zài hé shéi shuōhuà ne?,Who are you talking with?,to talk,question,你 在 和 谁 说话 呢,
+说话,shuōhuà,HSK 1,12,他生病了，不爱说话。,"Tā shēngbìng le, bú ài shuōhuà.",He is sick and doesn't like to talk.,to talk,negation,他 生病 了 不 爱 说话,
+说话,shuōhuà,HSK 1,13,哥哥在和朋友说话。,Gēge zài hé péngyou shuōhuà.,Older brother is talking with a friend.,to talk,statement,哥哥 在 和 朋友 说话,
+说话,shuōhuà,HSK 1,14,老师在前面说话呢。,Lǎoshī zài qiánmiàn shuōhuà ne.,The teacher is talking in front.,to speak,statement,老师 在 前边 说话 呢,out-of-level tokens: 前边
+说话,shuōhuà,HSK 1,15,他们在说什么话？,Tāmen zài shuō shénme huà?,What are they talking about?,to talk,question,他 们 在 说 什么 话,out-of-level tokens: 话

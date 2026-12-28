@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+一般,yìbān,HSK 3,1,他一般晚上九点半睡觉。,Tā yìbān wǎnshang jiǔ diǎn bàn shuìjiào.,He generally goes to bed at nine-thirty in the evening.,general; ordinary,statement,他 一般 晚上 九 点 半 睡觉,
+一般,yìbān,HSK 3,2,你一般怎么去公司上班？,Nǐ yìbān zěnme qù gōngsī shàngbān?,How do you generally go to the company to work?,general; ordinary,question,你 一般 怎么 去 公司 上班,
+一般,yìbān,HSK 3,3,妈妈一般早上六点起床做早饭。,Māma yìbān zǎoshang liù diǎn qǐchuáng zuò zǎofàn.,Mom generally gets up at six in the morning to make breakfast.,general; ordinary,statement,妈妈 一般 早上 六 点 起床 做 早饭,
+一般,yìbān,HSK 3,4,他一般不跟别人聊自己的事。,Tā yìbān bù gēn biérén liáo zìjǐ de shì.,He generally doesn't chat with others about his own business.,general; ordinary,negation,他 一般 不 跟 别人 聊 自己 的 事,
+一般,yìbān,HSK 3,5,你们一般什么时候放假？,Nǐmen yìbān shénme shíhou fàngjià?,When do you guys generally have a holiday?,general; ordinary,question,你们 一般 什么 时候 放假,
+一般,yìbān,HSK 3,6,这里的夏天一般很热。,Zhèlǐ de xiàtiān yìbān hěn rè.,Summer here is generally very hot.,general; ordinary,statement,这里 的 夏天 一般 很 热,
+一般,yìbān,HSK 3,7,这是一家很一般的饭店。,Zhè shì yì jiā hěn yìbān de fàndiàn.,This is a very ordinary restaurant.,general; ordinary,statement,这 是 一 家 很 一般 的 饭店,
+一般,yìbān,HSK 3,8,我的汉语水平很一般。,Wǒ de hànyǔ shuǐpíng hěn yìbān.,My Chinese proficiency is just average.,general; ordinary,statement,我 的 汉语 水平 很 一般,
+一般,yìbān,HSK 3,9,地铁一般比公交车快。,Dìtiě yìbān bǐ gōngjiāochē kuài.,The subway is generally faster than the bus.,general; ordinary,statement,地铁 一般 比 公交车 快,
+一般,yìbān,HSK 3,10,我们公司一般五点下班。,Wǒmen gōngsī yìbān wǔ diǎn xiàbān.,Our company generally gets off work at five.,general; ordinary,statement,我们 公司 一般 五 点 下班,
+一般,yìbān,HSK 3,11,他这次考试的成绩很一般。,Tā zhè cì kǎoshì de chéngjì hěn yìbān.,His test score this time is quite average.,average,statement,他 这 次 考试 的 成绩 很 一般,
+一般,yìbān,HSK 3,12,这家饭馆的菜味道一般。,Zhè jiā fànguǎn de cài wèidào yìbān.,The food taste of this restaurant is just average.,average; ordinary,statement,这 家 饭馆 的 菜 味道 一般,out-of-level tokens: 味道
+一般,yìbān,HSK 3,13,周末我一般都在家里看书。,Zhōumò wǒ yìbān dōu zài jiālǐ kànshū.,I usually read books at home on weekends.,general; ordinary,statement,周末 我 一般 都 在 家里 看书,"out-of-level tokens: 家里, 看书"
+一般,yìbān,HSK 3,14,这件衣服的质量很一般。,Zhè jiàn yīfu de zhìliàng hěn yìbān.,The quality of this piece of clothing is quite ordinary.,average; ordinary,statement,这 件 衣服 的 质量 很 一般,out-of-level tokens: 质量
+一般,yìbān,HSK 3,15,这部电影没有大家说得那么好，很一般。,"Zhè bù diànyǐng méiyǒu dàjiā shuō de nàme hǎo, hěn yìbān.","This movie is not as good as everyone says, it's just average.",average; ordinary,statement,这 部 电影 没有 大家 说 得 那么 好 很 一般,out-of-level tokens: 部

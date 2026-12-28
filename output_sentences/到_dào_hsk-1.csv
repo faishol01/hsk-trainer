@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+到,dào,HSK 1,1,我坐飞机到中国了。,Wǒ zuò fēijī dào Zhōngguó le.,I arrived in China by plane.,to arrive,statement,我 坐 飞机 到 中国 了,
+到,dào,HSK 1,2,妈妈今天下午到家。,Māma jīntiān xiàwǔ dào jiā.,Mom will arrive home this afternoon.,to arrive,statement,妈妈 今天 下午 到 家,
+到,dào,HSK 1,3,出租车开到医院了。,Chūzūchē kāi dào yīyuàn le.,The taxi has driven to the hospital.,to reach,statement,出租车 开 到 医院 了,
+到,dào,HSK 1,4,爸爸开车到超市去了。,Bàba kāichē dào chāoshì qù le.,Dad drove to the supermarket.,to reach,statement,爸爸 开车 到 超市 去 了,
+到,dào,HSK 1,5,你什么时候到学校？,Nǐ shénme shíhòu dào xuéxiào?,When will you arrive at school?,to arrive,question,你 什么 时候 到 学校,
+到,dào,HSK 1,6,老师今天下午到。,Lǎoshī jīntiān xiàwǔ dào.,The teacher is arriving this afternoon.,to arrive,statement,老师 今天 下午 到,
+到,dào,HSK 1,7,飞机几点到这里？,Fēijī jǐ diǎn dào zhèlǐ?,What time does the plane arrive here?,to arrive,question,飞机 几 点 到 这里,
+到,dào,HSK 1,8,爸爸开车到公司了。,Bàba kāichē dào gōngsī le.,Dad drove to the company.,to reach,statement,爸爸 开车 到 公司 了,
+到,dào,HSK 1,9,请问怎么到医院？,Qǐngwèn zěnme dào yīyuàn?,"Excuse me, how do I get to the hospital?",to reach,question,请问 怎么 到 医院,
+到,dào,HSK 1,10,弟弟今天坐飞机到了。,Dì di jīn tiān zuò fēi jī dào le.,Younger brother arrived by plane today.,to arrive,statement,弟弟 今天 坐 飞机 到 了,
+到,dào,HSK 1,11,火车几点到北京？,Huǒchē jǐ diǎn dào Běijīng?,What time does the train arrive in Beijing?,to arrive,question,火车 几 点 到 北京,out-of-level tokens: 北京
+到,dào,HSK 1,12,朋友已经到商店了。,Péngyou yǐjīng dào shāngdiàn le.,The friend has already arrived at the store.,to arrive,statement,朋友 已经 到 商店 了,out-of-level tokens: 已经
+到,dào,HSK 1,13,哥哥还没到公司。,Gēge hái méi dào gōngsī.,Older brother has not arrived at the company yet.,to arrive,negation,哥哥 还 没 到 公司,
+到,dào,HSK 1,14,老师今天没到学校。,Lǎoshī jīntiān méi dào xuéxiào.,The teacher did not arrive at school today.,to arrive,negation,老师 今天 没 到 学校,
+到,dào,HSK 1,15,你到了给我打电话。,Nǐ dào le gěi wǒ dǎ diànhuà.,Call me when you arrive.,to arrive,suggestion,你 到 了 给 我 打 电话,out-of-level tokens: 打

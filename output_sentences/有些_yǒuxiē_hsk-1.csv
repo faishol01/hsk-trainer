@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+有些,yǒuxiē,HSK 1,1,今天的天气有些冷。,Jīntiān de tiānqì yǒuxiē lěng.,Today's weather is a little cold.,some; a little,statement,今天 的 天气 有些 冷,
+有些,yǒuxiē,HSK 1,2,这本汉语书有些贵。,Zhè běn hànyǔ shū yǒuxiē guì.,This Chinese book is a bit expensive.,some; a little,statement,这 本 汉语 书 有些 贵,
+有些,yǒuxiē,HSK 1,3,妈妈有些不高兴。,Māma yǒuxiē bù gāoxìng.,Mom is a little unhappy.,some; a little,statement,妈妈 有些 不 高兴,
+有些,yǒuxiē,HSK 1,4,桌子上有有些水果吗？,Zhuōzi shàng yǒu yǒuxiē shuǐguǒ ma?,Are there some fruits on the table?,some; a few,question,桌子 上 有 有些 水果 吗,
+有些,yǒuxiē,HSK 1,5,商店里有些新衣服。,Shāngdiàn lǐ yǒuxiē xīn yīfu.,There are some new clothes in the shop.,some; a few,statement,商店 里 有 有些 新 衣服,
+有些,yǒuxiē,HSK 1,6,老师有些问题问你。,Lǎoshī yǒuxiē wèntí wèn nǐ.,The teacher has some questions to ask you.,some; a few,statement,老师 有些 问题 问 你,
+有些,yǒuxiē,HSK 1,7,这里有些中国茶。,Zhèlǐ yǒuxiē zhōngguó chá.,There is some Chinese tea here.,some; a few,statement,这里 有 有些 中国 茶,
+有些,yǒuxiē,HSK 1,8,有些同学不在学校。,Yǒuxiē tóngxué bú zài xuéxiào.,Some classmates are not at school.,some; a few,statement,有些 同学 不 在 学校,
+有些,yǒuxiē,HSK 1,9,杯子里有些热水。,Bēizi lǐ yǒuxiē rè shuǐ.,There is some hot water in the cup.,some; a few,statement,杯子 里 有 有些 热 水,
+有些,yǒuxiē,HSK 1,10,他买有些苹果。,Tā mǎi yǒuxiē píngguǒ.,He buys some apples.,some; a few,statement,他 买 有些 苹果,
+有些,yǒuxiē,HSK 1,11,这件衣服有些大。,Zhè jiàn yīfú yǒuxiē dà.,This piece of clothing is a bit big.,some; a little,statement,这 件 衣服 有些 大,
+有些,yǒuxiē,HSK 1,12,老师有些书要看。,Lǎoshī yǒuxiē shū yào kàn.,The teacher has some books to read.,some; a few,statement,老师 有些 书 要 看,
+有些,yǒuxiē,HSK 1,13,我有些累，想睡觉。,"Wǒ yǒuxiē lèi, xiǎng shuìjiào.",I am a bit tired and want to sleep.,some; a little,statement,我 有些 累 想 睡觉,out-of-level tokens: 累
+有些,yǒuxiē,HSK 1,14,这个菜有些辣。,Zhège cài yǒuxiē là.,This dish is a bit spicy.,some; a little,statement,这个 菜 有些 辣,out-of-level tokens: 辣
+有些,yǒuxiē,HSK 1,15,他有些听不懂。,Tā yǒuxiē tīng bù dǒng.,He doesn't understand a bit.,some; a little,statement,他 有些 听 不 懂,out-of-level tokens: 懂

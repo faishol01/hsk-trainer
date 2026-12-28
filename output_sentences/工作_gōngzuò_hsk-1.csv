@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+工作,gōngzuò,HSK 1,1,爸爸今天上午不去工作。,Bàba jīntiān shàngwǔ bú qù gōngzuò.,Father is not going to work this morning.,to work,negation,爸爸 今天 上午 不 去 工作,
+工作,gōngzuò,HSK 1,2,你喜欢在学校工作吗？,Nǐ xǐhuan zài xuéxiào gōngzuò ma?,Do you like to work at the school?,to work,question,你 喜欢 在 学校 工作 吗,
+工作,gōngzuò,HSK 1,3,姐姐明天要在公司工作。,Jiějie míngtiān yào zài gōngsī gōngzuò.,Older sister is going to work at the company tomorrow.,to work,statement,姐姐 明天 要 在 公司 工作,
+工作,gōngzuò,HSK 1,4,医生现在在医院里工作。,Yīshēng xiànzài zài yīyuàn lǐ gōngzuò.,The doctor is working in the hospital now.,to work,statement,医生 现在 在 医院 里 工作,
+工作,gōngzuò,HSK 1,5,老师星期天也在工作吗？,Lǎoshī xīngqítiān yě zài gōngzuò ma?,Is the teacher also working on Sunday?,to work,question,老师 星期天 也 在 工作 吗,
+工作,gōngzuò,HSK 1,6,大家都在那个商店工作。,Dàjiā dōu zài nàge shāngdiàn gōngzuò.,Everyone is working at that store.,to work,statement,大家 都 在 那个 商店 工作,
+工作,gōngzuò,HSK 1,7,你们几点去公司工作？,Nǐmen jǐ diǎn qù gōngsī gōngzuò?,What time do you all go to work at the company?,to work,question,你们 几 点 去 公司 工作,
+工作,gōngzuò,HSK 1,8,爸爸今天在家工作。,Bàba jīntiān zài jiā gōngzuò.,Dad is working at home today.,to work,statement,爸爸 今天 在 家 工作,
+工作,gōngzuò,HSK 1,9,中国老师在哪里工作？,Zhōngguó lǎoshī zài nǎlǐ gōngzuò?,Where do Chinese teachers work?,to work,question,中国 老师 在 哪里 工作,
+工作,gōngzuò,HSK 1,10,他们明天不来公司工作。,Tāmen míngtiān bù lái gōngsī gōngzuò.,They are not coming to the company to work tomorrow.,to work,negation,他们 明天 不 来 公司 工作,
+工作,gōngzuò,HSK 1,11,你在哪个商店工作呢？,Nǐ zài nǎge shāngdiàn gōngzuò ne?,Which store do you work at?,to work,question,你 在 哪个 商店 工作 呢,
+工作,gōngzuò,HSK 1,12,医生不都在医院工作。,Yīshēng bù dōu zài yīyuàn gōngzuò.,Not all doctors work in hospitals.,to work,negation,医生 不 都 在 医院 工作,
+工作,gōngzuò,HSK 1,13,爸爸明天要去公司工作。,Bàba míngtiān yào qù gōngsī gōngzuò.,Dad is going to work at the company tomorrow.,to work,statement,爸爸 明天 要 去 公司 工作,
+工作,gōngzuò,HSK 1,14,妈妈每天都在家里工作。,Māmā měitiān dōu zài jiālǐ gōngzuò.,Mother works at home every day.,to work,statement,妈妈 每天 都 在 家里 工作,"out-of-level tokens: 每天, 家里"
+工作,gōngzuò,HSK 1,15,哥哥在北京很高兴地工作。,Gēge zài Běijīng hěn gāoxìng de gōngzuò.,Older brother works happily in Beijing.,to work,statement,哥哥 在 北京 很 高兴 地 工作,"out-of-level tokens: 北京, 地"

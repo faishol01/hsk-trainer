@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+家人,jiārén,HSK 1,1,今天晚上家人都在家。,Jīntiān wǎnshang jiārén dōu zài jiā.,All family members are at home tonight.,family members,statement,今天 晚上 家人 都 在 家,
+家人,jiārén,HSK 1,2,你的家人现在好吗？,Nǐ de jiārén xiànzài hǎo ma?,Are your relatives doing well now?,relatives,question,你 的 家人 现在 好 吗,
+家人,jiārén,HSK 1,3,我的家人都很喜欢猫。,Wǒ de jiārén dōu hěn xǐhuan māo.,My family members all like cats very much.,family members,statement,我 的 家人 都 很 喜欢 猫,
+家人,jiārén,HSK 1,4,老师的家人是中国人。,Lǎoshī de jiārén shì Zhōngguó rén.,The teacher's family members are Chinese people.,family members,statement,老师 的 家人 是 中国 人,
+家人,jiārén,HSK 1,5,我给家人买了一些苹果。,Wǒ gěi jiārén mǎi le yìxiē píngguǒ.,I bought some apples for my family members.,family members,statement,我 给 家人 买 了 一些 苹果,
+家人,jiārén,HSK 1,6,你认识他的家人吗？,Nǐ rènshi tā de jiārén ma?,Do you know his family members?,family members,question,你 认识 他 的 家人 吗,
+家人,jiārén,HSK 1,7,他的家人都很高兴。,Tā de jiārén dōu hěn gāoxìng.,His family members are all very happy.,family members,statement,他 的 家人 都 很 高兴,
+家人,jiārén,HSK 1,8,我的家人喜欢吃米饭。,Wǒ de jiārén xǐhuan chī mǐfàn.,My family members like to eat rice.,family members,statement,我 的 家人 喜欢 吃 米饭,
+家人,jiārén,HSK 1,9,医生和他的家人都在。,Yīshēng hé tā de jiārén dōu zài.,The doctor and his family members are all here.,family members,statement,医生 和 他 的 家人 都 在,
+家人,jiārén,HSK 1,10,请问你的家人好吗？,Qǐngwèn nǐ de jiārén hǎo ma?,May I ask how your relatives are?,relatives,question,请问 你 的 家人 好 吗,
+家人,jiārén,HSK 1,11,我的家人都会说汉语。,Wǒ de jiārén dōu huì shuō Hànyǔ.,My family members can all speak Chinese.,family members,statement,我 的 家人 都 会 说 汉语,
+家人,jiārén,HSK 1,12,你的家人都喜欢喝茶吗？,Nǐ de jiārén dōu xǐhuan hē chá ma?,Do all your relatives like drinking tea?,relatives,question,你 的 家人 都 喜欢 喝 茶 吗,
+家人,jiārén,HSK 1,13,爸爸和家人在房间里说话。,Bàba hé jiārén zài fángjiān lǐ shuōhuà.,Dad and family members are talking inside the room.,family members,statement,爸爸 和 家人 在 房间 里 说话,
+家人,jiārén,HSK 1,14,我和家人一起吃晚饭。,Wǒ hé jiārén yìqǐ chī wǎnfàn.,I eat dinner together with my family members.,family members,statement,我 和 家人 一起 吃 晚饭,out-of-level tokens: 一起
+家人,jiārén,HSK 1,15,周末和家人去商店买东西。,Zhōumò hé jiārén qù shāngdiàn mǎi dōngxi.,Go shopping at the store with family on the weekend.,family members,statement,周末 和 家人 去 商店 买 东西,out-of-level tokens: 周末

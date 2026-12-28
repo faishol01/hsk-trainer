@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+一样,yíyàng,HSK 3,1,我和我的朋友喜欢一样的东西。,Wǒ hé wǒ de péngyǒu xǐhuan yíyàng de dōngxi.,My friend and I like the same things.,same,statement,我 和 我 的 朋友 喜欢 一样 的 东西,
+一样,yíyàng,HSK 3,2,今天的天气跟昨天一样冷。,Jīntiān de tiānqì gēn zuótiān yíyàng lěng.,Today's weather is just as cold as yesterday's.,same,statement,今天 的 天气 跟 昨天 一样 冷,
+一样,yíyàng,HSK 3,3,他的汉语说得跟中国人一样好。,Tā de hànyǔ shuō de gēn zhōngguó rén yíyàng hǎo.,He speaks Chinese as well as a Chinese person.,same,statement,他 的 汉语 说 得 跟 中国 人 一样 好,
+一样,yíyàng,HSK 3,4,我和哥哥身高一样高。,Wǒ hé gēge shēngāo yíyàng gāo.,My older brother and I are the same height.,same,statement,我 和 哥哥 身高 一样 高,
+一样,yíyàng,HSK 3,5,这本字典和我的那本不一样。,Zhè běn zìdiǎn hé wǒ de nà běn bù yíyàng.,This dictionary is different from mine.,same,statement,这 本 字典 和 我 的 那 本 不 一样,
+一样,yíyàng,HSK 3,6,他买的礼物跟我的礼物一样。,Tā mǎi de lǐwù gēn wǒ de lǐwù yíyàng.,The gift he bought is the same as my gift.,same,statement,他 买 的 礼物 跟 我 的 礼物 一样,
+一样,yíyàng,HSK 3,7,我们要像大哥哥一样照顾弟弟。,Wǒmen yào xiàng dà gēge yíyàng zhàogù dìdi.,We should take care of younger brother just like a big brother.,same,suggestion,我们 要 像 大 哥哥 一样 照顾 弟弟,
+一样,yíyàng,HSK 3,8,我和妹妹喜欢吃一样的水果。,Wǒ hé mèimei xǐhuan chī yíyàng de shuǐguǒ.,My younger sister and I like eating the same fruit.,same,statement,我 和 妹妹 喜欢 吃 一样 的 水果,
+一样,yíyàng,HSK 3,9,这件衣服的颜色跟那件不一样。,Zhè jiàn yīfu de yánsè gēn nà jiàn bù yíyàng.,The color of this piece of clothing is different from that one.,identical,statement,这 件 衣服 的 颜色 跟 那 件 不 一样,
+一样,yíyàng,HSK 3,10,我和他买了一样的新手机。,Wǒ hé tā mǎi le yíyàng de xīn shǒujī.,He and I bought the same new mobile phone.,same,statement,我 和 他 买 了 一样 的 新 手机,
+一样,yíyàng,HSK 3,11,今天的风和昨天一样大。,Jīntiān de fēng hé zuótiān yíyàng dà.,Today's wind is as strong as yesterday's.,same,statement,今天 的 风 和 昨天 一样 大,
+一样,yíyàng,HSK 3,12,我和姐姐喜欢吃一样的水果。,Wǒ hé jiějie xǐhuan chī yíyàng de shuǐguǒ.,My older sister and I like eating the same fruits.,same,statement,我 和 姐姐 喜欢 吃 一样 的 水果,
+一样,yíyàng,HSK 3,13,这件衣服和那件一模一样。,Zhè jiàn yīfu hé nà jiàn yì mú yíyàng.,This piece of clothing and that one are identical.,identical,statement,这 件 衣服 和 那 件 一模 一样,out-of-level tokens: 一模
+一样,yíyàng,HSK 3,14,汉语和英语的语法不完全一样。,Hànyǔ hé yīngyǔ de yǔfǎ bù wánquán yíyàng.,The grammar of Chinese and English is not completely the same.,same,statement,汉语 和 英语 的 语法 不 完全 一样,"out-of-level tokens: 英语, 语法, 完全"
+一样,yíyàng,HSK 3,15,这两个手机看起来完全一样。,Zhè liǎng gè shǒujī kàn qǐlái wánquán yíyàng.,These two mobile phones look completely identical.,identical,statement,这 两 个 手机 看 起来 完全 一样,out-of-level tokens: 完全

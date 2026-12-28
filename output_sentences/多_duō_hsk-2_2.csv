@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+多,duō,HSK 2,1,今天学校里的人很多。,Jīntiān xuéxiào lǐ de rén hěn duō.,There are many people in the school today.,many,statement,今天 学校 里 的 人 很 多,
+多,duō,HSK 2,2,妈妈买了很多水果。,Māma mǎi le hěn duō shuǐguǒ.,Mom bought a lot of fruit.,many,statement,妈妈 买 了 很 多 水果,
+多,duō,HSK 2,3,商店里的东西真多啊！,Shāngdiàn lǐ de dōngxi zhēn duō a!,The things in the store are really many!,many,exclamation,商店 里 的 东西 真 多 啊,
+多,duō,HSK 2,4,杯子里的水不多了。,Bēizi lǐ de shuǐ bù duō le.,There is not much water left in the cup.,much,negation,杯子 里 的 水 不 多 了,
+多,duō,HSK 2,5,桌子上有多少苹果？,Zhuōzi shàng yǒu duōshao píngguǒ?,How many apples are on the table?,how many,question,桌子 上 有 多少 苹果,
+多,duō,HSK 2,6,这里的工作有很多吗？,Zhèlǐ de gōngzuò yǒu hěn duō ma?,Are there a lot of jobs here?,many,question,这里 的 工作 有 很 多 吗,
+多,duō,HSK 2,7,妹妹的书包里有很多书。,Mèimei de shūbāo lǐ yǒu hěn duō shū.,There are many books in younger sister's schoolbag.,many,statement,妹妹 的 书包 里 有 很 多 书,
+多,duō,HSK 2,8,路上的人怎么这么多？,Lùshang de rén zěnme zhème duō?,Why are there so many people on the road?,many,question,路上 的 人 怎么 这么 多,
+多,duō,HSK 2,9,我们班的学生真多。,Wǒmen bān de xuésheng zhēn duō.,There are really many students in our class.,many,statement,我们 班 的 学生 真 多,
+多,duō,HSK 2,10,时间不多了，快走吧。,"Shíjiān bù duō le, kuài zǒu ba.","There is not much time left, let's walk fast.",much,suggestion,时间 不 多 了 快 走 吧,
+多,duō,HSK 2,11,昨天晚上我看了很多电视。,Zuótiān wǎnshang wǒ kàn le hěn duō diànshì.,I watched a lot of television last night.,much,statement,昨天 晚上 我 看 了 很 多 电视,
+多,duō,HSK 2,12,你还要吃多少米饭？,Nǐ hái yào chī duōshao mǐfàn?,How much more rice do you want to eat?,how much,question,你 还 要 吃 多少 米饭,
+多,duō,HSK 2,13,你买了一共多少块钱？,Nǐ mǎi le yígòng duōshao kuài qián?,How much money did you spend in total?,how much,question,你 买 了 一共 多少 块 钱,out-of-level tokens: 一共
+多,duō,HSK 2,14,老师说的话我听懂了很多。,Lǎoshī shuō de huà wǒ tīng dǒng le hěn duō.,I understood a lot of what the teacher said.,much,statement,老师 说 的 话 我 听 懂 了 很 多,out-of-level tokens: 话
+多,duō,HSK 2,15,公园里有许多漂亮的花。,Gōngyuán lǐ yǒu xǔduō piàoliang de huā.,There are many beautiful flowers in the park.,many,statement,公园 里 有 许多 漂亮 的 花,"out-of-level tokens: 公园, 许多"

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+瘦,shòu,HSK 3,1,他最近瘦了很多。,Tā zuìjìn shòu le hěn duō.,He has gotten a lot thinner recently.,thin,statement,他 最近 瘦 了 很 多,
+瘦,shòu,HSK 3,2,妹妹比以前瘦了一些。,Mèimei bǐ yǐqián shòu le yì xiē.,Younger sister is a bit thinner than before.,thin,statement,妹妹 比 以前 瘦 了 一些,
+瘦,shòu,HSK 3,3,你这么瘦，要多吃一点儿。,"Nǐ zhème shòu, yào duō chī yì diǎnr.","You are so thin, you need to eat a little more.",thin; skinny,suggestion,你 这么 瘦 要 多 吃 一点儿,
+瘦,shòu,HSK 3,4,为了健康，他不想太瘦。,"Wèile jiànkāng, tā bù xiǎng tài shòu.","For his health, he doesn't want to be too thin.",thin,statement,为了 健康 他 不 想 太 瘦,
+瘦,shòu,HSK 3,5,你怎么又瘦了？是不是生病了？,Nǐ zěnme yòu shòu le? Shì bú shì shēngbìng le?,Why have you gotten thin again? Are you sick?,thin,question,你 怎么 又 瘦 了 是 不 是 生病 了,
+瘦,shòu,HSK 3,6,医生说他太瘦，需要多锻炼。,"Yīshēng shuō tā tài shòu, xūyào duō duànliàn.",The doctor said he is too skinny and needs to exercise more.,skinny,statement,医生 说 他 太 瘦 需要 多 锻炼,
+瘦,shòu,HSK 3,7,瘦的人也可能不健康。,Shòu de rén yě kěnéng bù jiànkāng.,Thin people might also be unhealthy.,thin,statement,瘦 的 人 也 可能 不 健康,
+瘦,shòu,HSK 3,8,他工作太忙，所以变瘦了。,"Tā gōngzuò tài máng, suǒyǐ biàn shòu le.","He was too busy with work, so he became thinner.",thin,statement,他 工作 太 忙 所以 变 瘦 了,
+瘦,shòu,HSK 3,9,你的腿怎么这么瘦？,Nǐ de tuǐ zěnme zhème shòu?,Why are your legs so thin?,thin; lean,question,你 的 腿 怎么 这么 瘦,
+瘦,shòu,HSK 3,10,他这段时间吃得少，所以瘦了。,"Tā zhè duàn shíjiān chī de shǎo, suǒyǐ shòule.","He has been eating little recently, so he has become thin.",thin; lean,complex,他 这 段 时间 吃 得 少 所以 瘦 了,
+瘦,shòu,HSK 3,11,哥哥比弟弟长得高但也更瘦。,Gēgē bǐ dìdì zhǎng de gāo dànshì gèng shòu.,Older brother is taller than younger brother but also thinner.,thin; lean,complex,哥哥 比 弟弟 长 得 高 但是 更 瘦,
+瘦,shòu,HSK 3,12,小猫虽然很瘦，但是身体很健康。,"Xiǎo māo suīrán hěn shòu, dànshì shēntǐ hěn jiànkāng.","Although the kitten is very skinny, its body is very healthy.",skinny,complex,小 猫 虽然 很 瘦 但是 身体 很 健康,
+瘦,shòu,HSK 3,13,这件衣服对我来说太瘦了。,Zhè jiàn yīfu duì wǒ lái shuō tài shòu le.,This piece of clothing is too tight for me.,tight; slim-fitting,statement,这 件 衣服 对 我 来说 太 瘦 了,out-of-level tokens: 来说
+瘦,shòu,HSK 3,14,那只小猫看起来很瘦。,Nà zhī xiǎo māo kàn qǐlái hěn shòu.,That little cat looks very lean.,lean; skinny,statement,那 只 小 猫 看起来 很 瘦,out-of-level tokens: 看起来
+瘦,shòu,HSK 3,15,这条裤子穿起来有点儿瘦。,Zhè tiáo kùzi chuān qǐlái yǒu diǎnr shòu.,These trousers feel a bit tight when worn.,tight,statement,这 条 裤子 穿 起来 有点儿 瘦,

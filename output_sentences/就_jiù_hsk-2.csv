@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+就,jiù,HSK 2,1,我下课就回家。,Wǒ xiàkè jiù huí jiā.,I will go home right after class.,right away,statement,我 下课 就 回 家,
+就,jiù,HSK 2,2,他到了就给我打电话。,Tā dào le jiù gěi wǒ dǎ diànhuà.,He will call me right when he arrives.,right away,statement,他 到 了 就 给 我 打 电话,
+就,jiù,HSK 2,3,妈妈一听就笑了。,Māma yì tīng jiù xiào le.,Mom smiled as soon as she heard it.,right away,statement,妈妈 一 听 就 笑 了,
+就,jiù,HSK 2,4,老师来了学生就不说话了。,Lǎoshī lái le xuésheng jiù bù shuōhuà le.,Students stopped talking right when the teacher came.,right away,complex,老师 来 了 学生 就 不 说话 了,
+就,jiù,HSK 2,5,他买了一个苹果。,Tā mǎi le yí gè píngguǒ.,He bought just one apple.,just,statement,他 买 了 一 个 苹果,
+就,jiù,HSK 2,6,我今天就吃这些饭。,Wǒ jīntiān jiù chī zhèxiē fàn.,I will just eat these meals today.,just,statement,我 今天 就 吃 这些 饭,
+就,jiù,HSK 2,7,明天早上我八点就去学校。,Míngtiān zǎoshang wǒ bā diǎn jiù qù xuéxiào.,Tomorrow morning I will go to school at eight.,right away,statement,明天 早上 我 八 点 就 去 学校,
+就,jiù,HSK 2,8,下雨了我就坐地铁去。,Xià yǔ le wǒ jiù zuò dìtiě qù.,"Since it's raining, I'll just take the subway.",right away,complex,下 雨 了 我 就 坐 地铁 去,
+就,jiù,HSK 2,9,这块手表只要一百块。,Zhè kuài shǒubiǎo zhǐ yào yì bǎi kuài.,This watch costs only one hundred yuan.,just,statement,这 块 手表 只 要 一 百 块,
+就,jiù,HSK 2,10,你会做这个题吗？我不会。,Nǐ huì zuò zhège tí ma? Wǒ bú huì.,Can you do this question? I can't.,right away,question,你 会 做 这个 题 吗 我 不 会,
+就,jiù,HSK 2,11,你今天晚上就吃这些菜吗？,Nǐ jītiān wǎnshang jiù chī zhèxiē cài ma?,Are you just eating these dishes tonight?,just,question,你 今天 晚上 就 吃 这些 菜 吗,
+就,jiù,HSK 2,12,我们现在就出发吧。,Wǒmen xiànzài jiù chūfā ba.,Let's set off right now.,right away,suggestion,我们 现在 就 出发 吧,out-of-level tokens: 出发
+就,jiù,HSK 2,13,这本书我就看了半天。,Zhè běn shū wǒ jiù kàn le bàntiān.,I just spent half a day reading this book.,just,statement,这 本 书 我 就 看 了 半天,out-of-level tokens: 半天
+就,jiù,HSK 2,14,桌子上就有一杯水。,Zhuōzi shang jiù yǒu yì bēi shuǐ.,There is just a cup of water on the desk.,just,statement,桌子 上面 就 有 一 杯 水,out-of-level tokens: 杯
+就,jiù,HSK 2,15,商店里就剩一件衣服了。,Shāngdiàn li jiù shèng yí jiàn yīfu le.,There is just one piece of clothing left in the store.,just,statement,商店 里 就 剩 一 件 衣服 了,out-of-level tokens: 剩

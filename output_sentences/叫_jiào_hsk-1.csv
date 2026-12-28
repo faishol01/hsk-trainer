@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+叫,jiào,HSK 1,1,我叫小明。,Wǒ jiào Xiǎomíng.,My name is Xiaoming.,to be called,statement,我 叫 小明,
+叫,jiào,HSK 1,2,你叫什么名字？,Nǐ jiào shénme míngzì?,What is your name?,to be called,question,你 叫 什么 名字,
+叫,jiào,HSK 1,3,那个老师叫什么？,Nà gè lǎoshī jiào shénme?,What is that teacher's name?,to be called,question,那 个 老师 叫 什么,
+叫,jiào,HSK 1,4,爸爸叫我去买苹果。,Bàba jiào wǒ qù mǎi píngguǒ.,Dad told me to go buy apples.,to tell / to order,statement,爸爸 叫 我 去 买 苹果,
+叫,jiào,HSK 1,5,妈妈叫大家吃晚饭了。,Māma jiào dàjiā chī wǎnfàn le.,Mom called everyone to eat dinner.,to call,statement,妈妈 叫 大家 吃 晚饭 了,
+叫,jiào,HSK 1,6,那只狗叫什么？,Nà zhǐ gǒu jiào shénme?,What is that dog called?,to be called,question,那 只 狗 叫 什么,
+叫,jiào,HSK 1,7,这本书叫汉语。,Zhè běn shū jiào Hànyǔ.,This book is called Chinese.,to be called,statement,这 本 书 叫 汉语,
+叫,jiào,HSK 1,8,你在叫谁？,Nǐ zài jiào shéi?,Who are you calling?,to call,question,你 在 叫 谁,
+叫,jiào,HSK 1,9,妈妈叫弟弟起床。,Māma jiào dìdi qǐchuáng.,Mom woke younger brother up.,to call / to wake,statement,妈妈 叫 弟弟 起床,
+叫,jiào,HSK 1,10,新商店叫大超市。,Xīn shāngdiàn jiào dà chāoshì.,The new store is called Big Supermarket.,to be called,statement,新 商店 叫 大 超市,
+叫,jiào,HSK 1,11,朋友叫我去喝茶。,Péngyǒu jiào wǒ qù hē chá.,My friend asked me to go drink tea.,to ask / to tell,statement,朋友 叫 我 去 喝 茶,
+叫,jiào,HSK 1,12,这只小猫叫什么名字？,Zhè zhī xiǎo māo jiào shénme míngzì?,What is this kitten called?,to be called,question,这 只 小 猫 叫 什么 名字,
+叫,jiào,HSK 1,13,妈妈叫哥哥去买水果。,Māmā jiào gēge qù mǎi shuǐguǒ.,Mom told older brother to go buy fruit.,to tell / to order,statement,妈妈 叫 哥哥 去 买 水果,
+叫,jiào,HSK 1,14,那只小狗叫什么名字？,Nà zhī xiǎo gǒu jiào shénme míngzi?,What is that puppy called?,to be called,question,那 只 小 狗 叫 什么 名字,
+叫,jiào,HSK 1,15,我的猫叫花花。,Wǒ de māo jiào Huāhuā.,My cat is called Huahua.,to be called,statement,我 的 猫 叫 花花,out-of-level tokens: 花花

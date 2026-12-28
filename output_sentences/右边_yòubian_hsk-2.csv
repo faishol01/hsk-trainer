@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+右边,yòubian,HSK 2,1,请看右边的那个汉字。,Qǐng kàn yòubian de nàge hànzì.,Please look at the Chinese character on the right.,right side,suggestion,请 看 右边 的 那个 汉字,
+右边,yòubian,HSK 2,2,我的书包在桌子右边。,Wǒ de shūbāo zài zhuōzi yòubian.,My schoolbag is on the right side of the desk.,right side,statement,我 的 书包 在 桌子 右边,
+右边,yòubian,HSK 2,3,医院在药店的右边吗？,Yīyuàn zài yàodiàn de yòubian ma?,Is the hospital on the right side of the pharmacy?,right side,question,医院 在 药店 的 右边 吗,
+右边,yòubian,HSK 2,4,你走右边那条路吧。,Nǐ zǒu yòubian nà tiáo lù ba.,You walk on the road on the right.,right,suggestion,你 走 右边 那 条 路 吧,
+右边,yòubian,HSK 2,5,请坐在老师的右边。,Qǐng zuò zài lǎoshī de yòubian.,Please sit on the right side of the teacher.,right side,suggestion,请 坐 在 老师 的 右边,
+右边,yòubian,HSK 2,6,猫在椅子右边睡觉。,Māo zài yǐzi yòubian shuìjiào.,The cat is sleeping on the right side of the chair.,right side,statement,猫 在 椅子 右边 睡觉,
+右边,yòubian,HSK 2,7,电影院在超市右边。,Diànyǐngyuàn zài chāoshì yòubian.,The cinema is on the right side of the supermarket.,right side,statement,电影院 在 超市 右边,
+右边,yòubian,HSK 2,8,那本书在桌子的右边吗？,Nà běn shū zài zhuōzi de yòubian ma?,Is that book on the right side of the desk?,right side,question,那 本 书 在 桌子 的 右边 吗,
+右边,yòubian,HSK 2,9,请往右边走一点儿。,Qǐng wǎng yòubian zǒu yìdiǎnr.,Please walk a little bit to the right.,right side,suggestion,请 往 右边 走 一点儿,
+右边,yòubian,HSK 2,10,绿色衣服在红色衣服右边。,Lǜsè yīfu zài hóngsè yīfu yòubian.,The green clothes are on the right side of the red clothes.,right side,statement,绿色 衣服 在 红色 衣服 右边,
+右边,yòubian,HSK 2,11,哥哥坐在我右边吃苹果。,Gēge zuò zài wǒ yòubian chī píngguǒ.,Older brother sits on my right eating an apple.,right side,statement,哥哥 坐 在 我 右边 吃 苹果,
+右边,yòubian,HSK 2,12,请在右边写你的名字。,Qǐng zài yòubian xiě nǐ de míngzi.,Please write your name on the right side.,right side,suggestion,请 在 右边 写 你 的 名字,
+右边,yòubian,HSK 2,13,我的好朋友坐在我右边。,Wǒ de hǎo péngyou zuò zài wǒ yòubian.,My good friend sits on my right side.,right side,statement,我 的 好 朋友 坐 在 我 右边,
+右边,yòubian,HSK 2,14,请从右边那条路走吧。,Qǐng cóng yòubian nà tiáo lù zǒu ba.,Please walk from that road on the right.,right,suggestion,请 从 右边 那 条 路 走 吧,
+右边,yòubian,HSK 2,15,学校的右边有一个商店。,Xuéxiào de yòubian yǒu yígè shāngdiàn.,There is a store on the right side of the school.,right side,statement,学校 的 右边 有 一个 商店,out-of-level tokens: 一个

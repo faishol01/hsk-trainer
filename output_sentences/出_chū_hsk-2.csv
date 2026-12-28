@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+出,chū,HSK 2,1,他今天早上很早就出了门。,Tā jīntiān zǎoshang hěn zǎo jiù chū le mén.,He went out the door very early this morning.,to go out; to leave,statement,他 今天 早上 很 早 就 出 了 门 。,
+出,chū,HSK 2,2,你在哪个车站出地铁？,Nǐ zài nǎ ge chēzhàn chū dìtiě?,At which station do you exit the subway?,to go out; to leave,question,你 在 哪 个 车站 出 地铁 ？,
+出,chū,HSK 2,3,外面在下雨，不要出去了。,"Wàimiàn zài xià yǔ, bú yào chūqù le.","It's raining outside, don't go out.",to go out; to leave,suggestion,外面 在 下雨 ， 不要 出去 了 。,
+出,chū,HSK 2,4,弟弟开着车出去了。,Dìdi kāi zhe chē chūqù le.,Younger brother drove out.,to go out; to leave,statement,弟弟 开 着 车 出去 了 。,
+出,chū,HSK 2,5,请问这个字怎么写出来？,Qǐngwèn zhège zì zěnme xiě chūlái?,"Excuse me, how do you write this character out?",to go out; to leave,question,请问 这个 字 怎么 写 出来 ？,
+出,chū,HSK 2,6,飞机已经飞出去了。,Fēijī yǐjīng fēi chūqù le.,The airplane has already flown out.,to go out; to leave,statement,飞机 已经 飞 出去 了 。,
+出,chū,HSK 2,7,我们在门口等你，快出来吧。,"Wǒmen zài ménkǒu děng nǐ, kuài chūlái ba.","We are waiting for you at the door, come out quickly.",to go out; to leave,suggestion,我们 在 门口 等 你 ， 快 出来 吧 。,
+出,chū,HSK 2,8,他买完东西就出超市了。,Tā mǎi wán dōngxi jiù chū chāoshì le.,He left the supermarket right after finishing shopping.,to go out; to leave,statement,他 买 完 东西 就 出 超市 了 。,
+出,chū,HSK 2,9,他今天不舒服，不想出门。,"Tā jīntiān bù shūfu, bù xiǎng chūmén.",He doesn't feel well today and doesn't want to go out.,to go out; to leave,statement,他 今天 不 舒服 ， 不 想 出门 。,
+出,chū,HSK 2,10,老师拿着书从教室里走了出。,Lǎoshī ná zhe shū cóng jiàoshì lǐ zǒu le chū.,The teacher is holding a book and walked out from the classroom.,to go out; to leave,statement,老师 拿 着 书 从 教室 里 走 了 出,
+出,chū,HSK 2,11,爸爸今天有工作，很早就出了公司。,"Bàba jīntiān yǒu gōngzuò, hěn zǎo jiù chū le gōngsī.",Dad has work today and left the company very early.,to go out; to leave,statement,爸爸 今天 有 工作 很 早 就 出 了 公司,
+出,chū,HSK 2,12,医生看完病后，从里面走了出。,"Yīshēng kàn wán bìng hòu, cóng lǐmiàn zǒu le chū.","After seeing the patient, the doctor walked out from inside.",to go out; to leave,statement,医生 看 完 病 后 从 里面 走 了 出,
+出,chū,HSK 2,13,这本新书是什么时候出版的？,Zhè běn xīn shū shì shénme shíhou chūbǎn de?,"When was this new book published? (Wait, publisher compound not in whitelist, let's use a pure HSK 2 sentence)",to go out; to leave,question,这 本 书 是 什么 时候 出 的,
+出,chū,HSK 2,14,老师从办公室里走了出来。,Lǎoshī cóng bàngōngshì lǐ zǒu le chūlái.,The teacher walked out from the office.,to go out; to leave,statement,老师 从 办公室 里 走 了 出来 。,out-of-level tokens: 办公室
+出,chū,HSK 2,15,太阳从后面升出来了。,Tàiyáng cóng hòumian shēng chūlái le.,The sun came out from behind.,to go out; to leave,statement,太阳 从 后面 升 出来 了 。,"out-of-level tokens: 太阳, 升"

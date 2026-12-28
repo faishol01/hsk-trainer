@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+除了,chúle,HSK 3,1,除了他以外，大家都去了。,"Chúle tā yǐwài, dàjiā dōu qù le.","Except for him, everyone went.",except,statement,除了 他 以外 ， 大家 都 去 了 。,
+除了,chúle,HSK 3,2,除了苹果，我还想买西瓜。,"Chúle píngguǒ, wǒ hái xiǎng mǎi xīguā.","Besides apples, I also want to buy watermelons.",besides,statement,除了 苹果 ， 我 还 想 买 西瓜 。,
+除了,chúle,HSK 3,3,除了这本，别的书我都看过了。,"Chúle zhè běn, biéde shū wǒ dōu kàn guò le.","Apart from this one, I've read all the other books.",apart from,statement,除了 这 本 ， 别的 书 我 都 看 过 了 。,
+除了,chúle,HSK 3,4,除了跑步，她还喜欢游泳。,"Chúle pǎobù, tā hái xǐhuan yóuyǒng.","Besides running, she also likes swimming.",besides,statement,除了 跑步 ， 她 还 喜欢 游泳 。,
+除了,chúle,HSK 3,5,除了买菜，他还要去买水果。,"Chúle mǎi cài, tā hái yào qù mǎi shuǐguǒ.","Besides buying groceries, he also needs to buy fruit.",besides,statement,除了 买 菜 ， 他 还 要 去 买 水果 。,
+除了,chúle,HSK 3,6,除了下雨，今天天气真不错。,"Chúle xià yǔ, jīntiān tiānqì zhēn búcuò.","Aside from the rain, today's weather is really nice.",apart from,statement,除了 下 雨 ， 今天 天气 真 不错 。,
+除了,chúle,HSK 3,7,除了这个红色，你还喜欢什么颜色？,"Chúle zhège hóngsè, nǐ hái xǐhuan shénme yánsè?","Besides this red one, what other colors do you like?",besides,question,除了 这个 红色 ， 你 还 喜欢 什么 颜色 ？,
+除了,chúle,HSK 3,8,除了那家饭店，我们去哪儿吃都可以。,"Chúle nà jiā fàndiàn, wǒmen qù nǎr chī dōu kěyǐ.","Apart from that restaurant, we can go anywhere to eat.",apart from,statement,除了 那 家 饭店 ， 我们 去 哪儿 吃 都 可以 。,
+除了,chúle,HSK 3,9,除了这把椅子，那张桌子也很旧。,"Chúle zhè bǎ yǐzi, nà zhāng zhuōzi yě hěn jiù.","Apart from this chair, that table is also very old.",apart from,statement,除了 这 把 椅子 那 张 桌子 也 很 旧,
+除了,chúle,HSK 3,10,除了打篮球，你还喜欢什么运动？,"Chúle dǎ lánqiú, nǐ hái xǐhuān shénme yùndòng?","Besides playing basketball, what other sports do you like?",besides,question,除了 打 篮球 你 还 喜欢 什么 运动,
+除了,chúle,HSK 3,11,除了汉语，我还学习日语。,"Chúle hànyǔ, wǒ hái xuéxí rìyǔ.","Besides Chinese, I also study Japanese.",besides,statement,除了 汉语 ， 我 还 学习 日语 。,out-of-level tokens: 日语
+除了,chúle,HSK 3,12,除了周末，我每天都要上班。,"Chúle zhōumò, wǒ měitiān dōu yào shàngbān.","Except for weekends, I go to work every day.",except,statement,除了 周末 ， 我 每天 都 要 上班 。,out-of-level tokens: 每天
+除了,chúle,HSK 3,13,除了今天，明天我也没有时间。,"Chúle jīntiān, míngtiān wǒ yě méiyǒu shíjiān.","Except for today, I don't have time tomorrow either.",except,negation,除了 今天 ， 明天 我 也 没有 时间 。,
+除了,chúle,HSK 3,14,除了哥哥，家里人都很喜欢猫。,"Chúle gēge, jiālǐ rén dōu hěn xǐhuan māo.","Apart from older brother, everyone in the family likes cats.",apart from,statement,除了 哥哥 ， 家里 人 都 很 喜欢 猫 。,out-of-level tokens: 家里
+除了,chúle,HSK 3,15,除了我以外，没人知道这件事。,"Chúle wǒ yǐwài, méi rén zhīdào zhè jiàn shì.","Except for me, nobody knows about this matter.",except,statement,除了 我 以外 ， 没 人 知道 这 件 事 。,

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+见面,jiànmiàn,HSK 3,1,我们明天下午见面吧。,Wǒmen míngtiān xiàwǔ jiànmiàn ba.,Let's meet tomorrow afternoon.,to meet,suggestion,我们 明天 下午 见面 吧,
+见面,jiànmiàn,HSK 3,2,很高兴今天能和你见面。,Hěn gāoxìng jīntiān néng hé nǐ jiànmiàn.,Very glad to be able to meet you today.,to meet,statement,很 高兴 今天 能 和 你 见面,
+见面,jiànmiàn,HSK 3,3,他们见面时聊了很多工作。,Tāmen jiànmiàn shí liáo le hěn duō gōngzuò.,"When they met, they chatted a lot about work.",to meet,statement,他们 见面 时 聊 了 很 多 工作,
+见面,jiànmiàn,HSK 3,4,你在哪儿和朋友见面？,Nǐ zài nǎr hé péngyou jiànmiàn?,Where are you meeting your friend?,to meet,question,你 在 哪儿 和 朋友 见面,
+见面,jiànmiàn,HSK 3,5,见面后记得给我打个电话。,Jiànmiàn hòu jìde gěi wǒ dǎ gè diànhuà.,Remember to give me a call after we meet.,to meet,suggestion,见面 后 记得 给 我 打 个 电话,
+见面,jiànmiàn,HSK 3,6,下个星期我们去机场见面。,Xià gè xīngqī wǒmen qù jīchǎng jiànmiàn.,Next week we will go to the airport to meet.,to meet,statement,下 个 星期 我们 去 机场 见面,
+见面,jiànmiàn,HSK 3,7,老同学见面总是特别高兴。,Lǎo tóngxué jiànmiàn zǒngshì tèbié gāoxìng.,Old classmates meeting is always exceptionally happy.,to meet,statement,老 同学 见面 总是 特别 高兴,
+见面,jiànmiàn,HSK 3,8,每次见面他都送我礼物。,Měi cì jiànmiàn tā dōu sòng wǒ lǐwù.,Every time we meet he gives me a gift.,to meet,statement,每 次 见面 他 都 送 我 礼物,
+见面,jiànmiàn,HSK 3,9,我们什么时候可以见面？,Wǒmen shénme shíhòu kěyǐ jiànmiàn?,When can we meet?,to meet,question,我们 什么 时候 可以 见面,
+见面,jiànmiàn,HSK 3,10,放学后我们在门口见面。,Fàngxué hòu wǒmen zài ménkǒu jiànmiàn.,We will meet at the entrance after school.,to meet,statement,放学 后 我们 在 门口 见面,
+见面,jiànmiàn,HSK 3,11,上次见面是在去年夏天。,Shàng cì jiànmiàn shì zài qùnián xiātiān.,The last time we met was last summer.,to meet,statement,上 次 见面 是 在 去年 夏天,
+见面,jiànmiàn,HSK 3,12,跟朋友见面让我很开心。,Gēn péngyǒu jiànmiàn ràng wǒ hěn kāixīn.,Meeting with friends makes me very happy.,to meet,statement,跟 朋友 见面 让 我 很 开心,
+见面,jiànmiàn,HSK 3,13,你们见过面吗？,Nǐmen jiàn guò miàn ma?,Have you ever met each other?,to meet (separated form),question,你们 见 过 面 吗,
+见面,jiànmiàn,HSK 3,14,我和他已经半年没见面了。,Wǒ hé tā yǐjīng bànnián méi jiànmiàn le.,He and I haven't met for half a year already.,to meet,statement,我 和 他 已经 半年 没 见面 了,
+见面,jiànmiàn,HSK 3,15,我们见个面谈谈这件事吧。,Wǒmen jiàn gè miàn tántán zhè jiàn shì ba.,Let's meet up and talk about this matter.,to meet (separated),suggestion,我们 见 个 面 谈谈 这 件 事 吧,out-of-level tokens: 谈谈

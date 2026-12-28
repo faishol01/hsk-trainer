@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+身边,shēnbiān,HSK 3,1,请把手机放在身边。,Qǐng bǎ shǒujī fàng zài shēnbiān.,Please keep your mobile phone nearby.,nearby,suggestion,请 把 手机 放 在 身边,
+身边,shēnbiān,HSK 3,2,出门要带好身边的人。,Chūmén yào dài hǎo shēnbiān de rén.,Take care of the people around you when going out.,nearby,suggestion,出门 要 带 好 身边 的 人,
+身边,shēnbiān,HSK 3,3,老师常常在身边帮助我们。,Lǎoshī chángcháng zài shēnbiān bāngzhù wǒmen.,The teacher is often nearby to help us.,beside; nearby,statement,老师 常常 在 身边 帮助 我们,
+身边,shēnbiān,HSK 3,4,我喜欢有书在身边。,Wǒ xǐhuan yǒu shū zài shēnbiān.,I like having books around me.,nearby,statement,我 喜欢 有 书 在 身边,
+身边,shēnbiān,HSK 3,5,你身边发生什么事了？,Nǐ shēnbiān fāshēng shénme shì le?,What happened around you?,nearby,question,你 身边 发生 什么 事 了,
+身边,shēnbiān,HSK 3,6,地图就在我身边。,Dìtú jiù zài wǒ shēnbiān.,The map is right beside me.,beside,statement,地图 就 在 我 身边,
+身边,shēnbiān,HSK 3,7,身边的人都很热情。,Shēnbiān de rén dōu hěn rèqíng.,The people around me are very enthusiastic.,nearby,statement,身边 的 人 都 很 热情,
+身边,shēnbiān,HSK 3,8,孩子离开过身边吗？,Háizi líkāi guò shēnbiān ma?,Has the child ever left your side?,beside,question,孩子 离开 过 身边 吗,
+身边,shēnbiān,HSK 3,9,遇到问题问身边的人。,Yùdào wèntí wèn shēnbiān de rén.,Ask people nearby when you encounter problems.,nearby,suggestion,遇到 问题 问 身边 的 人,
+身边,shēnbiān,HSK 3,10,出门在外要照顾好身边的家人。,Chūmén zài wài yào zhàogù hǎo shēnbiān de jiārén.,"When traveling away from home, take good care of family members around you.",nearby,suggestion,出门 在 外 要 照顾 好 身边 的 家人,
+身边,shēnbiān,HSK 3,11,他去很远的地方，不在我身边。,"Tā qù hěn yuǎn de dìfang, bú zài wǒ shēnbiān.",He went to a very far place and is not by my side.,beside,negation,他 去 很 远 的 地方 不 在 我 身边,
+身边,shēnbiān,HSK 3,12,别担心，有朋友在身边呢。,"Bié dānxīn, yǒu péngyǒu zài shēnbiān ne.","Don't worry, you have friends by your side.",beside,statement,别 担心 有 朋友 在 身边 呢,
+身边,shēnbiān,HSK 3,13,出门一定要带好身边的人。,Chūmén yídìng yào dài hǎo shēnbiān de rén.,"When going out, you must take good care of the people around you.",nearby,statement,出门 一定 要 带 好 身边 的 人,
+身边,shēnbiān,HSK 3,14,朋友们都在我身边。,Péngyoumen dōu zài wǒ shēnbiān.,Friends are all beside me.,beside; nearby,statement,朋友们 都 在 我 身边,out-of-level tokens: 朋友们
+身边,shēnbiān,HSK 3,15,他一直陪在我身边。,Tā yìzhí péi zài wǒ shēnbiān.,He has always stayed by my side.,in one's company,statement,他 一直 陪 在 我 身边,out-of-level tokens: 陪

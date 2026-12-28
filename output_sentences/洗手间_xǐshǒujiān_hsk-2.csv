@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+洗手间,xǐshǒujiān,HSK 2,1,请问洗手间在哪里？,Qǐngwèn xǐshǒujiān zài nǎlǐ?,"Excuse me, where is the restroom?",restroom,question,请问 洗手间 在 哪里,
+洗手间,xǐshǒujiān,HSK 2,2,我去一下洗手间就来。,Wǒ qù yíxià xǐshǒujiān jiù lái.,I'll go to the washroom for a second and be right back.,washroom,statement,我 去 一下 洗手间 就 来,
+洗手间,xǐshǒujiān,HSK 2,3,商场的洗手间在后面。,Shāngchǎng de xǐshǒujiān zài hòumiàn.,The mall's restroom is in the back.,restroom,statement,商场 的 洗手间 在 后面,
+洗手间,xǐshǒujiān,HSK 2,4,妈妈正在洗手间里洗衣服。,Māmā zhèngzài xǐshǒujiān lǐ xǐ yīfu.,Mom is washing clothes in the washroom.,washroom,statement,妈妈 正在 洗手间 里 洗 衣服,
+洗手间,xǐshǒujiān,HSK 2,5,机场的洗手间人非常多。,Jīchǎng de xǐshǒujiān rén fēicháng duō.,There are a lot of people in the airport's restroom.,restroom,statement,机场 的 洗手间 人 非常 多,
+洗手间,xǐshǒujiān,HSK 2,6,请问左边有洗手间吗？,Qǐngwèn zuǒbiān yǒu xǐshǒujiān ma?,"Excuse me, is there a restroom on the left?",restroom,question,请问 左边 有 洗手间 吗,
+洗手间,xǐshǒujiān,HSK 2,7,我们去前面找洗手间吧。,Wǒmen qù qiánmiàn zhǎo xǐshǒujiān ba.,Let's go ahead and look for a restroom.,restroom,suggestion,我们 去 前面 找 洗手间 吧,
+洗手间,xǐshǒujiān,HSK 2,8,他在洗手间外面等我。,Tā zài xǐshǒujiān wàimiàn děng wǒ.,He is waiting for me outside the restroom.,restroom,statement,他 在 洗手间 外面 等 我,
+洗手间,xǐshǒujiān,HSK 2,9,学校的洗手间离这里不远。,Xuéxiào de xǐshǒujiān lí zhèlǐ bù yuǎn.,The school restroom is not far from here.,restroom,statement,学校 的 洗手间 离 这里 不 远,
+洗手间,xǐshǒujiān,HSK 2,10,请问旁边的洗手间在哪儿？,Qǐngwèn pángbiān de xǐshǒujiān zài nǎr?,"Excuse me, where is the restroom nearby?",restroom,question,请问 旁边 的 洗手间 在 哪儿,
+洗手间,xǐshǒujiān,HSK 2,11,电影院的洗手间人真多。,Diànyǐngyuàn de xǐshǒujiān rén zhēn duō.,There are really a lot of people in the cinema's restroom.,restroom,statement,电影院 的 洗手间 人 真 多,
+洗手间,xǐshǒujiān,HSK 2,12,弟弟在洗手间里洗手呢。,Dìdi zài xǐshǒujiān lǐ xǐ shǒu ne.,Younger brother is washing his hands in the washroom.,washroom,statement,弟弟 在 洗手间 里 洗 手 呢,
+洗手间,xǐshǒujiān,HSK 2,13,我们去前面找一下洗手间吧。,Wǒmen qù qiánmiàn zhǎo yīxià xǐshǒujiān ba.,Let's go forward and look for a restroom.,restroom,suggestion,我们 去 前面 找 一下 洗手间 吧,
+洗手间,xǐshǒujiān,HSK 2,14,这家饭店的洗手间很干净。,Zhè jiā fàndiàn de xǐshǒujiān hěn gānjìng.,This restaurant's restroom is very clean.,restroom,statement,这 家 饭店 的 洗手间 很 干净,out-of-level tokens: 干净
+洗手间,xǐshǒujiān,HSK 2,15,那个洗手间不能用。,Nàge xǐshǒujiān bù néng yòng.,That restroom cannot be used.,restroom,negation,那个 洗手间 不 能 用,out-of-level tokens: 用

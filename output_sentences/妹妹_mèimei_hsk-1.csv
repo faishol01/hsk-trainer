@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+妹妹,mèimei,HSK 1,1,妹妹今年八岁，在小学读书。,"Mèimei jīnnián bā suì, zài xiǎoxué dúshū.",My younger sister is eight years old this year and studies in primary school.,younger sister,,妹妹 今年 八 岁 在 小学 读书,
+妹妹,mèimei,HSK 1,2,那是你的妹妹吗？她真漂亮。,Nà shì nǐ de mèimei ma? Tā zhēn piàoliang.,Is that your younger sister? She is really pretty.,younger sister,,那 是 你 的 妹妹 吗 她 真 漂亮,
+妹妹,mèimei,HSK 1,3,妹妹喜欢吃中国的水果。,Mèimei xǐhuān chī zhōngguó de shuǐguǒ.,Younger sister likes eating Chinese fruits.,younger sister,,妹妹 喜欢 吃 中国 的 水果,
+妹妹,mèimei,HSK 1,4,妹妹正在房间里喝牛奶。,Mèimei zhèngzài fángjiān lǐ hē niúnǎi.,Younger sister is drinking milk in the room.,younger sister,,妹妹 正在 房间 里 喝 牛奶,
+妹妹,mèimei,HSK 1,5,妹妹今天有些生病，不吃午饭。,"Mèimei jīntiān yǒuxiē shēngbìng, bù chī wǔfàn.",Younger sister is a bit sick today and is not eating lunch.,younger sister,,妹妹 今天 有些 生病 不 吃 午饭,
+妹妹,mèimei,HSK 1,6,你妹妹的名字叫什么？,Nǐ mèimei de míngzì jiào shénme?,What is your younger sister's name?,younger sister,,你 妹妹 的 名字 叫 什么,
+妹妹,mèimei,HSK 1,7,妹妹和哥哥在学校学习。,Mèimei hé gēge zài xuéxiào xuéxí.,Younger sister and older brother study at school.,younger sister,statement,妹妹 和 哥哥 在 学校 学习,
+妹妹,mèimei,HSK 1,8,妹妹今天想吃包子和饺子。,Mèimei jīntiān xiǎng chī bāozi hé jiǎozi.,Younger sister wants to eat steamed buns and dumplings today.,younger sister,statement,妹妹 今天 想 吃 包子 和 饺子,
+妹妹,mèimei,HSK 1,9,妹妹下午要去超市买水果。,Mèimei xiàwǔ yào qù chāoshì mǎi shuǐguǒ.,Younger sister is going to the supermarket to buy fruit this afternoon.,younger sister,statement,妹妹 下午 要 去 超市 买 水果,
+妹妹,mèimei,HSK 1,10,这是妹妹写的汉字。,Zhè shì mèimei xiě de hànzì.,This is the Chinese characters written by younger sister.,younger sister,statement,这 是 妹妹 写 的 汉字,
+妹妹,mèimei,HSK 1,11,妹妹喜欢看电视上的猫。,Mèimei xǐhuan kàn diànshì shàng de māo.,Younger sister likes watching cats on television.,younger sister,statement,妹妹 喜欢 看 电视 上 的 猫,
+妹妹,mèimei,HSK 1,12,妹妹在房间里喝热牛奶。,Mèimei zài fángjiān lǐ hē rè niúnǎi.,Younger sister is drinking hot milk in the room.,younger sister,statement,妹妹 在 房间 里 喝 热 牛奶,
+妹妹,mèimei,HSK 1,13,明天妹妹要和朋友去超市。,Míngtiān mèimei yào hé péngyou qù chāoshì.,Tomorrow younger sister is going to the supermarket with a friend.,younger sister,statement,明天 妹妹 要 和 朋友 去 超市,
+妹妹,mèimei,HSK 1,14,我有一个非常可爱的妹妹。,Wǒ yǒu yí gè fēicháng kě'ài de mèimei.,I have a very cute younger sister.,younger sister,,我 有 一个 非常 可爱 的 妹妹,"out-of-level tokens: 一个, 可爱"
+妹妹,mèimei,HSK 1,15,哥哥和妹妹都在家里看电视。,Gēge hé mèimei dōu zài jiālǐ kàn diànshì.,Both older brother and younger sister are at home watching TV.,younger sister,,哥哥 和 妹妹 都 在 家里 看 电视,out-of-level tokens: 家里

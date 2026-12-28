@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+慢,màn,HSK 2,1,这条路车很多，请开慢一点儿。,"Zhè tiáo lù chē hěn duō, qǐng kāi màn yīdiǎnr.","There are many cars on this road, please drive a bit slower.",slow,suggestion,这 条 路 车 很 多 请 开 慢 一点儿,
+慢,màn,HSK 2,2,走路太慢了，我们坐地铁去吧。,"Zǒu lù tài màn le, wǒmen zuò dìtiě qù ba.","Walking is too slow, let's take the subway.",slow,suggestion,走 路 太 慢 了 我们 坐 地铁 去 吧,
+慢,màn,HSK 2,3,他的中文说得很慢，但是很好。,"Tā de zhōngwén shuō de hěn màn, dànshì hěn hǎo.","He speaks Chinese very slowly, but very well.",slow,statement,他 的 中文 说 得 很 慢 但是 很 好,
+慢,màn,HSK 2,4,我的手机今天怎么这么慢？,Wǒ de shǒujī jīntiān zěnme zhème màn?,How come my cell phone is so slow today?,slow,question,我 的 手机 今天 怎么 这么 慢,
+慢,màn,HSK 2,5,电脑太慢了，买一个新的吧。,"Diànnǎo tài màn le, mǎi yī gè xīn de ba.","The computer is too slow, let's buy a new one.",slow,suggestion,电脑 太 慢 了 买 一 个 新 的 吧,
+慢,màn,HSK 2,6,外面的雨下得很慢很小。,Wàimiàn de yǔ xià de hěn màn hěn xiǎo.,The rain outside is falling very slowly and lightly.,slow,statement,外面 的 雨 下 得 很 慢 很 小,
+慢,màn,HSK 2,7,请你说话说得慢一点儿。,Qǐng nǐ shuōhuà shuō de màn yìdiǎnr.,Please speak a little more slowly.,slow,suggestion,请 你 说话 说 得 慢 一点儿,
+慢,màn,HSK 2,8,因为人多，所以走得很慢。,"Yīnwèi rén duō, suǒyǐ zǒu de hěn màn.","Because there are many people, we are walking very slowly.",slow,complex,因为 人 多 所以 走 得 很 慢,
+慢,màn,HSK 2,9,路上车太多，我们的车很慢。,"Lùshang chē tài duō, wǒmen de chē hěn màn.","There are too many cars on the road, our car is very slow.",slow,statement,路上 车 太 多 我们 的 车 很 慢,
+慢,màn,HSK 2,10,外面在下雨，开车请慢一点儿。,"Wàimiàn zài xiàyǔ, kāichē qǐng màn yīdiǎnr.","It is raining outside, please drive a bit slower.",slow,suggestion,外面 在 下雨 开车 请 慢 一点儿,
+慢,màn,HSK 2,11,这本书的字太小，看得真慢。,"Zhè běn shū de zì tài xiǎo, kàn de zhēn màn.","The characters in this book are too small, reading is really slow.",slow,statement,这 本 书 的 字 太 小 看 得 真 慢,
+慢,màn,HSK 2,12,汉字很难，请您说得慢一些。,"Hànzì hěn nán, qǐng nín shuō de màn yīxiē.","Chinese characters are difficult, please speak a bit slower.",slow,suggestion,汉字 很 难 请 您 说 得 慢 一些,out-of-level tokens: 难
+慢,màn,HSK 2,13,这个火车的速度有一点儿慢。,Zhège huǒchē de sùdù yǒu yīdiǎnr màn.,The speed of this train is a little slow.,slow,statement,这 个 火车 的 速度 有 一点儿 慢,out-of-level tokens: 速度
+慢,màn,HSK 2,14,请慢走，欢迎下次再来。,"Qǐng màn zǒu, huānyíng xià cì zài lái.","Walk slowly (Goodbye politely), welcome again next time.",slow,statement,请 慢 走 欢迎 下 次 再 来,out-of-level tokens: 欢迎
+慢,màn,HSK 2,15,吃饭要吃慢一点儿，对身体好。,"Chīfàn yào chī màn yīdiǎnr, duì shēntǐ hǎo.","You should eat a bit slower, it's good for your health.",slow,statement,吃饭 要 吃 慢 一点儿 对 身体 好,out-of-level tokens: 吃饭

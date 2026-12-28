@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+胖,pàng,HSK 3,1,哥哥比以前胖了很多。,Gēge bǐ yǐqián pàng le hěn duō.,Older brother has gotten much fatter than before.,fat,statement,哥哥 比 以前 胖 了 很 多,
+胖,pàng,HSK 3,2,健康最重要，不一定要瘦或胖。,"Jiànkāng zuì zhòngyào, bú yídìng yào shòu huò pàng.",Health is most important; it doesn't necessarily have to be thin or fat.,fat,complex,健康 最 重要 不 一定 要 瘦 或 胖,
+胖,pàng,HSK 3,3,吃得太多容易变胖。,Chī de tài duō róngyì biàn pàng.,Eating too much easily makes one get fat.,fat,statement,吃 得 太 多 容易 变 胖,
+胖,pàng,HSK 3,4,你一点儿也不胖，别担心。,"Nǐ yìdiǎnr yě bú pàng, bié dānxīn.","You are not fat at all, don't worry.",fat,negation,你 一点儿 也 不 胖 别 担心,
+胖,pàng,HSK 3,5,那个胖男孩跑得非常快。,Nàge pàng nánháir pǎo de fēicháng kuài.,That chubby boy runs extremely fast.,chubby,statement,那个 胖 男孩儿 跑 得 非常 快,
+胖,pàng,HSK 3,6,小明比去年长高了，也胖了。,"Xiǎomíng bǐ qùnián zhǎng gāo le, yě pàng le.","Xiaoming has grown taller than last year, and has also gotten fatter.",fat,statement,小明 比 去年 长 高 了 也 胖 了,
+胖,pàng,HSK 3,7,妈妈说健康最重要，胖瘦没关系。,"Māma shuō jiànkāng zuì zhòngyào, pàng shòu méiguānxi.","Mom says health is the most important thing, being fat or thin doesn't matter.",fat,statement,妈妈 说 健康 最 重要 胖 瘦 没关系,
+胖,pàng,HSK 3,8,弟弟最近吃得很好，身体长胖了。,"Dìdi zuìjìn chī de hěn hǎo, shēntǐ zhǎng pàng le.",Younger brother has been eating very well lately and has grown chubby.,fat,statement,弟弟 最近 吃 得 很 好 身体 长 胖 了,
+胖,pàng,HSK 3,9,他虽然长得胖，但是跑得特别快。,"Tā suīrán zhǎng de pàng, dànshì pǎo de tèbié kuài.","Although he is chubby, he runs exceptionally fast.",chubby,complex,他 虽然 长 得 胖 但是 跑 得 特别 快,
+胖,pàng,HSK 3,10,健康最重要，不用担心自己胖不胖。,"Jiànkāng zuì zhòngyào, bú yòng dānxīn zìjǐ pàng bú pàng.",Health is most important; no need to worry about whether you are fat or not.,fat,statement,健康 最 重要 不用 担心 自己 胖 不 胖,
+胖,pàng,HSK 3,11,这只小猫长得胖乎乎的。,Zhè zhī xiǎo māo zhǎng de pànghūhū de.,This little cat has grown to be chubby.,chubby,statement,这 只 小 猫 长 得 胖乎乎 的,out-of-level tokens: 胖乎乎
+胖,pàng,HSK 3,12,我最近好像有点儿胖了。,Wǒ zuìjìn hǎoxiàng yǒudiǎnr pàng le.,I seem to have gotten a little fat recently.,fat,statement,我 最近 好像 有点儿 胖 了,
+胖,pàng,HSK 3,13,那只小白狗一点儿也不胖。,Nà zhī xiǎo bái gǒu yìdiǎnr yě bú pàng.,That little white dog is not fat at all.,fat,negation,那 只 小 白 狗 一点儿 也 不 胖,out-of-level tokens: 白
+胖,pàng,HSK 3,14,他虽然胖，但是运动很厉害。,"Tā suīrán pàng, dànshì yùndòng hěn lìhài.","Although he is chubby, he is very good at sports.",chubby,complex,他 虽然 胖 但是 运动 很 厉害,out-of-level tokens: 厉害
+胖,pàng,HSK 3,15,奶奶总觉得我还不够胖。,Nǎinai zǒng juéde wǒ hái bú gòu pàng.,Grandma always feels I am still not fat enough.,fat,statement,奶奶 总 觉得 我 还 不 够 胖,out-of-level tokens: 够

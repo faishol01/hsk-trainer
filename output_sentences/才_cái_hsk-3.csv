@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+才,cái,HSK 3,1,他今天早上八点才起床。,Tā jīntiān zǎoshang bā diǎn cái qǐchuáng.,He only got up at eight o'clock this morning.,not until,statement,他 今天 早上 八 点 才 起床,
+才,cái,HSK 3,2,我学了两年汉语才懂。,Wǒ xué le liǎng nián Hànyǔ cái dǒng.,I learned Chinese for two years before finally understanding.,not until,statement,我 学 了 两 年 汉语 才 懂,
+才,cái,HSK 3,3,这件衣服只要五十块钱，真便宜！,"Zhè jiàn yīfú zhǐyào wǔshí kuài qián, zhēn piányi!","This piece of clothing is only fifty yuan, really cheap!",only just,statement,这 件 衣服 只要 五十 块 钱 真 便宜,
+才,cái,HSK 3,4,弟弟今年才五岁，还在上小学。,"Dìdì jīnnián cái wǔ suì, hái zài shàng xiǎoxué.","Younger brother is only five years old this year, still in primary school.",only just,statement,弟弟 今年 才 五 岁 还 在 上 小学,
+才,cái,HSK 3,5,他昨天晚上十点才回家。,Tā zuótiān wǎnshang shí diǎn cái huí jiā.,He didn't return home until ten o'clock last night.,not until,statement,他 昨天 晚上 十 点 才 回 家,
+才,cái,HSK 3,6,妹妹今年才十岁，个子很高。,"Mèimei jīnnián cái shí suì, gèzi hěn gāo.","Younger sister is only ten years old this year, quite tall.",only just,statement,妹妹 今年 才 十 岁 个子 很 高,
+才,cái,HSK 3,7,外面下雨了，我才发现。,"Wàimiàn xià yǔ le, wǒ cái fāxiàn.","It started raining outside, and only then did I notice.",not until,statement,外面 下雨 了 我 才 发现,
+才,cái,HSK 3,8,你快一点儿，大家都在等你才走。,"Nǐ kuài yìdiǎnr, dàjiā dōu zài děng nǐ cái zǒu.","Hurry up a bit, everyone is waiting for you before leaving.",not until,statement,你 快 一点儿 大家 都 在 等 你 才 走,
+才,cái,HSK 3,9,这本书我看了几页才觉得有意思。,Zhè běn shū wǒ kàn le jǐ yè cái juéde yǒu yìsi.,I read a few pages of this book before finding it interesting.,not until,statement,这 本 书 我 看 了 几 页 才 觉得 有意思,
+才,cái,HSK 3,10,妈妈做饭花了半小时才做好。,Māma zuòfàn huā le bàn xiǎoshí cái zuò hǎo.,Mom spent half an hour cooking before finishing it.,not until,statement,妈妈 做饭 花 了 半 小时 才 做 好,
+才,cái,HSK 3,11,考试成绩出来了我才放心。,Kǎoshì chéngjì chū lái le wǒ cái fàngxīn.,The exam results came out and only then was I relieved.,not until,statement,考试 成绩 出来 了 我 才 放心,
+才,cái,HSK 3,12,他昨天生病了，今天才来上课。,"Tā zuótiān shēngbìng le, jīntiān cái lái shàngkè.","He was sick yesterday, and didn't come to class until today.",not until,statement,他 昨天 生病 了 今天 才 来 上课,
+才,cái,HSK 3,13,他今年才开始学习游泳。,Tā jīnnián cái kāishǐ xuéxí yóuyǒng.,He only just started learning to swim this year.,only just,statement,他 今年 才 开始 学习 游泳,
+才,cái,HSK 3,14,我弟弟今年才六岁，还在上小学。,"Wǒ dìdi jīnnián cái liù suì, hái zài shàng xiǎoxué.",My younger brother is only six years old this year and is still in elementary school.,only just,statement,我 弟弟 今年 才 六 岁 还 在 上 小学,
+才,cái,HSK 3,15,火车晚点了一小时才到北京。,Huǒchē wǎndiǎn le yì xiǎoshí cái dào Běijīng.,The train was late by one hour and only arrived in Beijing then.,not until,statement,火车 晚点 了 一 小时 才 到 北京,out-of-level tokens: 北京

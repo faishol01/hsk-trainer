@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+有时（候）,yǒushí(hou),HSK 2,1,有时候我想去中国旅游。,Yǒushíhou wǒ xiǎng qù Zhōngguó lǚyóu.,Sometimes I want to travel to China.,sometimes,statement,有时候 我 想 去 中国 旅游,
+有时（候）,yǒushí(hou),HSK 2,2,他有时在家做晚饭。,Tā yǒushí zài jiā zuò wǎnfàn.,He sometimes makes dinner at home.,sometimes,statement,他 有时 在 家 做 晚饭,
+有时（候）,yǒushí(hou),HSK 2,3,下雨的时候，有时会很冷。,"Xiàyǔ de shíhou, yǒushí huì hěn lěng.","When it rains, it is sometimes very cold.",sometimes,statement,下雨 的 时候 有时 会 很 冷,
+有时（候）,yǒushí(hou),HSK 2,4,有时候我听不懂老师的话。,Yǒushíhou wǒ tīng bù dǒng lǎoshī de huà.,Sometimes I don't understand the teacher's words.,sometimes,statement,有时候 我 听 不 懂 老师 的 话,out-of-level tokens: 话
+有时（候）,yǒushí(hou),HSK 2,5,她有时喝咖啡，有时喝茶。,"Tā yǒushí hē kāfēi, yǒushí hē chá.",She sometimes drinks coffee and sometimes drinks tea.,sometimes,statement,她 有时 喝 咖啡 有时 喝 茶，,
+有时（候）,yǒushí(hou),HSK 2,6,弟弟有时候踢足球，有时候跑步。,"Dìdi yǒushíhou tī zúqiú, yǒushíhou pǎobù.",Younger brother sometimes plays football and sometimes runs.,sometimes,statement,弟弟 有时候 踢 足球 有时候 跑步,
+有时（候）,yǒushí(hou),HSK 2,7,我看电影，有时觉得没意思。,"Wǒ kàn diànyǐng, yǒushí juéde méi yìsi.",I watch movies and sometimes feel they are boring.,sometimes,statement,我 看 电影 有时 觉得 没意思,
+有时（候）,yǒushí(hou),HSK 2,8,妈妈有时很忙，没时间休息。,"Māma yǒushí hěn máng, méi shíjiān xiūxi.",Mom is sometimes very busy and has no time to rest.,sometimes,statement,妈妈 有时 很 忙 没 时间 休息,
+有时（候）,yǒushí(hou),HSK 2,9,天气有时候晴，有时候阴。,"Tiānqì yǒushíhou qíng, yǒushíhou yīn.",The weather is sometimes sunny and sometimes cloudy.,sometimes,statement,天气 有时候 晴 有时候 阴,
+有时（候）,yǒushí(hou),HSK 2,10,你有时也去那家饭店吗？,Nǐ yǒushí yě qù nà jiā fàndiàn ma?,Do you sometimes also go to that restaurant?,sometimes,question,你 有时 也 去 那 家 饭店 吗,
+有时（候）,yǒushí(hou),HSK 2,11,有时候汉字真的很难写。,Yǒushíhou hànzì zhēn de hěn nán xiě.,Sometimes Chinese characters are really hard to write.,sometimes,statement,有时候 汉字 真 的 很 难 写,out-of-level tokens: 难
+有时（候）,yǒushí(hou),HSK 2,12,他有时坐地铁去公司上班。,Tā yǒushí zuò dìtiě qù gōngsī shàngbān.,He sometimes takes the subway to work at the company.,sometimes,statement,他 有时 坐 地铁 去 公司 上班,
+有时（候）,yǒushí(hou),HSK 2,13,老师有时给学生买苹果吃。,Lǎoshī yǒushí gěi xuésheng mǎi píngguǒ chī.,The teacher sometimes buys apples for students to eat.,sometimes,statement,老师 有时 给 学生 买 苹果 吃,
+有时（候）,yǒushí(hou),HSK 2,14,买衣服有时要花很多钱。,Mǎi yīfu yǒushí yào huā hěn duō qián.,Buying clothes sometimes costs a lot of money.,sometimes,statement,买 衣服 有时 要 花 很 多 钱,
+有时（候）,yǒushí(hou),HSK 2,15,有时候我想给爸爸打电话。,Yǒushíhou wǒ xiǎng gěi bàba dǎ diànhuà.,Sometimes I want to call Dad.,sometimes,statement,有时候 我 想 给 爸爸 打 电话,

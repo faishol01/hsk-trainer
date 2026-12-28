@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+好多,hǎoduō,HSK 3,1,商店里有好多新鲜的水果。,Shāngdiàn lǐ yǒu hǎoduō xīnxiān de shuǐguǒ.,There are a lot of fresh fruits in the store.,many; a lot of,statement,商店 里 有 好多 新鲜 的 水果,
+好多,hǎoduō,HSK 3,2,图书馆里有好多好看的书。,Túshūguǎn lǐ yǒu hǎoduō hǎokàn de shū.,There are many good-looking books in the library.,many; a lot of,statement,图书馆 里 有 好多 好看 的 书,
+好多,hǎoduō,HSK 3,3,公园里今天来了好多游客。,Gōngyuán lǐ jīntiān lái le hǎoduō yóukè.,A lot of tourists came to the park today.,many; a lot of,statement,公园 里 今天 来 了 好多 游客,
+好多,hǎoduō,HSK 3,4,桌子上放着好多漂亮的礼物。,Zhuōzi shàng fàng zhe hǎoduō piàoliang de lǐwù.,There are many pretty gifts placed on the table.,many; a lot of,statement,桌子 上 放 着 好多 漂亮 的 礼物,
+好多,hǎoduō,HSK 3,5,冰箱里有好多牛奶和鸡蛋。,Bīngxiāng lǐ yǒu hǎoduō niúnǎi hé jīdàn.,There are a lot of milk and eggs in the refrigerator.,many; a lot of,statement,冰箱 里 有 好多 牛奶 和 鸡蛋,
+好多,hǎoduō,HSK 3,6,这件衣服我看了好多遍。,Zhè jiàn yīfu wǒ kàn le hǎoduō biàn.,I have looked at this piece of clothing many times.,many; a lot of,statement,这 件 衣服 我 看 了 好多 遍,
+好多,hǎoduō,HSK 3,7,路上有好多汽车在开。,Lùshang yǒu hǎoduō qìchē zài kāi.,There are many cars driving on the road.,many; a lot of,statement,路上 有 好多 汽车 在 开,
+好多,hǎoduō,HSK 3,8,学习汉语需要花好多时间。,Xuéxí hànyǔ xūyào huā hǎoduō shíjiān.,Learning Chinese requires spending a lot of time.,many; a lot of,statement,学习 汉语 需要 花 好多 时间,
+好多,hǎoduō,HSK 3,9,动物园里有好多可爱的动物。,Dòngwùyuán lǐ yǒu hǎoduō kě'ài de dòngwù.,There are many cute animals in the zoo.,many; a lot of,statement,动物园 里 有 好多 可爱 的 动物,
+好多,hǎoduō,HSK 3,10,我有好多问题想问老师。,Wǒ yǒu hǎoduō wèntí xiǎng wèn lǎoshī.,I have many questions I want to ask the teacher.,many; a lot of,statement,我 有 好多 问题 想 问 老师,
+好多,hǎoduō,HSK 3,11,车站外面站着好多人。,Chēzhàn wàimiàn zhàn zhe hǎoduō rén.,A lot of people are standing outside the station.,many; a lot of,statement,车站 外面 站 着 好多 人,
+好多,hǎoduō,HSK 3,12,我买了好多的苹果和香蕉。,Wǒ mǎi le hǎoduō de píngguǒ hé xiāngjiāo.,I bought a lot of apples and bananas.,many; a lot of,statement,我 买 了 好多 的 苹果 和 香蕉,
+好多,hǎoduō,HSK 3,13,今天商场里怎么有好多人？,Jīntiān shāngchǎng lǐ zěnme yǒu hǎoduō rén?,Why are there so many people in the shopping mall today?,many; a lot of,question,今天 商场 里 怎么 有 好多 人,
+好多,hǎoduō,HSK 3,14,老师今天给我们留了好多次作业。,Lǎoshī jīntiān gěi wǒmen liú le hǎoduō cì zuòyè.,The teacher gave us a lot of homework assignments today.,many; a lot of,statement,老师 今天 给 我们 留 了 好多 次 作业,out-of-level tokens: 留
+好多,hǎoduō,HSK 3,15,天空中有好多美丽的星星。,Tiānkōng zhōng yǒu hǎoduō měilì de xīngxing.,There are many beautiful stars in the sky.,many; a lot of,statement,天空 中 有 好多 美丽 的 星星,"out-of-level tokens: 天空, 美丽"

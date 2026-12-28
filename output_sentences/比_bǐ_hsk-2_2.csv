@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+比,bǐ,HSK 2,1,我比哥哥高一点儿。,Wǒ bǐ gēge gāo yìdiǎnr.,I am a little taller than older brother.,than,statement,我 比 哥哥 高 一点儿,
+比,bǐ,HSK 2,2,今天比昨天冷多了。,Jīntiān bǐ zuótiān lěng duō le.,Today is much colder than yesterday.,than,statement,今天 比 昨天 冷 多 了,
+比,bǐ,HSK 2,3,这件衣服比那件便宜。,Zhè jiàn yīfu bǐ nà jiàn piányi.,This piece of clothing is cheaper than that one.,than,statement,这 件 衣服 比 那 件 便宜,
+比,bǐ,HSK 2,4,妹妹比我小两岁。,Mèimei bǐ wǒ xiǎo liǎng suì.,Younger sister is two years younger than me.,than,statement,妹妹 比 我 小 两 岁,
+比,bǐ,HSK 2,5,坐飞机比坐火车快。,Zuò fēijī bǐ zuò huǒchē kuài.,Taking a plane is faster than taking a train.,than,statement,坐 飞机 比 坐 火车 快,
+比,bǐ,HSK 2,6,我们来比一比谁跑得快。,Wǒmen lái bǐ yì bǐ shuí pǎo de kuài.,Let's compare and see who runs faster.,to compare,suggestion,我们 来 比 一 比 谁 跑 得 快,
+比,bǐ,HSK 2,7,大家一起比一比谁画得好。,Dàjiā yìqǐ bǐ yì bǐ shuí huà de hǎo.,Everyone compares together to see who draws better.,to compare,statement,大家 一起 比 一 比 谁 画 得 好,
+比,bǐ,HSK 2,8,老师让大家比写汉字。,Lǎoshī ràng dàjiā bǐ xiě hànzì.,The teacher has everyone compare writing Chinese characters.,to compare,statement,老师 让 大家 比 写 汉字,
+比,bǐ,HSK 2,9,他们两个在比谁个子高。,Tāmen liǎng gè zài bǐ shuí gèzi gāo.,The two of them are comparing whose height is taller.,to compare,statement,他们 两 个 在 比 谁 个子 高,
+比,bǐ,HSK 2,10,弟弟比我小三岁。,Dìdi bǐ wǒ xiǎo sān suì.,Younger brother is three years younger than me.,than,statement,弟弟 比 我 小 三 岁,
+比,bǐ,HSK 2,11,我们去前面比跑步吧。,Wǒmen qù qiánmiàn bǐ pǎobù ba.,Let's go to the front and race in running.,to compare,suggestion,我们 去 前面 比 跑步 吧,
+比,bǐ,HSK 2,12,大家来比一比谁画得好。,Djiā lái bǐ yì bǐ shuí huà de hǎo.,Everyone come and compare who draws better.,to compare,suggestion,大家 来 比 一 比 谁 画 得 好,
+比,bǐ,HSK 2,13,今天的天气比昨天好。,Jīntiān de tiānqì bǐ zuótiān hǎo.,Today's weather is better than yesterday's.,than,statement,今天 的 天气 比 昨天 好,
+比,bǐ,HSK 2,14,中文比英文难吗？,Zhōngwén bǐ Yīngwén nán ma?,Is Chinese harder than English?,than,question,中文 比 英文 难 吗,"out-of-level tokens: 英文, 难"
+比,bǐ,HSK 2,15,苹果比西瓜小一些。,Píngguǒ bǐ xīguā xiǎo yìxiē.,Apples are a bit smaller than watermelons.,than,statement,苹果 比 西瓜 小 一些,out-of-level tokens: 西瓜

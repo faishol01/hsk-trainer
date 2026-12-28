@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+几,jǐ,HSK 1,1,你家有几口人？,Nǐ jiā yǒu jǐ kǒu rén?,How many people are there in your family?,how many,question,你 家 有 几 口 人 ？,
+几,jǐ,HSK 1,2,你买了几本书？,Nǐ mǎi le jǐ běn shū?,How many books did you buy?,how many,question,你 买 了 几 本 书 ？,
+几,jǐ,HSK 1,3,今天吃了几个包子？,Jīntiān chī le jǐ gè bāozi?,How many steamed buns did you eat today?,how many,question,今天 吃 了 几 个 包子 ？,
+几,jǐ,HSK 1,4,你有几个好朋友？,Nǐ yǒu jǐ gè hǎo péngyou?,How many good friends do you have?,how many,question,你 有 几 个 好 朋友 ？,
+几,jǐ,HSK 1,5,学校里有几个学生？,Xuéxiào lǐ yǒu jǐ gè xuésheng?,How many students are there in the school?,how many,question,学校 里 有 几 个 学生 ？,
+几,jǐ,HSK 1,6,那家商店有几只猫？,Nà jiā shāngdiàn yǒu jǐ zhī māo?,How many cats does that shop have?,how many,question,那 家 商店 有 几 只 猫 ？,
+几,jǐ,HSK 1,7,你还要买几件衣服？,Nǐ hái yào mǎi jǐ jiàn yīfu?,How many more pieces of clothing do you want to buy?,how many,question,你 还 要 买 几 件 衣服 ？,
+几,jǐ,HSK 1,8,你学了几个汉字？,Nǐ xué le jǐ gè hànzì?,How many Chinese characters have you learned?,how many,question,你 学 了 几 个 汉字 ？,
+几,jǐ,HSK 1,9,杯子里还有几口水？,Bēizi lǐ hái yǒu jǐ kǒu shuǐ?,How many sips of water are still left in the cup?,how many,question,杯子 里 还 有 几 口 水 ？,
+几,jǐ,HSK 1,10,桌子上有几个苹果？,Zhuōzi shàng yǒu jǐ gè píngguǒ?,How many apples are there on the table?,how many,question,桌子 上 有 几 个 苹果,
+几,jǐ,HSK 1,11,你认识几个中国医生？,Nǐ rènshi jǐ gè zhōngguó yīshēng?,How many Chinese doctors do you know?,how many,question,你 认识 几 个 中国 医生,
+几,jǐ,HSK 1,12,书店里还有几本书？,Shūdiàn lǐ hái yǒu jǐ běn shū?,How many books are still in the bookstore?,how many,question,书店 里 还 有 几 本 书,
+几,jǐ,HSK 1,13,房间里有几个人？,Fángjiān lǐ yǒu jǐ gè rén?,How many people are in the room?,how many,question,房间 里 有 几 个 人,
+几,jǐ,HSK 1,14,你今天吃了几个面包？,Nǐ jīntiān chī le jǐ gè miànbāo?,How many breads did you eat today?,how many,question,你 今天 吃 了 几 个 面包,
+几,jǐ,HSK 1,15,房间里有几把椅子？,Fángjiān lǐ yǒu jǐ bǎ yǐzi?,How many chairs are there in the room?,how many,question,房间 里 有 几 把 椅子 ？,out-of-level tokens: 把

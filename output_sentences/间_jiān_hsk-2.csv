@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+间,jiān,HSK 2,1,这家酒店有大房间吗？,Zhè jiā jiǔdiàn yǒu dà fángjiān ma?,Does this hotel have big rooms?,measure word for rooms,question,这 家 酒店 有 大 房间 吗,
+间,jiān,HSK 2,2,那间教室里有很多学生。,Nà jiān jiàoshì lǐ yǒu hěn duō xuésheng.,There are many students in that classroom.,measure word for rooms,statement,那 间 教室 里 有 很 多 学生,
+间,jiān,HSK 2,3,学校后面有一间药店。,Xuéxiào hòumiàn yǒu yì jiān yàodiàn.,There is a pharmacy behind the school.,measure word for rooms,statement,学校 后面 有 一 间 药店,
+间,jiān,HSK 2,4,这间商店有很多水果。,Zhè jiān shāngdiàn yǒu hěn duō shuǐguǒ.,This store has a lot of fruit.,measure word for rooms,statement,这 间 商店 有 很 多 水果,
+间,jiān,HSK 2,5,医院旁边有一间超市。,Yīyuàn pángbiān yǒu yì jiān chāoshì.,There is a supermarket next to the hospital.,measure word for rooms,statement,医院 旁边 有 一 间 超市,
+间,jiān,HSK 2,6,那间饭店的菜很好吃。,Nà jiān fàndiàn de cài hěn hǎochī.,The dishes at that restaurant are delicious.,measure word for rooms,statement,那 间 饭店 的 菜 很 好吃,
+间,jiān,HSK 2,7,我家后面有一间书店。,Wǒ jiā hòumiàn yǒu yì jiān shūdiàn.,There is a bookstore behind my home.,measure word for rooms,statement,我 家 后面 有 一 间 书店,
+间,jiān,HSK 2,8,公司后面有一间大超市。,Gōngsī hòumiàn yǒu yì jiān dà chāoshì.,There is a big supermarket behind the company.,measure word for rooms,statement,公司 后面 有 一 间 大 超市,
+间,jiān,HSK 2,9,这间衣服店的裤子很便宜。,Zhè jiān yīfu diàn de kùzi hěn piányi.,The trousers in this clothing store are very cheap.,measure word for rooms,statement,这 间 衣服 店 的 裤子 很 便宜,
+间,jiān,HSK 2,10,你住的是哪一间酒店？,Nǐ zhù de shì nǎ yì jiān jiǔdiàn?,Which hotel room are you staying in?,measure word for rooms,question,你 住 的 是 哪 一 间 酒店,
+间,jiān,HSK 2,11,医院旁边有一间小药店。,Yīyuàn pángbiān yǒu yì jiān xiǎo yàodiàn.,There is a small pharmacy next to the hospital.,measure word for rooms,statement,医院 旁边 有 一 间 小 药店,
+间,jiān,HSK 2,12,我的房间里有一张床。,Wǒ de fángjiān lǐ yǒu yì zhāng chuáng.,There is a bed in my room.,measure word for rooms,statement,我 的 房间 里 有 一 张 床,out-of-level tokens: 张
+间,jiān,HSK 2,13,这间屋子非常干净漂亮。,Zhè jiān wūzi fēicháng gānjìng piàoliang.,This room is extremely clean and pretty.,measure word for rooms,statement,这 间 屋子 非常 干净 漂亮,"out-of-level tokens: 屋子, 干净"
+间,jiān,HSK 2,14,哥哥租了一间小公寓。,Gēge zū le yì jiān xiǎo gōngyù.,Older brother rented a small apartment.,measure word for rooms,statement,哥哥 租 了 一 间 小 公寓,"out-of-level tokens: 租, 公寓"
+间,jiān,HSK 2,15,我想买一间大房子住。,Wǒ xiǎng mǎi yì jiān dà fángzi zhù.,I want to buy a big house to live in.,measure word for rooms,statement,我 想 买 一 间 大 房子 住,out-of-level tokens: 房子

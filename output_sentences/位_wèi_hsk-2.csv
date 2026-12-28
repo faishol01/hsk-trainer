@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+位,wèi,HSK 2,1,请问您是哪位老师？,Qǐngwèn nín shì nǎ wèi lǎoshī?,"Excuse me, which teacher are you?",classifier for people,question,请问 您 是 哪 位 老师,
+位,wèi,HSK 2,2,这位是我的好朋友。,Zhè wèi shì wǒ de hǎo péngyou.,This person is my good friend.,classifier for people,statement,这 位 是 我 的 好 朋友,
+位,wèi,HSK 2,3,学校里来了一位新老师。,Xuéxiào lǐ lái le yí wèi xīn lǎoshī.,A new teacher came to the school.,classifier for people,statement,学校 里 来 了 一 位 新 老师,
+位,wèi,HSK 2,4,请问这一位是新来的汉语老师吗?,Qǐngwèn zhè yí wèi shì xīn lái de hànyǔ lǎoshī ma?,"Excuse me, is this new Chinese teacher the one?",classifier for people,question,请问 这 一 位 是 新 来 的 汉语 老师 吗,
+位,wèi,HSK 2,5,这位漂亮的女士是我的妈妈。,Zhè wèi piàoliang de nǚshì shì wǒ de māma.,This beautiful lady is my mother.,classifier for people,statement,这 位 漂亮 的 女士 是 我 的 妈妈,
+位,wèi,HSK 2,6,车上有好几位外国朋友。,Chē shàng yǒu hǎo jǐ wèi wàiguó péngyou.,There are quite a few foreign friends on the bus.,classifier for people,statement,车 上 有 好 几 位 外国 朋友,
+位,wèi,HSK 2,7,那三位男同学都是我的好朋友。,Nà sān wèi nán tóngxué dōu shì wǒ de hǎo péngyou.,Those three male classmates are all my good friends.,classifier for people,statement,那 三 位 男 同学 都 是 我 的 好 朋友,
+位,wèi,HSK 2,8,请问那一位是谁？,Qǐngwèn nà yī wèi shì shuí?,"Excuse me, who is that person over there?",classifier for people,question,请问 那 一 位 是 谁,
+位,wèi,HSK 2,9,这几位都是我们的老师。,Zhè jǐ wèi dōu shì wǒmen de lǎoshī.,These few people are all our teachers.,classifier for people,statement,这 几 位 都 是 我们 的 老师,
+位,wèi,HSK 2,10,教室里有二十位学生。,Jiàoshì lǐ yǒu èrshí wèi xuésheng.,There are twenty students in the classroom.,classifier for people,statement,教室 里 有 二十 位 学生,
+位,wèi,HSK 2,11,公司来了三位新医生。,Gōngsī lái le sān wèi xīn yīshēng.,The company has three new doctors come.,classifier for people,statement,公司 来 了 三 位 新 医生,
+位,wèi,HSK 2,12,房间里有三位客人。,Fángjiān lǐ yǒu sān wèi kèrén.,There are three guests in the room.,classifier for people,statement,房间 里 有 三 位 客人,out-of-level tokens: 客人
+位,wèi,HSK 2,13,那位医生非常年轻。,Nà wèi yīshēng fēicháng niánqīng.,That doctor is very young.,classifier for people,statement,那 位 医生 非常 年轻,out-of-level tokens: 年轻
+位,wèi,HSK 2,14,餐馆里有很多位客人。,Cānguǎn lǐ yǒu hěn duō wèi kèrén.,There are many guests in the restaurant.,classifier for people,statement,餐馆 里 有 很 多 位 客人,"out-of-level tokens: 餐馆, 客人"
+位,wèi,HSK 2,15,这车上没有空位了。,Zhè chē shàng méi yǒu kòngwèi le.,There are no empty seats on this vehicle anymore.,seat,statement,这 车 上 没有 空位 了,out-of-level tokens: 空位

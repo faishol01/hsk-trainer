@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+字典,zìdiǎn,HSK 3,1,这本字典里的汉字很多。,Zhè běn zìdiǎn lǐ de hànzì hěn duō.,There are many Chinese characters in this dictionary.,dictionary,statement,这 本 字典 里 的 汉字 很 多,
+字典,zìdiǎn,HSK 3,2,你在哪里买的旧字典？,Nǐ zài nǎlǐ mǎi de jiù zìdiǎn?,Where did you buy the old dictionary?,dictionary,question,你 在 哪里 买 的 旧 字典,
+字典,zìdiǎn,HSK 3,3,老师让我带一本字典来。,Lǎoshī ràng wǒ dài yì běn zìdiǎn lái.,The teacher asked me to bring a dictionary.,dictionary,statement,老师 让 我 带 一 本 字典 来,
+字典,zìdiǎn,HSK 3,4,这本新字典对我帮助很大。,Zhè běn xīn zìdiǎn duì wǒ bāngzhù hěn dà.,This new dictionary helps me a lot.,dictionary,statement,这 本 新 字典 对 我 帮助 很 大,
+字典,zìdiǎn,HSK 3,5,请问图书馆有字典借吗？,Qǐngwèn túshūguǎn yǒu zìdiǎn jiè ma?,"Excuse me, does the library have dictionaries to borrow?",dictionary,question,请问 图书馆 有 字典 借 吗,
+字典,zìdiǎn,HSK 3,6,我不认识这个字，查一下字典吧。,"Wǒ bú rènshi zhè ge zì, chá yíxià zìdiǎn ba.","I don't know this character, let's check the dictionary.",dictionary,suggestion,我 不 认识 这 个 字 查 一下 字典 吧,
+字典,zìdiǎn,HSK 3,7,哥哥送给我一本好字典。,Gēge sòng gěi wǒ yì běn hǎo zìdiǎn.,Older brother gave me a good dictionary as a gift.,dictionary,statement,哥哥 送 给 我 一 本 好 字典,
+字典,zìdiǎn,HSK 3,8,写汉字时多用字典比较好。,Xiě hànzì shí duō yòng zìdiǎn bǐjiào hǎo.,It is better to use the dictionary often when writing Chinese characters.,dictionary,suggestion,写 汉字 时 多 用 字典 比较 好,
+字典,zìdiǎn,HSK 3,9,那本字典在书包里面吗？,Nà běn zìdiǎn zài shūbāo lǐmiàn ma?,Is that dictionary inside the schoolbag?,dictionary,question,那 本 字典 在 书包 里面 吗,
+字典,zìdiǎn,HSK 3,10,妈妈帮我买了一本小字典。,Māma bāng wǒ mǎi le yì běn xiǎo zìdiǎn.,Mom helped me buy a small dictionary.,dictionary,statement,妈妈 帮 我 买 了 一 本 小 字典,
+字典,zìdiǎn,HSK 3,11,学习汉语一定要有字典。,Xuéxí hànyǔ yídìng yào yǒu zìdiǎn.,You must have a dictionary when learning Chinese.,dictionary,statement,学习 汉语 一定 要 有 字典,
+字典,zìdiǎn,HSK 3,12,同学们都在认真查字典。,Tóngxuémen dōu zài rènzhēn chá zìdiǎn.,All the students are carefully checking their dictionaries.,dictionary,statement,同学 们 都 在 认真 查 字典,
+字典,zìdiǎn,HSK 3,13,你在哪里借的字典？这本书真有用。,Nǐ zài nǎlǐ jiè de zìdiǎn? Zhè běn shū zhēn yǒuyòng.,Where did you borrow the dictionary? This book is really useful.,dictionary,question,你 在 哪里 借 的 字典 这 本 书 真 有用,
+字典,zìdiǎn,HSK 3,14,桌子上的字典是谁买的？,Zhuōzi shàng de zìdiǎn shì shuí mǎi de?,Whose dictionary is on the table?,dictionary,question,桌子 上 的 字典 是 谁 买 的,
+字典,zìdiǎn,HSK 3,15,遇到生字可以查字典。,Yùdào shēng zì kěyǐ chá zìdiǎn.,You can check the dictionary when you encounter new characters.,dictionary,suggestion,遇到 生字 可以 查 字典,out-of-level tokens: 生字

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+你,nǐ,HSK 1,1,你是中国人吗？,Nǐ shì zhōngguó rén ma?,Are you Chinese?,you,question,你 是 中国 人 吗,
+你,nǐ,HSK 1,2,明天你能来我家吗？,Míngtiān nǐ néng lái wǒ jiā ma?,Can you come to my home tomorrow?,you,question,明天 你 能 来 我 家 吗,
+你,nǐ,HSK 1,3,这是你的新手机吗？,Zhè shì nǐ de xīn shǒujī ma?,Is this your new mobile phone?,you,question,这 是 你 的 新 手机 吗,
+你,nǐ,HSK 1,4,你喜欢吃中国菜吗？,Nǐ xǐhuan chī zhōngguó cài ma?,Do you like eating Chinese food?,you,question,你 喜欢 吃 中国 菜 吗,
+你,nǐ,HSK 1,5,你在哪个大学学习？,Nǐ zài nǎ gè dàxué xuéxí?,Which university do you study at?,you,question,你 在 哪 个 大学 学习,
+你,nǐ,HSK 1,6,你觉得这个杯子怎么样？,Nǐ juéde zhège bēizi zěnmeyàng?,What do you think of this cup?,you,question,你 觉得 这个 杯子 怎么样,
+你,nǐ,HSK 1,7,你认识那边的老师吗？,Nǐ rènshi nàbiān de lǎoshī ma?,Do you know the teacher over there?,you,question,你 认识 那边 的 老师 吗,
+你,nǐ,HSK 1,8,你下午几点下班？,Nǐ xiàwǔ jǐ diǎn xiàbān?,What time do you get off work in the afternoon?,you,question,你 下午 几 点 下班,
+你,nǐ,HSK 1,9,你昨天买了几本书？,Nǐ zuótiān mǎi le jǐ běn shū?,How many books did you buy yesterday?,you,question,你 昨天 买 了 几 本 书,
+你,nǐ,HSK 1,10,你在做什么呢？,Nǐ zài zuò shénme ne?,What are you doing?,you,question,你 在 做 什么 呢,
+你,nǐ,HSK 1,11,你有几个好朋友？,Nǐ yǒu jǐ gè hǎo péngyou?,How many good friends do you have?,you,question,你 有 几 个 好 朋友,
+你,nǐ,HSK 1,12,你叫什么名字？,Nǐ jiào shénme míngzi?,What is your name?,you,question,你 叫 什么 名字,
+你,nǐ,HSK 1,13,你会说汉语吗？,Nǐ huì shuō hànyǔ ma?,Can you speak Chinese?,you,question,你 会 说 汉语 吗,
+你,nǐ,HSK 1,14,你在哪里买的水果？,Nǐ zài nǎlǐ mǎi de shuǐguǒ?,Where did you buy the fruit?,you,question,你 在 哪里 买 的 水果,
+你,nǐ,HSK 1,15,你今天怎么这么高兴？,Nǐ jīntiān zěnme zhème gāoxìng?,Why are you so happy today?,you,question,你 今天 怎么 这么 高兴,out-of-level tokens: 这么

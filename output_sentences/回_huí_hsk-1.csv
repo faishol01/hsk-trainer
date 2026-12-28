@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+回,huí,HSK 1,1,你什么时候回家？,Nǐ shénme shíhòu huí jiā?,When are you going home?,to return,question,你 什么 时候 回 家,
+回,huí,HSK 1,2,他今天不回公司。,Tā jīntiān bù huí gōngsī.,He is not returning to the company today.,to go back,negation,他 今天 不 回 公司,
+回,huí,HSK 1,3,妈妈下午回学校了。,Māma xiàwǔ huí xuéxiào le.,Mom went back to school in the afternoon.,to return,statement,妈妈 下午 回 学校 了,
+回,huí,HSK 1,4,我下星期一回国。,Wǒ xià xīngqī yī huí guó.,I am returning to my country next Monday.,to return,statement,我 下 星期一 回 国,
+回,huí,HSK 1,5,老师几点回房间？,Lǎoshī jǐ diǎn huí fángjiān?,What time is the teacher going back to the room?,to go back,question,老师 几 点 回 房间,
+回,huí,HSK 1,6,那只猫回椅子上了。,Nà zhī māo huí yǐzi shàng le.,That cat went back onto the chair.,to return,statement,那 只 猫 回 椅子 上 了,
+回,huí,HSK 1,7,他八点回医院看病。,Tā bā diǎn huí yīyuàn kànbìng.,He returns to the hospital at eight o'clock to see a doctor.,to return,statement,他 八 点 回 医院 看病,
+回,huí,HSK 1,8,朋友下午回超市了。,Péngyou xiàwǔ huí chāoshì le.,The friend went back to the supermarket in the afternoon.,to go back,statement,朋友 下午 回 超市 了,
+回,huí,HSK 1,9,你什么时候回中国？,Nǐ shénme shíhòu huí Zhōngguó?,When are you returning to China?,to return,question,你 什么 时候 回 中国,
+回,huí,HSK 1,10,你什么时候回公司？,Nǐ shénme shíhou huí gōngsī?,When are you going back to the company?,to go back,question,你 什么 时候 回 公司,
+回,huí,HSK 1,11,弟弟下午回房间休息。,Dìdi xiàwǔ huí fángjiān xiūxī.,Younger brother will return to his room to rest in the afternoon.,to return,statement,弟弟 下午 回 房间 休息,
+回,huí,HSK 1,12,那只狗不回椅子上。,Nà zhī gǒu bù huí yǐzi shàng.,That dog is not going back onto the chair.,to go back,negation,那 只 狗 不 回 椅子 上,
+回,huí,HSK 1,13,医生明天回医院上班。,Yīshēng míngtiān huí yīyuàn shàngbān.,The doctor is returning to the hospital to work tomorrow.,to return,statement,医生 明天 回 医院 上班,
+回,huí,HSK 1,14,你什么时候回房间睡觉？,Nǐ shénme shíhou huí fángjiān shuìjiào?,When are you going back to your room to sleep?,to return,question,你 什么 时候 回 房间 睡觉,
+回,huí,HSK 1,15,爸爸明天回北京吗？,Bàba míngtiān huí Běijīng ma?,Is dad going back to Beijing tomorrow?,to go back,question,爸爸 明天 回 北京 吗,out-of-level tokens: 北京

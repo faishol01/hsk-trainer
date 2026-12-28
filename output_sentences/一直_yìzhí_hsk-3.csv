@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+一直,yìzhí,HSK 3,1,我一直觉得他非常聪明。,Wǒ yìzhí juéde tā fēicháng cōngmíng.,I have always thought that he is very smart.,always,statement,我 一直 觉得 他 非常 聪明,
+一直,yìzhí,HSK 3,2,弟弟一直想去动物园玩。,Dìdi yìzhí xiǎng qù dòngwùyuán wán.,Younger brother has always wanted to go play at the zoo.,all along,statement,弟弟 一直 想 去 动物园 玩,
+一直,yìzhí,HSK 3,3,妈妈一直照顾生病的奶奶。,Māma yìzhí zhàogù shēngbìng de nǎinai.,Mother has always taken care of the sick grandmother.,always,statement,妈妈 一直 照顾 生病 的 奶奶,
+一直,yìzhí,HSK 3,4,我们一直在这里等你。,Wǒmen yìzhí zài zhèlǐ děng nǐ.,We have been waiting for you here all along.,all along,statement,我们 一直 在 这里 等 你,
+一直,yìzhí,HSK 3,5,这几天天气一直不好。,Zhè jǐ tiān tiānqì yìzhí bù hǎo.,The weather has all along been bad these few days.,all along,statement,这 几 天 天气 一直 不 好,
+一直,yìzhí,HSK 3,6,会议一直开到了下午三点。,Huìyì yìzhí kāi dào le xiàwǔ sān diǎn.,The meeting went on all the way until three in the afternoon.,all along,statement,会议 一直 开 到 了 下午 三 点,
+一直,yìzhí,HSK 3,7,妹妹一直对音乐很感兴趣。,Mèimei yìzhí duì yīnyuè hěn gǎn xìngqù.,Younger sister has always been very interested in music.,always,statement,妹妹 一直 对 音乐 很 感兴趣,
+一直,yìzhí,HSK 3,8,爷爷的身体一直非常健康。,Yéyé de shēntǐ yìzhí fēicháng jiànkāng.,Grandpa's health has all along been very good.,all along,statement,爷爷 的 身体 一直 非常 健康,
+一直,yìzhí,HSK 3,9,你为什么要一直问这个问题？,Nǐ wèishénme yào yìzhí wèn zhège wèntí?,Why do you always keep asking this question?,always,question,你 为什么 要 一直 问 这 个 问题,
+一直,yìzhí,HSK 3,10,他一直认真地做中文作业。,Tā yìzhí rènzhēn de zuò zhōngwén zuòyè.,He has all along earnestly done his Chinese homework.,all along,statement,他 一直 认真 地 做 中文 作业,
+一直,yìzhí,HSK 3,11,他们一直对历史文化很感兴趣。,Tāmen yìzhí duì lìshǐ wénhuà hěn gǎn xìngqù.,They have always been very interested in history and culture.,always,statement,他们 一直 对 历史 文化 很 感兴趣,
+一直,yìzhí,HSK 3,12,外面的雨一直下个不停。,Wàimiàn de yǔ yìzhí xià gè bù tíng.,The rain outside has been falling continuously.,always,statement,外面 的 雨 一直 下 个 不停,out-of-level tokens: 不停
+一直,yìzhí,HSK 3,13,他一直在房间里看书。,Tā yìzhí zài fángjiān lǐ kàn shū.,He has been reading books in the room all along.,all along,statement,他 一直 在 房间 里 看书,out-of-level tokens: 看书
+一直,yìzhí,HSK 3,14,沿着这条路一直走就到。,Yánzhe zhè tiáo lù yìzhí zǒu jiù dào.,Walk straight along this road and you will arrive.,always,statement,沿着 这 条 路 一直 走 就 到,out-of-level tokens: 沿着
+一直,yìzhí,HSK 3,15,老师一直鼓励我们努力学习。,Lǎoshī yìzhí gǔlì wǒmen nǔlì xuéxí.,The teacher has always encouraged us to study hard.,always,statement,老师 一直 鼓励 我们 努力 学习,out-of-level tokens: 鼓励

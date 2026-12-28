@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+小学,xiǎoxué,HSK 1,1,我弟弟在小学读书。,Wǒ dìdi zài xiǎoxué dúshū.,My younger brother studies in an elementary school.,elementary school,statement,我 弟弟 在 小学 读书,
+小学,xiǎoxué,HSK 1,2,那个小学非常大。,Nàge xiǎoxué fēicháng dà.,That primary school is very big.,primary school,statement,那个 小学 非常 大,
+小学,xiǎoxué,HSK 1,3,小明去年在这个小学。,Xiǎomíng qùnián zài zhège xiǎoxué.,Xiaoming was in this elementary school last year.,elementary school,statement,小明 去年 在 这个 小学,
+小学,xiǎoxué,HSK 1,4,你的孩子上小学了吗？,Nǐ de háizi shàng xiǎoxué le ma?,Has your child started primary school?,primary school,question,你 的 孩子 上 小学 了 吗,
+小学,xiǎoxué,HSK 1,5,妹妹今天去小学了。,Mèimei jīntiān qù xiǎoxué le.,Younger sister went to elementary school today.,elementary school,statement,妹妹 今天 去 小学 了,
+小学,xiǎoxué,HSK 1,6,那个小学有很多学生。,Nàge xiǎoxué yǒu hěn duō xuésheng.,That primary school has many students.,primary school,statement,那个 小学 有 很 多 学生,
+小学,xiǎoxué,HSK 1,7,张先生的小学在哪里？,Zhāng xiānsheng de xiǎoxué zài nǎlǐ?,Where is Mr. Zhang's primary school?,primary school,question,张先生 的 小学 在 哪里,
+小学,xiǎoxué,HSK 1,8,这个小学有两百个老师。,Zhège xiǎoxué yǒu liǎng bǎi gè lǎoshī.,This primary school has two hundred teachers.,primary school,statement,这个 小学 有 两 百 个 老师,
+小学,xiǎoxué,HSK 1,9,我的朋友在小学工作。,Wǒ de péngyou zài xiǎoxué gōngzuò.,My friend works in an elementary school.,elementary school,statement,我 的 朋友 在 小学 工作,
+小学,xiǎoxué,HSK 1,10,明天下午去小学看老师。,Míngtiān xiàwǔ qù xiǎoxué kàn lǎoshī.,Go to the primary school to see the teacher tomorrow afternoon.,primary school,suggestion,明天 下午 去 小学 看 老师,
+小学,xiǎoxué,HSK 1,11,你们的小学有多少个学生？,Nǐmen de xiǎoxué yǒu duōshǎo gè xuésheng?,How many students are there in your elementary school?,elementary school,question,你们 的 小学 有 多少 个 学生,
+小学,xiǎoxué,HSK 1,12,哥哥去那个小学做老师了。,Gēge qù nàge xiǎoxué zuò lǎoshī le.,Older brother went to work as a teacher at that primary school.,primary school,statement,哥哥 去 那个 小学 做 老师 了,
+小学,xiǎoxué,HSK 1,13,我们都喜欢这个小学。,Wǒmen dōu xǐhuan zhège xiǎoxué.,We all like this primary school.,primary school,statement,我们 都 喜欢 这个 小学,
+小学,xiǎoxué,HSK 1,14,这是我以前的小学。,Zhè shì wǒ yǐqián de xiǎoxué.,This is my former elementary school.,elementary school,statement,这 是 我 以前 的 小学,out-of-level tokens: 以前
+小学,xiǎoxué,HSK 1,15,我们学校没有小学。,Wǒmen xuéxiào méiyǒu xiǎoxué.,Our school does not have an elementary section.,elementary school,negation,我们 学校 没有 小学,

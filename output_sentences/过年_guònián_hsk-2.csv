@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+过年,guònián,HSK 2,1,中国人喜欢过年吃饺子。,Zhōngguó rén xǐhuan guònián chī jiǎozi.,Chinese people like to eat dumplings during Chinese New Year.,celebrate New Year,statement,中国 人 喜欢 过年 吃 饺子,
+过年,guònián,HSK 2,2,你今年在哪里过年？,Nǐ jīnnián zài nǎlǐ guònián?,Where are you celebrating Chinese New Year this year?,celebrate New Year,question,你 今年 在 哪里 过年,
+过年,guònián,HSK 2,3,过年的时候天气很冷。,Guònián de shíhou tiānqì hěn lěng.,The weather is very cold during Chinese New Year.,celebrate New Year,statement,过年 的 时候 天气 很 冷,
+过年,guònián,HSK 2,4,妈妈买了很多新衣服过年。,Māma mǎi le hěn duō xīn yīfu guònián.,Mom bought a lot of new clothes for Chinese New Year.,celebrate New Year,statement,妈妈 买 了 很 多 新 衣服 过年,
+过年,guònián,HSK 2,5,弟弟很高兴快要过年了。,Dìdi hěn gāoxìng kuàiyào guònián le.,Younger brother is very happy that Chinese New Year is coming soon.,celebrate New Year,statement,弟弟 很 高兴 快要 过年 了,
+过年,guònián,HSK 2,6,你喜欢怎么过年？,Nǐ xǐhuan zěnme guònián?,How do you like to celebrate Chinese New Year?,celebrate New Year,question,你 喜欢 怎么 过年,
+过年,guònián,HSK 2,7,我们明年去外国过年吧。,Wǒmen míngnián qù wàiguó guònián ba.,Let's go to a foreign country to celebrate New Year next year.,celebrate New Year,suggestion,我们 明年 去 外国 过年 吧,
+过年,guònián,HSK 2,8,今年过年你吃了什么肉？,Jīnnián guònián nǐ chī le shénme ròu?,What meat did you eat this Chinese New Year?,celebrate New Year,question,今年 过年 你 吃 了 什么 肉,
+过年,guònián,HSK 2,9,你今年在哪里过年呢？,Nǐ jīnnián zài nǎlǐ guònián ne?,Where are you celebrating the New Year this year?,celebrate New Year,question,你 今年 在 哪里 过年 呢,
+过年,guònián,HSK 2,10,过年的时候有很多好吃的肉。,Guònián de shíhòu yǒu hěn duō hǎochī de ròu.,There is a lot of delicious meat when celebrating the New Year.,celebrate New Year,statement,过年 的 时候 有 很 多 好吃 的 肉,
+过年,guònián,HSK 2,11,姐姐买了一件新衣服过年。,Jiějie mǎi le yí jiàn xīn yīfu guònián.,Older sister bought a new piece of clothing to celebrate the New Year.,celebrate New Year,statement,姐姐 买 了 一 件 新 衣服 过年,
+过年,guònián,HSK 2,12,弟弟非常高兴快要过年了。,Dìdi fēicháng gāoxìng kuàiyào guònián le.,Younger brother is very happy that the Chinese New Year is coming soon.,celebrate New Year,statement,弟弟 非常 高兴 快要 过年 了,
+过年,guònián,HSK 2,13,我们明年去中国朋友家过年。,Wǒmen míngnián qù Zhōngguó péngyou jiā guònián.,We will go to our Chinese friend's home to celebrate the New Year next year.,celebrate New Year,statement,我们 明年 去 中国 朋友 家 过年,
+过年,guònián,HSK 2,14,你喜欢怎么过年呢？,Nǐ xǐhuan zěnme guònián ne?,How do you like to celebrate the New Year?,celebrate New Year,question,你 喜欢 怎么 过年 呢,
+过年,guònián,HSK 2,15,我们一家人回家过年。,Wǒmen yī jiā rén huí jiā guònián.,Our whole family goes home to celebrate Chinese New Year.,celebrate New Year,statement,我们 一 家 人 回家 过年,out-of-level tokens: 回家

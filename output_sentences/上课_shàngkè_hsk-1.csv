@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+上课,shàngkè,HSK 1,1,我们八点半去上课。,Wǒmen bā diǎn bàn qù shàngkè.,We go to have class at half past eight.,to have class,statement,我们 八 点 半 去 上课,
+上课,shàngkè,HSK 1,2,老师，今天几点上课？,"Lǎoshī, jīntiān jǐ diǎn shàngkè?","Teacher, what time do we have class today?",to have class,question,老师 今天 几 点 上课,
+上课,shàngkè,HSK 1,3,他们现在去上课了。,Tāmen xiànzài qù shàngkè le.,They are going to attend class now.,to attend class,statement,他们 现在 去 上课 了,
+上课,shàngkè,HSK 1,4,你是什么时候上课的？,Nǐ shì shénme shíhou shàngkè de?,When did you have class?,to have class,question,你 是 什么 时候 上课 的,
+上课,shàngkè,HSK 1,5,哥哥去学校上课了。,Gēge qù xuéxiào shàngkè le.,Older brother went to school to attend class.,to attend class,statement,哥哥 去 学校 上课 了,
+上课,shàngkè,HSK 1,6,汉语老师去上课了。,Hànyǔ lǎoshī qù shàngkè le.,The Chinese teacher went to give a class.,to have class,statement,汉语 老师 去 上课 了,
+上课,shàngkè,HSK 1,7,妹妹今天去上课了吗？,Mèimei jīntiān qù shàngkè le ma?,Did younger sister go to attend class today?,to attend class,question,妹妹 今天 去 上课 了 吗,
+上课,shàngkè,HSK 1,8,今天下午你们几点上课？,Jīntiān xiàwǔ nǐmen jǐ diǎn shàngkè?,What time do you have class this afternoon?,to have class,question,今天 下午 你们 几 点 上课,
+上课,shàngkè,HSK 1,9,弟弟今天早上很早去上课。,Dìdi jīntiān zǎoshang hěn zǎo qù shàngkè.,Younger brother went to attend class very early this morning.,to attend class,statement,弟弟 今天 早上 很 早 去 上课,
+上课,shàngkè,HSK 1,10,明天早上八点半我们有上课。,Míngtiān zǎoshang bā diǎn bàn wǒmen yǒu shàngkè.,Tomorrow morning at eight-thirty we have class.,to have class,statement,明天 早上 八 点 半 我们 有 上课,
+上课,shàngkè,HSK 1,11,孩子很高兴去学校里上课。,Háizi hěn gāoxìng qù xuéxiào lǐ shàngkè.,The child is very happy to go to school to attend class.,to attend class,statement,孩子 很 高兴 去 学校 里 上课,
+上课,shàngkè,HSK 1,12,明天早上没有上课。,Míngtiān zǎoshang méiyǒu shàngkè.,There is no class tomorrow morning.,to have class,negation,明天 早上 没有 上课,
+上课,shàngkè,HSK 1,13,下午我们要上两节课。,Xiàwǔ wǒmen yào shàng liǎng jié kè.,We are going to have two classes this afternoon.,to have class,statement,下午 我们 要 上 两 节 课,out-of-level tokens: 节
+上课,shàngkè,HSK 1,14,学生们已经在上课了。,Xuéshēngmen yǐjīng zài shàngkè le.,The students are already having class.,to have class,statement,学生们 已经 在 上课 了,"out-of-level tokens: 学生们, 已经"
+上课,shàngkè,HSK 1,15,快点走，要上课了！,"Kuài diǎn zǒu, yào shàngkè le!","Walk faster, class is about to start!",to have class,suggestion,快 点 走 要 上课 了,"out-of-level tokens: 快, 走"

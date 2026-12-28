@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+那,nà,HSK 2,1,那本书是我的。,Nà běn shū shì wǒ de.,That book is mine.,that,statement,那 本 书 是 我 的,
+那,nà,HSK 2,2,你想买那个手机吗？,Nǐ xiǎng mǎi nège shǒujī ma?,Do you want to buy that mobile phone?,that,question,你 想 买 那个 手机 吗,
+那,nà,HSK 2,3,那个人是我们的汉语老师。,Nàge rén shì wǒmen de hànyǔ lǎoshī.,That person is our Chinese teacher.,that,statement,那 个 人 是 我们 的 汉语 老师,
+那,nà,HSK 2,4,你想吃这个？那吃那个吧。,Nǐ xiǎng chī zhège? Nà chī nège ba.,You want to eat this? Then eat that one.,then,suggestion,你 想 吃 这个 那 吃 那个 吧,
+那,nà,HSK 2,5,那些衣服非常便宜。,Nàxiē yīfu fēicháng piányi.,Those clothes are extremely cheap.,that,statement,那些 衣服 非常 便宜,
+那,nà,HSK 2,6,你觉得那里的天气怎么样？,Nǐ juéde nàlǐ de tiānqì zěnmeyàng?,How do you find the weather over there?,that,question,你 觉得 那里 的 天气 怎么样,
+那,nà,HSK 2,7,你看那边的飞机。,Nǐ kàn biānbiān de fēijī.,Look at the airplane over there.,that,suggestion,你 看 那边 的 飞机,
+那,nà,HSK 2,8,你觉得那件衣服怎么样？,Nǐ juéde nà jiàn yīfú zěnmeyàng?,What do you think of that piece of clothing?,that,question,你 觉得 那 件 衣服 怎么样,
+那,nà,HSK 2,9,那个红色的书包是弟弟的。,Nège hóngsè de shūbāo shì dìdi de.,That red schoolbag belongs to younger brother.,that,statement,那个 红色 的 书包 是 弟弟 的,
+那,nà,HSK 2,10,那本书是我的汉字书。,Nà běn shū shì wǒ de hànzì shū.,That book is my Chinese character book.,that,statement,那 本 书 是 我 的 汉字 书,
+那,nà,HSK 2,11,那个人是我们的英语老师吗？,Nà ge rén shì wǒmen de yīngyǔ lǎoshī ma?,Is that person our English teacher?,that,question,那个 人 是 我们 的 老师 吗,
+那,nà,HSK 2,12,你喜欢这个？那我们买这个。,Nǐ xǐhuan zhège? Nà wǒmen mǎi zhège.,You like this one? Then we will buy this one.,then,suggestion,你 喜欢 这个 那 我们 买 这个,
+那,nà,HSK 2,13,如果你去，那我也去。,"Rúguǒ nǐ qù, nà wǒ yě qù.","If you go, then I will go too.",then,statement,如果 你 去 那 我 也 去,out-of-level tokens: 如果
+那,nà,HSK 2,14,既然时间到了，那我们走吧。,"Jìrán shíjiān dào le, nà wǒmen zǒu ba.","Since the time has arrived, then let's go.",then,suggestion,既然 时间 到 了 那 我们 走 吧,out-of-level tokens: 既然
+那,nà,HSK 2,15,那间房间很干净。,Nà jiàn fángjiān hěn gānjìng.,That room is very clean.,that,statement,那 间 房间 很 干净,out-of-level tokens: 干净

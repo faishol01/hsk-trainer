@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+衬衫,chènshān,HSK 3,1,爸爸今天穿了一件蓝衬衫。,Bàba jīntiān chuān le yí jiàn lán chènshān.,Dad wore a blue shirt today.,shirt,statement,爸爸 今天 穿 了 一 件 蓝 衬衫,
+衬衫,chènshān,HSK 3,2,妈妈在商店里买了一件新衬衫。,Māma zài shāngdiàn lǐ mǎi le yí jiàn xīn chènshān.,Mom bought a new shirt in the store.,shirt,statement,妈妈 在 商店 里 买 了 一 件 新 衬衫,
+衬衫,chènshān,HSK 3,3,这件衬衫洗过以后变小了。,Zhè jiàn chènshān xǐ guò yǐhòu biàn xiǎo le.,This shirt became smaller after being washed.,shirt,statement,这 件 衬衫 洗 过 以后 变 小 了,
+衬衫,chènshān,HSK 3,4,请把那件衬衫拿给我看一下。,Qǐng bǎ nà jiàn chènshān ná gěi wǒ kàn yí xià.,Please hand that shirt to me to take a look.,shirt,suggestion,请 把 那 件 衬衫 拿 给 我 看 一 下,
+衬衫,chènshān,HSK 3,5,他的衬衫上面有一点儿脏。,Tā de chènshān shàngmiàn yǒu yìdiǎnr zāng.,There is a little bit of dirt on his shirt.,shirt,statement,他 的 衬衫 上面 有 一点儿 脏,
+衬衫,chènshān,HSK 3,6,老师今天穿了一件干净的衬衫。,Lǎoshī jīntiān chuān le yí jiàn gānjìng de chènshān.,The teacher wore a clean shirt today.,shirt,statement,老师 今天 穿 了 一 件 干净 的 衬衫,
+衬衫,chènshān,HSK 3,7,你出门前别忘了穿上衬衫。,Nǐ chūmén qián bié wàngle chuān shàng chènshān.,Don't forget to put on your shirt before going out.,shirt,suggestion,你 出门 前 别 忘 了 穿 上 衬衫,
+衬衫,chènshān,HSK 3,8,我帮弟弟把衬衫洗干净了。,Wǒ bāng dìdi bǎ chènshān xǐ gānjìng le.,I helped younger brother wash the shirt clean.,shirt,statement,我 帮 弟弟 把 衬衫 洗 干净 了,
+衬衫,chènshān,HSK 3,9,哥哥买了一件白色的新衬衫。,Gēge mǎi le yí jiàn báisè de xīn chènshān.,Older brother bought a new white shirt.,shirt,statement,哥哥 买 了 一 件 白色 的 新 衬衫,
+衬衫,chènshān,HSK 3,10,这件衬衫穿起来非常舒服。,Zhè jiàn chènshān chuān qǐlái fēicháng shūfu.,This shirt feels very comfortable to wear.,shirt,statement,这 件 衬衫 穿 起来 非常 舒服,
+衬衫,chènshān,HSK 3,11,你觉得我穿这件衬衫好看吗？,Nǐ juéde wǒ chuān zhè jiàn chènshān hǎokàn ma?,Do you think I look good wearing this shirt?,shirt,question,你 觉得 我 穿 这 件 衬衫 好看 吗,
+衬衫,chènshān,HSK 3,12,他把衬衫放在椅子上准备明天穿。,Tā bǎ chènshān fàng zài yǐzi shàng zhǔbèi míngtiān chuān.,He put the shirt on the chair to wear tomorrow.,shirt,statement,他 把 衬衫 放 在 椅子 上 准备 明天 穿,
+衬衫,chènshān,HSK 3,13,请帮我找一件大号的衬衫。,Qǐng bāng wǒ zhǎo yī jiàn dà hào de chènshān.,Please help me find a large-sized shirt.,shirt,suggestion,请 帮 我 找 一 件 大 号 的 衬衫,
+衬衫,chènshān,HSK 3,14,这件白衬衫非常适合你。,Zhè jiàn bái chènshān fēicháng shìhé nǐ.,This white shirt suits you very well.,shirt,statement,这 件 白 衬衫 非常 适合 你,"out-of-level tokens: 白, 适合"
+衬衫,chènshān,HSK 3,15,你要买长袖衬衫还是短袖的？,Nǐ yào mǎi chángxiù chènshān háishi duǎnxiù de?,Do you want to buy a long-sleeve shirt or a short-sleeve one?,shirt,question,你 要 买 长袖 衬衫 还是 短袖 的,"out-of-level tokens: 长袖, 短袖"

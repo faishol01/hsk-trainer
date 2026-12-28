@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+因为,yīnwèi,HSK 2,1,因为今天太冷，所以我不出门。,"Yīnwèi jīntiān tài lěng, suǒyǐ wǒ bù chūmén.","Because it's too cold today, I am not going out.",because,statement,因为 今天 太 冷 ， 所以 我 不 出门 。,
+因为,yīnwèi,HSK 2,2,她不吃肉，是因为她不喜欢。,"Tā bù chī ròu, shì yīnwèi tā bù xǐhuan.",She doesn't eat meat because she doesn't like it.,because,statement,她 不 吃 肉 ， 是 因为 她 不 喜欢 。,
+因为,yīnwèi,HSK 2,3,因为你喜欢读书，我给你买了一本书。,"Yīnwèi nǐ xǐhuan dúshū, wǒ gěi nǐ mǎi le yī běn shū.","Because you like reading, I bought a book for you.",because,statement,因为 你 喜欢 读书 ， 我 给 你 买 了 一 本 书 。,
+因为,yīnwèi,HSK 2,4,我买苹果，是因为苹果很好吃。,"Wǒ mǎi píngguǒ, shì yīnwèi píngguǒ hěn hǎochī.",I'm buying apples because apples are delicious.,because,statement,我 买 苹果 ， 是 因为 苹果 很 好吃 。,
+因为,yīnwèi,HSK 2,5,因为学中文很有意思，所以我很高兴。,"Yīnwèi xué zhōngwén hěn yǒuyìsi, suǒyǐ wǒ hěn gāoxìng.","Because learning Chinese is very interesting, I am very happy.",because,statement,因为 学 中文 很 有意思 ， 所以 我 很 高兴 。,
+因为,yīnwèi,HSK 2,6,因为弟弟太小，所以他不会走路。,"Yīnwèi dìdi tài xiǎo, suǒyǐ tā bú huì zǒulù.","Because younger brother is too small, he cannot walk yet.",because,statement,因为 弟弟 太 小 ， 所以 他 不 会 走路 。,
+因为,yīnwèi,HSK 2,7,因为今天下雨，所以我们不踢球。,"Yīnwèi jīntiān xià yǔ, suǒyǐ wǒmen bù tī qiú.","Because it's raining today, we are not playing football.",because,complex,因为 今天 下雨 所以 我们 不 踢 球,
+因为,yīnwèi,HSK 2,8,因为这件衣服很便宜，所以我买了。,"Yīnwèi zhè jiàn yīfu hěn piányi, suǒyǐ wǒ mǎi le.","Because this piece of clothing is very cheap, I bought it.",because,complex,因为 这 件 衣服 很 便宜 所以 我 买 了,
+因为,yīnwèi,HSK 2,9,老师喜欢他，是因为他很爱学习。,"Lǎoshī xǐhuan tā, shì yīnwèi tā hěn ài xuéxí.",The teacher likes him because he loves studying.,because,complex,老师 喜欢 他 是 因为 他 很 爱 学习,
+因为,yīnwèi,HSK 2,10,因为时间不早了，我们快回家吧。,"Yīnwèi shíjiān bù zǎo le, wǒmen kuài huí jiā ba.","Because it's getting late, let's go home quickly.",because,suggestion,因为 时间 不 早 了 我们 快 回 家 吧,
+因为,yīnwèi,HSK 2,11,我喜欢这只猫，因为它是黑色的。,"Wǒ xǐhuān zhè zhī māo, yīnwèi tā shì hēisè de.",I like this cat because it is black.,because,complex,我 喜欢 这 只 猫 因为 他 是 黑色 的,
+因为,yīnwèi,HSK 2,12,这件衣服卖完了，因为太便宜了。,"Zhè jiàn yīfu mài wán le, yīnwèi tài piányi le.",This piece of clothing is sold out because it was too cheap.,because,complex,这 件 衣服 卖 完 了 因为 太 便宜 了,
+因为,yīnwèi,HSK 2,13,因为下雨，我们没有去爬山。,"Yīnwèi xiàyǔ, wǒmen méiyǒu qù páshān.","Because of the rain, we didn't go mountain climbing.",because,statement,因为 下雨 ， 我们 没有 去 爬山 。,out-of-level tokens: 爬山
+因为,yīnwèi,HSK 2,14,他今天迟到，是因为路上车太多。,"Tā jīntiān chídào, shì yīnwèi lùshang chē tài duō.",He was late today because there were too many cars on the road.,because,statement,他 今天 迟到 ， 是 因为 路 上 车 太多 。,"out-of-level tokens: 迟到, 太多"
+因为,yīnwèi,HSK 2,15,因为生病了，他昨天没有来学校。,"Yīnwèi shēngbìng le, tā zuótiān méiyǒu lái xuéxiào.","Because he fell ill, he didn't come to school yesterday.",because,statement,因为 生病 了 ， 他 昨天 没有 来 学校 。,

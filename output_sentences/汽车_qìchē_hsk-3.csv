@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+汽车,qìchē,HSK 3,1,这辆红色的汽车非常漂亮。,Zhè liàng hóngsè de qìchē fēicháng piàoliang.,This red car is extremely beautiful.,car,statement,这 辆 红色 的 汽车 非常 漂亮,
+汽车,qìchē,HSK 3,2,爸爸今天开汽车去上班。,Bàba jīntiān kāi qìchē qù shàngbān.,Dad drove a car to work today.,car,statement,爸爸 今天 开 汽车 去 上班,
+汽车,qìchē,HSK 3,3,哥哥买了一辆新汽车。,Gēge mǎi le yí liàng xīn qìchē.,Older brother bought a new car.,car,statement,哥哥 买 了 一 辆 新 汽车,
+汽车,qìchē,HSK 3,4,请不要在汽车里面吃东西。,Qǐng bú yào zài qìchē lǐmiàn chī dōngxi.,Please do not eat things inside the car.,car,suggestion,请 不要 在 汽车 里面 吃 东西,
+汽车,qìchē,HSK 3,5,坐汽车比坐火车便宜一些。,Zuò qìchē bǐ zuò huǒchē piányi yìxiē.,Taking a car/bus is a bit cheaper than taking a train.,car,complex,坐 汽车 比 坐 火车 便宜 一些,
+汽车,qìchē,HSK 3,6,外面雨太大，汽车开得很慢。,"Wàimiàn yǔ tài dà, qìchē kāi de hěn màn.","It's raining too hard outside, the cars are driving very slowly.",car,complex,外面 雨 太 大 汽车 开 得 很 慢,
+汽车,qìchē,HSK 3,7,你喜欢什么颜色的汽车？,Nǐ xǐhuan shénme yánsè de qìchē?,What color car do you like?,car,question,你 喜欢 什么 颜色 的 汽车,
+汽车,qìchē,HSK 3,8,这家公司的汽车卖得很好。,Zhè jiā gōngsī de qìchē mài de hěn hǎo.,This company's cars sell very well.,car,statement,这 家 公司 的 汽车 卖 得 很 好,
+汽车,qìchē,HSK 3,9,马路上的汽车跑得非常快。,Mǎlù shàng de qìchē pǎo de fēicháng kuài.,The cars on the road run very fast.,car,statement,马路 上 的 汽车 跑 得 非常 快,
+汽车,qìchē,HSK 3,10,这辆黑色的汽车开得很快。,Zhè liàng hēi sè de qìchē kāi de hěn kuài.,This black car drives very fast.,car,statement,这 辆 黑色 的 汽车 开 得 很 快,
+汽车,qìchē,HSK 3,11,你在马路边能看到很多汽车。,Nǐ zài mǎlù biān néng kàn dào hěn duō qìchē.,You can see many cars by the road.,car,statement,你 在 马路 边 能 看 到 很 多 汽车,
+汽车,qìchē,HSK 3,12,我们的汽车需要去医院前面检查吗？,Wǒmen de qìchē xūyào qù yīyuàn qiánmiàn jiǎnchá ma?,Does our car need to be checked in front of the hospital?,car,question,我们 的 汽车 需要 去 医院 前面 检查 吗,
+汽车,qìchē,HSK 3,13,叔叔的汽车里放着好听的音乐。,Shūshu de qìchē lǐ fàng zhe hǎotīng de yīnyuè.,Uncle's car is playing nice music.,car,statement,叔叔 的 汽车 里 放 着 好听 的 音乐,
+汽车,qìchē,HSK 3,14,这条路上有太多的汽车。,Zhè tiáo lù shàng yǒu tài duō de qìchē.,There are too many cars on this road.,car,statement,这 条 路 上 有 太 多 的 汽车,
+汽车,qìchē,HSK 3,15,马路上的汽车开得真快。,Mǎlù shang de qìchē kāi de zhēn kuài.,The cars on the road drive really fast.,car,statement,马路 上面 de 汽车 开 得 真 快,out-of-level tokens: de

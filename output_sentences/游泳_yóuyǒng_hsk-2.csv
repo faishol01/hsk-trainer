@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+游泳,yóuyǒng,HSK 2,1,我会游泳。,Wǒ huì yóuyǒng.,I can swim.,to swim,statement,我 会 游泳,
+游泳,yóuyǒng,HSK 2,2,你喜欢游泳吗？,Nǐ xǐhuan yóuyǒng ma?,Do you like swimming?,to swim,question,你 喜欢 游泳 吗,
+游泳,yóuyǒng,HSK 2,3,他在水里游泳。,Tā zài shuǐ lǐ yóuyǒng.,He is swimming in the water.,to swim,statement,他 在 水 里 游泳,
+游泳,yóuyǒng,HSK 2,4,弟弟不会游泳。,Dìdi bú huì yóuyǒng.,Younger brother cannot swim.,to swim,negation,弟弟 不 会 游泳,
+游泳,yóuyǒng,HSK 2,5,明天下午去游泳吗？,Míngtiān xiàwǔ qù yóuyǒng ma?,Are we going swimming tomorrow afternoon?,to swim,question,明天 下午 去 游泳 吗,
+游泳,yóuyǒng,HSK 2,6,我哥哥游得很快。,Wǒ gēge yóu de hěn kuài.,My older brother swims very fast.,to swim,statement,我 哥哥 游 得 很 快,
+游泳,yóuyǒng,HSK 2,7,你在哪里游泳？,Nǐ zài nǎlǐ yóuyǒng?,Where do you swim?,to swim,question,你 在 哪里 游泳,
+游泳,yóuyǒng,HSK 2,8,鱼在水里游来游去。,Yú zài shuǐ lǐ yóu lái yóu qù.,Fish are swimming back and forth in the water.,to swim,statement,鱼 在 水 里 游 来 游 去,
+游泳,yóuyǒng,HSK 2,9,今天天气热，去游泳吧。,"Jīntiān tiānqì rè, qù yóuyǒng ba.","It's hot today, let's go swimming.",to swim,suggestion,今天 天气 热 去 游泳 吧,
+游泳,yóuyǒng,HSK 2,10,朋友在学校游泳。,Péngyou zài xuéxiào yóuyǒng.,The friend is swimming at the school.,to swim,statement,朋友 在 学校 游泳,
+游泳,yóuyǒng,HSK 2,11,你想和我一起游泳吗？,Nǐ xiǎng hé wǒ yìqǐ yóuyǒng ma?,Do you want to swim with me?,to swim,question,你 想 和 我 一起 游泳 吗,
+游泳,yóuyǒng,HSK 2,12,她们两个人在那边游泳吗？,Tāmen liǎng gè rén zài nàbiān yóuyǒng ma?,Are those two people swimming over there?,to swim,question,她们 两 个 人 在 那边 游泳 吗,
+游泳,yóuyǒng,HSK 2,13,因为太累了，所以今天不游泳。,"Yīnwèi tài lèi le, suǒyǐ jīntiān bù yóuyǒng.","Because I am too tired, I won't swim today.",to swim,negation,因为 太 累 了 所以 今天 不 游泳,
+游泳,yóuyǒng,HSK 2,14,你们想去学校游泳吗？,Nǐmen xiǎng qù xuéxiào yóuyǒng ma?,Do you want to go swimming at the school?,to swim,question,你们 想 去 学校 游泳 吗,
+游泳,yóuyǒng,HSK 2,15,夏天我们去游泳吧。,Xiàtiān wǒmen qù yóuyǒng ba.,Let's go swimming in the summer.,to swim,suggestion,夏天 我们 去 游泳 吧,out-of-level tokens: 夏天

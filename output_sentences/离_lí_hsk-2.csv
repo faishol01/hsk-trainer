@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+离,lí,HSK 2,1,我家离学校很近。,Wǒ jiā lí xuéxiào hěn jìn.,My home is very close to the school.,to be apart from,statement,我 家 离 学校 很 近,
+离,lí,HSK 2,2,医院离这儿远不远？,Yīyuàn lí zhèr yuǎn bù yuǎn?,Is the hospital far from here or not?,to be apart from,question,医院 离 这儿 远 不 远,
+离,lí,HSK 2,3,车站离超市有多远？,Chēzhàn lí chāoshì yǒu duō yuǎn?,How far is the station from the supermarket?,to be apart from,question,车站 离 超市 有 多 远,
+离,lí,HSK 2,4,饭店离机场不太远。,Fàndiàn lí jīchǎng bú tài yuǎn.,The restaurant is not too far from the airport.,to be apart from,statement,饭店 离 机场 不 太 远,
+离,lí,HSK 2,5,我的房间离老师的房间很近。,Wǒ de fángjiān lí lǎoshī de fángjiān hěn jìn.,My room is very close to the teacher's room.,to be apart from,statement,我 的 房间 离 老师 的 房间 很 近,
+离,lí,HSK 2,6,考试还有十天就要开始了。,Kǎoshì hái yǒu shí tiān jiù yào kāishǐ le.,The exam is starting in ten days.,to be apart from,statement,考试 还 有 十 天 就 要 开始 了,
+离,lí,HSK 2,7,公司离我家走路只要五分钟。,Gōngsī lí wǒ jiā zǒulù zhǐ yào wǔ fēnzhōng.,The company is only a five-minute walk from my home.,to be apart from,statement,公司 离 我 家 走路 只 要 五 分钟,
+离,lí,HSK 2,8,请不要离我太远，好吗？,"Qǐng bú yào lí wǒ tài yuǎn, hǎo ma?","Please don't stay too far away from me, okay?",to be apart from,suggestion,请 不 要 离 我 太 远 好 吗,
+离,lí,HSK 2,9,商店离医院走路只要十分钟。,Shāngdiàn lí yīyuàn zǒulù zhǐ yào shí fēnzhōng.,The store is only a ten-minute walk from the hospital.,to be apart from,statement,商店 离 医院 走路 只 要 十 分钟,
+离,lí,HSK 2,10,明天离考试还有两天时间。,Míngtiān lí kǎoshì hái yǒu liǎng tiān shíjiān.,Tomorrow there are still two days until the exam.,to be apart from,statement,明天 离 考试 还 有 两 天 时间,
+离,lí,HSK 2,11,药店离学校不远。,Yàodiàn lí xuéxiào bù yuǎn.,The pharmacy is not far from the school.,to be apart from,statement,药店 离 学校 不 远,
+离,lí,HSK 2,12,请不要离我太远。,Qǐng búyào lí wǒ tài yuǎn.,Please don't stay too far away from me.,to be apart from,suggestion,请 不要 离 我 太 远,
+离,lí,HSK 2,13,电影院离超市很近。,Diànyǐngyuàn lí chāoshì hěn jìn.,The cinema is very close to the supermarket.,to be apart from,statement,电影院 离 超市 很 近,
+离,lí,HSK 2,14,中国离美国非常远。,Zhōngguó lí Měiguó fēicháng yuǎn.,China is extremely far from America.,to be apart from,statement,中国 离 美国 非常 远,out-of-level tokens: 美国
+离,lí,HSK 2,15,请不要离开这个教室。,Qǐng búyào líkāi zhège jiàoshì.,Please do not leave this classroom.,to leave,suggestion,请 不要 离开 这个 教室,out-of-level tokens: 离开

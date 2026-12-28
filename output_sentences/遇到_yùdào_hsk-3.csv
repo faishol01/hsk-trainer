@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+遇到,yùdào,HSK 3,1,我在超市门口遇到了一位老朋友。,Wǒ zài chāoshì ménkǒu yùdào le yī wèi lǎo péngyou.,I ran into an old friend at the supermarket entrance.,to run into; to meet,statement,我 在 超市 门口 遇到 了 一 位 老 朋友,
+遇到,yùdào,HSK 3,2,你在学习汉语时遇到什么难题了吗？,Nǐ zài xuéxí hànyǔ shí yùdào shénme nántí le ma?,Did you encounter any difficult problems when studying Chinese?,to encounter,question,你 在 学习 汉语 时 遇到 什么 难题 了 吗,
+遇到,yùdào,HSK 3,3,出门旅游时可能会遇到下雨天。,Chūmén lǚyóu shí kěnéng huì yùdào xiàyǔ tiān.,"When traveling out, you might encounter rainy weather.",to encounter,statement,出门 旅游 时 可能 会 遇到 下雨 天,
+遇到,yùdào,HSK 3,4,你上次遇到他是在哪条街上？,Nǐ shàng cì yùdào tā shì zài nǎ tiáo jiē shang?,Which street were you on when you ran into him last time?,to run into,question,你 上 次 遇到 他 是 在 哪 条 街 上,
+遇到,yùdào,HSK 3,5,遇到不明白的事情要多问老师。,Yùdào bù míngbái de shìqing yào duō wèn lǎoshī.,"When you encounter things you don't understand, you should ask the teacher more.",to encounter,suggestion,遇到 不 明白 的 事情 要 多 问 老师,
+遇到,yùdào,HSK 3,6,很高兴今天能在这里遇到你。,Hěn gāoxìng jīntiān néng zài zhèlǐ yùdào nǐ.,Very glad to be able to run into you here today.,to run into; to meet,statement,很 高兴 今天 能 在 这里 遇到 你,
+遇到,yùdào,HSK 3,7,我们在路上遇到了老同学。,Wǒmen zài lùshang yùdào le lǎo tóngxué.,We ran into an old classmate on the road.,to run into; to meet,statement,我们 在 路上 遇到 了 老 同学,
+遇到,yùdào,HSK 3,8,他昨天在公园里遇到了一只猫。,Tā zuótiān zài gōngyuán lǐ yùdào le yì zhī māo.,He ran into a cat in the park yesterday.,to run into; to meet,statement,他 昨天 在 公园 里 遇到 了 一 只 猫,
+遇到,yùdào,HSK 3,9,你在书店里遇到过那位名人吗？,Nǐ zài shūdiàn lǐ yùdào guò nà wèi míngrén ma?,Have you ever run into that celebrity in the bookstore?,to run into; to meet,question,你 在 书店 里 遇到 过 那 位 名人 吗,
+遇到,yùdào,HSK 3,10,如果遇到不懂的汉字就查字典。,Rúguǒ yùdào bù dǒng de hànzì jiù chá zìdiǎn.,"If you encounter Chinese characters you don't understand, look them up in the dictionary.",to encounter,complex,如果 遇到 不 懂 的 汉字 就 查 字典,
+遇到,yùdào,HSK 3,11,我在机场外面遇到了我姐姐。,Wǒ zài jīchǎng wàimiàn yùdào le wǒ jiějie.,I ran into my older sister outside the airport.,to run into; to meet,statement,我 在 机场 外面 遇到 了 我 姐姐,
+遇到,yùdào,HSK 3,12,昨天走在路上，我突然遇到下雪了。,"Zuótiān zǒu zài lù shang, wǒ tūrán yùdào xiàxuě le.","Walking on the road yesterday, I suddenly encountered snow falling.",to encounter,statement,昨天 走 在 路 上 我 突然 遇到 下雪 了,out-of-level tokens: 下雪
+遇到,yùdào,HSK 3,13,如果你遇到困难，请一定要告诉我。,"Rúguǒ nǐ yùdào kùnnan, qǐng yīdìng yào gàosù wǒ.","If you encounter difficulties, please be sure to tell me.",to encounter,complex,如果 你 遇到 困难 请 一定 要 告诉 我,out-of-level tokens: 困难
+遇到,yùdào,HSK 3,14,他今天上班的路上遇到堵车了。,Tā jīntiān shàngbān de lù shang yùdào dǔchē le.,He encountered a traffic jam on his way to work today.,to run into; to encounter,statement,他 今天 上班 的 路 上 遇到 堵车 了,out-of-level tokens: 堵车
+遇到,yùdào,HSK 3,15,我在图书馆没有遇到李老师。,Wǒ zài túshūguǎn méiyǒu yùdào Lǐ lǎoshī.,I didn't run into Teacher Li at the library.,to meet; to run into,negation,我 在 图书馆 没有 遇到 李 老师,out-of-level tokens: 李

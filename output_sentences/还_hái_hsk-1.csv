@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+还,hái,HSK 1,1,弟弟还在学校学习。,Dìdi hái zài xuéxiào xuéxí.,Younger brother is still studying at school.,still,statement,弟弟 还 在 学校 学习,
+还,hái,HSK 1,2,妈妈现在还忙吗？,Māma xiànzài hái máng ma?,Is Mom still busy now?,still,question,妈妈 现在 还 忙 吗,
+还,hái,HSK 1,3,天气冷，你还去吗？,"Tiānqì lěng, nǐ hái qù ma?","The weather is cold, are you still going?",still,question,天气 冷 你 还 去 吗,
+还,hái,HSK 1,4,我不喝茶，还想喝水。,"Wǒ bù hē chá, hái xiǎng hē shuǐ.","I don't drink tea, and I also want to drink water.",also; in addition,statement,我 不 喝 茶 还 想 喝 水,
+还,hái,HSK 1,5,这件衣服很大，还很便宜。,"Zhè jiàn yīfu hěn dà, hái hěn piányi.","This piece of clothing is big, and also very cheap.",also; in addition,statement,这 件 衣服 很 大 还 很 便宜,
+还,hái,HSK 1,6,他会说汉语，还会写汉字。,"Tā huì shuō Hànyǔ, hái huì xiě Hànzì.","He can speak Chinese, and can also write Chinese characters.",also; in addition,statement,他 会 说 汉语 还 会 写 汉字,
+还,hái,HSK 1,7,你明天还要去学校吗？,Nǐ míngtiān hái yào qù xuéxiào ma?,Do you still need to go to school tomorrow?,still,question,你 明天 还 要 去 学校 吗,
+还,hái,HSK 1,8,医生今天还要去医院工作。,Yīshēng jīntiān hái yào qù yīyuàn gōngzuò.,The doctor still has to go to the hospital to work today.,still,statement,医生 今天 还 要 去 医院 工作,
+还,hái,HSK 1,9,哥哥在看书，我也在看。,"Gēge zài kàn shū, wǒ yě zài kàn.","Older brother is reading a book, and I am reading too.",also; in addition,statement,哥哥 在 看 书 我 也 在 看,
+还,hái,HSK 1,10,这个苹果很好，还很便宜。,"Zhège píngguǒ hěn hǎo, hái hěn piányi.","This apple is very good, and it is also very cheap.",also; in addition,statement,这个 苹果 很 好 还 很 便宜,
+还,hái,HSK 1,11,老师在学校里，学生还在吗？,"Lǎoshī zài xuéxiào lǐ, xuésheng hái zài ma?","The teacher is at school, are the students still there?",still,question,老师 在 学校 里 学生 还 在 吗,
+还,hái,HSK 1,12,爸爸现在还在公司工作吗？,Bàba xiànzài hái zài gōngsī gōngzuò ma?,Is Dad still working at the company now?,still,question,爸爸 现在 还 在 公司 工作 吗,
+还,hái,HSK 1,13,我还有一个苹果。,Wǒ hái yǒu yí gè píngguǒ.,I still have one more apple.,still,statement,我 还 有 一个 苹果,out-of-level tokens: 一个
+还,hái,HSK 1,14,桌子上有书，还有一个杯子。,"Zhuōzi shàng yǒu shū, hái yǒu yí gè bēizi.","There are books on the table, and there is also a cup.",also; in addition,statement,桌子 上 有 书 还 有 一个 杯子,out-of-level tokens: 一个
+还,hái,HSK 1,15,买了一个苹果，还要什么？,"Mǎi le yí gè píngguǒ, hái yào shénme?","Bought an apple, what else do you want?",yet; in addition,question,买 了 一个 苹果 还 要 什么,out-of-level tokens: 一个

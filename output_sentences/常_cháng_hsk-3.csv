@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+常,cháng,HSK 3,1,我常去那家书店买书。,Wǒ cháng qù nà jiā shūdiàn mǎi shū.,I often go to that bookstore to buy books.,often,statement,我 常 去 那 家 书店 买 书,
+常,cháng,HSK 3,2,他常和朋友一起打篮球。,Tā cháng hé péngyǒu yìqǐ dǎ lánqiú.,He often plays basketball with friends.,often,statement,他 常 和 朋友 一起 打 篮球,
+常,cháng,HSK 3,3,这里的天气常下雨。,Zhèlǐ de tiānqì cháng xiàyǔ.,The weather here frequently rains.,frequently,statement,这里 的 天气 常 下雨,
+常,cháng,HSK 3,4,妈妈常做很好吃的菜。,Māma cháng zuò hěn hǎochī de cài.,Mom often cooks delicious dishes.,often,statement,妈妈 常 做 很 好吃 的 菜,
+常,cháng,HSK 3,5,老师常告诉我们要努力。,Lǎoshī cháng gàosù wǒmen yào nǔlì.,Teachers often tell us to work hard.,often,statement,老师 常 告诉 我们 要 努力,
+常,cháng,HSK 3,6,你常在网上买东西吗？,Nǐ cháng zài wǎngshàng mǎi dōngxī ma?,Do you often buy things online?,often,question,你 常 在 网上 买 东西 吗,
+常,cháng,HSK 3,7,妹妹常穿白色的裙子。,Mèimei cháng chuān báisè de qúnzi.,Younger sister frequently wears white skirts.,frequently,statement,妹妹 常 穿 白色 的 裙子,
+常,cháng,HSK 3,8,我们不常吃冰激凌。,Wǒmen bù cháng chī bīngjīlíng.,We do not often eat ice cream.,often,negation,我们 不 常 吃 冰激凌,
+常,cháng,HSK 3,9,哥哥常在下午踢足球。,Gēge cháng zài xiàwǔ tī zúqiú.,Older brother often plays football in the afternoon.,often,statement,哥哥 常 在 下午 踢 足球,
+常,cháng,HSK 3,10,这条街常有很多人。,Zhè tiáo jiē cháng yǒu hěn duō rén.,This street frequently has many people.,frequently,statement,这 条 街 常 有 很 多 人,
+常,cháng,HSK 3,11,你常听什么音乐？,Nǐ cháng tīng shénme yīnyuè?,What music do you often listen to?,often,question,你 常 听 什么 音乐,
+常,cháng,HSK 3,12,医生常说多喝水身体好。,Yīshēng cháng shuō duō hē shuǐ shēntǐ hǎo.,Doctors often say drinking more water is good for health.,often,statement,医生 常 说 多 喝 水 身体 好,
+常,cháng,HSK 3,13,那家饭店常有新鲜的鱼。,Nà jiā fàndiàn cháng yǒu xīnxiān de yú.,That restaurant frequently has fresh fish.,frequently,statement,那 家 饭店 常 有 新鲜 的 鱼,
+常,cháng,HSK 3,14,你们常在哪个公园跑步？,Nǐmen cháng zài nǎge gōngyuán pǎobù?,Which park do you often run in?,often,question,你们 常 在 哪个 公园 跑步,
+常,cháng,HSK 3,15,小狗常在草地上跑。,Xiǎogǒu cháng zài cǎodì shàng pǎo.,The puppy often runs on the lawn.,often,statement,小狗 常 在 草地 上 跑,out-of-level tokens: 小狗

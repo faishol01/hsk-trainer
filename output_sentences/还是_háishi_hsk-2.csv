@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+还是,háishi,HSK 2,1,外面雨很大，你还是别出去了。,"Wàimiàn yǔ hěn dà, nǐ háishi bié chūqu le.","It's raining heavily outside, you'd still better not go out.",still,suggestion,外面 雨 很 大 你 还是 别 出去 了,
+还是,háishi,HSK 2,2,虽然很累，他还是在看书。,"Suīrán hěn lèi, tā háishi zài kàn shū.","Although he is tired, he is still reading books.",still,complex,虽然 很 累 他 还是 在 看 书,
+还是,háishi,HSK 2,3,大家都走了，他还是在学校。,"Dàjiā dōu zǒu le, tā háishi zài xuéxiào.","Everyone has left, but he is still at school.",still,statement,大家 都 走 了 他 还是 在 学校,
+还是,háishi,HSK 2,4,时间不早了，你还是快睡吧。,"Shíjiān bù zǎo le, nǐ háishi kuài shuì ba.","It's getting late, you'd still better go to sleep quickly.",had better,suggestion,时间 不 早 了 你 还是 快 睡 吧,
+还是,háishi,HSK 2,5,今天天气不好，你还是坐地铁吧。,"Jīntiān tiānqì bù hǎo, nǐ háishi zuò dìtiě ba.","Today's weather is bad, you'd still better take the subway.",had better,suggestion,今天 天气 不 好 你 还是 坐 地铁 吧,
+还是,háishi,HSK 2,6,这件衣服太贵，我还是不买了。,"Zhè jiàn yīfu tài guì, wǒ háishi bù mǎi le.","This piece of clothing is too expensive, I'd still better not buy it.",had better,negation,这 件 衣服 太 贵 我 还是 不 买 了,
+还是,háishi,HSK 2,7,生病了就要吃药，你还是吃吧。,"Shēngbìng le jiù yào chī yào, nǐ háishi chī ba.","When you are sick you need to take medicine, you'd still better take it.",had better,suggestion,生病 了 就 要 吃 药 你 还是 吃 吧,
+还是,háishi,HSK 2,8,大家都在休息，他还是在工作。,"Dàjiā dōu zài xiūxi, tā háishi zài gōngzuò.","Everyone is resting, but he is still working.",still,statement,大家 都 在 休息 他 还是 在 工作,
+还是,háishi,HSK 2,9,这件事情，他还是不知道。,"Zhè jiàn shìqing, tā háishi bù zhīdào.","About this matter, he still doesn't know.",still,negation,这 件 事情 他 还是 不 知道,
+还是,háishi,HSK 2,10,时间这么晚了，你怎么还是不睡觉？,"Shíjiān zhème wǎn le, nǐ zěnme háishi bù shuìjiào?","It is so late, why are you still not sleeping?",still,question,时间 这么 晚 了 你 怎么 还是 不 睡觉,
+还是,háishi,HSK 2,11,这件衣服太贵了，我还是别买了吧。,"Zhè jiàn yīfu tài guì le, wǒ háishi bié mǎi le ba.","This piece of clothing is too expensive, I had better not buy it.",had better,suggestion,这 件 衣服 太 贵 了 我 还是 别 买 了 吧,
+还是,háishi,HSK 2,12,这个问题很难，他还是不懂。,"Zhège wèntí hěn nán, tā háishi bù dǒng.","This question is very difficult, he still doesn't understand.",still,statement,这个 问题 很 难 他 还是 不 懂,out-of-level tokens: 难
+还是,háishi,HSK 2,13,学汉语很难，但他还是想学。,"Xué hànyǔ hěn nán, dàn tā háishi xiǎng xué.","Learning Chinese is very hard, but he still wants to learn.",still,complex,学 汉语 很 难 但 他 还是 想 学,out-of-level tokens: 难
+还是,háishi,HSK 2,14,找了很久，他还是没找到手机。,"Zhǎo le hěn jiǔ, tā háishi méi zhǎodào shǒujī.","After looking for a long time, he still didn't find his phone.",still,statement,找 了 很 久 他 还是 没 找到 手机,"out-of-level tokens: 久, 找到"
+还是,háishi,HSK 2,15,工作很忙，他每天还是去运动。,"Gōngzuò hěn máng, tā měitiān háishi qù yùndòng.","Work is busy, but every day he still goes to exercise.",still,statement,工作 很 忙 他 每天 还是 去 运动,out-of-level tokens: 每天

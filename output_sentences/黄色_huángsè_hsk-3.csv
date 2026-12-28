@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+黄色,huángsè,HSK 3,1,桌子上放着一本黄色的书。,Zhuōzi shàng fàngzhe yì běn huángsè de shū.,There is a yellow book placed on the table.,yellow,statement,桌子 上 放 着 一 本 黄色 的 书,
+黄色,huángsè,HSK 3,2,妹妹今天穿了一条黄色的裙子。,Mèimei jīntiān chuān le yì tiáo huángsè de qúnzi.,Younger sister is wearing a yellow skirt today.,yellow,statement,妹妹 今天 穿 了 一 条 黄色 的 裙子,
+黄色,huángsè,HSK 3,3,你喜欢红色还是黄色？,Nǐ xǐhuan hóngsè háishi huángsè?,Do you like red or yellow?,yellow,question,你 喜欢 红色 还是 黄色,
+黄色,huángsè,HSK 3,4,那个黄色的书包是谁的？,Nàge huángsè de shūbāo shì shéi de?,Whose yellow schoolbag is that?,yellow,question,那个 黄色 的 书包 是 谁 的,
+黄色,huángsè,HSK 3,5,桌子上的那个苹果是黄色的。,Zhuōzi shàng de nàge píngguǒ shì huángsè de.,That apple on the table is yellow.,yellow,statement,桌子 上 的 那个 苹果 是 黄色 的,
+黄色,huángsè,HSK 3,6,妈妈买了一辆黄色的自行车。,Māma mǎi le yí liàng huángsè de zìxíngchē.,Mom bought a yellow bicycle.,yellow,statement,妈妈 买 了 一 辆 黄色 的 自行车,
+黄色,huángsè,HSK 3,7,请帮我找一张黄色的纸。,Qǐng bāng wǒ zhǎo yì zhāng huángsè de zhǐ.,Please help me find a piece of yellow paper.,yellow,suggestion,请 帮 我 找 一 张 黄色 的 纸,
+黄色,huángsè,HSK 3,8,这只黄色的猫咪非常可爱。,Zhè zhī huángsè de māomī fēicháng kě'ài.,This yellow cat is extremely cute.,yellow,statement,这 只 黄色 的 猫 非常 可爱,
+黄色,huángsè,HSK 3,9,请把那张黄色的纸拿给我。,Qǐng bǎ nà zhāng huángsè de zhǐ ná gěi wǒ.,Please hand me that piece of yellow paper.,yellow,suggestion,请 把 那 张 黄色 的 纸 拿 给 我,
+黄色,huángsè,HSK 3,10,公园里的花有红色和黄色的。,Gōngyuán lǐ de huā yǒu hóngsè hé huángsè de.,The flowers in the park are red and yellow.,yellow,statement,公园 里 的 花 有 红色 和 黄色 的,
+黄色,huángsè,HSK 3,11,桌子上放着一本黄色的笔记本。,Zhuōzi shàng fàngzhe yì běn huángsè de bǐjìběn.,A yellow notebook is placed on the desk.,yellow,statement,桌子 上 放 着 一 本 黄色 的 笔记本,
+黄色,huángsè,HSK 3,12,妹妹今天穿了一条漂亮的黄色裙子。,Mèimei jīntiān chuān le yì tiáo piàoliang de huángsè qúnzi.,Younger sister is wearing a pretty yellow dress today.,yellow,statement,妹妹 今天 穿 了 一 条 漂亮 的 黄色 裙子,
+黄色,huángsè,HSK 3,13,公园里的花有红色的，也有黄色的。,"Gōngyuán lǐ de huā yǒu hóngsè de, yě yǒu huángsè de.",The flowers in the park have red ones and also yellow ones.,yellow,statement,公园 里 的 花 有 红色 的 也 有 黄色 的,
+黄色,huángsè,HSK 3,14,请帮我拿一张黄色的纸过来。,Qǐng bāng wǒ ná yì zhāng huángsè de zhǐ guòlái.,Please help me bring over a piece of yellow paper.,yellow,suggestion,请 帮 我 拿 一 张 黄色 的 纸 过来,
+黄色,huángsè,HSK 3,15,秋天到了，树叶都变成黄色了。,"Qiūtiān dào le, shùyè dōu biànchéng huángsè le.","Autumn has arrived, and the tree leaves have all turned yellow.",yellow,statement,秋天 到 了 树叶 都 变成 黄色 了,out-of-level tokens: 树叶

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+也,yě,HSK 1,1,我也喜欢喝茶。,Wǒ yě xǐhuān hē chá.,I also like to drink tea.,also,statement,我 也 喜欢 喝 茶,
+也,yě,HSK 1,2,他是个学生，我也是。,"Tā shì gè xuésheng, wǒ yě shì.","He is a student, and I am too.",too,statement,他 是 个 学生 我 也 是,
+也,yě,HSK 1,3,妈妈去看电影，我也去。,"Māma qù kàn diànyǐng, wǒ yě qù.","Mom is going to see a movie, and I am going too.",also,statement,妈妈 去 看 电影 我 也 去,
+也,yě,HSK 1,4,哥哥在学校，弟弟也在。,"Gēge zài xuéxiào, dìdi yě zài.","Older brother is at school, and younger brother is there too.",also,statement,哥哥 在 学校 弟弟 也 在,
+也,yě,HSK 1,5,今天天气很好，明天也很好。,"Jīntiān tiānqì hěn hǎo, míngtiān yě hěn hǎo.","Today's weather is very good, and tomorrow's will be too.",also,statement,今天 天气 很 好 明天 也 很 好,
+也,yě,HSK 1,6,你会做饭，我也回做。,"Nǐ huì zuòfàn, wǒ yě huì zuò.","You can cook, and I can cook too.",too,statement,你 会 做饭 我 也 会 做,
+也,yě,HSK 1,7,这件衣服很漂亮，也很便宜。,"Zhè jiàn yīfu hěn piàoliang, yě hěn piányi.","This piece of clothing is very pretty, and it's also very cheap.",also,statement,这 件 衣服 很 漂亮 也 很 便宜,
+也,yě,HSK 1,8,爸爸买了一本书，我也买了一本。,"Bàba mǎi le yì běn shū, wǒ yě mǎi le yì běn.","Dad bought a book, and I bought one too.",too,statement,爸爸 买 了 一 本 书 我 也 买 了 一 本,
+也,yě,HSK 1,9,我认识他，我的朋友也认识他。,"Wǒ rènshi tā, wǒ de péngyou yě rènshi tā.","I know him, and my friend knows him too.",also,statement,我 认识 他 我 的 朋友 也 认识 他,
+也,yě,HSK 1,10,今天下午我不去，明天也不去。,"Jīntiān xiàwǔ wǒ bú qù, míngtiān yě bú qù.","I am not going this afternoon, and I am not going tomorrow either.",also,negation,今天 下午 我 不 去 明天 也 不 去,
+也,yě,HSK 1,11,我爸爸喜欢喝茶，妈妈也喜欢。,"Wǒ bàba xǐhuān hē chá, māmā yě xǐhuān.","My dad likes drinking tea, and mom likes it too.",also,statement,我 爸爸 喜欢 喝 茶 妈妈 也 喜欢,
+也,yě,HSK 1,12,这个苹果很好吃，那个也很好吃。,"Zhège píngguǒ hěn hǎochī, nàge yě hěn hǎochī.","This apple is delicious, and that one is delicious too.",also,statement,这个 苹果 很 好吃 那个 也 很 好吃,
+也,yě,HSK 1,13,弟弟今天去学校，妹妹也要去。,"Dìdi jīntiān qù xuéxiào, mèimei yě yào qù.","Younger brother is going to school today, and younger sister wants to go too.",also,statement,弟弟 今天 去 学校 妹妹 也 要 去,
+也,yě,HSK 1,14,那家饭店的菜很好吃，也很贵。,"Nà jiā fàndiàn de cài hěn hǎochī, yě hěn guì.","That restaurant's dishes are very delicious, and also very expensive.",also,statement,那 家 饭店 的 菜 很 好吃 也 很 贵,
+也,yě,HSK 1,15,这个苹果很大，也很甜。,"Zhège píngguǒ hěn dà, yě hěn tián.","This apple is very big, and it is also very sweet.",also,statement,这 个 苹果 很 大 也 很 甜,out-of-level tokens: 甜

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+换,huàn,HSK 3,1,我想去商店换一件新衣服。,Wǒ xiǎng qù shāngdiàn huàn yí jiàn xīn yīfu.,I want to go to the store to exchange for a new piece of clothing.,to exchange,statement,我 想 去 商店 换 一 件 新 衣服,
+换,huàn,HSK 3,2,我们在前面的路口换车吧。,Wǒmen zài qiánmian de lùkǒu huàn chē ba.,Let's transfer buses at the intersection ahead.,to change,suggestion,我们 在 前面 的 路口 换 车 吧,
+换,huàn,HSK 3,3,外面的天气太热，我们换个地方吧。,"Wàimian de tiānqì tài rè, wǒmen huàn gè dìfang ba.","The weather outside is too hot, let's change to another place.",to change,suggestion,外面 的 天气 太 热 我们 换 个 地方 吧,
+换,huàn,HSK 3,4,房间里的灯坏了，需要换新的。,"Fángjiān lǐ de dēng huài le, xūyào huàn xīn de.","The light in the room is broken, it needs to be replaced with a new one.",to change,statement,房间 里 的 灯 坏 了 需要 换 新 的,
+换,huàn,HSK 3,5,如果你觉得冷，可以换一件大衣。,"Rúguǒ nǐ juéde lěng, kěyǐ huàn yí jiàn dàyī.","If you feel cold, you can change into a heavy coat.",to change,suggestion,如果 你 觉得 冷 可以 换 一 件 大衣,
+换,huàn,HSK 3,6,我们过几天要换一个新的办公室。,Wǒmen guò jǐ tiān yào huàn yí gè xīn de bàngōngshì.,We will move to a new office in a few days.,to change,statement,我们 过 几 天 要 换 一 个 新 的 办公室,
+换,huàn,HSK 3,7,我们在前面路口换乘地铁吧。,Wǒmen zài qiánmiàn lùkǒu huànchéng dìtiě ba.,Let's transfer to the subway at the intersection ahead.,to change,suggestion,我们 在 前面 路口 换 地铁 吧,
+换,huàn,HSK 3,8,这块手表太旧了，我想换块新的。,"Zhè kuài shǒubiǎo tài jiù le, wǒ xiǎng huàn kuài xīn de.","This watch is too old, I want to exchange it for a new one.",to exchange,statement,这 块 手表 太 旧 了 我 想 换 块 新 的,
+换,huàn,HSK 3,9,老师说下星期我们要换教室上课。,Lǎoshī shuō xià xīngqī wǒmen yào huàn jiàoshì shàngkè.,The teacher said next week we will change classrooms for class.,to change,statement,老师 说 下 星期 我们 要 换 教室 上课,
+换,huàn,HSK 3,10,外面风太大，我们换一个地方玩。,"Wàimiàn fēng tài dà, wǒmen huàn yí gè dìfāng wán.","It's too windy outside, let's change to another place to play.",to change,suggestion,外面 风 太 大 我们 换 一 个 地方 玩,
+换,huàn,HSK 3,11,坐久了真累，我们换着开车吧。,"Zuò jiǔ le zhēn lèi, wǒmen huàn zhe kāichē ba.","Sitting for a long time is really tiring, let's take turns driving.",to change,suggestion,坐 久 了 真 累 我们 换 着 开车 吧,
+换,huàn,HSK 3,12,前面的路口人太多了，我们换一条路走吧。,"Qiánmiàn de lùkǒu rén tài duō le, wǒmen huàn yì tiáo lù zǒu ba.",There are too many people at the intersection ahead; let's change and take another road.,to change,suggestion,前面 的 路口 人 太 多 了 我们 换 一 条 路 走 吧,
+换,huàn,HSK 3,13,这块手表太旧了，我想换一块好看的。,"Zhè kuài shǒubiǎo tài jiù le, wǒ xiǎng huàn yí kuài hǎokàn de.",This watch is too old; I want to exchange it for a nice-looking one.,to exchange,statement,这 块 手表 太 旧 了 我 想 换 一 块 好看 的,
+换,huàn,HSK 3,14,这双鞋有点儿小，我想换一双。,"Zhè shuāng xié yǒudiǎnr xiǎo, wǒ xiǎng huàn yì shuāng.","This pair of shoes is a bit small, I want to change for another pair.",to change,statement,这 双 鞋 有点儿 小 我 想 换 一 双,
+换,huàn,HSK 3,15,坐地铁比坐公交车换乘更方便。,Zuò dìtiě bǐ zuò gōngjiāochē huànchéng gèng fāngbiàn.,Taking the subway is more convenient than transferring on the bus.,to change,statement,坐 地铁 比 坐 公交车 换乘 更 方便,out-of-level tokens: 换乘

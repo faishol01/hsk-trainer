@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+上网,shàngwǎng,HSK 2,1,我喜欢在网上看电影。,Wǒ xǐhuan zài wǎngshàng kàn diànyǐng.,I like to watch movies on the internet.,to go online,statement,我 喜欢 在 网上 看 电影,
+上网,shàngwǎng,HSK 2,2,我们去房间上网吧。,Wǒmen qù fángjiān shàngwǎng ba.,Let's go to the room to surf the internet.,to surf the internet,suggestion,我们 去 房间 上网 吧,
+上网,shàngwǎng,HSK 2,3,这家店可以在网上买吗？,Zhè jiā diàn kěyǐ zài wǎngshàng mǎi ma?,Can this store's items be bought online?,to go online,question,这 家 店 可以 在 网上 买 吗,
+上网,shàngwǎng,HSK 2,4,姐姐在网上学习中文。,Jiějie zài wǎngshàng xuéxí zhōngwén.,Older sister studies Chinese online.,to go online,statement,姐姐 在 网上 学习 中文,
+上网,shàngwǎng,HSK 2,5,你在学校怎么上网？,Nǐ zài xuéxiào zěnme shàngwǎng?,How do you access the internet at school?,to go online,question,你 在 学校 怎么 上网,
+上网,shàngwǎng,HSK 2,6,爸爸今天不上班，在家上网。,"Bàba jīntiān bú shàngbān, zài jiā shàngwǎng.",Dad is not going to work today; he is surfing the net at home.,to surf the internet,statement,爸爸 今天 不 上班 在 家 上网,
+上网,shàngwǎng,HSK 2,7,弟弟不高兴，因为不能上网。,"Dìdi bù gāoxìng, yīnwèi bù néng shàngwǎng.",Younger brother is unhappy because he cannot go online.,to go online,statement,弟弟 不 高兴 因为 不 能 上网,
+上网,shàngwǎng,HSK 2,8,我在大学里经常上网学习。,Wǒ zài dàxué lǐ jīngcháng shàngwǎng xuéxí.,I often surf the internet to study at university.,to surf the internet,statement,我 在 大学 里 经常 上网 学习,
+上网,shàngwǎng,HSK 2,9,我喜欢在晚上上网看电影。,Wǒ xǐhuan zài wǎnshang shàngwǎng kàn diànyǐng.,I like to surf the internet to watch movies in the evening.,to surf the internet,statement,我 喜欢 在 晚上 上网 看 电影,
+上网,shàngwǎng,HSK 2,10,你今天怎么不高兴上网了？,Nǐ jīntiān zěnme bù gāoxìng shàngwǎng le?,Why are you not happy to go online today?,to go online,question,你 今天 怎么 不 高兴 上网 了,
+上网,shàngwǎng,HSK 2,11,弟弟在房间里上网买衣服。,Dìdi zài fángjiān lǐ shàngwǎng mǎi yīfu.,Younger brother is online in the room buying clothes.,to surf the internet,statement,弟弟 在 房间 里 上网 买 衣服,
+上网,shàngwǎng,HSK 2,12,她生病了所以不能上网。,Tā shēngbìng le suǒyǐ bù néng shàngwǎng.,She is sick so she cannot go online.,to go online,complex,她 生病 了 所以 不 能 上网,
+上网,shàngwǎng,HSK 2,13,爸爸下班回家后喜欢上网。,Bàba xiàbān huí jiā hòu xǐhuan shàngwǎng.,Father likes to surf the internet after coming home from work.,to surf the internet,statement,爸爸 下班 回 家 后 喜欢 上网,
+上网,shàngwǎng,HSK 2,14,弟弟每天晚上都要上网。,Dìdi měitiān wǎnshang dōu yào shàngwǎng.,Younger brother surfs the internet every evening.,to surf the internet,statement,弟弟 每天 晚上 都 要 上网,out-of-level tokens: 每天
+上网,shàngwǎng,HSK 2,15,你在哪个网站上网？,Nǐ zài nǎge wǎngzhàn shàngwǎng?,Which website do you surf on?,to go online,question,你 在 哪个 网站 上网,out-of-level tokens: 网站

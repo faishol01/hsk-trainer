@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+书店,shūdiàn,HSK 1,1,我在书店买书。,Wǒ zài shūdiàn mǎi shū.,I buy books at the bookstore.,bookstore,statement,我 在 书店 买 书,
+书店,shūdiàn,HSK 1,2,今天下午我去书店。,Jīntiān xiàwǔ wǒ qù shūdiàn.,I am going to the bookstore this afternoon.,bookstore,statement,今天 下午 我 去 书店,
+书店,shūdiàn,HSK 1,3,那个书店很大。,Nà gè shūdiàn hěn dà.,That bookstore is very big.,bookstore,statement,那 个 书店 很 大,
+书店,shūdiàn,HSK 1,4,妈妈在书店看书。,Māma zài shūdiàn kàn shū.,Mom is reading at the bookstore.,bookstore,statement,妈妈 在 书店 看 书,
+书店,shūdiàn,HSK 1,5,你想去哪个书店？,Nǐ xiǎng qù nǎ gè shūdiàn?,Which bookstore do you want to go to?,bookstore,question,你 想 去 哪 个 书店,
+书店,shūdiàn,HSK 1,6,我们去书店买汉语书。,Wǒmen qù shūdiàn mǎi hànyǔ shū.,Let's go to the bookstore to buy Chinese books.,bookstore,suggestion,我们 去 书店 买 汉语 书,
+书店,shūdiàn,HSK 1,7,这家书店的书很便宜。,Zhè jiā shūdiàn de shū hěn piányi.,The books in this bookstore are very cheap.,bookstore,statement,这 家 书店 的 书 很 便宜,
+书店,shūdiàn,HSK 1,8,爸爸不在书店里。,Bàba bú zài shūdiàn lǐ.,Dad is not inside the bookstore.,bookstore,negation,爸爸 不 在 书店 里,
+书店,shūdiàn,HSK 1,9,明天你去书店吗？,Míngtiān nǐ qù shūdiàn ma?,Are you going to the bookstore tomorrow?,bookstore,question,明天 你 去 书店 吗,
+书店,shūdiàn,HSK 1,10,那个书店有中文书。,Nàge shūdiàn yǒu zhōngwén shū.,That bookstore has Chinese books.,bookstore,statement,那个 书店 有 中文 书,
+书店,shūdiàn,HSK 1,11,你什么时候去书店？,Nǐ shénme shíhou qù shūdiàn?,When are you going to the bookstore?,bookstore,question,你 什么 时候 去 书店,
+书店,shūdiàn,HSK 1,12,我和朋友去书店。,Wǒ hé péngyou qù shūdiàn.,My friend and I go to the bookstore.,bookstore,statement,我 和 朋友 去 书店,
+书店,shūdiàn,HSK 1,13,你去哪个书店买书？,Nǐ qù nǎge shūdiàn mǎi shū?,Which bookstore are you going to to buy books?,bookstore,question,你 去 哪个 书店 买 书,
+书店,shūdiàn,HSK 1,14,前面有一个书店。,Qiánmiàn yǒu yí gè shūdiàn.,There is a bookstore ahead.,bookstore,statement,前面 有 一个 书店,"out-of-level tokens: 前面, 一个"
+书店,shūdiàn,HSK 1,15,学校里面有书店吗？,Xuéxiào lǐmiàn yǒu shūdiàn ma?,Is there a bookstore inside the school?,bookstore,question,学校 里面 有 书店 吗,out-of-level tokens: 里面

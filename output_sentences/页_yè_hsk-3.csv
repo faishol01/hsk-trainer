@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+页,yè,HSK 3,1,这本书一共有两百页。,Zhè běn shū yí gòng yǒu liǎng bǎi yè.,This book has a total of two hundred pages.,page,statement,这 本 书 一共 有 两 百 页,
+页,yè,HSK 3,2,请在最后一页写上你的名字。,Qǐng zài zuì hòu yí yè xiě shàng nǐ de míngzi.,Please write your name on the last page.,page,suggestion,请 在 最 后 一 页 写 上 你 的 名字,
+页,yè,HSK 3,3,我今天必须看完这五十页书。,Wǒ jīntiān bìxū kàn wán zhè wǔshí yè shū.,I must finish reading these fifty pages of books today.,page,statement,我 今天 必须 看 完 这 五十 页 书,
+页,yè,HSK 3,4,字典的每一页都有很多字。,Zìdiǎn de měi yí yè dōu yǒu hěn duō zì.,Every page of the dictionary has many characters.,page,statement,字典 的 每 一 页 都 有 很 多 字,
+页,yè,HSK 3,5,请大家找一下第十页的练习。,Qǐng dàjiā zhǎo yí xià dì shí yè de liànxí.,"Everyone, please find the exercises on page ten.",page,suggestion,请 大家 找 一下 第 十 页 的 练习,
+页,yè,HSK 3,6,这个故事只有三页。,Zhège gùshi zhǐ yǒu sān yè.,This story is only three pages long.,page,statement,这个 故事 只 有 三 页,
+页,yè,HSK 3,7,他看了前面两页纸。,Tā kàn le qiánmiàn liǎng yè zhǐ.,He read the first two pages of paper.,page,statement,他 看 了 前面 两 页 纸,
+页,yè,HSK 3,8,老师让我读这一页。,Lǎoshī ràng wǒ dú zhè yí yè.,The teacher asked me to read this page.,page,statement,老师 让 我 读 这 一 页,
+页,yè,HSK 3,9,请看笔记的第二页。,Qǐng kàn bǐjì de dì èr yè.,Please look at the second page of the notes.,page,suggestion,请 看 笔记 的 第 二 页,
+页,yè,HSK 3,10,请你帮我看一下这一页。,Qǐng nǐ bāng wǒ kàn yí xià zhè yí yè.,Please help me look at this page.,page,suggestion,请 你 帮 我 看 一下 这 一 页,
+页,yè,HSK 3,11,这一页的字太小了。,Zhè yí yè de zì tài xiǎo le.,The characters on this page are too small.,page,statement,这 一 页 的 字 太 小 了,
+页,yè,HSK 3,12,老师要我们读第五页。,Lǎoshī yào wǒmen dú dì wǔ yè.,The teacher wants us to read page five.,page,statement,老师 要 我们 读 第 五 页,
+页,yè,HSK 3,13,你找到了第七页吗？,Nǐ zhǎo dào le dì qī yè ma?,Did you find page seven?,page,question,你 找 到 了 第 七 页 吗,
+页,yè,HSK 3,14,请大家翻到书的第五页。,Qǐng dàjiā fān dào shū de dì wǔ yè.,"Everyone, please turn to page five of the book.",page,suggestion,请 大家 翻 到 书 的 第 五 页,out-of-level tokens: 翻
+页,yè,HSK 3,15,老师让我读这一页的内容。,Lǎoshī ràng wǒ dú zhè yí yè de nèiróng.,The teacher asked me to read the content on this page.,page,statement,老师 让 我 读 这 一 页 的 内容,out-of-level tokens: 内容

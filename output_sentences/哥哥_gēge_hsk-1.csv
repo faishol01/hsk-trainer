@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+哥哥,gēge,HSK 1,1,哥哥今天去学校了。,gēge jīntiān qù xuéxiào le.,Older brother went to school today.,older brother,statement,哥哥 今天 去 学校 了,
+哥哥,gēge,HSK 1,2,那是我的哥哥。,nà shì wǒ de gēge.,That is my older brother.,older brother,statement,那 是 我 的 哥哥,
+哥哥,gēge,HSK 1,3,哥哥喜欢喝茶。,gēge xǐhuan hē chá.,Older brother likes drinking tea.,older brother,statement,哥哥 喜欢 喝 茶,
+哥哥,gēge,HSK 1,4,哥哥的手机很漂亮。,gēge de shǒujī hěn piàoliang.,Older brother's mobile phone is very pretty.,older brother,statement,哥哥 的 手机 很 漂亮,
+哥哥,gēge,HSK 1,5,你的哥哥在哪儿工作？,nǐ de gēge zài nǎr gōngzuò?,Where does your older brother work?,older brother,question,你 的 哥哥 在 哪儿 工作,
+哥哥,gēge,HSK 1,6,哥哥是个大学生。,gēge shì gè dàxuéshēng.,Older brother is a university student.,older brother,statement,哥哥 是 个 大学生,
+哥哥,gēge,HSK 1,7,哥哥不在家。,gēge bú zài jiā.,Older brother is not at home.,older brother,negation,哥哥 不 在 家,
+哥哥,gēge,HSK 1,8,哥哥会做中国菜。,gēge huì zuò zhōngguó cài.,Older brother can cook Chinese dishes.,older brother,statement,哥哥 会 做 中国 菜,
+哥哥,gēge,HSK 1,9,这是我哥哥的电脑。,zhè shì wǒ gēge de diànnǎo.,This is my older brother's computer.,older brother,statement,这 是 我 哥哥 的 电脑,
+哥哥,gēge,HSK 1,10,哥哥昨天生病了。,gēge zuótiān shēngbìng le.,Older brother fell ill yesterday.,older brother,statement,哥哥 昨天 生病 了,
+哥哥,gēge,HSK 1,11,哥哥很高兴去超市。,gēge hěn gāoxìng qù chāoshì.,Older brother is very glad to go to the supermarket.,older brother,statement,哥哥 很 高兴 去 超市,
+哥哥,gēge,HSK 1,12,哥哥下午去医院看医生了。,Gēge xiàwǔ qù yīyuàn kàn yīshēng le.,Older brother went to the hospital to see a doctor this afternoon.,older brother,statement,哥哥 下午 去 医院 看 医生 了,
+哥哥,gēge,HSK 1,13,我哥哥在大学里学汉语。,Wǒ gēge zài dàxué lǐ xué hànyǔ.,My older brother studies Chinese in university.,older brother,statement,我 哥哥 在 大学 里 学 汉语,
+哥哥,gēge,HSK 1,14,我哥哥在学校学习。,Wǒ gēge zài xuéxiào xuéxí.,My older brother studies at school.,older brother,statement,我 哥哥 在 学校 学习,
+哥哥,gēge,HSK 1,15,我有一个大哥哥。,wǒ yǒu yí gè dà gēge.,I have an older brother.,older brother,statement,我 有 一个 大 哥哥,out-of-level tokens: 一个

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+来,lái,HSK 1,1,他明天来学校上课。,Tā míngtiān lái xuéxiào shàngkè.,He will come to school to attend class tomorrow.,to come,statement,他 明天 来 学校 上课,
+来,lái,HSK 1,2,老师，我来晚了。,"Lǎoshī, wǒ lái wǎn le.","Teacher, I came late.",to come,statement,老师 我 来 晚 了,
+来,lái,HSK 1,3,爸爸现在来公司了吗？,Bàba xiànzài lái gōngsī le ma?,Is dad coming to the company now?,to come,question,爸爸 现在 来 公司 了 吗,
+来,lái,HSK 1,4,请你来这儿坐一下。,Qǐng nǐ lái zhè'er zuò yīxià.,Please come here and sit for a moment.,to come,suggestion,请 你 来 这儿 坐 一下,
+来,lái,HSK 1,5,弟弟不来商店买书。,Dìdi bù lái shāngdiàn mǎi shū.,Younger brother is not coming to the store to buy books.,to come,negation,弟弟 不 来 商店 买 书,
+来,lái,HSK 1,6,中国医生来医院看病。,Zhōngguó yīshēng lái yīyuàn kànbìng.,Chinese doctors come to the hospital to see patients.,to come,statement,中国 医生 来 医院 看病,
+来,lái,HSK 1,7,你们明天来不来？,Nǐmen míngtiān lái bù lái?,Are you guys coming tomorrow or not?,to come,question,你们 明天 来 不 来,
+来,lái,HSK 1,8,他今天不来学习汉语。,Tā jīntiān bù lái xuéxí Hànyǔ.,He is not coming to study Chinese today.,to come,negation,他 今天 不 来 学习 汉语,
+来,lái,HSK 1,9,老师明天来我家吗？,Lǎoshī míngtiān lái wǒ jiā ma?,Is the teacher coming to my home tomorrow?,to come,question,老师 明天 来 我 家 吗,
+来,lái,HSK 1,10,爸爸现在来公司了。,Bàba xiànzài lái gōngsī le.,Dad is coming to the company now.,to come,statement,爸爸 现在 来 公司 了,
+来,lái,HSK 1,11,请你来这儿一下。,Qǐng nǐ lái zhè'er yīxià.,Please come here for a moment.,to come,suggestion,请 你 来 这儿 一下,
+来,lái,HSK 1,12,那个医生来医院看病。,Nàge yīshēng lái yīyuàn kànbìng.,That doctor is coming to the hospital to see patients.,to come,statement,那个 医生 来 医院 看病,
+来,lái,HSK 1,13,你什么时候来我家？,Nǐ shénme shíhou lái wǒ jiā?,When are you coming to my home?,to come,question,你 什么时候 来 我 家,out-of-level tokens: 什么时候
+来,lái,HSK 1,14,妈妈今天下午来接我。,Māma jīntiān xiàwǔ lái jiē wǒ.,Mom is coming to pick me up this afternoon.,to come,statement,妈妈 今天 下午 来 接 我,out-of-level tokens: 接
+来,lái,HSK 1,15,朋友们都来我家吃饭。,Péngyǒu men dōu lái wǒ jiā chīfàn.,Friends are all coming to my home to eat.,to come,statement,朋友 们 都 来 我 家 吃饭,out-of-level tokens: 吃饭

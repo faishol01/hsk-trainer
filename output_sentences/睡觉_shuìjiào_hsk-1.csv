@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+睡觉,shuìjiào,HSK 1,1,你在哪个房间睡觉？,Nǐ zài nǎge fángjiān shuìjiào?,Which room are you sleeping in?,to sleep,question,你 在 哪个 房间 睡觉,
+睡觉,shuìjiào,HSK 1,2,你昨天几点睡觉的？,Nǐ zuótiān jǐ diǎn shuìjiào de?,What time did you go to bed yesterday?,to go to bed,question,你 昨天 几 点 睡觉 的,
+睡觉,shuìjiào,HSK 1,3,医生说早点睡觉对身体好。,Yīshēng shuō zǎodiǎn shuìjiào duì shēntǐ hǎo.,The doctor says going to bed early is good for health.,to go to bed,statement,医生 说 早 点 睡觉 对 好,
+睡觉,shuìjiào,HSK 1,4,你晚上几点睡觉？,Nǐ wǎnshang jǐ diǎn shuìjiào?,What time do you go to bed at night?,to go to bed,question,你 晚上 几 点 睡觉,
+睡觉,shuìjiào,HSK 1,5,妈妈在房间里睡觉。,Māma zài fángjiān lǐ shuìjiào.,Mom is sleeping inside the room.,to sleep,statement,妈妈 在 房间 里 睡觉,
+睡觉,shuìjiào,HSK 1,6,学生们晚上九点半睡觉。,Xuéshengmen wǎnshang jiǔ diǎn bàn shuìjiào.,The students go to bed at half past nine in the evening.,to go to bed,statement,学生 们 晚上 九 点 半 睡觉,
+睡觉,shuìjiào,HSK 1,7,你今天晚上几点睡觉？,Nǐ jītiān wǎnshang jǐ diǎn shuìjiào?,What time are you going to bed tonight?,to go to bed,question,你 今天 晚上 几 点 睡觉,
+睡觉,shuìjiào,HSK 1,8,太晚了，我们去睡觉吧。,"Tài wǎn le, wǒmen qù shuìjiào ba.","It's too late, let's go to bed.",to go to bed,suggestion,太 晚 了 我们 去 睡觉 吧,
+睡觉,shuìjiào,HSK 1,9,我爸爸在房间里睡觉呢。,Wǒ bàba zài fángjiān lǐ shuìjiào ne.,My dad is sleeping inside the room.,to sleep,statement,我 爸爸 在 房间 里 睡觉 呢,
+睡觉,shuìjiào,HSK 1,10,猫在椅子上睡觉呢。,Māo zài yǐzi shàng shuìjiào ne.,The cat is sleeping on the chair.,to sleep,statement,猫 在 椅子 上 睡觉 呢,
+睡觉,shuìjiào,HSK 1,11,你什么时候睡觉？,Nǐ shénme shíhou shuìjiào?,When do you go to bed?,to go to bed,question,你 什么 时候 睡觉,
+睡觉,shuìjiào,HSK 1,12,弟弟在房间里睡觉。,Dìdi zài fángjiān lǐ shuìjiào.,Younger brother is sleeping in the room.,to sleep,statement,弟弟 在 房间 里 睡觉,
+睡觉,shuìjiào,HSK 1,13,现在太晚了，去睡觉吧。,"Xiànzài tài wǎn le, qù shuìjiào ba.","It's too late now, go to bed.",to go to bed,suggestion,现在 太 晚 了 去 睡觉 吧,
+睡觉,shuìjiào,HSK 1,14,我每天晚上十点睡觉。,Wǒ měitiān wǎnshang shí diǎn shuìjiào.,I go to sleep at ten o'clock every night.,to go to bed,statement,我 每天 晚上 十 点 睡觉,out-of-level tokens: 每天
+睡觉,shuìjiào,HSK 1,15,弟弟现在太累了，想去睡觉。,"Dìdi xiànzài tài lèi le, xiǎng qù shuìjiào.",Younger brother is too tired now and wants to go to sleep.,to sleep,statement,弟弟 现在 太 累 了 想 去 睡觉,out-of-level tokens: 累

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+元,yuán,HSK 1,1,这件衣服多少元？,Zhè jiàn yīfu duōshǎo yuán?,How many yuan is this piece of clothing?,yuan; Chinese currency unit,question,这 件 衣服 多少 元,
+元,yuán,HSK 1,2,妈妈给了我二十元。,Māma gěi le wǒ èrshí yuán.,Mom gave me twenty yuan.,yuan; Chinese currency unit,statement,妈妈 给 了 我 二十 元,
+元,yuán,HSK 1,3,这块面包三元五分。,Zhè kuài miànbāo sān yuán wǔ fēn.,This piece of bread is three yuan and five fen.,yuan; Chinese currency unit,statement,这 块 面包 三 元 五 分,
+元,yuán,HSK 1,4,一千元能买什么？,Yì qiān yuán néng mǎi shénme?,What can one thousand yuan buy?,yuan; Chinese currency unit,question,一 千 元 能 买 什么,
+元,yuán,HSK 1,5,我有零钱，给你五元。,"Wǒ yǒu língqián, gěi nǐ wǔ yuán.","I have change, I will give you five yuan.",yuan; Chinese currency unit,statement,我 有 零钱 给 你 五 元,
+元,yuán,HSK 1,6,这本书二十元。,Zhè běn shū èrshí yuán.,This book is twenty yuan.,yuan; Chinese currency unit,statement,这 本 书 二十 元,
+元,yuán,HSK 1,7,爸爸给了我十元。,Bàba gěi le wǒ shí yuán.,Dad gave me ten yuan.,yuan; Chinese currency unit,statement,爸爸 给 了 我 十 元,
+元,yuán,HSK 1,8,那件衣服多少元？,Nà jiàn yīfú duōshǎo yuán?,How much is that piece of clothing?,yuan; Chinese currency unit,question,那 件 衣服 多少 元,
+元,yuán,HSK 1,9,一个苹果五元。,Yí gè píngguǒ wǔ yuán.,One apple is five yuan.,yuan; Chinese currency unit,statement,一 个 苹果 五 元,
+元,yuán,HSK 1,10,杯子只要八元。,Bēizi zhǐ yào bā yuán.,The cup only costs eight yuan.,yuan; Chinese currency unit,statement,杯子 只 要 八 元,
+元,yuán,HSK 1,11,我有七元钱给你。,Wǒ yǒu qī yuán qián gěi nǐ.,I have seven yuan for you.,yuan; Chinese currency unit,statement,我 有 七 元 钱 给 你,
+元,yuán,HSK 1,12,这块面包三元。,Zhè kuài miànbāo sān yuán.,This piece of bread is three yuan.,yuan; Chinese currency unit,statement,这 块 面包 三 元,
+元,yuán,HSK 1,13,我有两百元钱。,Wǒ yǒu liǎng bǎi yuán qián.,I have two hundred yuan in cash.,yuan; Chinese currency unit,statement,我 有 两 百 元 钱,
+元,yuán,HSK 1,14,这本书一共五十元。,Zhè běn shū yígòng wǔshí yuán.,This book costs fifty yuan in total.,yuan; Chinese currency unit,statement,这 本 书 一共 五十 元,out-of-level tokens: 一共
+元,yuán,HSK 1,15,苹果一斤五元钱。,Píngguǒ yì jīn wǔ yuán qián.,Apples cost five yuan per jin.,yuan; Chinese currency unit,statement,苹果 一 斤 五 元 钱,out-of-level tokens: 斤

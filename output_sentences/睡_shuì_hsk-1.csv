@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+睡,shuì,HSK 1,1,弟弟现在在睡觉。,Dìdi xiànzài zài shuìjiào.,Younger brother is sleeping right now.,to sleep,statement,弟弟 现在 在 睡觉,
+睡,shuì,HSK 1,2,你今天晚上几点睡？,Nǐ jīntiān wǎnshang jǐ diǎn shuì?,What time are you going to sleep tonight?,to sleep,question,你 今天 晚上 几 点 睡,
+睡,shuì,HSK 1,3,太晚了，去睡觉吧。,"Tài wǎn le, qù shuìjiào ba.","It's too late, go to sleep.",to sleep,suggestion,太 晚 了 去 睡觉 吧,
+睡,shuì,HSK 1,4,猫在椅子上睡觉。,Māo zài yǐzi shàng shuìjiào.,The cat is sleeping on the chair.,to sleep,statement,猫 在 椅子 上 睡觉,
+睡,shuì,HSK 1,5,我一点也不想睡。,Wǒ yìdiǎn yě bù xiǎng shuì.,I don't want to sleep at all.,to sleep,negation,我 一点 也 不 想 睡,
+睡,shuì,HSK 1,6,爸爸在房间里睡觉。,Bàba zài fángjiān lǐ shuìjiào.,Dad is sleeping in the bedroom.,to sleep,statement,爸爸 在 房间 里 睡觉,
+睡,shuì,HSK 1,7,下午我们休息睡觉。,Xiàwǔ wǒmen xiūxī shuìjiào.,In the afternoon we rest and sleep.,to sleep,statement,下午 我们 休息 睡觉,
+睡,shuì,HSK 1,8,你在哪儿睡觉？,Nǐ zài nǎr shuìjiào?,Where do you sleep?,to sleep,question,你 在 哪儿 睡觉,
+睡,shuì,HSK 1,9,我不想在这个房间睡。,Wǒ bù xiǎng zài zhège fángjiān shuì.,I do not want to sleep in this room.,to sleep,negation,我 不 想 在 这个 房间 睡,
+睡,shuì,HSK 1,10,下午我们都要睡一会。,Xiàwǔ wǒmen dōu yào shuì yí huì.,We all need to sleep for a bit in the afternoon.,to sleep,statement,下午 我们 都 要 睡 一 会,
+睡,shuì,HSK 1,11,你在哪个房间睡？,Nǐ zài nǎge fángjiān shuì?,Which room are you sleeping in?,to sleep,question,你 在 哪个 房间 睡,
+睡,shuì,HSK 1,12,你晚上几点睡觉？,Nǐ wǎnshang jǐ diǎn shuìjiào?,What time do you go to sleep at night?,to sleep,question,你 晚上 几 点 睡觉,
+睡,shuì,HSK 1,13,小猫在椅子上睡着了。,Xiǎo māo zài yǐzi shàng shuì zháo le.,The kitten fell asleep on the chair.,to sleep,statement,小 猫 在 椅子 上 睡 了,
+睡,shuì,HSK 1,14,现在太晚了，我要睡。,"Xiànzài tài wǎn le, wǒ yào shuì.","It is too late now, I want to sleep.",to sleep,statement,现在 太 晚 了 我 要 睡,
+睡,shuì,HSK 1,15,我每天晚上十点睡。,Wǒ měitiān wǎnshang shí diǎn shuì.,I go to sleep at ten every night.,to sleep,statement,我 每天 晚上 十 点 睡,out-of-level tokens: 每天

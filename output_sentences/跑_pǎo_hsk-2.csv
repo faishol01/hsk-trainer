@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+跑,pǎo,HSK 2,1,妹妹跑得很快。,Mèimei pǎo de hěn kuài.,Younger sister runs very fast.,to run,statement,妹妹 跑 得 很 快,
+跑,pǎo,HSK 2,2,你为什么不跑？,Nǐ wèishénme bù pǎo?,Why are you not running?,to run,question,你 为什么 不 跑,
+跑,pǎo,HSK 2,3,我们一起去跑步吧。,Wǒmen yìqǐ qù pǎobù ba.,Let's go running together.,to run,suggestion,我们 一起 去 跑步 吧,
+跑,pǎo,HSK 2,4,孩子在学校里跑。,Háizi zài xuéxiào lǐ pǎo.,The child is running inside the school.,to run,statement,孩子 在 学校 里 跑,
+跑,pǎo,HSK 2,5,猫看见狗就跑了。,Māo kànjiàn gǒu jiù pǎo le.,The cat ran away as soon as it saw the dog.,to run,statement,猫 看见 狗 就 跑 了,
+跑,pǎo,HSK 2,6,不要在房间里跑。,Bú yào zài fángjiān lǐ pǎo.,Don't run inside the room.,to run,negation,不要 在 房间 里 跑,
+跑,pǎo,HSK 2,7,快跑，下雨了！,"Kuài pǎo, xiàyǔ le!","Run fast, it's raining!",to run,suggestion,快 跑 下雨 了,
+跑,pǎo,HSK 2,8,你跑步累不累？,Nǐ pǎobù lèi bú lèi?,Are you tired from running?,to run,question,你 跑步 累 不 累,
+跑,pǎo,HSK 2,9,他在前面跑着。,Tā zài qiánmiàn pǎo zhe.,He is running in front.,to run,statement,他 在 前面 跑 着,
+跑,pǎo,HSK 2,10,听到老师叫他，他就跑了。,"Tīng dào lǎoshī jiào tā, tā jiù pǎo le.","Hearing the teacher call him, he ran away.",to run,complex,听 到 老师 叫 他 他 就 跑 了,
+跑,pǎo,HSK 2,11,前面有车，请不要跑。,"Qiánmiàn yǒu chē, qǐng bú yào pǎo.","There are cars ahead, please do not run.",to run,suggestion,前面 有 车 请 不要 跑,
+跑,pǎo,HSK 2,12,你为什么要往那边跑呢？,Nǐ wèishénme yào wǎng nàbiān pǎo ne?,Why do you want to run over there?,to run,question,你 为什么 要 往 那边 跑 呢,
+跑,pǎo,HSK 2,13,你为什么跑得这么快？,Nǐ wèishénme pǎo de zhème kuài?,Why are you running so fast?,to run,question,你 为什么 跑 得 这么 快,
+跑,pǎo,HSK 2,14,他在公园里跑步。,Tā zài gōngyuán lǐ pǎobù.,He is running in the park.,to run,statement,他 在 公园 里 跑步,out-of-level tokens: 公园
+跑,pǎo,HSK 2,15,小狗在路上跑。,Xiǎogǒu zài lùshang pǎo.,The puppy is running on the road.,to run,statement,小狗 在 路上 跑,out-of-level tokens: 小狗

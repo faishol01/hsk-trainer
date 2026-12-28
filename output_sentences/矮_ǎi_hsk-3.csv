@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+矮,ǎi,HSK 3,1,弟弟个子比我矮一点儿。,Dìdi gèzi bǐ wǒ ǎi yìdiǎnr.,Younger brother is a bit shorter than me in height.,short,statement,弟弟 个子 比 我 矮 一点儿,
+矮,ǎi,HSK 3,2,我的个子在班里比较矮。,Wǒ de gèzi zài bān lǐ bǐjiào ǎi.,My height is relatively short in the class.,short,statement,我 的 个子 在 班 里 比较 矮,
+矮,ǎi,HSK 3,3,小明不矮，他很高。,"Xiǎomíng bù ǎi, tā hěn gāo.",Xiaoming is not short; he is very tall.,short,negation,小明 不 矮 他 很 高,
+矮,ǎi,HSK 3,4,这张椅子太矮了。,Zhè zhāng yǐzi tài ǎi le.,This chair is too low.,low,statement,这 张 椅子 太 矮 了,
+矮,ǎi,HSK 3,5,弟弟长得不矮了。,Dìdi zhǎng de bù ǎi le.,Younger brother has grown up and is not short anymore.,short,statement,弟弟 长 得 不 矮 了,
+矮,ǎi,HSK 3,6,那个男孩儿个子很矮吗？,Nà gè nánháir gèzi hěn ǎi ma?,Is that boy very short in height?,short,question,那个 男孩儿 个子 很 矮 吗,
+矮,ǎi,HSK 3,7,矮个子也能打篮球。,Ǎi gèzi yě néng dǎ lánqiú.,Short people can also play basketball.,short,statement,矮 个子 也 能 打 篮球,
+矮,ǎi,HSK 3,8,你觉得这张床矮吗？,Nǐ juéde zhè zhāng chuáng ǎi ma?,Do you think this bed is low?,low,question,你 觉得 这 张 床 矮 吗,
+矮,ǎi,HSK 3,9,他不矮，只是比较瘦。,"Tā bù ǎi, zhǐ shì bǐjiào shòu.","He is not short, just relatively thin.",short,statement,他 不 矮 只是 比较 瘦,
+矮,ǎi,HSK 3,10,哥哥的个子比弟弟矮吗？,Gēge de gèzi bǐ dìdi ǎi ma?,Is older brother shorter than younger brother?,short,question,哥哥 的 个子 比 弟弟 矮 吗,
+矮,ǎi,HSK 3,11,那个新来的学生不矮。,Nà gè xīn lái de xuésheng bù ǎi.,That newly arrived student is not short.,short,statement,那个 新 来 的 学生 不 矮,
+矮,ǎi,HSK 3,12,这棵树比那棵树矮。,Zhè kē shù bǐ nà kē shù ǎi.,This tree is shorter than that tree.,short,statement,这 棵 树 比 那 棵 树 矮,"out-of-level tokens: 棵, 棵"
+矮,ǎi,HSK 3,13,那张桌子有点儿矮。,Nà zhāng zhuōzi yǒudiǎnr ǎi.,That table is a bit low.,low,statement,那 张 桌子 有点儿 矮,
+矮,ǎi,HSK 3,14,这扇门有一点儿矮。,Zhè shàn mén yǒu yìdiǎnr ǎi.,This door is a little low.,low,statement,这 扇 门 有 一点儿 矮,out-of-level tokens: 扇
+矮,ǎi,HSK 3,15,屋子很矮，让人觉得压抑。,"Wūzi hěn ǎi, ràng rén juéde yāyì.","The room is very low, making people feel oppressed.",low,statement,屋子 很 矮 让 人 觉得 压抑,out-of-level tokens: 压抑

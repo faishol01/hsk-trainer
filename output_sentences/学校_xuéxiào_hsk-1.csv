@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+学校,xuéxiào,HSK 1,1,我的学校很大。,Wǒ de xuéxiào hěn dà.,My school is very big.,school,statement,我 的 学校 很 大,
+学校,xuéxiào,HSK 1,2,你去学校吗？,Nǐ qù xuéxiào ma?,Are you going to school?,school,question,你 去 学校 吗,
+学校,xuéxiào,HSK 1,3,他在学校学习。,Tā zài xuéxiào xuéxí.,He studies at school.,school,statement,他 在 学校 学习,
+学校,xuéxiào,HSK 1,4,学校里有很多学生。,Xuéxiào lǐ yǒu hěn duō xuésheng.,There are many students in the school.,school,statement,学校 里 有 很 多 学生,
+学校,xuéxiào,HSK 1,5,明天我不去学校。,Míngtiān wǒ bú qù xuéxiào.,I am not going to school tomorrow.,school,negation,明天 我 不 去 学校,
+学校,xuéxiào,HSK 1,6,那个学校很漂亮。,Nà gè xuéxiào hěn piàoliang.,That school is very pretty.,school,statement,那个 学校 很 漂亮,
+学校,xuéxiào,HSK 1,7,爸爸在学校工作。,Bàba zài xuéxiào gōngzuò.,Dad works at a school.,school,statement,爸爸 在 学校 工作,
+学校,xuéxiào,HSK 1,8,妈妈不在学校。,Māma bú zài xuéxiào.,Mom is not at school.,school,negation,妈妈 不 在 学校,
+学校,xuéxiào,HSK 1,9,我们的学校很好。,Wǒmen de xuéxiào hěn hǎo.,Our school is very good.,school,statement,我们 的 学校 很 好,
+学校,xuéxiào,HSK 1,10,老师在学校吗？,Lǎoshī zài xuéxiào ma?,Is the teacher at school?,school,question,老师 在 学校 吗,
+学校,xuéxiào,HSK 1,11,中国有很多学校。,Zhōngguó yǒu hěn duō xuéxiào.,There are many schools in China.,school,statement,中国 有 很 多 学校,
+学校,xuéxiào,HSK 1,12,你喜欢这个学校吗？,Nǐ xǐhuan zhè gè xuéxiào ma?,Do you like this school?,school,question,你 喜欢 这个 学校 吗,
+学校,xuéxiào,HSK 1,13,我在学校喝茶。,Wǒ zài xuéxiào hē chá.,I drink tea at school.,school,statement,我 在 学校 喝 茶,
+学校,xuéxiào,HSK 1,14,弟弟去学校了。,Dìdi qù xuéxiào le.,Younger brother has gone to school.,school,statement,弟弟 去 学校 了,
+学校,xuéxiào,HSK 1,15,学校后面有商店。,Xuéxiào hòumiàn yǒu shāngdiàn.,There is a store behind the school.,school,statement,学校 后面 有 商店,out-of-level tokens: 后面

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+喂,wèi,HSK 1,1,喂，请问李老师在家吗？,"Wèi, qǐngwèn Lǐ lǎoshī zài jiā ma?","Hello, may I ask if Teacher Li is at home?",hello,question,喂 请问 老师 在 家 吗,
+喂,wèi,HSK 1,2,喂，你现在在哪里？,"Wèi, nǐ xiànzài zài nǎli?","Hello, where are you right now?",hello,question,喂 你 现在 在 哪里,
+喂,wèi,HSK 1,3,喂，明天下午去看电影吗？,"Wèi, míngtiān xiàwǔ qù kàn diànyǐng ma?","Hey, are we going to see a movie tomorrow afternoon?",hey,question,喂 明天 下午 去 看 电影 吗,
+喂,wèi,HSK 1,4,喂，请问这是学校吗？,"Wèi, qǐngwèn zhè shì xuéxiào ma?","Hello, excuse me, is this the school?",hello,question,喂 请问 这 是 学校 吗,
+喂,wèi,HSK 1,5,喂，你听得见我说话吗？,"Wèi, nǐ tīng de jiàn wǒ shuōhuà ma?","Hello, can you hear me speaking?",hello,question,喂 你 听见 我 说话 吗,
+喂,wèi,HSK 1,6,喂，小王，你在哪儿？,"Wèi, Xiǎo Wáng, nǐ zài nǎr?","Hey, Little Wang, where are you?",hey,question,喂 小王 你 在 哪儿,
+喂,wèi,HSK 1,7,喂，桌子上的书是谁的？,"Wèi, zhuōzi shàng de shū shì shuí de?","Hey, whose book is on the table?",hey,question,喂 桌子 上 的 书 是 谁 的,
+喂,wèi,HSK 1,8,喂，请问王先生在公司吗？,"Wèi, qǐngwèn Wáng xiānsheng zài gōngsī ma?","Hello, may I ask if Mr. Wang is at the company?",hello,question,喂 请问 先生 在 公司 吗,
+喂,wèi,HSK 1,9,喂，明天的飞机几点到？,"Wèi, míngtiān de fēijī jǐ diǎn dào?","Hey, what time does tomorrow's plane arrive?",hey,question,喂 明天 的 飞机 几 点 到,
+喂,wèi,HSK 1,10,喂，你看见我的猫了吗？,"Wèi, nǐ kànjiàn wǒ de māo le ma?","Hello, have you seen my cat?",hello,question,喂 你 看见 我 的 猫 了 吗,
+喂,wèi,HSK 1,11,喂，那边的苹果很便宜。,"Wèi, nà biān de píngguǒ hěn piányi.","Hey, the apples over there are very cheap.",hey,statement,喂 那边 的 苹果 很 便宜,
+喂,wèi,HSK 1,12,喂，请问妈妈在家吗？,"Wèi, qǐngwèn māmā zài jiā ma?","Hello, may I ask if Mom is home?",hello,question,喂 请问 妈妈 在 家 吗,
+喂,wèi,HSK 1,13,喂，你在做什么呢？,"Wèi, nǐ zài zuò shénme ne?","Hey, what are you doing?",hey,question,喂 你 在 做 什么 呢,
+喂,wèi,HSK 1,14,喂，这个苹果多少钱？,"Wèi, zhège píngguǒ duōshǎo qián?","Hey, how much is this apple?",hey,question,喂 这个 苹果 多少 钱,
+喂,wèi,HSK 1,15,喂，你的手机响了。,"Wèi, nǐ de shǒujī xiǎng le.","Hey, your mobile phone is ringing.",hey,statement,喂 你 的 手机 响 了,out-of-level tokens: 响

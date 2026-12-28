@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+小学生,xiǎoxuéshēng,HSK 1,1,那个小学生喜欢喝牛奶。,Nàge xiǎoxuéshēng xǐhuan hē niúnǎi.,That primary school student likes to drink milk.,primary school student,statement,那个 小学生 喜欢 喝 牛奶,
+小学生,xiǎoxuéshēng,HSK 1,2,这个小学生在看书。,Zhège xiǎoxuéshēng zài kàn shū.,This primary school student is reading a book.,primary school student,statement,这个 小学生 在 看 书,
+小学生,xiǎoxuéshēng,HSK 1,3,那几个小学生在买面包。,Nà jǐ gè xiǎoxuéshēng zài mǎi miànbāo.,Those few primary school students are buying bread.,primary school student,statement,那 几 个 小学生 在 买 面包,
+小学生,xiǎoxuéshēng,HSK 1,4,那个小学生会说汉语。,Nàge xiǎoxuéshēng huì shuō Hànyǔ.,That primary school student can speak Chinese.,primary school student,statement,那个 小学生 会 说 汉语,
+小学生,xiǎoxuéshēng,HSK 1,5,你的女儿是小学生吗？,Nǐ de nǚ'ér shì xiǎoxuéshēng ma?,Is your daughter a primary school student?,primary school student,question,你 的 女儿 是 小学生 吗,
+小学生,xiǎoxuéshēng,HSK 1,6,学校里有很多小学生。,Xuédào lǐ yǒu hěn duō xiǎoxuéshēng.,There are many elementary school students in the school.,elementary school student,statement,学校 里 有 很 多 小学生,
+小学生,xiǎoxuéshēng,HSK 1,7,这个小学生很喜欢猫。,Zhège xiǎoxuéshēng hěn xǐhuan māo.,This primary school student really likes cats.,primary school student,statement,这个 小学生 很 喜欢 猫,
+小学生,xiǎoxuéshēng,HSK 1,8,那个小学生在写汉字。,Nàge xiǎoxuéshēng zài xiě Hànzì.,That elementary school student is writing Chinese characters.,elementary school student,statement,那个 小学生 在 写 汉字,
+小学生,xiǎoxuéshēng,HSK 1,9,我和他都是小学生。,Wǒ hé tā dōu shì xiǎoxuéshēng.,Both he and I are primary school students.,primary school student,statement,我 和 他 都 是 小学生,
+小学生,xiǎoxuéshēng,HSK 1,10,我们学校有很多小学生。,Wǒmen xuéxiào yǒu hěn duō xiǎoxuéshēng.,There are many primary school students in our school.,primary school student,statement,我们 学校 有 很 多 小学生,
+小学生,xiǎoxuéshēng,HSK 1,11,那个小学生在写字。,Nàge xiǎoxuéshēng zài xiě zì.,That primary school student is writing characters.,primary school student,statement,那个 小学生 在 写 字,
+小学生,xiǎoxuéshēng,HSK 1,12,她的弟弟是小学生。,Tā de dìdi shì xiǎoxuéshēng.,Her younger brother is an elementary school student.,elementary school student,statement,她 的 弟弟 是 小学生,
+小学生,xiǎoxuéshēng,HSK 1,13,我的弟弟是一个小学生。,Wǒ de dìdi shì yī gè xiǎoxuéshēng.,My younger brother is an elementary school student.,elementary school student,statement,我 的 弟弟 是 一个 小学生,out-of-level tokens: 一个
+小学生,xiǎoxuéshēng,HSK 1,14,许多小学生喜欢吃苹果。,Xǔduō xiǎoxuéshēng xǐhuan chī píngguǒ.,Many elementary school students like to eat apples.,elementary school student,statement,许多 小学生 喜欢 吃 苹果,out-of-level tokens: 许多
+小学生,xiǎoxuéshēng,HSK 1,15,我是不是一个小学生？,Wǒ shì bu shì yī gè xiǎoxuéshēng?,Am I an elementary school student or not?,elementary school student,question,我 是不是 一个 小学生,"out-of-level tokens: 是不是, 一个"

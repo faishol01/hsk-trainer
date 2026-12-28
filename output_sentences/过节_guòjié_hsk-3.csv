@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+过节,guòjié,HSK 3,1,你们今年打算去哪里过节？,Nǐmen jīnnián dǎsuàn qù nǎlǐ guòjié?,Where are you planning to spend the holiday this year?,to spend a holiday,question,你们 今年 打算 去 哪里 过节,
+过节,guòjié,HSK 3,2,过节的时候，超市里有很多人买礼物。,"Guòjié de shíhou, chāoshì lǐ yǒu hěn duō rén mǎi lǐwù.","During the holiday celebration, there are many people buying gifts in the supermarket.",to celebrate a festival,statement,过节 的 时候 超市 里 有 很 多 人 买 礼物,
+过节,guòjié,HSK 3,3,你在哪个城市过节最开心？,Nǐ zài nǎ ge chéngshì guòjié zuì kāixīn?,In which city do you have the most fun spending the holiday?,to spend a holiday,question,你 在 哪个 城市 过节 最 开心,
+过节,guòjié,HSK 3,4,你喜欢怎么过节？,Nǐ xǐhuan zěnme guòjié?,How do you like to spend the holiday?,to spend a holiday,question,你 喜欢 怎么 过节,
+过节,guòjié,HSK 3,5,妈妈今天买了很多菜准备过节。,Māma jīntiān mǎi le hěn duō cài zhǔnbèi guòjié.,Mom bought a lot of vegetables today to prepare for celebrating the holiday.,to celebrate a festival,statement,妈妈 今天 买 了 很 多 菜 准备 过节,
+过节,guòjié,HSK 3,6,你们打算怎么过节？,Nǐmen dǎsuàn zěnme guòjié?,How do you plan to spend the holiday?,to spend a holiday,question,你们 打算 怎么 过节,
+过节,guòjié,HSK 3,7,街上到处都是过节的人。,Jiē shàng dàochù dōu shì guòjié de rén.,Everywhere on the street are people celebrating the festival.,to celebrate a festival,statement,街 上 到处 都 是 过节 的 人,
+过节,guòjié,HSK 3,8,今年你在哪里过节？,Jīnnián nǐ zài nǎlǐ guòjié?,Where are you spending the holiday this year?,to spend a holiday,question,今年 你 在 哪里 过节,
+过节,guòjié,HSK 3,9,过节时商店里有很多人。,Guòjié shí shāngdiàn lǐ yǒu hěn duō rén.,"When celebrating the festival, there are many people in stores.",to celebrate a festival,statement,过节 时 商店 里 有 很 多 人,
+过节,guòjié,HSK 3,10,中国人喜欢怎么过节呢？,Zhōngguó rén xǐhuan zěnme guòjié ne?,How do Chinese people like to spend holidays?,to spend a holiday,question,中国 人 喜欢 怎么 过节 呢,
+过节,guòjié,HSK 3,11,我们一起去饭店过节吧。,Wǒmen yìqǐ qù fàndiàn guòjié ba.,Let's go to a restaurant together to celebrate the festival.,to celebrate a festival,suggestion,我们 一起 去 饭店 过节 吧,
+过节,guòjié,HSK 3,12,你们打算怎么过节呢？,Nǐmen dǎsuàn zěnme guòjié ne?,How do you plan to spend the holiday?,to spend a holiday,question,你们 打算 怎么 过节 呢,
+过节,guòjié,HSK 3,13,过节的时候路上车很多。,Guòjié de shíhou lùshang chē hěn duō.,There are many cars on the road during the holiday.,to celebrate a festival,statement,过节 的 时候 路上 车 很 多,
+过节,guòjié,HSK 3,14,中国人喜欢在春节的时候回家过节。,Zhōngguó rén xǐhuan zài Chūnjié de shíhou huíjiā guòjié.,Chinese people like to go home to spend the festival during the Spring Festival.,to spend a holiday,statement,中国 人 喜欢 在 春节 的 时候 回家 过节,"out-of-level tokens: 春节, 回家"
+过节,guòjié,HSK 3,15,每到过节，街上总是热闹得很。,"Měi dào guòjié, jiē shàng zǒngshì rènào de hěn.","Whenever it's time to celebrate a festival, the street is always very lively.",to celebrate a festival,statement,每 到 过节 街 上 总是 热闹 得 很,out-of-level tokens: 热闹

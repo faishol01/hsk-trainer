@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+不行,bùxíng,HSK 3,1,考试时用手机可不行。,Kǎoshì shí yòng shǒujī kě bùxíng.,Using mobile phones during an exam is definitely no good.,no good,statement,考试 时 用 手机 可 不行,
+不行,bùxíng,HSK 3,2,如果今天不去医院可不行。,Rúguǒ jīntiān bú qù yīyuàn kě bùxíng.,"If you don't go to the hospital today, it won't do.",no good,statement,如果 今天 不 去 医院 可 不行,
+不行,bùxíng,HSK 3,3,这个办法试了以后不行。,Zhèige bànfǎ shì le yǐhòu bùxíng.,This method didn't work after being tried.,won't work,statement,这个 办法 试 了 以后 不行,
+不行,bùxíng,HSK 3,4,这么晚了还在外面可不行。,Zhème wǎn le hái zài wàimian kě bùxíng.,It won't do to still be outside this late.,no good,statement,这么 晚 了 还 在 外面 可 不行,
+不行,bùxíng,HSK 3,5,电脑坏了，这样用不行。,"Diànnǎo huài le, zhèyàng yòng bùxíng.",The computer is broken; using it like this won't work.,won't work,statement,电脑 坏 了 这样 用 不行,
+不行,bùxíng,HSK 3,6,上课时吃东西是不行的。,Shàngkè shí chī dōngxi shì bùxíng de.,Eating things during class is not allowed.,not allowed,statement,上课 时 吃 东西 是 不行 的,
+不行,bùxíng,HSK 3,7,他跑步跑得快，我可不行。,"Tā pǎobù pǎo de kuài, wǒ kě bùxíng.",He runs fast; I'm not up to it.,no good,statement,他 跑步 跑 得 快 我 可 不行,
+不行,bùxíng,HSK 3,8,生病了不吃药怎么行？不行！,Shēngbìng le bù chī yào zěnme xíng? Bùxíng!,How can you not take medicine when sick? No way!,no good,negation,生病 了 不 吃 药 怎么 行 不行,
+不行,bùxíng,HSK 3,9,这件衣服太小了，穿上不行。,"Zhè jiàn yīfu tài xiǎo le, chuān shàng bùxíng.",This piece of clothing is too small; wearing it won't work.,won't work,statement,这 件 衣服 太 小 了 穿 上 不行,
+不行,bùxíng,HSK 3,10,如果今天写不完作业可不行。,Rúguǒ jīntiān xiě bù wán zuòyè kě bùxíng.,"If you cannot finish your homework today, it won't do.",no good,statement,如果 今天 写 不 完 作业 可 不行,
+不行,bùxíng,HSK 3,11,外面雨太大，今天出门不行。,"Wàimian yǔ tài dà, jīntiān chūmén bùxíng.",The rain outside is too heavy; going out today won't work.,won't work,statement,外面 雨 太 大 今天 出门 不行,
+不行,bùxíng,HSK 3,12,身体不舒服还坚持运动可不行。,Shēntǐ bù shūfu hái jiānchí yùndòng kě bùxíng.,It's no good to keep exercising when you feel unwell.,no good,statement,身体 不 舒服 还 坚持 运动 可 不行,
+不行,bùxíng,HSK 3,13,今天天气不好，去爬山不行。,"Jīntiān tiānqì bù hǎo, qù páshān bùxíng.",Today's weather is not good; going mountain climbing won't work.,won't work,statement,今天 天气 不好 去 爬山 不行,"out-of-level tokens: 不好, 爬山"
+不行,bùxíng,HSK 3,14,这样做作业肯定不行。,Zhèyàng zuò zuòyè kěndìng bùxíng.,Doing homework this way definitely won't work.,won't work,statement,这样 做 作业 肯定 不行,out-of-level tokens: 肯定
+不行,bùxíng,HSK 3,15,在这里停车是不行的。,Zài zhèlǐ tíngchē shì bùxíng de.,Parking cars here is not allowed.,not allowed,statement,在 这里 停车 是 不行 的,out-of-level tokens: 停车

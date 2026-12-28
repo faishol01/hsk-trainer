@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+哪里,nǎlǐ,HSK 1,1,你的手机在哪里？,Nǐ de shǒujī zài nǎlǐ?,Where is your mobile phone?,where,question,你 的 手机 在 哪里,
+哪里,nǎlǐ,HSK 1,2,请问，医院在哪里？,"Qǐngwèn, yīyuàn zài nǎlǐ?","Excuse me, where is the hospital?",where,question,请问 医院 在 哪里,
+哪里,nǎlǐ,HSK 1,3,中国朋友住在哪里？,Zhōngguó péngyou zhù zài nǎlǐ?,Where does the Chinese friend live?,where,question,中国 朋友 住 在 哪里,
+哪里,nǎlǐ,HSK 1,4,下午你去哪里买菜？,Xiàwǔ nǐ qù nǎlǐ mǎi cài?,Where are you going to buy groceries this afternoon?,where,question,下午 你 去 哪里 买 菜,
+哪里,nǎlǐ,HSK 1,5,老师现在在哪里？,Lǎoshī xiànzài zài nǎlǐ?,Where is the teacher now?,where,question,老师 现在 在 哪里,
+哪里,nǎlǐ,HSK 1,6,明天你想去哪里玩？,Míngtiān nǐ xiǎng qù nǎlǐ wán?,Where do you want to go to play tomorrow?,where,question,明天 你 想 去 哪里 玩,
+哪里,nǎlǐ,HSK 1,7,我们的飞机在哪里？,Wǒmen de fēijī zài nǎlǐ?,Where is our airplane?,where,question,我们 的 飞机 在 哪里,
+哪里,nǎlǐ,HSK 1,8,昨天你去了哪里？,Zuótiān nǐ qù le nǎlǐ?,Where did you go yesterday?,where,question,昨天 你 去 了 哪里,
+哪里,nǎlǐ,HSK 1,9,大桌子在哪里？,Dà zhuōzi zài nǎlǐ?,Where is the large table?,where,question,大 桌子 在 哪里,
+哪里,nǎlǐ,HSK 1,10,这个苹果在哪里买的？,Zhège píngguǒ zài nǎlǐ mǎi de?,Where was this apple bought?,where,question,这个 苹果 在 哪里 买 的,
+哪里,nǎlǐ,HSK 1,11,商店在哪里？,Shāngdiàn zài nǎlǐ?,Where is the store?,where,question,商店 在 哪里,
+哪里,nǎlǐ,HSK 1,12,老师去哪里了？,Lǎoshī qù nǎlǐ le?,Where did the teacher go?,where,question,老师 去 哪里 了,
+哪里,nǎlǐ,HSK 1,13,你们明天去哪里玩？,Nǐmen míngtiān qù nǎlǐ wán?,Where are you going to play tomorrow?,where,question,你们 明天 去 哪里 玩,
+哪里,nǎlǐ,HSK 1,14,这家超市在哪里？,Zhè jiā chāoshì zài nǎlǐ?,Where is this supermarket?,where,question,这 家 超市 在 哪里,
+哪里,nǎlǐ,HSK 1,15,我的书包在哪里？,Wǒ de shūbāo zài nǎlǐ?,Where is my schoolbag?,where,question,我 的 书包 在 哪里,out-of-level tokens: 书包

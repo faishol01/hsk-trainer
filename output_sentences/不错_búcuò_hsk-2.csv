@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+不错,búcuò,HSK 2,1,这件衣服真不错，我很喜欢。,"Zhè jiàn yīfu zhēn búcuò, wǒ hěn xǐhuan.","This piece of clothing is really nice, I like it a lot.",pretty good,statement,这 件 衣服 真 不错 ， 我 很 喜欢 。,
+不错,búcuò,HSK 2,2,昨天的电影非常不错。,Zuótiān de diànyǐng fēicháng búcuò.,Yesterday's movie was quite good.,pretty good,statement,昨天 的 电影 非常 不错 。,
+不错,búcuò,HSK 2,3,你的汉语说得真不错！,Nǐ de hànyǔ shuō de zhēn búcuò!,Your Chinese is really good!,pretty good,statement,你 的 汉语 说 得 真 不错 ！,
+不错,búcuò,HSK 2,4,这家超市的东西不错，很便宜。,"Zhè jiā chāoshì de dōngxi búcuò, hěn piányi.",The things in this supermarket are pretty good and very cheap.,pretty good,statement,这 家 超市 的 东西 不错 ， 很 便宜 。,
+不错,búcuò,HSK 2,5,弟弟的字写得真不错。,Dìdi de zì xiě de zhēn búcuò.,My younger brother writes characters really well.,pretty good,statement,弟弟 的 字 写 得 真 不错 。,
+不错,búcuò,HSK 2,6,妈妈做的面条真不错。,Māma zuò de miàntiáor zhēn búcuò.,Mom's homemade noodles are really good.,pretty good,statement,妈妈 做 的 面条儿 真 不错 。,
+不错,búcuò,HSK 2,7,今天天气真不错，我们去外面走走吧。,"Jīntiān tiānqì zhēn búcuò, wǒmen qù wàimiàn zǒu zǒu ba.",The weather is really nice today; let's go out for a walk.,pretty good,suggestion,今天 天气 真 不错 我们 去 外面 走 走 吧,
+不错,búcuò,HSK 2,8,这家饭馆的菜真不错，大家都喜欢吃。,"Zhè jiā fànguǎn de cài zhēn búcuò, dàjiā dōu xǐhuān chī.",The dishes at this restaurant are quite good; everyone likes eating here.,pretty good,statement,这 家 饭馆 的 菜 真 不错 大家 都 喜欢 吃,
+不错,búcuò,HSK 2,9,你的新手机真不错，我也想买一个。,"Nǐ de xīn shǒujī zhēn búcuò, wǒ yě xiǎng mǎi yí gè.",Your new phone is really nice; I want to buy one too.,pretty good,statement,你 的 新 手机 真 不错 我 也 想 买 一 个,
+不错,búcuò,HSK 2,10,妹妹今天画的画真不错，老师很高兴。,"Mèimei jīntiān huà de huà zhēn búcuò, lǎoshī hěn gāoxìng.",Younger sister's drawing today is quite good; the teacher is very happy.,pretty good,statement,妹妹 今天 画 的 画 真 不错 老师 很 高兴,
+不错,búcuò,HSK 2,11,你觉得这个黑色的书包不错吗？,Nǐ juéde zhège hēisè de shūbāo búcuò ma?,Do you think this black schoolbag is pretty good?,pretty good,question,你 觉得 这个 黑色 的 书包 不错 吗,
+不错,búcuò,HSK 2,12,今天的工作虽然多，但是天气不错。,"Jīntiān de gōngzuò suīrán duō, dànshì tiānqì búcuò.","Although there is a lot of work today, the weather is pretty good.",pretty good,complex,今天 的 工作 虽然 多 但是 天气 不错,
+不错,búcuò,HSK 2,13,老师说我的汉字写得真不错。,Lǎoshī shuō wǒ de hànzì xiě de zhēn búcuò.,The teacher said my Chinese characters are written really well.,pretty good,statement,老师 说 我 的 汉字 写 得 真 不错,
+不错,búcuò,HSK 2,14,这家饭店的菜味道真不错。,Zhè jiā fàndiàn de cài wèidao zhēn búcuò.,The dishes at this restaurant taste really good.,pretty good,statement,这 家 饭店 的 菜 味道 真 不错 。,out-of-level tokens: 味道
+不错,búcuò,HSK 2,15,今天的天气真不错，我们去跑步吧。,"Jīntiān de tiānqì zhēn búcuò, wǒmen qù pǎobù ba.","Today's weather is pretty good, let's go for a run.",pretty good,suggestion,今天 的 天气 真 不错 ， 我们 去 pǎobù ba,"out-of-level tokens: pǎobù, ba"

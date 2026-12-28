@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+爱好,àihào,HSK 2,1,你的爱好是什么？,Nǐ de àihào shì shénme?,What is your hobby?,hobby,question,你 的 爱好 是 什么,
+爱好,àihào,HSK 2,2,跑步是弟弟最大的爱好。,Pǎobù shì dìdi zuì dà de àihào.,Running is my younger brother's biggest hobby.,hobby,statement,跑步 是 弟弟 最 大 的 爱好,
+爱好,àihào,HSK 2,3,学中文也是他的爱好。,Xué zhōngwén yě shì tā de àihào.,Learning Chinese is also his hobby.,hobby,statement,学 中文 也 是 他 的 爱好,
+爱好,àihào,HSK 2,4,做饭不是他的爱好。,Zuòfàn bú shì tā de àihào.,Cooking is not his hobby.,hobby,negation,做饭 不 是 他 的 爱好,
+爱好,àihào,HSK 2,5,你有什么好爱好吗？,Nǐ yǒu shénme hǎo àihào ma?,Do you have any good hobbies?,hobby,question,你 有 什么 好 爱好 吗,
+爱好,àihào,HSK 2,6,工作不是我的爱好。,Gōngzuò bú shì wǒ de àihào.,Working is not my hobby.,hobby,negation,工作 不 是 我 的 爱好,
+爱好,àihào,HSK 2,7,运动是哥哥最大的爱好。,Yùndòng shì gēge zuì dà de àihào.,Sports are older brother's biggest hobby.,hobby,statement,运动 是 哥哥 最 大 的 爱好,
+爱好,àihào,HSK 2,8,买衣服是姐姐的爱好。,Mǎi yīfu shì jiějie de àihào.,Buying clothes is older sister's hobby.,hobby,,买 衣服 是 姐姐 的 爱好,
+爱好,àihào,HSK 2,9,踢足球是我的爱好。,Tī zúqiú shì wǒ de àihào.,Playing football is my hobby.,hobby,statement,踢 足球 是 我 的 爱好,
+爱好,àihào,HSK 2,10,旅游是爸爸的爱好。,Lǚyóu shì bàba de àihào.,Traveling is Dad's hobby.,hobby,statement,旅游 是 爸爸 的 爱好,
+爱好,àihào,HSK 2,11,他的爱好是听歌。,Tā de àihào shì tīng gē.,His hobby is listening to songs.,hobby,statement,他 的 爱好 是 听 歌,
+爱好,àihào,HSK 2,12,我的爱好是看书和买书。,Wǒ de àihào shì kànshū hé mǎishū.,My hobby is reading and buying books.,hobby,statement,我 的 爱好 是 看书 和 买书,"out-of-level tokens: 看书, 买书"
+爱好,àihào,HSK 2,13,我有很多不同的爱好。,Wǒ yǒu hěn duō bùtóng de àihào.,I have many different hobbies.,hobby,statement,我 有 很 多 不同 的 爱好,out-of-level tokens: 不同
+爱好,àihào,HSK 2,14,画画儿是她的新爱好。,Huàhuàr shì tā de xīn àihào.,Drawing is her new hobby.,hobby,statement,画画儿 是 她 的 新 爱好,out-of-level tokens: 画画儿
+爱好,àihào,HSK 2,15,我们俩的爱好一样。,Wǒmen liǎ de àihào yíyàng.,The two of us have the same hobby.,hobby,statement,我们 俩 的 爱好 一样,"out-of-level tokens: 俩, 一样"

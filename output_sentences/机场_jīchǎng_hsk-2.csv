@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+机场,jīchǎng,HSK 2,1,我们坐地铁去机场吧。,Wǒmen zuò dìtiě qù jīchǎng ba.,Let's take the subway to the airport.,airport,suggestion,我们 坐 地铁 去 机场 吧,
+机场,jīchǎng,HSK 2,2,从这里去机场要多长时间？,Cóng zhèli qù jīchǎng yào duō cháng shíjiān?,How long does it take to get to the airport from here?,airport,question,从 这里 去 机场 要 多 长 时间,
+机场,jīchǎng,HSK 2,3,明天的飞机票已经买好了，去机场。,"Míngtiān de fēijī piào yǐjīng mǎi hǎo le, qù jīchǎng.","Tomorrow's plane ticket is already bought, heading to the airport.",airport,statement,明天 的 飞机 票 已经 买 好 了 去 机场,
+机场,jīchǎng,HSK 2,4,他明天早上要去机场。,Tā míngtiān zǎoshang yào qù jīchǎng.,He is going to the airport tomorrow morning.,airport,statement,他 明天 早上 要 去 机场,
+机场,jīchǎng,HSK 2,5,我们一起去机场送朋友。,Wǒmen yìqǐ qù jīchǎng sòng péngyou.,Let's go to the airport together to see off our friend.,airport,statement,我们 一起 去 机场 送 朋友,
+机场,jīchǎng,HSK 2,6,你是什么时候到的机场？,Nǐ shì shénme shíhou dào de jīchǎng?,What time did you arrive at the airport?,airport,question,你 是 什么 时候 到 的 机场,
+机场,jīchǎng,HSK 2,7,请问去机场的车站怎么走？,Qǐngwèn qù jīchǎng de chēzhàn zěnme zǒu?,"Excuse me, how do I get to the bus station for the airport?",airport,question,请问 去 机场 的 车站 怎么 走,
+机场,jīchǎng,HSK 2,8,去机场的路上车非常多。,Qù jīchǎng de lùshang chē fēicháng duō.,There are a lot of cars on the way to the airport.,airport,statement,去 机场 的 路上 车 非常 多,
+机场,jīchǎng,HSK 2,9,你的朋友几点到机场？,Nǐ de péngyou jǐ diǎn dào jīchǎng?,What time does your friend arrive at the airport?,airport,question,你 的 朋友 几 点 到 机场,
+机场,jīchǎng,HSK 2,10,我们坐地铁去机场最快。,Wǒmen zuò dìtiě qù jīchǎng zuì kuài.,Taking the subway to the airport is the fastest way.,airport,statement,我们 坐 地铁 去 机场 最 快,
+机场,jīchǎng,HSK 2,11,那家大酒店离机场很近。,Nà jiā dà jiǔdiàn lí jīchǎng hěn jìn.,That big hotel is very close to the airport.,airport,statement,那 家 大 酒店 离 机场 很 近,
+机场,jīchǎng,HSK 2,12,机场里有很多买东西的商店。,Jīchǎng lǐ yǒu hěn duō mǎi dōngxi de shūndiàn.,There are many shops selling things in the airport.,airport,statement,机场 里 有 很 多 买 东西 的 商店,
+机场,jīchǎng,HSK 2,13,爸爸现在在机场接妈妈。,Bàba xiànzài zài jīchǎng jiē māma.,Dad is picking up Mom at the airport now.,airport,statement,爸爸 现在 在 机场 接 妈妈,out-of-level tokens: 接
+机场,jīchǎng,HSK 2,14,离机场最近的酒店在哪儿？,Lí jīchǎng zuì jìn de jiǔdiàn zài nǎr?,Where is the hotel closest to the airport?,airport,question,离 机场 最近 的 酒店 在 哪儿,out-of-level tokens: 最近
+机场,jīchǎng,HSK 2,15,机场里面有很多商店。,Jīchǎng lǐmiàn yǒu hěnduō shāngdiàn.,There are many shops inside the airport.,airport,statement,机场 里面 有 很多 商店,out-of-level tokens: 很多

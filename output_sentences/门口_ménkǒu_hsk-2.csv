@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+门口,ménkǒu,HSK 2,1,我在学校门口等你。,Wǒ zài xuéxiào ménkǒu děng nǐ.,I am waiting for you at the school entrance.,doorway; entrance,statement,我 在 学校 门口 等 你,
+门口,ménkǒu,HSK 2,2,请在酒店门口上车。,Qǐng zài jiǔdiàn ménkǒu shàng chē.,Please get in the car at the hotel entrance.,doorway; entrance,suggestion,请 在 酒店 门口 上 车,
+门口,ménkǒu,HSK 2,3,谁在商店门口说话？,Shéi zài shāngdiàn ménkǒu shuōhuà?,Who is talking at the store entrance?,doorway; entrance,question,谁 在 商店 门口 说话,
+门口,ménkǒu,HSK 2,4,爸爸站在公司门口。,Bàba zhàn zài gōngsī ménkǒu.,Dad is standing at the company entrance.,doorway; entrance,statement,爸爸 站 在 公司 门口,
+门口,ménkǒu,HSK 2,5,电影院门口非常多的人。,Diànyǐngyuàn ménkǒu fēicháng duō de rén.,There are extremely many people at the cinema entrance.,doorway; entrance,statement,电影院 门口 非常 多 的 人,
+门口,ménkǒu,HSK 2,6,你在哪个门口？,Nǐ zài nǎge ménkǒu?,Which entrance are you at?,doorway; entrance,question,你 在 哪个 门口,
+门口,ménkǒu,HSK 2,7,机场门口有很多人。,Jīchǎng ménkǒu yǒu hěn duō rén.,There are many people at the airport entrance.,doorway; entrance,statement,机场 门口 有 很 多 人,
+门口,ménkǒu,HSK 2,8,妈妈在超市门口买水果。,Māma zài chāoshì ménkǒu mǎi shuǐguǒ.,Mom is buying fruit at the supermarket entrance.,doorway; entrance,statement,妈妈 在 超市 门口 买 水果,
+门口,ménkǒu,HSK 2,9,老师从教室门口走进来。,Lǎoshī cóng jiàoshì ménkǒu zǒu jìnlái.,The teacher walked in from the classroom doorway.,doorway; entrance,statement,老师 从 教室 门口 走 进来,
+门口,ménkǒu,HSK 2,10,饭店门口有很多车吗？,Fàndiàn ménkǒu yǒu hěn duō chē ma?,Are there many cars at the restaurant entrance?,doorway; entrance,question,饭店 门口 有 很 多 车 吗,
+门口,ménkǒu,HSK 2,11,老师在教室门口等大家。,Lǎoshī zài jiàoshì ménkǒu děng dàjiā.,The teacher is waiting for everyone at the classroom doorway.,doorway; entrance,statement,老师 在 教室 门口 等 大家,
+门口,ménkǒu,HSK 2,12,出租车已经在公司门口了。,Chūzūchē yǐjīng zài gōngsī ménkǒu le.,The taxi is already at the company entrance.,doorway,statement,出租车 已经 在 公司 门口 了,
+门口,ménkǒu,HSK 2,13,你现在在哪里？我在药店门口。,Nǐ xiànzài zài nǎlǐ? Wǒ zài yàodiàn ménkǒu.,Where are you now? I am at the pharmacy entrance.,entrance,question,你 现在 在 哪里 我 在 药店 门口,
+门口,ménkǒu,HSK 2,14,医院门口有一辆车。,Yīyuàn ménkǒu yǒu yí liàng chē.,There is a car at the hospital entrance.,doorway; entrance,statement,医院 门口 有 一 辆 车,out-of-level tokens: 辆
+门口,ménkǒu,HSK 2,15,小狗在房间门口睡觉。,Xiǎogǒu zài fángjiān ménkǒu shuìjiào.,The puppy is sleeping at the room doorway.,doorway; entrance,statement,小狗 在 房间 门口 睡觉,out-of-level tokens: 小狗

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+关于,guānyú,HSK 3,1,关于买车的事情，他已经决定了。,"Guānyú mǎi chē de shìqing, tā yǐjīng juédìng le.","Regarding the matter of buying a car, he has already decided.",regarding,statement,关于 买 车 的 事情 他 已经 决定 了,
+关于,guānyú,HSK 3,2,关于上周的作业，你写完了吗？,"Guānyú shàng zhōu de zuòyè, nǐ xiě wán le ma?","Regarding last week's homework, have you finished writing it?",regarding,question,关于 上 周 的 作业 你 写 完 了 吗,
+关于,guānyú,HSK 3,3,关于这件衣服的颜色，你喜欢吗？,"Guānyú zhè jiàn yīfu de yánsè, nǐ xǐhuan ma?","Regarding the color of this piece of clothing, do you like it?",regarding,question,关于 这 件 衣服 的 颜色 你 喜欢 吗,
+关于,guānyú,HSK 3,4,关于明天的会议，你有问题吗？,"Guānyú míngtiān de huìyì, nǐ yǒu wèntí ma?","Regarding tomorrow's meeting, do you have any questions?",about; regarding,question,关于 明天 的 会议 你 有 问题 吗,
+关于,guānyú,HSK 3,5,这本书是关于中国历史的。,Zhè běn shū shì guānyú Zhōngguó lìshǐ de.,This book is about Chinese history.,about; concerning,statement,这 本 书 是 关于 中国 历史 的,
+关于,guānyú,HSK 3,6,关于这本书，你想知道什么？,"Guānyú zhè běn shū, nǐ xiǎng zhīdào shénme?","Regarding this book, what do you want to know?",regarding,question,关于 这 本 书 你 想 知道 什么,
+关于,guānyú,HSK 3,7,老师说了很多关于历史的故事。,Lǎoshī shuō le hěn duō guānyú lìshǐ de gùshi.,The teacher told many stories about history.,about,statement,老师 说 了 很 多 关于 历史 的 故事,
+关于,guānyú,HSK 3,8,关于下午的会议，你准备好了吗？,"Guānyú xiàwǔ de huìyì, nǐ zhǔnbèi hǎo le ma?","Regarding the afternoon meeting, are you ready?",regarding,question,关于 下午 的 会议 你 准备 好 了 吗,
+关于,guānyú,HSK 3,9,关于明天的天气，你看了吗？,"Guānyú míngtiān de tiānqì, nǐ kàn le ma?","Regarding tomorrow's weather, have you checked it?",regarding,question,关于 明天 的 天气 你 看 了 吗,
+关于,guānyú,HSK 3,10,关于学习汉语，他有很多好方法。,"Guānyú xuéxí hànyǔ, tā yǒu hěn duō hǎo fǎfǎ.","Regarding learning Chinese, he has many good methods.",regarding,statement,关于 学习 汉语 他 有 很 多 好 方法,
+关于,guānyú,HSK 3,11,关于他的爱好，你了解多少？,"Guānyú tā de àihào, nǐ liǎojiě duōshǎo?",How much do you know about his hobbies?,about,question,关于 他 的 爱好 你 了解 多少,
+关于,guānyú,HSK 3,12,关于这个问题，我们明天再讨论吧。,"Guānyú zhège wèntí, wǒmen míngtiān zài tǎolùn ba.","Regarding this question, let's discuss it again tomorrow.",regarding,suggestion,关于 这个 问题 我们 明天 再 讨论 吧,out-of-level tokens: 讨论
+关于,guānyú,HSK 3,13,老师讲了一个关于中国历史的故事。,Lǎoshī jiǎng le yí gè guānyú Zhōngguó lìshǐ de gùshi.,The teacher told a story about Chinese history.,about,statement,老师 讲 了 一个 关于 中国 历史 的 故事,out-of-level tokens: 一个
+关于,guānyú,HSK 3,14,这本书主要关于健康饮食的方法。,Zhè běn shū zhǔyào guānyú jiànkāng yǐnshí de fāngfǎ.,This book is mainly about methods for healthy eating.,about,statement,这 本 书 主要 关于 健康 饮食 的 方法,out-of-level tokens: 饮食
+关于,guānyú,HSK 3,15,你有没有关于旅游的地图？,Nǐ yǒu méiyǒu guānyú lǚyóu de dìtú?,Do you have any maps concerning tourism?,concerning,question,你 有 没有 关于 旅游 的 地图,

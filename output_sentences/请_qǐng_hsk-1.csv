@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+请,qǐng,HSK 1,1,老师，请听我说。,"Lǎoshī, qǐng tīng wǒ shuō.","Teacher, please listen to me.",please,suggestion,老师 请 听 我 说,
+请,qǐng,HSK 1,2,请大家坐在这里。,Qǐng dàjiā zuò zài zhèlǐ.,"Everyone, please sit here.",please,suggestion,请 大家 坐 在 这里,
+请,qǐng,HSK 1,3,请不要喝冷水。,Qǐng bú yào hē lěng shuǐ.,Please do not drink cold water.,please,negation,请 不 要 喝 冷 水,
+请,qǐng,HSK 1,4,请问这是什么车？,Qǐng wèn zhè shì shénme chē?,"Excuse me, what car is this?",please,question,请问 这 是 什么 车,
+请,qǐng,HSK 1,5,我请朋友吃饺子。,Wǒ qǐng péngyǒu chī jiǎozi.,I am treating my friend to dumplings.,treat to,statement,我 请 朋友 吃 饺子,
+请,qǐng,HSK 1,6,请大家读这个汉字。,Qǐng dàjiā dú zhège hànzì.,"Everyone, please read this Chinese character.",please,suggestion,请 大家 读 这个 汉字,
+请,qǐng,HSK 1,7,老师请我们吃苹果。,Lǎoshī qǐng wǒmen chī píngguǒ.,The teacher treats us to apples.,treat to,statement,老师 请 我们 吃 苹果,
+请,qǐng,HSK 1,8,请你吃一块面包吧。,Qǐng nǐ chī yī kuài miànbāo ba.,Please eat a piece of bread.,please,suggestion,请 你 吃 一 块 面包 吧,
+请,qǐng,HSK 1,9,请看看这本新书。,Qǐng kànkan zhè běn xīn shū.,Please take a look at this new book.,please,suggestion,请 看 看 这 本 新 书,
+请,qǐng,HSK 1,10,请你们坐在这儿休息。,Qǐng nǐmen zuò zài zhè'er xiūxí.,Please sit here and rest.,please,suggestion,请 你们 坐 在 这儿 休息,
+请,qǐng,HSK 1,11,明天我请同学喝茶。,Míngtiān wǒ qǐng tóngxué hē chá.,Tomorrow I will treat my classmate to tea.,treat to,statement,明天 我 请 同学 喝 茶,
+请,qǐng,HSK 1,12,哥哥今天请我吃饺子。,Gēge jīntiān qǐng wǒ chī jiǎzi.,Older brother is treating me to dumplings today.,treat to,statement,哥哥 今天 请 我 吃 饺子,
+请,qǐng,HSK 1,13,她星期天请老师吃午饭。,Tā xīngqítiān qǐng lǎoshī chī wǔfàn.,She is treating the teacher to lunch on Sunday.,treat to,statement,她 星期天 请 老师 吃 午饭,
+请,qǐng,HSK 1,14,明天中午我请他吃午饭。,Míngtiān zhōngwǔ wǒ qǐng tā chī wǔfàn.,Tomorrow noon I will treat him to lunch.,treat to,statement,明天 中午 我 请 他 吃 午饭,
+请,qǐng,HSK 1,15,请你喝一杯茶。,Qǐng nǐ hē yì bēi chá.,Please have a cup of tea.,please,suggestion,请 你 喝 一 杯 茶,out-of-level tokens: 杯

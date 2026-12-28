@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+去年,qùnián,HSK 1,1,我去年在中国住。,Wǒ qùnián zài zhōngguó zhù.,I lived in China last year.,last year,statement,我 去年 在 中国 住,
+去年,qùnián,HSK 1,2,去年天气非常热。,Qùnián tiānqì fēicháng rè.,The weather was extremely hot last year.,last year,statement,去年 天气 非常 热,
+去年,qùnián,HSK 1,3,妹妹去年是小学生。,Mèimei qùnián shì xiǎoxuéshēng.,Younger sister was an elementary school student last year.,last year,statement,妹妹 去年 是 小学生,
+去年,qùnián,HSK 1,4,去年我们认识了王老师。,Qùnián wǒmen rènshì le wáng lǎoshī.,We got to know Teacher Wang last year.,last year,statement,去年 我们 认识 了 王老师,
+去年,qùnián,HSK 1,5,他去年工作很忙。,Tā qùnián gōngzuò hěn máng.,He was very busy with work last year.,last year,statement,他 去年 工作 很 忙,
+去年,qùnián,HSK 1,6,去年这家商店很大。,Qùnián zhè jiā shāngdiàn hěn dà.,This store was very big last year.,last year,statement,去年 这 家 商店 很 大,
+去年,qùnián,HSK 1,7,妈妈去年买了很多书。,Māmā qùnián mǎi le hěn duō shū.,Mom bought a lot of books last year.,last year,statement,妈妈 去年 买 了 很 多 书,
+去年,qùnián,HSK 1,8,你去年几岁？,Nǐ qùnián jǐ suì?,How old were you last year?,last year,question,你 去年 几 岁,
+去年,qùnián,HSK 1,9,去年我和朋友去喝茶。,Qùnián wǒ hé péngyǒu qù hē chá.,Last year I went to drink tea with my friend.,last year,statement,去年 我 和 朋友 去 喝 茶,
+去年,qùnián,HSK 1,10,我们学校去年有很多学生。,Wǒmen xuéxiào qùnián yǒu hěnduō xuésheng.,Our school had many students last year.,last year,statement,我们 学校 去年 有 很 多 学生,
+去年,qùnián,HSK 1,11,哥哥去年去了哪个公司？,Gēge qùnián qù le nǎge gōngsī?,Which company did older brother go to last year?,last year,question,哥哥 去年 去 了 哪个 公司,
+去年,qùnián,HSK 1,12,我们学校去年有两百人。,Wǒmen xuéxiào qùnián yǒu liǎng bǎi rén.,Our school had two hundred people last year.,last year,statement,我们 学校 去年 有 两 百 人,
+去年,qùnián,HSK 1,13,爸爸去年买了一辆车。,Bàba qùnián mǎi le yí liàng chē.,Dad bought a car last year.,last year,statement,爸爸 去年 买 了 一 辆 车,out-of-level tokens: 辆
+去年,qùnián,HSK 1,14,你去年去过北京吗？,Nǐ qùnián qù guò běijīng ma?,Did you go to Beijing last year?,last year,question,你 去年 去 过 北京 吗,"out-of-level tokens: 过, 北京"
+去年,qùnián,HSK 1,15,哥哥去年开始学汉语。,Gēgē qùnián kāishǐ xué hànyǔ.,Older brother started learning Chinese last year.,last year,statement,哥哥 去年 开始 学 汉语,out-of-level tokens: 开始

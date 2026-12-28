@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+可能,kěnéng,HSK 2,1,这件事情有很大的可能。,Zhè jiàn shìqing yǒu hěn dà de kěnéng.,This matter has a very big possibility.,possibility,statement,这 件 事情 有 很 大 的 可能,
+可能,kěnéng,HSK 2,2,我们去旅游的可能很小。,Wǒmen qù lǚyóu de kěnéng hěn xiǎo.,The possibility of us going traveling is very small.,possibility,statement,我们 去 旅游 的 可能 很 小,
+可能,kěnéng,HSK 2,3,大家都在找这个可能。,Dàjiā dōu zài zhǎo zhège kěnéng.,Everyone is looking for this possibility.,possibility,statement,大家 都 在 找 这个 可能,
+可能,kěnéng,HSK 2,4,买到便宜机票的可能很大。,Mǎi dào piányi jīpiào de kěnéng hěn dà.,The possibility of buying cheap plane tickets is very big.,possibility,statement,买 到 便宜 机票 的 可能 很 大,
+可能,kěnéng,HSK 2,5,今天下雨的可能有多少？,Jīntiān xià yǔ de kěnéng yǒu duōshǎo?,What is the possibility of it raining today?,possibility,question,今天 下 雨 的 可能 有 多少,
+可能,kěnéng,HSK 2,6,我们要看一看事情的可能。,Wǒmen yào kàn yī kàn shìqing de kěnéng.,We need to take a look at the possibility of the matter.,possibility,statement,我们 要 看 一 看 事情 的 可能,
+可能,kěnéng,HSK 2,7,听懂老师说话的可能很高。,Tīng dǒng lǎoshī shuōhuà de kěnéng hěn gāo.,The possibility of understanding what the teacher says is very high.,possibility,statement,听 懂 老师 说话 的 可能 很 高,
+可能,kěnéng,HSK 2,8,每一个问题都有一个可能。,Měi yī gè wèntí dōu yǒu yī gè kěnéng.,Every single question has a possibility.,possibility,statement,每 一 个 问题 都 有 一 个 可能,
+可能,kěnéng,HSK 2,9,这件事有很大的可能成功。,Zhè jiàn shì yǒu hěn dà de kěnéng chénggōng.,There is a big possibility that this matter will succeed.,possibility,statement,这 件 事 有 很 大 的 可能,
+可能,kěnéng,HSK 2,10,明天下雨的可能非常小。,Míngtiān xià yǔ de kěnéng fēicháng xiǎo.,The possibility of rain tomorrow is very small.,possibility,statement,明天 下雨 的 可能 非常 小,
+可能,kěnéng,HSK 2,11,考试得第一的可能有多少？,Kǎoshì dé dì yī de kěnéng yǒu duōshǎo?,What is the possibility of getting first place in the exam?,possibility,question,考试 得 第 一 的 可能 有 多少,
+可能,kěnéng,HSK 2,12,大家都在找这个问题的可能。,Dàjiā dōu zài zhǎo zhè gè wèntí de kěnéng.,Everyone is looking for the possibility of this problem.,possibility,statement,大家 都 在 找 这 个 问题 的 可能,
+可能,kěnéng,HSK 2,13,买到便宜衣服的可能很大。,Mǎi dào piányi yīfu de kěnéng hěn dà.,The possibility of buying cheap clothes is very big.,possibility,statement,买 到 便宜 衣服 的 可能 很 大,
+可能,kěnéng,HSK 2,14,每一个问题都有它的可能。,Měi yí gè wèntí dōu yǒu tā de kěnéng.,Every single question has its possibility.,possibility,statement,每 一 个 问题 都 有 它 的 可能,
+可能,kěnéng,HSK 2,15,明天的考试没有这种可能。,Míngtiān de kǎoshì méiyǒu zhè zhǒng kěnéng.,There is no such possibility for tomorrow's exam.,possibility,negation,明天 的 考试 没有 这 种 可能,out-of-level tokens: 种

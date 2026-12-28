@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+足球,zúqiú,HSK 2,1,哥哥非常喜欢踢足球。,Gēgē fēicháng xǐhuān tī zúqiú.,Older brother likes playing football very much.,football,statement,哥哥 非常 喜欢 踢 足球,
+足球,zúqiú,HSK 2,2,弟弟在外面踢足球呢。,Dìdi zài wàimiàn tī zúqiú ne.,Younger brother is playing soccer outside.,soccer,statement,弟弟 在 外面 踢 足球 呢,
+足球,zúqiú,HSK 2,3,我们一起去踢足球吧。,Wǒmen yìqǐ qù tī zúqiú ba.,Let's go play soccer together.,football,suggestion,我们 一起 去 踢 足球 吧,
+足球,zúqiú,HSK 2,4,下午我们要去踢足球。,Xiàwǔ wǒmen yào qù tī zúqiú.,We are going to play football in the afternoon.,football,statement,下午 我们 要 去 踢 足球,
+足球,zúqiú,HSK 2,5,老师也喜欢踢足球吗？,Lǎoshī yě xǐhuān tī zúqiú ma?,Does the teacher also like playing soccer?,soccer,question,老师 也 喜欢 踢 足球 吗,
+足球,zúqiú,HSK 2,6,星期天我们去踢足球。,Xīngqítiān wǒmen qù tī zúqiú.,We are going to play football on Sunday.,football,statement,星期天 我们 去 踢 足球,
+足球,zúqiú,HSK 2,7,那个足球在桌子下面。,Nà gè zúqiú zài zhuōzi xiàmiàn.,That football is under the table.,football,statement,那个 足球 在 桌子 下面,
+足球,zúqiú,HSK 2,8,我和朋友一起踢足球。,Wǒ hé péngyǒu yìqǐ tī zúqiú.,I play football together with friends.,football,statement,我 和 朋友 一起 踢 足球,
+足球,zúqiú,HSK 2,9,那个红色的足球是谁的？,Nàge hóngsè de zúqiú shì shéi de?,Whose red football is that?,football,question,那个 红色 的 足球 是 谁 的,
+足球,zúqiú,HSK 2,10,爸爸，可以买个足球给我吗？,"Bàba, kěyǐ mǎi gè zúqiú gěi wǒ ma?","Dad, can you buy a football for me?",football,question,爸爸 可以 买 个 足球 给 我 吗,
+足球,zúqiú,HSK 2,11,我们在学校里面踢足球。,Wǒmen zài xuéxiào lǐmiàn tī zúqiú.,We play soccer inside the school.,soccer,statement,我们 在 学校 里面 踢 足球,
+足球,zúqiú,HSK 2,12,下午有很多人去踢足球。,Xiàwǔ yǒu hěn duō rén qù tī zúqiú.,There are many people going to play soccer in the afternoon.,soccer,statement,下午 有 很 多 人 去 踢 足球,
+足球,zúqiú,HSK 2,13,你喜欢看足球比赛吗？,Nǐ xǐhuān kàn zúqiú bǐsài ma?,Do you like watching football matches?,football,question,你 喜欢 看 足球 比赛 吗,out-of-level tokens: 比赛
+足球,zúqiú,HSK 2,14,学校里面有一个足球场。,Xuéxiào lǐmiàn yǒu yí gè zúqiúchǎng.,There is a football field inside the school.,football,statement,学校 里面 有 一个 足球场,"out-of-level tokens: 一个, 足球场"
+足球,zúqiú,HSK 2,15,他们在草地上踢足球。,Tāmen zài cǎodì shàng tī zúqiú.,They are playing soccer on the grass.,soccer,statement,他们 在 草地 上 踢 足球,out-of-level tokens: 草地

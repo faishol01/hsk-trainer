@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+考,kǎo,HSK 2,1,他今年要考大学。,Tā jīnnián yào kǎo dàxué.,He is going to take the university entrance exam this year.,to test,statement,他 今年 要 考 大学,
+考,kǎo,HSK 2,2,老师明天要考我们汉字。,Lǎoshī míngtiān yào kǎo wǒmen hànzì.,The teacher is going to test us on Chinese characters tomorrow.,to examine,statement,老师 明天 要 考 我们 汉字,
+考,kǎo,HSK 2,3,你觉得这次能考得好吗？,Nǐ juéde zhè cì néng kǎo de hǎo ma?,Do you think you can do well on this test?,to test,question,你 觉得 这 次 能 考 得 好 吗,
+考,kǎo,HSK 2,4,妹妹今天考得非常不错。,Mèimei jīntiān kǎo de fēicháng búcuò.,Younger sister did very well on her test today.,to test,statement,妹妹 今天 考 得 非常 不错,
+考,kǎo,HSK 2,5,哥哥准备考个好工作。,Gēge zhǔnbèi kǎo gè hǎo gōngzuò.,Older brother is preparing to test for a good job.,to test,statement,哥哥 准备 考 个 好 工作,
+考,kǎo,HSK 2,6,你为什么不想去考呢？,Nǐ wèishénme bù xiǎng qù kǎo ne?,Why don't you want to go take the test?,to examine,question,你 为什么 不 想 去 考 呢,
+考,kǎo,HSK 2,7,这次考试你想考多少分？,Zhè cì kǎoshì nǐ xiǎng kǎo duōshǎo fēn?,How many points do you want to get on this exam?,to test,question,这 次 考试 你 想 考 多少 分,
+考,kǎo,HSK 2,8,医生说下星期要考我的身体吗？,Yīshēng shuō xià xīngqí yào kǎo wǒ de shēntǐ ma?,Did the doctor say they will examine my health next week?,to examine,question,医生 说 下 星期 要 考 我 的 身体 吗,
+考,kǎo,HSK 2,9,妈妈不让我考得太晚睡觉。,Māma bù ràng wǒ kǎo de tài wǎn shuìjiào.,Mom doesn't let me study/test so late that I sleep late.,to test,negation,妈妈 不 让 我 考 得 太 晚 睡觉,
+考,kǎo,HSK 2,10,哥哥今年想考大学。,Gēge jīnnián xiǎng kǎo dàxué.,Older brother wants to take the university entrance exam this year.,to test,statement,哥哥 今年 想 考 大学,
+考,kǎo,HSK 2,11,你觉得这次能考多少分？,Nǐ juéde zhè cì néng kǎo duōshǎo fēn?,How many points do you think you can score this time?,to test,question,你 觉得 这 次 能 考 多少 分,
+考,kǎo,HSK 2,12,姐姐下个月准备去考驾照吗？,Jiějie xià gè yuè zhǔnbèi qù kǎo jiàzhào ma?,Is older sister going to take the driving test next month?,to test,question,姐姐 下 个 月 准备 去 考 吗,
+考,kǎo,HSK 2,13,姐姐今年准备考大学。,Jiějie jīnnián zhǔnbèi kǎo dàxué.,Older sister is preparing to take the college entrance exam this year.,to examine,statement,姐姐 今年 准备 考 大学,
+考,kǎo,HSK 2,14,我们下午要考听力。,Wǒmen xiàwǔ yào kǎo tīnglì.,We are going to have a listening test this afternoon.,to examine,statement,我们 下午 要 考 听力,out-of-level tokens: 听力
+考,kǎo,HSK 2,15,他汉语说得好，一定能考过。,"Tā hànyǔ shuō de hǎo, yīdìng néng kǎo guò.","He speaks Chinese well, he will definitely pass the exam.",to test,complex,他 汉语 说 得 好 一定 能 考 过,out-of-level tokens: 一定

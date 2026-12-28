@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+百,bǎi,HSK 1,1,这本书一百块钱。,Zhè běn shū yìbǎi kuài qián.,This book costs one hundred yuan.,hundred,statement,这 本 书 一百 块 钱,
+百,bǎi,HSK 1,2,学校里有一百个学生。,Xuéxiào lǐ yǒu yìbǎi gè xuésheng.,There are one hundred students in the school.,hundred,statement,学校 里 有 一百 个 学生,
+百,bǎi,HSK 1,3,妈妈有一百元钱。,Māma yǒu yìbǎi yuán qián.,Mom has one hundred yuan.,hundred,statement,妈妈 有 一百 元 钱,
+百,bǎi,HSK 1,4,那件衣服两百块钱。,Nà jiàn yīfu liǎngbǎi kuài qián.,That piece of clothing costs two hundred yuan.,hundred,statement,那 件 衣服 两百 块 钱,
+百,bǎi,HSK 1,5,桌子上有三百个字。,Zhuōzi shàng yǒu sānbǎi gè zì.,There are three hundred characters on the table.,hundred,statement,桌子 上 有 三百 个 字,
+百,bǎi,HSK 1,6,商店里有四百只杯子。,Shūdiàn lǐ yǒu sìbǎi zhī bēizi.,There are four hundred cups in the shop.,hundred,statement,商店 里 有 四百 只 杯子,
+百,bǎi,HSK 1,7,爸爸买了两百个苹果。,Bàba mǎi le liǎngbǎi gè píngguǒ.,Dad bought two hundred apples.,hundred,statement,爸爸 买 了 两百 个 苹果,
+百,bǎi,HSK 1,8,中国有五百个朋友。,Zhōngguó yǒu wǔbǎi gè péngyou.,China has five hundred friends.,hundred,statement,中国 有 五百 个 朋友,
+百,bǎi,HSK 1,9,他有一百本书。,Tā yǒu yìbǎi běn shū.,He has one hundred books.,hundred,statement,他 有 一百 本 书,
+百,bǎi,HSK 1,10,这个手机八百块钱。,Zhège shǒujī bābǎi kuài qián.,This cell phone costs eight hundred yuan.,hundred,statement,这个 手机 八百 块 钱,
+百,bǎi,HSK 1,11,汉语书要一百元。,Hànyǔ shū yào yìbǎi yuán.,The Chinese book costs one hundred yuan.,hundred,statement,汉语 书 要 一百 元,
+百,bǎi,HSK 1,12,这件好看的衣服一百块钱。,Zhè jiàn hǎokàn de yīfu yībǎi kuài qián.,This good-looking piece of clothing is one hundred yuan.,hundred,statement,这 件 好看 的 衣服 一 百 块 钱,
+百,bǎi,HSK 1,13,这家饭店的饺子一百块。,Zhè jiā fàndiàn de jiǎozi yìbǎi kuài.,The dumplings at this restaurant cost one hundred yuan.,hundred,statement,这 家 饭店 的 饺子 一百 块,
+百,bǎi,HSK 1,14,妹妹买了三百只好看的杯子。,Mèimei mǎi le sānbǎi zhī hǎokàn de bēizi.,Younger sister bought three hundred nice cups.,hundred,statement,妹妹 买 了 三百 只 好看 的 杯子,
+百,bǎi,HSK 1,15,公园里有一百棵树。,Gōngyuán lǐ yǒu yìbǎi kē shù.,There are one hundred trees in the park.,hundred,statement,公园 里 有 一百 棵 树,"out-of-level tokens: 公园, 棵, 树"

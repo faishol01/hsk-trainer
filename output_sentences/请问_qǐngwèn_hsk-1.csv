@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+请问,qǐngwèn,HSK 1,1,请问，现在几点？,"Qǐngwèn, xiànzài jǐ diǎn?","Excuse me, what time is it now?",excuse me,question,请问 现在 几 点,
+请问,qǐngwèn,HSK 1,2,请问，这是什么？,"Qǐngwèn, zhè shì shénme?","May I ask, what is this?",may I ask,question,请问 这 是 什么,
+请问,qǐngwèn,HSK 1,3,请问，医院在哪里？,"Qǐngwèn, yīyuàn zài nǎlǐ?","Excuse me, where is the hospital?",excuse me,question,请问 医院 在 哪里,
+请问,qǐngwèn,HSK 1,4,请问，这里有人吗？,"Qǐngwèn, zhèlǐ yǒu rén ma?",May I ask if someone is sitting here?,may I ask,question,请问 这里 有 人 吗,
+请问,qǐngwèn,HSK 1,5,请问，苹果多少钱？,"Qǐngwèn, píngguǒ duōshǎo qián?","Excuse me, how much are the apples?",excuse me,question,请问 苹果 多少 钱,
+请问,qǐngwèn,HSK 1,6,请问，王老师在家吗？,"Qǐngwèn, wáng lǎoshī zài jiā ma?",May I ask if Teacher Wang is at home?,may I ask,question,请问 王老师 在 家 吗,
+请问,qǐngwèn,HSK 1,7,请问，超市在哪里？,"Qǐngwèn, chāoshì zài nǎlǐ?","Excuse me, where is the supermarket?",excuse me,question,请问 超市 在 哪里,
+请问,qǐngwèn,HSK 1,8,请问，今天星期几？,"Qǐngwèn, jīntiān xīngqí jǐ?",May I ask what day of the week today is?,may I ask,question,请问 今天 星期 几,
+请问,qǐngwèn,HSK 1,9,请问，这件衣服多少钱？,"Qǐngwèn, zhè jiàn yīfu duōshǎo qián?","Excuse me, how much is this piece of clothing?",excuse me,question,请问 这 件 衣服 多少 钱,
+请问,qǐngwèn,HSK 1,10,请问，有热茶吗？,"Qǐngwèn, yǒu rè chá ma?",May I ask if you have hot tea?,may I ask,question,请问 有 热 茶 吗,
+请问,qǐngwèn,HSK 1,11,请问，哪里的菜好吃？,"Qǐngwèn, nǎlǐ de cài hǎochī?","Excuse me, where is the food delicious?",excuse me,question,请问 哪里 的 菜 好吃,
+请问,qǐngwèn,HSK 1,12,请问，你会说汉字吗？,"Qǐngwèn, nǐ huì shuō hànzì ma?","Excuse me, can you speak Chinese characters?",excuse me,question,请问 你 会 说 汉字 吗,
+请问,qǐngwèn,HSK 1,13,请问，这本字典多少钱？,"Qǐngwèn, zhè běn zìdiǎn duōshǎo qián?","Excuse me, how much is this dictionary?",excuse me,question,请问 这 本 字 多少 钱,
+请问,qǐngwèn,HSK 1,14,请问，您贵姓？,"Qǐngwèn, nín guì xìng?",May I ask your honorable surname?,may I ask,question,请问 您 贵姓,out-of-level tokens: 贵姓
+请问,qǐngwèn,HSK 1,15,请问，学校怎么走？,"Qǐngwèn, xuéxiào zěnme zǒu?","Excuse me, how do I get to the school?",excuse me,question,请问 学校 怎么 走,out-of-level tokens: 走

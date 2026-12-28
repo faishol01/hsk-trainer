@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+次,cì,HSK 2,1,我去过中国两次。,Wǒ qù guò Zhōngguó liǎng cì.,I have been to China twice.,time; count,statement,我 去 过 中国 两 次,
+次,cì,HSK 2,2,这本书我看过三遍。,zhè běn shū wǒ kàn guò sān biàn,I have read this book three times.,time; count,statement,这 本 书 我 看 过 三 次,
+次,cì,HSK 2,3,请你再读一次这本汉字书。,Qǐng nǐ zài dú yī cì zhè běn hànzì shū.,Please read this Chinese character book once again.,time; count,suggestion,请 你 再 读 一 次 这 本 汉字 书,
+次,cì,HSK 2,4,老师，这个问题请说一次。,"Lǎoshī, zhè gè wèntí qǐng shuō yī cì.","Teacher, please say this question one more time.",time; count,suggestion,老师 这 个 问题 请 说 一 次,
+次,cì,HSK 2,5,那天我去商店买东西了。,Nà tiān wǒ qù shāngdiàn mǎi dōngxī le.,That day I went to the store to buy things.,time; count,statement,那 天 我 去 商店 买 东西 了,
+次,cì,HSK 2,6,他每星期去学校游泳两次。,Tā měi xīngqí qù xuéxiào yóuyǒng liǎng cì.,He goes to school to swim twice every week.,time; count,statement,他 每 星期 去 学校 游泳 两 次,
+次,cì,HSK 2,7,我们一起去过那里一次。,Wǒmen yīqǐ qù guò nàlǐ yī cì.,We went there together once.,time; count,statement,我们 一起 去 过 那里 一 次,
+次,cì,HSK 2,8,哥哥买了一次飞机票。,Gēge mǎi le yī cì fēijī piào.,Older brother bought airplane tickets once.,time; count,statement,哥哥 买 了 一 次 飞机 票,
+次,cì,HSK 2,9,这是你第几次来公司？,Zhè shì nǐ dì jǐ cì lái gōngsī?,This is your which time coming to the company?,time; count,question,这 是 你 第 几 次 来 公司,
+次,cì,HSK 2,10,这本书你看过几次？,Zhè běn shū nǐ kàn guò jǐ cì?,How many times have you read this book?,time; count,question,这 本 书 你 看 过 几 次,
+次,cì,HSK 2,11,这是我第一次来医院。,Zhè shì wǒ dì yī cì lái yīyuàn.,This is my first time coming to the hospital.,time; count,statement,这 是 我 第 一 次 来 医院,
+次,cì,HSK 2,12,电影票买好了吗？,Diànyǐng piào mǎi hǎo le ma?,Have the movie tickets been bought?,time; count,question,电影 票 买 好 了 吗,
+次,cì,HSK 2,13,弟弟生病去过两次。,Dìdi shēngbìng qù guò liǎng cì.,Little brother has been sick and gone there twice.,time; count,statement,弟弟 生病 去 过 两 次,
+次,cì,HSK 2,14,这是我第一次来北京。,Zhè shì wǒ dì yī cì lái Běijīng.,This is my first time coming to Beijing.,time; count,statement,这 是 我 第 一 次 来 北京,out-of-level tokens: 北京
+次,cì,HSK 2,15,你明天要考试，加油一次！,"Nǐ míngtiān yào kǎoshì, jiāyóu yī cì!","You have an exam tomorrow, do your best this time!",time; count,suggestion,你 明天 要 考试 加油 一 次,out-of-level tokens: 加油

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+茶,chá,HSK 1,1,这家商店的茶很便宜。,Zhè jiā shāngdiàn de chá hěn piányi.,The tea in this store is very cheap.,tea,statement,这 家 商店 的 茶 很 便宜 。,
+茶,chá,HSK 1,2,请问，这里有茶卖吗？,"Qǐngwèn, zhèli yǒu chá mài ma?","Excuse me, is there tea for sale here?",tea,question,请问 ， 这里 有 茶 卖 吗 ？,
+茶,chá,HSK 1,3,中国人喜欢喝热茶。,Zhōngguó rén xǐhuan hē rè chá.,Chinese people like to drink hot tea.,tea,statement,中国 人 喜欢 喝 热 茶,
+茶,chá,HSK 1,4,妈妈在商店买了一些茶。,Māmā zài shāngdiàn mǎi le yīxiē chá.,Mom bought some tea at the store.,tea,statement,妈妈 在 商店 买 了 一些 茶,
+茶,chá,HSK 1,5,爸爸早上喜欢喝茶。,Bàba zǎoshang xǐhuan hē chá.,Dad likes to drink tea in the morning.,tea,statement,爸爸 早上 喜欢 喝 茶,
+茶,chá,HSK 1,6,杯子里的茶很热。,Bēizi lǐ de chá hěn rè.,The tea inside the cup is very hot.,tea,statement,杯子 里 的 茶 很 热,
+茶,chá,HSK 1,7,超市里的茶不太贵。,Chāoshì lǐ de chá bù tài guì.,The tea in the supermarket is not too expensive.,tea,statement,超市 里 的 茶 不 太 贵,
+茶,chá,HSK 1,8,老师喜欢喝什么茶？,Lǎoshī xǐhuan hē shénme chá?,What kind of tea does the teacher like to drink?,tea,question,老师 喜欢 喝 什么 茶,
+茶,chá,HSK 1,9,朋友来家里，我请他喝茶。,"Péngyou lái jiā lǐ, wǒ qǐng tā hē chá.","A friend came to my home, I invited him to drink tea.",tea,complex,朋友 来 家 里 我 请 他 喝 茶,
+茶,chá,HSK 1,10,我不喜欢喝牛奶，喜欢喝茶。,"Wǒ bù xǐhuan hē niúnǎi, xǐhuan hē chá.","I don't like drinking milk, I like drinking tea.",tea,statement,我 不 喜欢 喝 牛奶 喜欢 喝 茶,
+茶,chá,HSK 1,11,中国人都喜欢喝茶。,Zhōngguó rén dōu xǐhuan hē chá.,Chinese people all like to drink tea.,tea,statement,中国 人 都 喜欢 喝 茶,
+茶,chá,HSK 1,12,商店里的茶很便宜。,Shāngdiàn lǐ de chá hěn piányi.,The tea in the store is very cheap.,tea,statement,商店 里 的 茶 很 便宜,
+茶,chá,HSK 1,13,妈妈在买一些茶。,Māma zài mǎi yìxiē chá.,Mom is buying some tea.,tea,statement,妈妈 在 买 一些 茶,
+茶,chá,HSK 1,14,中国人都很喜欢喝茶。,Zhōngguó rén dōu hěn xǐhuān hē chá.,Chinese people all like to drink tea very much.,tea,statement,中国 人 都 很 喜欢 hē 茶 。,out-of-level tokens: hē
+茶,chá,HSK 1,15,请喝一杯热茶吧。,Qǐng hē yì bēi rè chá ba.,Please have a cup of hot tea.,tea,suggestion,请 hē 一 杯 热 茶 吧 。,"out-of-level tokens: hē, 杯"

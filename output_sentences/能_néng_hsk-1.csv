@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+能,néng,HSK 1,1,我会说汉语，也能写。,"Wǒ huì shuō hànyǔ, yě néng xiě.",I can speak Chinese and can also write it.,can; to be able to,statement,我 会 说 汉语 也 能 写,
+能,néng,HSK 1,2,我今天不能去学校。,Wǒ jīntiān bù néng qù xuéxiào.,I cannot go to school today.,can; to be able to,negation,我 今天 不 能 去 学校,
+能,néng,HSK 1,3,你明天能来我家吗？,Nǐ míngtiān néng lái wǒ jiā ma?,Can you come to my home tomorrow?,can; to be able to,question,你 明天 能 来 我 家 吗,
+能,néng,HSK 1,4,这个汉字我能写。,Zhège hànzì wǒ néng xiě.,I can write this Chinese character.,can; to be able to,statement,这 个 汉字 我 能 写,
+能,néng,HSK 1,5,下午你能买苹果吗？,Xiàwǔ nǐ néng mǎi píngguǒ ma?,Can you buy apples in the afternoon?,can; to be able to,question,下午 你 能 买 苹果 吗,
+能,néng,HSK 1,6,她现在不能听电话。,Tā xiànzài bù néng tīng diànhuà.,She cannot answer the phone right now.,can; to be able to,negation,她 现在 不 能 听 电话,
+能,néng,HSK 1,7,医生说我能喝茶。,Yīshēng shuō wǒ néng hē chá.,The doctor says I can drink tea.,can; to be able to,statement,医生 说 我 能 喝 茶,
+能,néng,HSK 1,8,我们能坐这里吗？,Wǒmen néng zuò zhèlǐ ma?,Can we sit here?,can; to be able to,question,我们 能 坐 这里 吗,
+能,néng,HSK 1,9,他生病了，不能去上班。,"Tā shēngbìng le, bù néng qù shàngbān.",He is sick and cannot go to work.,can; to be able to,complex,他 生病 了 不 能 去 上班,
+能,néng,HSK 1,10,妈妈做饭，我能吃很多。,"Māmā zuòfàn, wǒ néng chī hěn duō.","Mom cooks, and I can eat a lot.",can; to be able to,complex,妈妈 做饭 我 能 吃 很 多,
+能,néng,HSK 1,11,这件衣服你能穿吗？,Zhè jiàn yīfú nǐ néng chuān ma?,Can you wear this piece of clothing?,can; to be able to,question,这 件 衣服 你 能 穿 吗,
+能,néng,HSK 1,12,你会开车，我也能开。,"Nǐ huì kāichē, wǒ yě néng kāi.","You can drive, and I can drive too.",can; to be able to,statement,你 会 开车 我 也 能 开,
+能,néng,HSK 1,13,请问这里能喝水吗？,Qǐngwèn zhèlǐ néng hē shuǐ ma?,"Excuse me, can we drink water here?",can; to be able to,question,请问 这里 能 喝 水 吗,
+能,néng,HSK 1,14,这件衣服太小，我不能穿。,"Zhè jiàn yīfú tài xiǎo, wǒ bù néng chuān.","This piece of clothing is too small, I cannot wear it.",can; to be able to,negation,这 件 衣服 太 小 我 不 能 穿,
+能,néng,HSK 1,15,请问这里能停车吗？,Qǐngwèn zhèlǐ néng tíngchē ma?,"Excuse me, can one park cars here?",can; to be able to,question,请问 这里 能 停车 吗,out-of-level tokens: 停车

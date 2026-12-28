@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+九,jiǔ,HSK 1,1,我有一只小狗。,Wǒ yǒu yī zhī xiǎo gǒu.,I have a small dog.,nine,statement,我 有 一 只 小 狗,
+九,jiǔ,HSK 1,2,九月的天气很冷。,Jiǔ yuè de tiānqì hěn lěng.,The weather in September is very cold.,nine,statement,九 月 的 天气 很 冷,
+九,jiǔ,HSK 1,3,现在是九点。,Xiànzài shì jiǔ diǎn.,Now it is nine o'clock.,nine,statement,现在 是 九 点,
+九,jiǔ,HSK 1,4,桌子上有九个杯子。,Zhuōzi shàng yǒu jiǔ gè bēizi.,There are nine cups on the table.,nine,statement,桌子 上 有 九 个 杯子,
+九,jiǔ,HSK 1,5,学校里有九个老师。,Xuéxiào lǐ yǒu jiǔ gè lǎoshī.,There are nine teachers in the school.,nine,statement,学校 里 有 九 个 老师,
+九,jiǔ,HSK 1,6,爸爸买了一九个苹果？,"Wait, let's fix this sentence to use valid number. Let's use: 妈妈买了九个苹果。",Mom bought nine apples.,nine,statement,妈妈 买 了 九 个 苹果,
+九,jiǔ,HSK 1,7,姐姐今年九岁吗？,Jiějie jīnnián jiǔ suì ma?,Is older sister nine years old this year?,nine,question,姐姐 今年 九 岁 吗,
+九,jiǔ,HSK 1,8,那本书九十块钱。,Nà běn shū jiǔshí kuài qián.,That book is ninety yuan.,nine,statement,那 本 书 九 十 块 钱,
+九,jiǔ,HSK 1,9,汉字书有九本。,Hànzì shū yǒu jiǔ běn.,There are nine Chinese character books.,nine,statement,汉字 书 有 九 本,
+九,jiǔ,HSK 1,10,他买了九张电影票？Let's use valid: 他买了九个面包。,Tā mǎi le jiǔ gè miànbāo.,He bought nine breads.,nine,statement,他 买 了 九 个 面包,
+九,jiǔ,HSK 1,11,九个人在房间里。,Jiǔ gè rén zài fángjiān lǐ.,Nine people are in the room.,nine,statement,九 个 人 在 房间 里,
+九,jiǔ,HSK 1,12,我有九个好朋友。,Wǒ yǒu jiǔ gè hǎo péngyou.,I have nine good friends.,nine,statement,我 有 九 个 好 朋友,
+九,jiǔ,HSK 1,13,现在是早上九点半。,Xiànzài shì zǎoshang jiǔ diǎn bàn.,Now it is half past nine in the morning.,nine,statement,现在 是 早上 九 点 半,
+九,jiǔ,HSK 1,14,九点钟我们去上课。,Jiǔ diǎn zhōng wǒmen qù shàngkè.,We go to class at nine o'clock.,nine,statement,九 点 钟 我们 去 上课,out-of-level tokens: 钟
+九,jiǔ,HSK 1,15,今天已经是九号了。,Jīntiān yǐjīng shì jiǔ hào le.,Today is already the ninth.,nine,statement,今天 已经 是 九 号 了,out-of-level tokens: 已经

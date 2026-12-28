@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+电视,diànshì,HSK 1,1,爸爸在看电视。,Bàba zài kàn diànshì.,Dad is watching TV.,television,statement,爸爸 在 看 电视,
+电视,diànshì,HSK 1,2,晚上我喜欢看电视。,Wǎnshang wǒ xǐhuan kàn diànshì.,I like watching TV in the evening.,television,statement,晚上 我 喜欢 看 电视,
+电视,diànshì,HSK 1,3,那个电视非常大。,Nàge diànshì fēicháng dà.,That TV is very big.,TV,statement,那个 电视 非常 大,
+电视,diànshì,HSK 1,4,你喜欢看什么电视？,Nǐ xǐhuan kàn shénme diànshì?,What kind of TV do you like to watch?,television,question,你 喜欢 看 什么 电视,
+电视,diànshì,HSK 1,5,弟弟在电视前玩。,Dìdi zài diànshì qián wán.,Younger brother is playing in front of the TV.,television,statement,弟弟 在 电视 前 玩,
+电视,diànshì,HSK 1,6,这是我的新电视。,Zhè shì wǒ de xīn diànshì.,This is my new TV.,TV,statement,这 是 我 的 新 电视,
+电视,diànshì,HSK 1,7,妈妈买了一个电视。,Māma mǎi le yí gè diànshì.,Mom bought a TV.,television,statement,妈妈 买 了 一 个 电视,
+电视,diànshì,HSK 1,8,你的电视在哪里？,Nǐ de diànshì zài nǎlǐ?,Where is your TV?,TV,question,你 的 电视 在 哪里,
+电视,diànshì,HSK 1,9,今天下午不看电视。,Jīntiān xiàwǔ bú kàn diànshì.,Not watching TV this afternoon.,television,negation,今天 下午 不 看 电视,
+电视,diànshì,HSK 1,10,你想不想看电视？,Nǐ xiǎng bu xiǎng kàn diànshì?,Do you want to watch TV or not?,television,question,你 想 不 想 看 电视,
+电视,diànshì,HSK 1,11,他们在房间里看电视。,Tāmen zài fángjiān lǐ kàn diànshì.,They are watching television in the room.,television,statement,他们 在 房间 里 看 电视,
+电视,diànshì,HSK 1,12,不要在晚上看电视。,Bùyào zài wǎnshang kàn diànshì.,Do not watch TV in the evening.,television,suggestion,不要 在 晚上 看 电视,
+电视,diànshì,HSK 1,13,那个电视很好看吗？,Nàge diànshì hěn hǎokàn ma?,Is that TV nice to look at?,TV,question,那个 电视 很 好看 吗,
+电视,diànshì,HSK 1,14,大家都在看好看的电视。,Dàjiā dōu zài kàn hǎokàn de diànshì.,Everyone is watching an interesting TV show.,television,statement,大家 都 在 看 好看 的 电视,
+电视,diànshì,HSK 1,15,我们家里有一台电视。,Wǒmen jiālǐ yǒu yì tái diànshì.,There is a TV in our home.,TV,statement,我们 家里 有 一 台 电视,"out-of-level tokens: 家里, 台"

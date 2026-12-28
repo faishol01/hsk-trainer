@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+万,wàn,HSK 2,1,这块手表一万块钱。,Zhè kuài shǒubiǎo yí wàn kuài qián.,This watch costs ten thousand yuan.,ten thousand,statement,这 块 手表 一 万 块 钱,
+万,wàn,HSK 2,2,学校里有几万个学生。,Xuéxiào lǐ yǒu jǐ wàn gè xuésheng.,There are tens of thousands of students in the school.,ten thousand,statement,学校 里 有 几 万 个 学生,
+万,wàn,HSK 2,3,那家公司有一万多人。,Nà jiā gōngsī yǒu yí wàn duō rén.,That company has more than ten thousand people.,ten thousand,statement,那 家 公司 有 一 万 多 人,
+万,wàn,HSK 2,4,机场有两万多人。,Jīchǎng yǒu liǎng wàn duō rén.,There are over twenty thousand people at the airport.,ten thousand,statement,机场 有 两 万 多 人,
+万,wàn,HSK 2,5,老师，三万怎么写？,"Lǎoshī, sān wàn zěnme xiě?","Teacher, how do you write thirty thousand?",ten thousand,question,老师 三 万 怎么 写,
+万,wàn,HSK 2,6,买这个手机要花一万块。,Mǎi zhè gè shǒujī yào huā yí wàn kuài.,Buying this phone costs ten thousand yuan.,ten thousand,statement,买 这 个 手机 要 花 一 万 块,
+万,wàn,HSK 2,7,那家饭店一天卖一万个包子。,Nà jiā fàndiàn yì tiān mài yí wàn gè bāozi.,That restaurant sells ten thousand steamed buns a day.,ten thousand,statement,那 家 饭店 一 天 卖 一 万 个 包子,
+万,wàn,HSK 2,8,新电脑要八万块吗？,Xīn diànnǎo yào bā wàn kuài ma?,Does the new computer cost eighty thousand yuan?,ten thousand,question,新 电脑 要 八 万 块 吗,
+万,wàn,HSK 2,9,我们学校有两万学生。,Wǒmen xuéxiào yǒu liǎng wàn xuésheng.,Our school has twenty thousand students.,ten thousand,statement,我们 学校 有 两 万 学生,
+万,wàn,HSK 2,10,哥哥买的新车花了十万块钱。,gēge mǎi de xīn chē huā le shí wàn kuài qián.,The new car older brother bought cost one hundred thousand yuan.,ten thousand,statement,哥哥 买 的 新 车 花 了 十 万 块 钱,
+万,wàn,HSK 2,11,这本汉语书卖了四万多本。,zhè běn hànyǔ shū mài le sì wàn duō běn.,This Chinese book has sold over forty thousand copies.,ten thousand,statement,这 本 汉语 书 卖 了 四 万 多 本,
+万,wàn,HSK 2,12,那个大超市一天卖出六万个面包。,nà gè dà chāoshì yī tiān mài chū liù wàn gè miànbāo.,That large supermarket sells sixty thousand pieces of bread a day.,ten thousand,statement,那个 大 超市 一 天 卖 出 六 万 个 面包,
+万,wàn,HSK 2,13,中国有五千年的历史吗？不，有一万年吗？,"Zhōngguó yǒu wǔ qiān nián de lìshǐ ma? Bù, yǒu yí wàn nián ma?","Does China have five thousand years of history? No, does it have ten thousand?",ten thousand,question,中国 有 五 千 年 的 历史 吗 不 有 一 万 年 吗,out-of-level tokens: 历史
+万,wàn,HSK 2,14,这辆车要十万块吗？,Zhè liàng chē yào shí wàn kuài ma?,Does this car cost one hundred thousand yuan?,ten thousand,question,这 辆 车 要 十 万 块 吗,out-of-level tokens: 辆
+万,wàn,HSK 2,15,那个商场有四万平方米。,Nà gè shāngchǎng yǒu sì wàn píngfāngmǐ.,That shopping mall is forty thousand square meters.,ten thousand,statement,那 个 商场 有 四 万 平 方 米,"out-of-level tokens: 平, 方, 米"

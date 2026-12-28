@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+放学,fàngxué,HSK 3,1,弟弟放学以后去踢足球了。,Dìdi fàngxué yǐhòu qù tī zúqiú le.,Younger brother went to play football after school.,to finish school,statement,弟弟 放学 以后 去 踢 足球 了,
+放学,fàngxué,HSK 3,2,下午放学后我跟你一起走。,Xiàwǔ fàngxué hòu wǒ gēn nǐ yìqǐ zǒu.,I will walk with you after school this afternoon.,to finish school,statement,下午 放学 后 我 跟 你 一起 走,
+放学,fàngxué,HSK 3,3,你在哪个门口等放学？,Nǐ zài nǎge ménkǒu děng fàngxué?,At which gate are you waiting for school to finish?,to finish school,question,你 在 哪个 门口 等 放学,
+放学,fàngxué,HSK 3,4,放学了，学生们都跑出去了。,"Fàngxué le, xuéshengmen dōu pǎo chūqù le.","School is over, and the students all ran out.",to finish school,statement,放学 了 学生 们 都 跑 出去 了,
+放学,fàngxué,HSK 3,5,放学以后别在路上玩。,Fàngxué yǐhòu bié zài lùshang wán.,Don't play on the road after school.,to finish school,suggestion,放学 以后 别 在 路上 玩,
+放学,fàngxué,HSK 3,6,今天放学的时候下雨了。,Jīntiān fàngxué de shíhòu xià yǔ le.,It started raining when school finished today.,to finish school,statement,今天 放学 的 时候 下雨 了,
+放学,fàngxué,HSK 3,7,放学后我们去图书馆看书吧。,Fàngxué hòu wǒmen qù túshūguǎn kàn shū ba.,Let's go to the library to read books after school.,to finish school,suggestion,放学 后 我们 去 图书馆 看 书 吧,
+放学,fàngxué,HSK 3,8,你今天几点放学？,Nǐ jīntiān jǐ diǎn fàngxué?,What time do you finish school today?,to finish school,question,你 今天 几 点 放学,
+放学,fàngxué,HSK 3,9,放学后教室里很安静。,Fàngxué hòu jiàoshì lǐ hěn ānjìng.,The classroom is very quiet after school.,to finish school,statement,放学 后 教室 里 很 安静,
+放学,fàngxué,HSK 3,10,哥哥放学回来得很晚。,Gēge fàngxué huílái de hěn wǎn.,Older brother came back quite late after school.,to finish school,statement,哥哥 放学 回来 得 很 晚,
+放学,fàngxué,HSK 3,11,你今天下午几点放学？,Nǐ jītiān xiàwǔ jǐ diǎn fàngxué?,What time do you finish school this afternoon?,to finish school,question,你 今天 下午 几 点 放学,
+放学,fàngxué,HSK 3,12,弟弟放学回来就做作业。,Dìdi fàngxué huílái jiù zuò zuòyè.,Younger brother does his homework right after coming back from school.,to finish school,statement,弟弟 放学 回来 就 做 作业,
+放学,fàngxué,HSK 3,13,学校门口放学时车很多。,Xuéxiào ménkǒu fàngxué shí chē hěn duō.,There are many cars at the school gate when school lets out.,to finish school,statement,学校 门口 放学 时 车 很 多,
+放学,fàngxué,HSK 3,14,下午放学以后你去哪里玩？,Xiàwǔ fàngxué yǐhòu nǐ qù nǎlǐ wán?,Where are you going to play after school this afternoon?,to finish school,question,下午 放学 以后 你 去 哪里 玩,
+放学,fàngxué,HSK 3,15,每天下午四点半放学。,Měitiān xiàwǔ sì diǎn bàn fàngxué.,School finishes at four-thirty every afternoon.,to finish school,statement,每天 下午 四 点 半 放学,out-of-level tokens: 每天

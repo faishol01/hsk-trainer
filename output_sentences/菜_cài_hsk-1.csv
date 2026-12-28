@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+菜,cài,HSK 1,1,这个菜真好吃。,Zhège cài zhēn hǎochī.,This dish is really delicious.,dish,statement,这 个 菜 真 好吃,
+菜,cài,HSK 1,2,你去超市买菜了吗？,Nǐ qù chāoshì mǎi cài le ma?,Did you go to the supermarket to buy vegetables?,vegetable,question,你 去 超市 买 菜 了 吗,
+菜,cài,HSK 1,3,桌子上有三个菜。,Zhuōzi shàng yǒu sān gè cài.,There are three dishes on the table.,dish,statement,桌子 上 有 三 个 菜,
+菜,cài,HSK 1,4,爸爸喜欢吃什么菜？,Bàba xǐhuan chī shénme cài?,What dishes does Dad like to eat?,dish,question,爸爸 喜欢 吃 什么 菜,
+菜,cài,HSK 1,5,这家饭店的菜不贵。,Zhè jiā fàndiàn de cài bú guì.,The dishes at this restaurant are not expensive.,dish,statement,这 家 饭店 的 菜 不 贵,
+菜,cài,HSK 1,6,我想学习做中国菜。,Wǒ xiǎng xuéxí zuò Zhōngguó cài.,I want to learn to make Chinese cuisine.,cuisine,statement,我 想 学习 做 中国 菜,
+菜,cài,HSK 1,7,今天中午吃什么菜？,Jīntiān zhōngwǔ chī shénme cài?,What dishes are we eating for lunch today?,dish,question,今天 中午 吃 什么 菜,
+菜,cài,HSK 1,8,哥哥做的菜很好吃。,Gēge zuò de cài hěn hǎochī.,The dishes older brother makes are delicious.,dish,statement,哥哥 做 的 菜 很 好吃,
+菜,cài,HSK 1,9,买菜的时候要多看。,Mǎi cài de shíhou yào duō kàn.,"When buying vegetables, you need to look more.",vegetable,suggestion,买 菜 的 时候 要 多 看,
+菜,cài,HSK 1,10,我不喜欢吃冷菜。,Wǒ bù xǐhuan chī lěng cài.,I don't like eating cold dishes.,dish,statement,我 不 喜欢 吃 冷 菜,
+菜,cài,HSK 1,11,外边买的菜贵不贵？,Wàibiàn mǎi de cài guì bú guì?,Are the vegetables bought outside expensive?,vegetable,question,外边 买 的 菜 贵 不 贵,
+菜,cài,HSK 1,12,妈妈在厨房做中国菜。,Māma zài chúfáng zuò Zhōngguó cài.,Mom is making Chinese dishes in the kitchen.,dish; cuisine,statement,妈妈 在 厨房 做 中国 菜,out-of-level tokens: 厨房
+菜,cài,HSK 1,13,冰箱里有苹果和菜。,Bīngxiāng lǐ yǒu píngguǒ hé cài.,There are apples and vegetables in the fridge.,vegetable,statement,冰箱 里 有 苹果 和 菜,out-of-level tokens: 冰箱
+菜,cài,HSK 1,14,这个饭店没有这个菜。,Zhège fàndiàn méiyǒu zhège cài.,This restaurant doesn't have this dish.,dish,statement,这 个 饭店 没有 这 个 菜,
+菜,cài,HSK 1,15,中国菜非常有意思。,Zhōngguó cài fēicháng yǒu yìsi.,Chinese cuisine is very interesting.,cuisine,statement,中国 菜 非常 有意思,out-of-level tokens: 有意思

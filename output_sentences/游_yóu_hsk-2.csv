@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+游,yóu,HSK 2,1,猫不喜欢在水里游。,Māo bù xǐhuān zài shuǐ lǐ yóu.,Cats do not like to swim in the water.,to swim,negation,猫 不 喜欢 在 水 里 游,
+游,yóu,HSK 2,2,我和朋友一起去游。,Wǒ hé péngyou yìqǐ qù yóu.,My friend and I go swim together.,to swim,statement,我 和 朋友 一起 去 游,
+游,yóu,HSK 2,3,你会游几分钟？,Nǐ huì yóu jǐ fēnzhōng?,How many minutes can you swim?,to swim,question,你 会 游 几 分钟,
+游,yóu,HSK 2,4,那几只鸟在天上游吗？不，它们在飞。,"Nà jǐ zhī niǎo zài tiān shàng yóu ma? Bù, tāmen zài fēi.","Are those birds swimming in the sky? No, they are flying.",to swim,question,那 几 只 鸟 在 天 上 游 吗 不 他们 在 飞,
+游,yóu,HSK 2,5,白色的狗不会在水里游。,Báisè de gǒu bú huì zài shuǐ lǐ yóu.,The white dog cannot swim in the water.,to swim,negation,白色 的 狗 不 会 在 水 里 游,
+游,yóu,HSK 2,6,我们在学校里学游。,Wǒmen zài xuéxiào lǐ xué yóu.,We learn to swim at school.,to swim,statement,我们 在 学校 里 学 游,
+游,yóu,HSK 2,7,那只红色的小鱼在水里游。,Nà zhī hóngsè de xiǎo yú zài shuǐ lǐ yóu.,That little red fish is swimming in the water.,to swim,statement,那 只 红色 的 小 鱼 在 水 里 游,
+游,yóu,HSK 2,8,弟弟每天下午去水里游。,Dìdi měitiān xiàwǔ qù shuǐ lǐ yóu.,Younger brother goes to swim in the water every afternoon.,to swim,statement,弟弟 每 天 下午 去 水 里 游,
+游,yóu,HSK 2,9,你哥哥今天去哪里游？,Nǐ gēge jīntiān qù nǎlǐ yóu?,Where is your older brother going to swim today?,to swim,question,你 哥哥 今天 去 哪里 游,
+游,yóu,HSK 2,10,你会游几分钟的时间吗？,Nǐ huì yóu jǐ fēnzhōng de shíjiān ma?,Can you swim for a few minutes?,to swim,question,你 会 游 几 分钟 的 时间 吗,
+游,yóu,HSK 2,11,黑色的狗不会在水里游。,Hēisè de gǒu bú huì zài shuǐ lǐ yóu.,The black dog cannot swim in the water.,to swim,negation,黑色 的 狗 不 会 在 水 里 游,
+游,yóu,HSK 2,12,我们在学校里学游吗？,Wǒmen zài xuéxiào lǐ xué yóu ma?,Do we learn to swim at school?,to swim,question,我们 在 学校 里 学 游 吗,
+游,yóu,HSK 2,13,小鱼在水里快活地游。,Xiǎoyú zài shuǐ lǐ kuàihuó de yóu.,Little fish swim happily in the water.,to swim,statement,小鱼 在 水 里 快活 地 游,"out-of-level tokens: 小鱼, 快活"
+游,yóu,HSK 2,14,你会不会在河里游？,Nǐ huì bú huì zài hé lǐ yóu?,Can you swim in the river or not?,to swim,question,你 会 不 会 在 河 里 游,out-of-level tokens: 河
+游,yóu,HSK 2,15,弟弟每天下午去游。,Dìdi měitiān xiàwǔ qù yóu.,Younger brother goes swimming every afternoon.,to swim,statement,弟弟 每天 下午 去 游,out-of-level tokens: 每天

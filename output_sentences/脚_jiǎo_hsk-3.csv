@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+脚,jiǎo,HSK 3,1,他的脚走路有点疼。,Tā de jiǎo zǒulù yǒudiǎn téng.,His foot hurts a bit when walking.,foot,statement,他 的 脚 走路 有 点 疼,
+脚,jiǎo,HSK 3,2,我今天走得脚很累。,Wǒ jīntiān zǒu de jiǎo hěn lèi.,My feet are very tired from walking today.,foot,statement,我 今天 走 得 脚 很 累,
+脚,jiǎo,HSK 3,3,这双新鞋穿在脚上很舒服。,Zhè shuāng xīn xié chuān zài jiǎo shàng hěn shūfu.,These new shoes feel very comfortable on the feet.,foot,statement,这 双 新 鞋 穿 在 脚 上 很 舒服,
+脚,jiǎo,HSK 3,4,踢足球时不要踢到别人的脚。,Tī zúqiú shí bú yào tī dào biérén de jiǎo.,"When playing football, don't kick other people's feet.",foot,suggestion,踢 足球 时 不 要 踢 到 别人 的 脚,
+脚,jiǎo,HSK 3,5,妹妹洗完脚就睡觉了。,Mèimei xǐ wán jiǎo jiù shuìjiào le.,Younger sister went to sleep right after washing her feet.,foot,statement,妹妹 洗 完 脚 就 睡觉 了,
+脚,jiǎo,HSK 3,6,你的脚怎么了？,Nǐ de jiǎo zěnme le?,What happened to your foot?,foot,question,你 的 脚 怎么 了,
+脚,jiǎo,HSK 3,7,这双鞋穿在脚上真舒服。,Zhè shuāng xié chuān zài jiǎo shàng zhēn shūfu.,This pair of shoes feels really comfortable on the feet.,foot,statement,这 双 鞋 穿 在 脚 上 真 舒服,
+脚,jiǎo,HSK 3,8,妹妹洗了脚就去睡觉了。,Mèimei xǐ le jiǎo jiù qù shuìjiào le.,Younger sister went to sleep right after washing her feet.,foot,statement,妹妹 洗 了 脚 就 去 睡觉 了,
+脚,jiǎo,HSK 3,9,你走路的时候小心脚下。,Nǐ zǒu lù de shíhòu xiǎoxīn jiǎo xià.,Watch your step when you are walking.,foot,suggestion,你 走 路 的 时候 小心 脚 下,
+脚,jiǎo,HSK 3,10,医生的脚走得很急。,Yīshēng de jiǎo zǒu de hěn jí.,The doctor walked away in a hurry.,foot,statement,医生 的 脚 走 得 很 急,
+脚,jiǎo,HSK 3,11,妹妹的脚穿新鞋很舒服。,Mèimei de jiǎo chuān xīn xié hěn shūfu.,My younger sister's feet are very comfortable wearing new shoes.,foot,statement,妹妹 的 脚 穿 新 鞋 很 舒服,
+脚,jiǎo,HSK 3,12,踢球时不要踢到别人的脚。,Tī qiú shí bú yào tī dào biérén de jiǎo.,"When playing football, do not kick other people's feet.",foot,suggestion,踢 球 时 不 要 踢 到 别人 的 脚,
+脚,jiǎo,HSK 3,13,跑步时要注意保护脚。,Pǎobù shí yào zhùyì bǎohù jiǎo.,Pay attention to protecting your feet when running.,foot,suggestion,跑步 时 要 注意 保护 脚,out-of-level tokens: 保护
+脚,jiǎo,HSK 3,14,小猫的脚上有肉垫。,Xiǎomāo de jiǎo shàng yǒu ròudiàn.,The kitten has pads on its feet.,foot,statement,小猫 的 脚 上 有 肉垫,"out-of-level tokens: 小猫, 肉垫"
+脚,jiǎo,HSK 3,15,天气冷，多穿一双袜子保护脚。,"Tiānqì lěng, duō chuān yì shuāng wàzi bǎohù jiǎo.","It's cold, wear an extra pair of socks to protect your feet.",foot,suggestion,天气 冷 多 穿 一 双 袜子 保护 脚,"out-of-level tokens: 袜子, 保护"

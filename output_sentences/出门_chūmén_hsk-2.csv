@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+出门,chūmén,HSK 2,1,他今天早上很早出门了。,Tā jīntiān zǎoshang hěn zǎo chūmén le.,He went out very early this morning.,to go out,statement,他 今天 早上 很 早 出门 了,
+出门,chūmén,HSK 2,2,爸爸已经出门去上班了。,Bàba yǐjīng chūmén qù shàngbān le.,Dad has already left home to go to work.,to leave home,statement,爸爸 已经 出门 去 上班 了,
+出门,chūmén,HSK 2,3,妈妈出门去买一些菜。,Māma chūmén qù mǎi yìxiē cài.,Mom went out to buy some groceries.,to go out,statement,妈妈 出门 去 买 一些 菜,
+出门,chūmén,HSK 2,4,他们一家人一起出门旅游。,Tāmen yì jiārén yìqǐ chūmén lǚyóu.,Their family went out travelling together.,to go out,statement,他们 一 家人 一起 出门 旅游,
+出门,chūmén,HSK 2,5,姐姐出门去书店买书。,Jiějie chūmén qù shūdiàn mǎi shū.,Older sister went out to the bookstore to buy books.,to go out,statement,姐姐 出门 去 书店 买 书,
+出门,chūmén,HSK 2,6,外面太冷了，我不想出门。,"Wàimiàn tài lěng le, wǒ bù xiǎng chūmén.","It's too cold outside, I don't want to go out.",to go out,negation,外面 太 冷 了 我 不 想 出门,
+出门,chūmén,HSK 2,7,你出门的时候看见他了吗？,Nǐ chūmén de shíhòu kànjiàn tā le ma?,Did you see him when you left home?,to leave home,question,你 出门 的 时候 看见 他 了 吗,
+出门,chūmén,HSK 2,8,你今天早上几点出门的？,Nǐ jītiān zǎoshang jǐ diǎn chūmén de?,What time did you leave home this morning?,to leave home,question,你 今天 早上 几 点 出门 的,
+出门,chūmén,HSK 2,9,妈妈出门去超市买苹果了。,Māma chūmén qù chāoshì mǎi píngguǒ le.,Mom went out to the supermarket to buy apples.,to go out,statement,妈妈 出门 去 超市 买 苹果 了,
+出门,chūmén,HSK 2,10,今天天气太热，我不想出门。,"Jītiān tiānqì tài rè, wǒ bù xiǎng chūmén.","Today the weather is too hot, I don't want to go out.",to go out,negation,今天 天气 太 热 我 不 想 出门,
+出门,chūmén,HSK 2,11,出门旅游的时候要买机票。,Chūmén lǚyóu de shíhou yào mǎi jīpiào.,"When going out for traveling, you need to buy plane tickets.",to go out,statement,出门 旅游 的 时候 要 买 机票,
+出门,chūmén,HSK 2,12,姐姐出门去学校上课了。,Jiějie chūmén qù xuéxiào shàngkè le.,Older sister left home to go to school for classes.,to leave home,statement,姐姐 出门 去 学校 上课 了,
+出门,chūmén,HSK 2,13,现在外面下雨了，别出门吧。,"Xiànzài wàimiàn xià yǔ le, bié chūmén ba.","It's raining outside now, let's not go out.",to go out,suggestion,现在 外面 下雨 了 别 出门 吧,
+出门,chūmén,HSK 2,14,你明天几点准备出门？,Nǐ míngtiān jǐ diǎn zhǔnbèi chūmén?,What time are you planning to leave home tomorrow?,to leave home,question,你 明天 几 点 准备 出门,
+出门,chūmén,HSK 2,15,外面下雨了，出门带伞吧。,"Wàimiàn xiàyǔ le, chūmén dài sǎn ba.","It's raining outside, take an umbrella when you leave home.",to leave home,suggestion,外面 下雨 了 出门 带 伞 吧,"out-of-level tokens: 带, 伞"

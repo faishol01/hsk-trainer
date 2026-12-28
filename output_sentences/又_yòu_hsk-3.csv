@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+又,yòu,HSK 3,1,外面的雪又下起来了。,Wàimiàn de xuě yòu xià qǐlái le.,The snow outside is starting to fall again.,again,statement,外面 的 雪 又 下 起来 了,
+又,yòu,HSK 3,2,他昨天来，今天又来了。,"Tā zuótiān lái, jīntiān yòu lái le.","He came yesterday, and came again today.",again,statement,他 昨天 来 今天 又 来 了,
+又,yòu,HSK 3,3,这个问题他又问了一遍。,Zhège wèntí tā yòu wèn le yí biàn.,He asked this question again once more.,again,statement,这个 问题 他 又 问 了 一 遍,
+又,yòu,HSK 3,4,这件衣服又便宜又好看。,Zhè jiàn yīfu yòu piányi yòu hǎokàn.,This piece of clothing is both cheap and good-looking.,also,statement,这 件 衣服 又 便宜 又 好看,
+又,yòu,HSK 3,5,今天的苹果又大又甜。,Jīntiān de píngguǒ yòu dà yòu tián.,Today's apples are both big and sweet.,also,statement,今天 的 苹果 又 大 又 甜,
+又,yòu,HSK 3,6,那家饭馆的菜又新鲜又好吃。,Nà jiā fànguǎn de cài yòu xīnxiān yòu hǎochī.,That restaurant's dishes are both fresh and delicious.,also,statement,那 家 饭馆 的 菜 又 新鲜 又 好吃,
+又,yòu,HSK 3,7,考试时他又迟到了。,Kǎoshì shí tā yòu chídào le.,"During the exam, he was late again.",again,statement,考试 时 他 又 迟到 了,
+又,yòu,HSK 3,8,弟弟又买了一本新书。,Dìdi yòu mǎi le yì běn xīn shū.,Younger brother bought a new book again.,again,statement,弟弟 又 买 了 一 本 新 书,
+又,yòu,HSK 3,9,这只小猫又聪明又可爱。,Zhè zhǐ xiǎo māo yòu cōngmíng yòu kěài.,This little cat is both smart and cute.,also,statement,这 只 小 猫 又 聪明 又 可爱,
+又,yòu,HSK 3,10,今天的风又大又冷。,Jīntiān de fēng yòu dà yòu lěng.,Today's wind is both strong and cold.,also,statement,今天 的 风 又 大 又 冷,
+又,yòu,HSK 3,11,比赛时他跑得又快又远。,Bǐsài shí tā pǎo de yòu kuài yòu yuǎn.,"During the race, he ran both fast and far.",also,statement,比赛 时 他 跑 得 又 快 又 远,
+又,yòu,HSK 3,12,弟弟考试又拿了第一名。,Dìdi kǎoshì yòu ná le dì yī míng.,Younger brother got first place in the exam again.,again,statement,弟弟 考试 又 拿 了 第 一 名,
+又,yòu,HSK 3,13,经理今天又开了一个长会。,Jīnglǐ jīntiān yòu kāi le yí gè cháng huì.,The manager held another long meeting today.,again,statement,经理 今天 又 开 了 一 个 长 会,
+又,yòu,HSK 3,14,桌子上的西瓜又红又甜。,Zhuōzi shàng de xīguā yòu hóng yòu tián.,The watermelon on the table is both red and sweet.,also,statement,桌子 上 的 西瓜 又 红 又 甜,out-of-level tokens: 红
+又,yòu,HSK 3,15,商店里的人又多又吵。,Shāngdiàn lǐ de rén yòu duō yòu chǎo.,The people in the shop are both numerous and noisy.,also,statement,商店 里 的 人 又 多 又 吵,out-of-level tokens: 吵

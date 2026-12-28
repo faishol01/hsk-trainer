@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+两,liǎng,HSK 1,1,桌子上有两个杯子。,Zhuōzi shàng yǒu liǎng gè bēizi.,There are two cups on the table.,two,statement,桌子 上 有 两 个 杯子,
+两,liǎng,HSK 1,2,我有两个好朋友。,Wǒ yǒu liǎng gè hǎo péngyou.,I have two good friends.,two,statement,我 有 两 个 好 朋友,
+两,liǎng,HSK 1,3,妈妈买了两件衣服。,Māma mǎi le liǎng jiàn yīfu.,Mom bought two pieces of clothing.,two,statement,妈妈 买 了 两 件 衣服,
+两,liǎng,HSK 1,4,哥哥吃了两个包子。,Gēge chī le liǎng gè bāozi.,Older brother ate two steamed buns.,two,statement,哥哥 吃 了 两 个 包子,
+两,liǎng,HSK 1,5,我有两本汉语书。,Wǒ yǒu liǎng běn hànyǔ shū.,I have two Chinese books.,two,statement,我 有 两 本 汉语 书,
+两,liǎng,HSK 1,6,学校里有两个老师。,Xuéxiào lǐ yǒu liǎng gè lǎoshī.,There are two teachers in the school.,two,statement,学校 里 有 两 个 老师,
+两,liǎng,HSK 1,7,妹妹买了两个面包。,Mèimei mǎi le liǎng gè miànbāo.,Younger sister bought two breads.,two,statement,妹妹 买 了 两 个 面包,
+两,liǎng,HSK 1,8,桌子上有两个苹果。,Zhuōzi shàng yǒu liǎng gè píngguǒ.,There are two apples on the table.,two,statement,桌子 上 有 两 个 苹果,
+两,liǎng,HSK 1,9,弟弟吃了两个包子。,Dìdi chī le liǎng gè bāozi.,Younger brother ate two steamed buns.,two,statement,弟弟 吃 了 两 个 包子,
+两,liǎng,HSK 1,10,姐姐买了两件衣服。,Jiějie mǎi le liǎng jiàn yīfu.,Older sister bought two pieces of clothing.,two,statement,姐姐 买 了 两 件 衣服,
+两,liǎng,HSK 1,11,妹妹吃了两个面包。,Mèimei chī le liǎng gè miànbāo.,Younger sister ate two breads.,two,statement,妹妹 吃 了 两 个 面包,
+两,liǎng,HSK 1,12,我买了两斤苹果。,Wǒ mǎi le liǎng jīn píngguǒ.,I bought two jin of apples.,two,statement,我 买 了 两 斤 苹果,out-of-level tokens: 斤
+两,liǎng,HSK 1,13,今天有两节中文课。,Jīntiān yǒu liǎng jié zhōngwén kè.,There are two Chinese classes today.,two,statement,今天 有 两 节 中文 课,out-of-level tokens: 节
+两,liǎng,HSK 1,14,弟弟喝了两杯牛奶。,Dìdi hē le liǎng bēi niúnǎi.,Younger brother drank two glasses of milk.,two,statement,弟弟 喝 了 两 杯 牛奶,out-of-level tokens: 杯
+两,liǎng,HSK 1,15,他买了两张电影票。,Tā mǎi le liǎng zhāng diànyǐng piào.,He bought two movie tickets.,two,statement,他 买 了 两 张 电影 票,"out-of-level tokens: 张, 票"

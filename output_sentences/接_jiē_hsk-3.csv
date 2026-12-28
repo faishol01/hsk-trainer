@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+接,jiē,HSK 3,1,妈妈下午去学校接孩子。,Māma xiàwǔ qù xuéxiào jiē háizi.,Mother goes to the school to pick up the child in the afternoon.,to pick up,statement,妈妈 下午 去 学校 接 孩子,
+接,jiē,HSK 3,2,我明天去机场接我的朋友。,Wǒ míngtiān qù jīchǎng jiē wǒ de péngyou.,I am going to the airport tomorrow to pick up my friend.,to pick up,statement,我 明天 去 机场 接 我 的 朋友,
+接,jiē,HSK 3,3,爸爸开车去车站接爷爷。,Bàba kāichē qù chēzhàn jiē yéye.,Dad drives to the station to pick up grandpa.,to pick up,statement,爸爸 开车 去 车站 接 爷爷,
+接,jiē,HSK 3,4,你为什么不接我的电话？,Nǐ wèishénme bù jiē wǒ de diànhuà?,Why didn't you answer my phone call?,to receive / answer phone,question,你 为什么 不 接 我 的 电话,
+接,jiē,HSK 3,5,老师在门口接每一位新同学。,Lǎoshī zài ménkǒu jiē měi yí wèi xīn tóngxué.,The teacher greets every new classmate at the door.,to receive / greet,statement,老师 在 门口 接 每 一 位 新 同学,
+接,jiē,HSK 3,6,前面有车，请小心接住球。,"Qiánmiàn yǒu chē, qǐng xiǎoxīn jiē zhù qiú.","There is a car ahead, please catch the ball carefully.",to catch / receive,suggestion,前面 有 车 请 小心 接 住 球,
+接,jiē,HSK 3,7,下雨了，我拿伞去接你吧。,"Xià yǔ le, wǒ ná sǎn qù jiē nǐ ba.","It's raining, I'll take an umbrella to pick you up.",to pick up,suggestion,下雨 了 我 拿 伞 去 接 你 吧,
+接,jiē,HSK 3,8,这两张桌子可以接在一起吗？,Zhè liǎng zhāng zhuōzi kěyǐ jiē zài yìqǐ ma?,Can these two tables be connected together?,to connect,question,这 两 张 桌子 可以 接 在 一起 吗,
+接,jiē,HSK 3,9,你在洗澡的时候谁来接电话？,Nǐ zài xǐzǎo de shíhou shéi lái jiē diànhuà?,Who is going to answer the phone while you are taking a shower?,to receive / answer phone,question,你 在 洗澡 的 时候 谁 来 接 电话,
+接,jiē,HSK 3,10,老师在门口接新来的同学。,Lǎoshī zài ménkǒu jiē xīn lái de tóngxué.,The teacher greets the newly arrived students at the door.,to receive / greet,statement,老师 在 门口 接 新 来 的 同学,
+接,jiē,HSK 3,11,外面下雨了，记得带伞去接我。,"Wàimiàn xià yǔ le, jìde dài sǎn qù jiē wǒ.","It's raining outside, remember to bring an umbrella to pick me up.",to pick up,suggestion,外面 下 雨 了 记得 带 伞 去 接 我,
+接,jiē,HSK 3,12,放学以后谁去学校接你？,Fàngxué yǐhòu shéi qù xuéxiào jiē nǐ?,Who goes to school to pick you up after school?,to pick up,question,放学 以后 谁 去 学校 接 你,
+接,jiē,HSK 3,13,你在房间里为什么不接电话？,Nǐ zài fángjiān lǐ wèishénme bù jiē diànhuà?,Why didn't you answer the phone in your room?,to receive / answer phone,question,你 在 房间 里 为什么 不 接 电话,
+接,jiē,HSK 3,14,爸爸今天开车去车站接客人。,Bàba jīntiān kāichē qù chēzhàn jiē kèrén.,Dad is driving to the station to pick up guests today.,to pick up,statement,爸爸 今天 开车 去 车站 接 客人,
+接,jiē,HSK 3,15,电话响了，快去接一下。,"Diànhuà xiǎng le, kuài qù jiē yíxià.","The phone is ringing, go answer it quickly.",to receive / answer phone,suggestion,电话 响 了 快 去 接 一下,out-of-level tokens: 响

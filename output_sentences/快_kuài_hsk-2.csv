@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+快,kuài,HSK 2,1,这块手表走得不快。,Zhè kuài shǒubiǎo zǒu de bù kuài.,This watch does not run fast.,fast; quick,negation,这 块 手表 走 得 不 快,
+快,kuài,HSK 2,2,飞机比火车快得多。,Fēijī bǐ huǒchē kuài de duō.,Airplanes are much faster than trains.,fast; quick,statement,飞机 比 火车 快 得 多,
+快,kuài,HSK 2,3,那只白色的猫跑得真快。,Nà zhǐ báisè de māo pǎo de zhēn kuài.,That white cat runs really fast.,fast; quick,statement,那 只 白色 的 猫 跑 得 真 快,
+快,kuài,HSK 2,4,你的电脑怎么这么快？,Nǐ de diànnǎo zěnme zhème kuài?,How come your computer is so fast?,fast; quick,question,你 的 电脑 怎么 这么 快,
+快,kuài,HSK 2,5,这路上的车跑得太快了。,Zhè lù shàng de chē pǎo de tài kuài le.,The cars on this road run too fast.,fast; quick,statement,这 路 上 的 车 跑 得 太 快 了,
+快,kuài,HSK 2,6,这条地铁真的非常快。,Zhè tiáo dìtiě zhēn de fēicháng kuài.,This subway line is really extremely fast.,fast; quick,statement,这 条 地铁 真 的 非常 快,
+快,kuài,HSK 2,7,时间过得真快啊！,Shíjiān guò de zhēn kuài a!,Time passes really fast!,fast; quick,statement,时间 过 得 真 快 啊,
+快,kuài,HSK 2,8,这条新买的火车非常快。,Zhè tiáo xīn mǎi de huǒchē fēicháng kuài.,This newly bought train is extremely fast.,fast; quick,statement,这 条 新 买 的 火车 非常 快,
+快,kuài,HSK 2,9,机场的飞机飞得真快啊！,Jīchǎng de fēijī fēi de zhēn kuài a!,The airplanes at the airport fly really fast!,fast; quick,statement,机场 的 飞机 飞 得 真 快 啊,
+快,kuài,HSK 2,10,为什么这只猫跑得这么快？,Wèishénme zhè zhī māo pǎo de zhème kuài?,Why does this cat run so fast?,fast; quick,question,为什么 这 只 猫 跑 得 这么 快,
+快,kuài,HSK 2,11,这块新手表走得一点儿也不快。,Zhè kuài xīn shǒubiǎo zǒu de yìdiǎnr yě bú kuài.,This new watch does not run fast at all.,fast; quick,statement,这 块 新 手表 走 得 一点儿 也 不 快,
+快,kuài,HSK 2,12,下雨天路上的车开得不快。,Xià yǔ tiān lùshang de chē kāi de bú kuài.,"On rainy days, the cars on the road do not drive fast.",fast; quick,statement,下 雨 天 路上 的 车 开 得 不 快,
+快,kuài,HSK 2,13,这条河的水流得真快。,Zhè tiáo hé de shuǐ liú de zhēn kuài.,The water of this river flows really fast.,fast; quick,statement,这 条 河 的 水 流 得 真 快,"out-of-level tokens: 河, 流"
+快,kuài,HSK 2,14,我的手机一点儿也不快。,Wǒ de shǒujī yīdiǎnr yě bù kuài.,My mobile phone is not fast at all.,fast; quick,negation,我 的 手机 有点儿 也 不 快,
+快,kuài,HSK 2,15,这辆火车的速度非常快。,Zhè liàng huǒchē de sùdù fēicháng kuài.,The speed of this train is extremely fast.,fast; quick,statement,这 辆 火车 的 速度 非常 快,"out-of-level tokens: 辆, 速度"

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+运动会,yùndònghuì,HSK 3,1,我们学校下个月开运动会。,Wǒmen xuéxiào xià gè yuè kāi yùndònghuì.,Our school is holding a sports meet next month.,sports meet,statement,我们 学校 下 个 月 开 运动会,
+运动会,yùndònghuì,HSK 3,2,你今年参加运动会了吗？,Nǐ jīnnián cānjiā yùndònghuì le ma?,Did you participate in the sports meet this year?,sports meet,question,你 今年 参加 运动会 了 吗,
+运动会,yùndònghuì,HSK 3,3,弟弟在运动会上跑步得了第一。,Dìdi zài yùndònghuì shàng pǎobù dé le dì yī.,Younger brother won first place in running at the sports meet.,sports meet,statement,弟弟 在 运动会 上 跑步 得 了 第 一,
+运动会,yùndònghuì,HSK 3,4,这是我第一次参加学校运动会。,Zhè shì wǒ dì yí cì cānjiā xuéxiào yùndònghuì.,This is my first time participating in a school sports meet.,sports meet,statement,这 是 我 第 一 次 参加 学校 运动会,
+运动会,yùndònghuì,HSK 3,5,这次运动会我们班得了第一。,Zhè cì yùndònghuì wǒmen bān déle dì yī.,Our class won first place in this sports meet.,sports meet,statement,这 次 运动会 我们 班 得 了 第 一,
+运动会,yùndònghuì,HSK 3,6,你觉得今年的运动会怎么样？,Nǐ juéde jīnnián de yùndònghuì zěnmeyàng?,What do you think of this year's sports meet?,sports meet,question,你 觉得 今年 的 运动会 怎么样,
+运动会,yùndònghuì,HSK 3,7,老师在运动会上给我们拍照。,Lǎoshī zài yùndònghuì shàng gěi wǒmen pāizhào.,The teacher took pictures for us at the sports meet.,sports meet,statement,老师 在 运动会 上 给 我们 拍照,
+运动会,yùndònghuì,HSK 3,8,运动员们在运动会上努力跑步。,Yùndòngyuánmen zài yùndònghuì shàng nǔlì pǎobù.,The athletes ran hard at the sports meet.,sports meet,statement,运动员 们 在 运动会 上 努力 跑步,
+运动会,yùndònghuì,HSK 3,9,你在运动会上参加了什么比赛？,Nǐ zài yùndònghuì shàng cānjiā le shénme bǐsài?,What competition did you participate in at the sports meet?,sports meet,question,你 在 运动会 上 参加 了 什么 比赛,
+运动会,yùndònghuì,HSK 3,10,弟弟在运动会上跑得非常快。,Dìdi zài yùndònghuì shàng pǎo de fēicháng kuài.,Younger brother ran extremely fast at the sports meet.,sports meet,statement,弟弟 在 运动会 上 跑 得 非常 快,
+运动会,yùndònghuì,HSK 3,11,为了准备运动会大家都在练习。,Wèile zhǔnbèi yùndònghuì dàjiā dōu zài liànxí.,Everyone is practicing in order to prepare for the sports meet.,sports meet,statement,为了 准备 运动会 大家 都 在 练习,
+运动会,yùndònghuì,HSK 3,12,这次运动会我们班得了第一名。,Zhè cì yùndònghuì wǒmen bān dé le dì yī míng.,Our class won first place in this sports meet.,sports meet,statement,这 次 运动会 我们 班 得 了 第 一 名,
+运动会,yùndònghuì,HSK 3,13,老师在运动会上给同学们拍照。,Lǎoshī zài yùndònghuì shàng gěi tóngxuémen pāizhào.,The teacher took pictures for the classmates at the sports meet.,sports meet,statement,老师 在 运动会 上 给 同学 们 拍照,
+运动会,yùndònghuì,HSK 3,14,运动会上有很多有趣的比赛。,Yùndònghuì shàng yǒu hěn duō yǒuqù de bǐsài.,There are many interesting competitions at the sports meet.,sports meet,statement,运动会 上 有 很 多 有趣 的 比赛,out-of-level tokens: 有趣
+运动会,yùndònghuì,HSK 3,15,老师让我们都去观看运动会。,Lǎoshī ràng wǒmen dōu qù guānkàn yùndònghuì.,The teacher asked us all to go watch the sports meet.,sports meet,statement,老师 让 我们 都 去 观看 运动会,out-of-level tokens: 观看

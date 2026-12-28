@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+节,jié,HSK 3,1,老师今天给我们讲了第一节。,Lǎoshī jīntiān gěi wǒmen jiǎng le dì yī jié.,The teacher taught us the first section today.,classifier for sections/chapters,statement,老师 今天 给 我们 讲 了 第 一 节,
+节,jié,HSK 3,2,你读了课文的哪一节？,Nǐ dú le kèwén de nǎ yì jié?,Which section of the text did you read?,classifier for sections/chapters,question,你 读 了 课文 的 哪 一 节,
+节,jié,HSK 3,3,我们先复习前面的一节。,Wǒmen xiān fùxí qiánmiàn de yì jié.,Let's first review the previous section.,classifier for sections/chapters,suggestion,我们 先 复习 前面 的 一 节,
+节,jié,HSK 3,4,这本书的每一节都很短。,Zhè běn shū de měi yì jié dōu hěn duǎn.,Every section of this book is very short.,classifier for sections/chapters,statement,这 本 书 的 每 一 节 都 很 短,
+节,jié,HSK 3,5,我昨天看完了第四节。,Wǒ zuótiān kàn wán le dì sì jié.,I finished reading the fourth section yesterday.,classifier for sections/chapters,statement,我 昨天 看 完 了 第 四 节,
+节,jié,HSK 3,6,我们今天学习第五节课文。,Wǒmen jīntiān xuéxí dì wǔ jié kèwén.,Today we are studying the fifth section of the text.,classifier for sections/chapters,statement,我们 今天 学习 第 五 节 课文,
+节,jié,HSK 3,7,我们今天有一节汉语课。,Wǒmen jīntiān yǒu yì jié hànyǔ kè.,We have one Chinese class today.,classifier for sections/chapters,statement,我们 今天 有 一 节 汉语 课,
+节,jié,HSK 3,8,老师让我读第三节的课文。,Lǎoshī ràng wǒ dú dì sān jié de kèwén.,The teacher asked me to read the text in the third section.,classifier for sections/chapters,statement,老师 让 我 读 第 三 节 的 课文,
+节,jié,HSK 3,9,你看了这本书的第二节吗？,Nǐ kàn le zhè běn shū de dì èr jié ma?,Have you read the second chapter of this book?,classifier for sections/chapters,question,你 看 了 这 本 书 的 第 二 节 吗,
+节,jié,HSK 3,10,我们一起复习刚学的一节。,Wǒmen yìqǐ fùxí gāng xué de yì jié.,Let's review the section we just learned together.,classifier for sections/chapters,suggestion,我们 一起 复习 刚 学 的 一 节,
+节,jié,HSK 3,11,今天下午只有一节体育课。,Jīntiān xiàwǔ zhǐ yǒu yì jié tǐyù kè.,There is only one PE class this afternoon.,classifier for sections/chapters,statement,今天 下午 只 有 一 节 体育 课,
+节,jié,HSK 3,12,老师让我读课文的第二节。,Lǎoshī ràng wǒ dú kèwén de dì èr jié.,The teacher asked me to read the second section of the text.,classifier for sections/chapters,statement,老师 让 我 读 课文 的 第 二 节,
+节,jié,HSK 3,13,你喜欢这本书的哪一节？,Nǐ xǐhuan zhè běn shū de nǎ yì jié?,Which section of this book do you like?,classifier for sections/chapters,question,你 喜欢 这 本 书 的 哪 一 节,
+节,jié,HSK 3,14,前面那一节写得真好。,Qiánmiàn nà yì jié xiě de zhēn hǎo.,The section in front is written really well.,classifier for sections/chapters,statement,前面 那 一 节 写 得 真 好,
+节,jié,HSK 3,15,请大家翻到书的第二节。,Qǐng dàjiā fān dào shū de dì èr jié.,Please turn to the second section of the book.,classifier for sections/chapters,suggestion,请 大家 翻 到 书 的 第 二 节,out-of-level tokens: 翻

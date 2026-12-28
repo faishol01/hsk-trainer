@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+忙,máng,HSK 1,1,爸爸今天很忙。,Bàba jīntiān hěn máng.,Dad is very busy today.,to be busy,statement,爸爸 今天 很 忙,
+忙,máng,HSK 1,2,你在忙什么呢？,Nǐ zài máng shénme ne?,What are you busy with?,to be busy with,question,你 在 忙 什么 呢,
+忙,máng,HSK 1,3,哥哥工作很忙。,Gēge gōngzuò hěn máng.,Older brother is very busy with work.,to be busy,statement,哥哥 工作 很 忙,
+忙,máng,HSK 1,4,妈妈做饭很忙。,Māma zuòfàn hěn máng.,Mom is very busy cooking.,to be busy,statement,妈妈 做饭 很 忙,
+忙,máng,HSK 1,5,你明天忙不忙？,Nǐ míngtiān máng bu máng?,Are you busy tomorrow?,to be busy,question,你 明天 忙 不 忙,
+忙,máng,HSK 1,6,他们都在忙吗？,Tāmen dōu zài máng ma?,Are they all busy?,to be busy,question,他们 都 在 忙 吗,
+忙,máng,HSK 1,7,医生今天很忙。,Yīshēng jīntiān hěn máng.,The doctor is very busy today.,to be busy,statement,医生 今天 很 忙,
+忙,máng,HSK 1,8,学生学习很忙。,Xuésheng xuéxí hěn máng.,Students are very busy studying.,to be busy,statement,学生 学习 很 忙,
+忙,máng,HSK 1,9,你下午忙什么？,Nǐ xiàwǔ máng shénme?,What are you busy with this afternoon?,to be busy with,question,你 下午 忙 什么,
+忙,máng,HSK 1,10,大家现在都很忙。,Djiā xiànzài dōu hěn máng.,Everyone is very busy now.,to be busy,statement,大家 现在 都 很 忙,
+忙,máng,HSK 1,11,妹妹今天不忙。,Mèimei jīntiān bù máng.,Younger sister is not busy today.,to be busy,negation,妹妹 今天 不 忙,
+忙,máng,HSK 1,12,老师今天下午很忙。,Lǎoshī jīntiān xiàwǔ hěn máng.,The teacher is very busy this afternoon.,to be busy,statement,老师 今天 下午 很 忙,
+忙,máng,HSK 1,13,朋友周末很忙。,Péngyou zhōumò hěn máng.,Friends are very busy on the weekend.,to be busy,statement,朋友 周末 很 忙,out-of-level tokens: 周末
+忙,máng,HSK 1,14,姐姐最近很忙。,Jiějie zuìjìn hěn máng.,Older sister has been very busy recently.,to be busy,statement,姐姐 最近 很 忙,out-of-level tokens: 最近
+忙,máng,HSK 1,15,老板工作不忙。,Lǎobǎn gōngzuò bù máng.,The boss is not busy with work.,to be busy,negation,老板 工作 不 忙,out-of-level tokens: 老板

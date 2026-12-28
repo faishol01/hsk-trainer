@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+听见,tīngjiàn,HSK 1,1,你听见外面下雨了吗？,Nǐ tīngjiàn wàimiàn xià yǔ le ma?,Did you hear it raining outside?,to hear,question,你 听见 外边 下雨 了 吗,
+听见,tīngjiàn,HSK 1,2,我在房间里听见狗叫。,Wǒ zài fángjiān lǐ tīngjiàn gǒu jiào.,I heard a dog barking in the room.,to hear,statement,我 在 房间 里 听见 狗 叫,
+听见,tīngjiàn,HSK 1,3,我听见有人在叫我名字。,Wǒ tīngjiàn yǒu rén zài jiào wǒ míngzi.,I heard someone calling my name.,to hear,statement,我 听见 有 人 正在 叫 我 名字,
+听见,tīngjiàn,HSK 1,4,你听见飞机来了吗？,Nǐ tīngjiàn fēijī lái le ma?,Did you hear the airplane coming?,to hear,question,你 听见 飞机 来 了 吗,
+听见,tīngjiàn,HSK 1,5,听见下课了，大家很高兴。,"Tīngjiàn xiàkè le, dàjiā hěn gāoxìng.","Hearing that class is over, everyone is very happy.",to hear,statement,听见 下课 了 大家 很 高兴,
+听见,tīngjiàn,HSK 1,6,你听见老师叫你的名字吗？,Nǐ tīngjiàn lǎoshī jiào nǐ de míngzi ma?,Did you hear the teacher call your name?,to hear,question,你 听见 老师 叫 你 的 名字 吗,
+听见,tīngjiàn,HSK 1,7,我在房间里听见下雨了。,Wǒ zài fángjiān lǐ tīngjiàn xià yǔ le.,I heard it starting to rain in the room.,to hear,statement,我 在 房间 里 听见 下雨 了,
+听见,tīngjiàn,HSK 1,8,我在商店里听见中国歌。,Wǒ zài shāngdiàn lǐ tīngjiàn Zhōngguó gē.,I heard a Chinese song in the store.,to hear,statement,我 在 商店 里 听见 中国 歌,
+听见,tīngjiàn,HSK 1,9,你听见妈妈在叫你吗？,Nǐ tīngjiàn māma zài jiào nǐ ma?,Did you hear mom calling you?,to hear,question,你 听见 妈妈 在 叫 你 吗,
+听见,tīngjiàn,HSK 1,10,我在外边听见有人说话。,Wǒ zài wàibian tīngjiàn yǒu rén shuōhuà.,I heard someone talking outside.,to hear,statement,我 在 外边 听见 有 人 说话,
+听见,tīngjiàn,HSK 1,11,我听见你的声音了。,Wǒ tīngjiàn nǐ de shēngyīn le.,I heard your voice.,to hear,statement,我 听见 你 的 声音 了,out-of-level tokens: 声音
+听见,tīngjiàn,HSK 1,12,他没有听见老师说话。,Tā méiyǒu tīngjiàn lǎoshī shuōhuà.,He did not hear the teacher speaking.,to hear,negation,他 没有 听见 老师 说话,
+听见,tīngjiàn,HSK 1,13,大家听见这个消息了吗？,Dàjiā tīngjiàn zhè gè xiāoxi le ma?,Did everyone hear this news?,to hear,question,大家 听见 这 个 消息 了 吗,out-of-level tokens: 消息
+听见,tīngjiàn,HSK 1,14,妈妈在厨房里听见电话。,Māma zài chúfáng lǐ tīngjiàn diànhuà.,Mom heard the phone in the kitchen.,to hear,statement,妈妈 在 厨房 里 听见 电话,out-of-level tokens: 厨房
+听见,tīngjiàn,HSK 1,15,你听见什么声音没有？,Nǐ tīngjiàn shénme shēngyīn méiyǒu?,Did you hear any sound or not?,to hear,question,你 听见 什么 声音 没有,out-of-level tokens: 声音

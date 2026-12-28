@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+事情,shìqing,HSK 2,1,今天有很多事情要做。,Jīntiān yǒu hěn duō shìqing zuò.,There are many things to do today.,matter,statement,今天 有 很 多 事情 要 做,
+事情,shìqing,HSK 2,2,你有什么事情吗？,Nǐ yǒu shénme shìqing ma?,Do you have any matter/business?,matter,question,你 有 什么 事情 吗,
+事情,shìqing,HSK 2,3,你在公司忙什么事情？,Nǐ zài gōngsī máng shénme shìqing?,What matters are you busy with at the company?,matter,question,你 在 公司 忙 什么 事情,
+事情,shìqing,HSK 2,4,这件事情让我很高兴。,Zhè jiàn shìqing ràng wǒ hěn gāoxìng.,This matter made me very happy.,matter,statement,这 件 事情 让 我 很 高兴,
+事情,shìqing,HSK 2,5,下班后我还有别的事。,Xiàbān hòu wǒ hái yǒu bié de shì.,"After getting off work, I still have other things.",thing,statement,下班 后 我 还 有 别 的 事,
+事情,shìqing,HSK 2,6,你为什么不问我这件事？,Nǐ wèishénme bú wèn wǒ zhè jiàn shì?,Why didn't you ask me about this matter?,matter,question,你 为什么 不 问 我 这 件 事,
+事情,shìqing,HSK 2,7,大家一起做这件事情。,Dàjiā yìqǐ zuò zhè jiàn shìqing.,Everyone does this matter together.,affair,statement,大家 一起 做 这 件 事情,
+事情,shìqing,HSK 2,8,快点做完手里的事情。,Kuài diǎn zuò wán shǒu lǐ de shìqing.,Quickly finish the matters in hand.,matter,suggestion,快 点 做 完 手 里 的 事情,
+事情,shìqing,HSK 2,9,这件事情我已经知道了。,Zhè jiàn shìqing wǒ yǐjīng zhīdào le.,I already know about this matter.,matter; affair,statement,这 件 事情 我 已经 知道 了,
+事情,shìqing,HSK 2,10,请听我说一件高兴的事情。,Qǐng tīng wǒ shuō yí jiàn gāoxìng de shìqing.,Please listen to me tell a happy thing.,thing,suggestion,请 听 我 说 一 件 高兴 的 事情,
+事情,shìqing,HSK 2,11,你今天有什么事情吗？,Nǐ jīntiān yǒu shénme shìqing ma?,Do you have any matters today?,matter,question,你 今天 有 什么 事情 吗,
+事情,shìqing,HSK 2,12,老师告诉我们一件高兴的事情。,Lǎoshī gàosù wǒmen yí jiàn gāoxìng de shìqing.,The teacher told us a happy thing.,thing,statement,老师 告诉 我们 一 件 高兴 的 事情,
+事情,shìqing,HSK 2,13,公司里有很多事情要忙。,Gōngsī lǐ yǒu hěn duō shìqing yào máng.,There are many affairs to be busy with in the company.,affair,statement,公司 里 有 很 多 事情 要 忙,
+事情,shìqing,HSK 2,14,请帮我做完这件事情。,Qǐng bāng wǒ zuò wán zhè jiàn shìqing.,Please help me finish this matter.,matter,suggestion,请 帮 我 做 完 这 件 事情,
+事情,shìqing,HSK 2,15,这件事情非常重要。,Zhè jiàn shìqing fēicháng zhòngyào.,This affair is extremely important.,affair,statement,这 件 事情 非常 重要,out-of-level tokens: 重要

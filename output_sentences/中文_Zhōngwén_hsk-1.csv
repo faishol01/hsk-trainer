@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+中文,Zhōngwén,HSK 1,1,我喜欢学习中文。,Wǒ xǐhuan xuéxí zhōngwén.,I like studying Chinese.,Chinese language,statement,我 喜欢 学习 中文,
+中文,Zhōngwén,HSK 1,2,你会说中文吗？,Nǐ huì shuō zhōngwén ma?,Can you speak Chinese?,Chinese language,question,你 会 说 中文 吗,
+中文,Zhōngwén,HSK 1,3,这个中文名字很好听。,Zhè ge zhōngwén míngzi hěn hǎotīng.,This Chinese name sounds very nice.,Chinese language,statement,这个 中文 名字 很 好听,
+中文,Zhōngwén,HSK 1,4,桌子上有中文书。,Zhuōzi shàng yǒu zhōngwén shū.,There are Chinese books on the desk.,Chinese language,statement,桌子 上 有 中文 书,
+中文,Zhōngwén,HSK 1,5,妈妈在买中文报纸。,Māma zài mǎi zhōngwén bàozhǐ.,Mom is buying Chinese newspapers.,Chinese language,statement,妈妈 在 买 中文 书店 书,
+中文,Zhōngwén,HSK 1,6,这本书的中文名字是什么？,Zhè běn shū de zhōngwén míngzi shì shénme?,What is the Chinese name of this book?,Chinese language,question,这 本 书 的 中文 名字 是 什么,
+中文,Zhōngwén,HSK 1,7,我的中文朋友很多。,Wǒ de zhōngwén péngyou hěn duō.,I have many Chinese friends.,Chinese language,statement,我 的 中文 朋友 很 多,
+中文,Zhōngwén,HSK 1,8,这个电脑有中文吗？,Zhè ge diànnǎo yǒu zhōngwén ma?,Does this computer have Chinese?,Chinese language,question,这个 电脑 有 中文 吗,
+中文,Zhōngwén,HSK 1,9,我们在学校上中文课。,Wǒmen zài xuéxiào shàng zhōngwén kè.,We have Chinese class at school.,Chinese language,statement,我们 在 学校 上 中文 课,
+中文,Zhōngwén,HSK 1,10,桌子上有一本中文书。,Zhuōzi shàng yǒu yì běn Zhōngwén shū.,There is a Chinese book on the table.,Chinese language,statement,桌子 上 有 一 本 中文 书,
+中文,Zhōngwén,HSK 1,11,他的中文老师是我的同学。,Tā de Zhōngwén lǎoshī shì wǒ de tóngxué.,His Chinese teacher is my classmate.,Chinese language,statement,他 的 中文 老师 是 我 的 同学,
+中文,Zhōngwén,HSK 1,12,那个商店有中文电脑吗？,Nàge shāngdiàn yǒu Zhōngwén diànnǎo ma?,Does that store have Chinese computers?,Chinese language,question,那个 商店 有 中文 电脑 吗,
+中文,Zhōngwén,HSK 1,13,桌子上有两本中文书。,Zhuōzi shàng yǒu liǎng běn Zhōngwén shū.,There are two Chinese books on the desk.,Chinese language,statement,桌子 上 有 两 本 中文 书,
+中文,Zhōngwén,HSK 1,14,中文老师在写字。,Zhōngwén lǎoshī zài xiě zì.,The Chinese teacher is writing characters.,Chinese language,statement,中文 老师 在 写字,out-of-level tokens: 写字
+中文,Zhōngwén,HSK 1,15,他每天都看中文电视。,Tā měitiān dōu kàn zhōngwén diànshì.,He watches Chinese television every day.,Chinese language,statement,他 每天 都 看 中文 电视,out-of-level tokens: 每天

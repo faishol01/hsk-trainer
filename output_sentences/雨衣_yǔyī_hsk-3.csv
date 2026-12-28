@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+雨衣,yǔyī,HSK 3,1,外面下雨了，快穿上雨衣吧。,"Wàimiàn xià yǔ le, kuài chuān shàng yǔyī ba.","It's raining outside, quickly put on your raincoat.",raincoat,suggestion,外面 下雨 了 快 穿 上 雨衣 吧,
+雨衣,yǔyī,HSK 3,2,他出门时忘记带雨衣了。,Tā chūmén shí wàngjì dài yǔyī le.,He forgot to bring his raincoat when going out.,raincoat,statement,他 出门 时 忘记 带 雨衣 了,
+雨衣,yǔyī,HSK 3,3,这件雨衣的颜色非常漂亮。,Zhè jiàn yǔyī de yánsè fēicháng piàoliang.,This raincoat's color is very pretty.,raincoat,statement,这 件 雨衣 的 颜色 非常 漂亮,
+雨衣,yǔyī,HSK 3,4,骑自行车时穿雨衣很方便。,Qí zìxíngchē shí chuān yǔyī hěn fāngbiàn.,Wearing a raincoat when riding a bicycle is very convenient.,raincoat,statement,骑 自行车 时 穿 雨衣 很 方便,
+雨衣,yǔyī,HSK 3,5,商店里有很多不同大小的雨衣。,Shāngdiàn lǐ yǒu hěn duō bùtóng dàxiǎo de yǔyī.,There are raincoats of many different sizes in the store.,raincoat,statement,商店 里 有 很 多 不同 大小 的 雨衣,
+雨衣,yǔyī,HSK 3,6,妈妈帮弟弟把雨衣穿好。,Māma bāng dìdi bǎ yǔyī chuān hǎo.,Mom helps younger brother put on his raincoat well.,raincoat,statement,妈妈 帮 弟弟 把 雨衣 穿 好,
+雨衣,yǔyī,HSK 3,7,你今天带雨衣出门了吗？,Nǐ jīntiān dài yǔyī chūmén le ma?,Did you bring a raincoat when you went out today?,raincoat,question,你 今天 带 雨衣 出门 了 吗,
+雨衣,yǔyī,HSK 3,8,他的雨衣放在办公室里了。,Tā de yǔyī fàng zài bàngōngshì lǐ le.,His raincoat was left in the office.,raincoat,statement,他 的 雨衣 放 在 办公室 里 了,
+雨衣,yǔyī,HSK 3,9,我买了一件便宜的红色雨衣。,Wǒ mǎi le yí jiàn piányi de hóngsè yǔyī.,I bought an inexpensive red raincoat.,raincoat,statement,我 买 了 一 件 便宜 的 红色 雨衣,
+雨衣,yǔyī,HSK 3,10,请把你的雨衣放在门口吧。,Qǐng bǎ nǐ de yǔyī fàng zài ménkǒu ba.,Please put your raincoat by the doorway.,raincoat,suggestion,请 把 你 的 雨衣 放 在 门口 吧,
+雨衣,yǔyī,HSK 3,11,下雨了，快把雨衣拿出来穿上。,"Xià yǔ le, kuài bǎ yǔyī ná chūlái chuān shàng.","It's raining, quickly take out the raincoat and put it on.",raincoat,suggestion,下雨 了 快 把 雨衣 拿 出来 穿 上,
+雨衣,yǔyī,HSK 3,12,这件雨衣质量很好，不会漏水。,"Zhè jiàn yǔyī zhìliàng hěn hǎo, bú huì lòu shuǐ.",This raincoat is of very good quality and won't leak water.,raincoat,statement,这 件 雨衣 质量 很 好 不 会 漏 水,"out-of-level tokens: 质量, 漏"
+雨衣,yǔyī,HSK 3,13,下大雨了，快把雨衣拿出来。,"Xià dàyǔ le, kuài bǎ yǔyī ná chūlái.","It's raining heavily, quickly take out the raincoat.",raincoat,suggestion,下 大雨 了 快 把 雨衣 拿 出来,out-of-level tokens: 大雨
+雨衣,yǔyī,HSK 3,14,如果要爬山，最好带一件雨衣。,"Rúguǒ yào páshān, zuì hǎo dài yí jiàn yǔyī.","If you want to climb a mountain, it's best to bring a raincoat.",raincoat,statement,如果 要 爬山 最好 带 一 件 雨衣,out-of-level tokens: 爬山
+雨衣,yǔyī,HSK 3,15,洗完雨衣后要挂在外面晾干。,Xǐ wán yǔyī hòu yào guà zài wàimiàn liàng gān.,"After washing the raincoat, it needs to be hung outside to dry.",raincoat,statement,洗 完 雨衣 后 要 挂 在 外面 晾 干,"out-of-level tokens: 挂, 晾"

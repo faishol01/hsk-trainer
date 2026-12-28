@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+上面,shàngmiàn,HSK 2,1,桌子上面有一本书。,Zhuōzi shàngmiàn yǒu yì běn shū.,There is a book on the table.,on top,statement,桌子 上面 有 一 本 书,
+上面,shàngmiàn,HSK 2,2,你的名字写在上面。,Nǐ de míngzi xiě zài shàngmiàn.,Your name is written on it.,above,statement,你 的 名字 写 在 上面,
+上面,shàngmiàn,HSK 2,3,猫在床的上面睡觉。,Māo zài chuáng de shàngmiàn shuìjiào.,The cat is sleeping on top of the bed.,on top,statement,猫 在 床 的 上面 睡觉,
+上面,shàngmiàn,HSK 2,4,那个红色的苹果在上面。,Nà ge hóngsè de píngguǒ zài shàngmiàn.,That red apple is on top.,on top,statement,那个 红色 的 苹果 在 上面,
+上面,shàngmiàn,HSK 2,5,衣服在椅子的上面。,Yīfu zài yǐzi de shàngmiàn.,The clothes are on top of the chair.,on top,statement,衣服 在 椅子 的 上面,
+上面,shàngmiàn,HSK 2,6,书包上面有一只猫。,Shūbāo shàngmiàn yǒu yì zhī māo.,There is a cat on top of the schoolbag.,on top,statement,书包 上面 有 一 只 猫,
+上面,shàngmiàn,HSK 2,7,这本汉语书的上面有什么？,Zhè běn hànyǔ shū de shàngmiàn yǒu shénme?,What is on top of this Chinese book?,on top,question,这 本 汉语 书 的 上面 有 什么,
+上面,shàngmiàn,HSK 2,8,那个红色的杯子不在上面。,Nà gè hóngsè de bēizi bú zài shàngmiàn.,That red cup is not on top.,on top,negation,那个 红色 的 杯子 不 在 上面,
+上面,shàngmiàn,HSK 2,9,电视上面有很多水果吗？,Diànshì shàngmiàn yǒu hěnduō shuǐguǒ ma?,Are there many fruits on top of the television?,on top,question,电视 上面 有 很 多 水果 吗,
+上面,shàngmiàn,HSK 2,10,那个杯子不在电脑上面。,Nàge bēizi bú zài diànnǎo shàngmiàn.,That cup is not on top of the computer.,on top,negation,那个 杯子 不 在 电脑 上面,
+上面,shàngmiàn,HSK 2,11,我们的房间在楼的上面。,Wǒmen de fángjiān zài lóu de shàngmiàn.,Our room is above the building.,above,statement,我们 的 房间 在 楼 的 上面,
+上面,shàngmiàn,HSK 2,12,白色的椅子上面有什么？,Báisè de yǐzi shàngmiàn yǒu shénme?,What is on top of the white chair?,on top,question,白色 的 椅子 上面 有 什么,
+上面,shàngmiàn,HSK 2,13,请看黑板的上面。,Qǐng kàn hēibǎn de shàngmiàn.,Please look at the top of the blackboard.,above,suggestion,请 看 黑板 的 上面 有,out-of-level tokens: 黑板
+上面,shàngmiàn,HSK 2,14,电脑放在桌子上面。,Diànnǎo fàng zài zhuōzi shàngmiàn.,The computer is placed on the table.,on top,statement,电脑 放 在 桌子 上面,out-of-level tokens: 放
+上面,shàngmiàn,HSK 2,15,飞机在云的上面飞。,Fēijī zài yún de shàngmiàn fēi.,The airplane flies above the clouds.,above,statement,飞机 在 云 的 上面 飞,out-of-level tokens: 云

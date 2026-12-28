@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+送,sòng,HSK 2,1,生日那天朋友送我一本书。,Shēngrì nà tiān péngyou sòng wǒ yì běn shū.,My friend gave me a book on my birthday.,to give,statement,生日 那 天 朋友 送 我 一 本 书,
+送,sòng,HSK 2,2,哥哥明天要去机场送朋友。,Gēge míngtiān yào qù jīchǎng sòng péngyou.,Older brother is going to the airport to see off a friend tomorrow.,to send,statement,哥哥 明天 要 去 机场 送 朋友,
+送,sòng,HSK 2,3,这块手表是爸爸送的。,Zhè kuài shǒubiǎo shì bàba sòng de.,This watch was given by dad.,to give,statement,这 块 手表 是 爸爸 送 的,
+送,sòng,HSK 2,4,你在网上买的东西送到了吗？,Nǐ zài wǎngshang mǎi de dōngxi sòng dào le ma?,Has the thing you bought online been delivered?,to deliver,question,你 在 网上 买 的 东西 送 到 了 吗,
+送,sòng,HSK 2,5,爸爸开车送我去医院看病。,Bàba kāichē sòng wǒ qù yīyuàn kànbìng.,Dad drives to take me to the hospital to see a doctor.,to send,statement,爸爸 开车 送 我 去 医院 看病,
+送,sòng,HSK 2,6,这家商店买东西送杯子。,Zhè jiā shāngdiàn mǎi dōngxi sòng bēizi.,This shop gives a cup as a gift when you buy things.,to give,statement,这 家 商店 买 东西 送 杯子,
+送,sòng,HSK 2,7,姐姐买了一只猫送给我。,Jiějie mǎi le yì zhī māo sòng gěi wǒ.,Older sister bought a cat and gave it to me.,to give,statement,姐姐 买 了 一 只 猫 送 给 我,
+送,sòng,HSK 2,8,妈妈今天早上送我来上学。,Māma jīntiān zǎoshang sòng wǒ lái shàngxué.,Mom sent me to school this morning.,to send,statement,妈妈 今天 早上 送 我 来 上学,
+送,sòng,HSK 2,9,明天下午谁去机场送他?,Míngtiān xiàwǔ shuí qù jīchǎng sòng tā?,Who is going to the airport to see him off tomorrow afternoon?,to send,question,明天 下午 谁 去 机场 送 他,
+送,sòng,HSK 2,10,老师送给我一本很好的汉语书。,Lǎoshī sòng gěi wǒ yì běn hěn hǎo de hànyǔ shū.,The teacher gave me a very good Chinese book.,to give,statement,老师 送 给 我 一 本 很 好 的 汉语 书,
+送,sòng,HSK 2,11,哥哥开车送我去学校。,Gēge kāichē sòng wǒ qù xuéxiào.,Older brother drives to take me to school.,to send,statement,哥哥 开车 送 我 去 学校,
+送,sòng,HSK 2,12,下午爸爸去车站送朋友。,Xiàwǔ bàba qù chēzhàn sòng péngyou.,"In the afternoon, Dad goes to the station to see off a friend.",to send,statement,下午 爸爸 去 车站 送 朋友,
+送,sòng,HSK 2,13,妈妈买了很多水果送给我。,Māma mǎi le hěn duō shuǐguǒ sòng gěi wǒ.,Mom bought a lot of fruit to give to me.,to give,statement,妈妈 买 了 很 多 水 果 送 给 我,out-of-level tokens: 果
+送,sòng,HSK 2,14,老师送我一个漂亮的本子。,Lǎoshī sòng wǒ yí gè piàoliang de běnzi.,The teacher gave me a pretty notebook.,to give,statement,老师 送 我 一个 漂亮 的 本子,out-of-level tokens: 一个
+送,sòng,HSK 2,15,服务员把菜送到了桌上。,Fúwùyuán bǎ cài sòng dào le zhuō shàng.,The waiter delivered the dishes to the table.,to deliver,statement,服务员 把 菜 送 到 了 桌 上,"out-of-level tokens: 服务员, 把, 桌"

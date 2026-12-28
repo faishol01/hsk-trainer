@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+跑步,pǎobù,HSK 2,1,跑步对我们的身体很好。,Pǎobù duì wǒmen de shēntǐ hěn hǎo.,Running is very good for our health.,to run; running,statement,跑步 对 我们 的 身体 很 好,
+跑步,pǎobù,HSK 2,2,爸爸吃完晚饭后去跑步了。,Bàba chī wán wǎnfàn hòu qù pǎobù le.,Dad went running after finishing dinner.,to run; running,statement,爸爸 吃 完 晚饭 后 去 跑步 了,
+跑步,pǎobù,HSK 2,3,今天天气很好，我们去跑步吧。,"Jīntiān tiānqì hěn hǎo, wǒmen qù pǎobù ba.","The weather is very good today, let's go running.",to run; running,suggestion,今天 天气 很 好 我们 去 跑步 吧,
+跑步,pǎobù,HSK 2,4,哥哥跑步跑得非常快。,Gēge pǎobù pǎo de fēicháng kuài.,Older brother runs extremely fast.,to run; running,statement,哥哥 跑步 跑 得 非常 快,
+跑步,pǎobù,HSK 2,5,下雨了，今天不能去跑步了。,"Xià yǔ le, jīntiān bù néng qù pǎobù le.","It's raining, we can't go running today.",to run; running,negation,下雨 了 今天 不 能 去 跑步 了,
+跑步,pǎobù,HSK 2,6,你为什么不跟我一起跑步？,Nǐ wèishénme bù gēn wǒ yīqǐ pǎobù?,Why don't you run with me?,to run; running,question,你 为什么 不 跟 我 一起 跑步,
+跑步,pǎobù,HSK 2,7,我跑步跑累了，想休息一会儿。,"Wǒ pǎobù pǎo lèi le, xiǎng xiūxi yīhuìr.",I am tired from running and want to rest for a while.,to run; running,statement,我 跑步 跑 累 了 想 休息 一会儿,
+跑步,pǎobù,HSK 2,8,他每星期跑步三次。,Tā měi xīngqī pǎobù sān cì.,He runs three times a week.,to run; running,statement,他 每 星期 跑步 三 次,
+跑步,pǎobù,HSK 2,9,你喜欢在早上跑步还是晚上跑步？,Nǐ xǐhuan zài zǎoshang pǎobù háishi wǎnshang pǎobù?,Do you like running in the morning or running at night?,to run; running,question,你 喜欢 在 早上 跑步 还是 晚上 跑步,
+跑步,pǎobù,HSK 2,10,多跑步对我们的身体非常好。,Duō pǎobù duì wǒmen de shēntǐ fēicháng hǎo.,Running more is very good for our health.,to run; running,statement,多 跑步 对 我们 的 身体 非常 好,
+跑步,pǎobù,HSK 2,11,今天天气真好，我们一起跑步吧。,"Jītiān tiānqì zhēn hǎo, wǒmen yìqǐ pǎobù ba.","The weather is really nice today, let's go running together.",to run; running,suggestion,今天 天气 真 好 我们 一起 跑步 吧,
+跑步,pǎobù,HSK 2,12,我每天早上都去外面跑步。,Wǒ měitiān zǎoshang dōu qù wàimiàn pǎobù.,I go outside to run every morning.,to run; running,statement,我 每天 早上 都 去 外面 跑步,out-of-level tokens: 每天
+跑步,pǎobù,HSK 2,13,你喜欢在公园跑步吗？,Nǐ xǐhuan zài gōngyuán pǎobù ma?,Do you like running in the park?,to run; running,question,你 喜欢 在 公园 跑步 吗,out-of-level tokens: 公园
+跑步,pǎobù,HSK 2,14,弟弟正在学校的操场跑步。,Dìdi zhèngzài xuéxiào de cāochǎng pǎobù.,Little brother is running on the school playground.,to run; running,statement,弟弟 正在 学校 的 操场 跑步,out-of-level tokens: 操场
+跑步,pǎobù,HSK 2,15,你每天跑步多长时间？,Nǐ měitiān pǎobù duō cháng shíjiān?,How long do you run every day?,to run; running,question,你 每天 跑步 多长 时间,"out-of-level tokens: 每天, 多长"

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+香蕉,xiāngjiāo,HSK 3,1,这些香蕉很甜很好吃。,Zhèxiē xiāngjiāo hěn tián hěn hǎochī.,These bananas are very sweet and delicious.,banana,statement,这些 香蕉 很 甜 很 好吃,
+香蕉,xiāngjiāo,HSK 3,2,妈妈买了一斤香蕉。,Māma mǎile yì jīn xiāngjiāo.,Mom bought half a kilo of bananas.,banana,statement,妈妈 买 了 一 斤 香蕉,
+香蕉,xiāngjiāo,HSK 3,3,你喜欢吃苹果还是香蕉？,Nǐ xǐhuān chī píngguǒ háishì xiāngjiāo?,Do you like eating apples or bananas?,banana,question,你 喜欢 吃 苹果 还是 香蕉,
+香蕉,xiāngjiāo,HSK 3,4,冰箱里还有一些香蕉。,Bīngxiāng lǐ hái yǒu yìxiē xiāngjiāo.,There are still some bananas in the fridge.,banana,statement,冰箱 里 还 有 一些 香蕉,
+香蕉,xiāngjiāo,HSK 3,5,超市里的香蕉很便宜。,Chāoshì lǐ de xiāngjiāo hěn piányi.,The bananas in the supermarket are very cheap.,banana,statement,超市 里 的 香蕉 很 便宜,
+香蕉,xiāngjiāo,HSK 3,6,请帮我拿两个香蕉来。,Qǐng bāng wǒ ná liǎng gè xiāngjiāo lái.,Please help me bring two bananas.,banana,suggestion,请 帮 我 拿 两 个 香蕉 来,
+香蕉,xiāngjiāo,HSK 3,7,黄色的香蕉让人看了想吃。,Huángsè de xiāngjiāo ràng rén kànle xiǎng chī.,Yellow bananas make people want to eat them.,banana,statement,黄色 的 香蕉 让 人 看 了 想 吃,
+香蕉,xiāngjiāo,HSK 3,8,买水果时别忘了买香蕉。,Mǎi shuǐguǒ shí bié wàngle mǎi xiāngjiāo.,Don't forget to buy bananas when buying fruit.,banana,suggestion,买 水果 时 别 忘 了 买 香蕉,
+香蕉,xiāngjiāo,HSK 3,9,你今天吃了香蕉吗？,Nǐ jīntiān chī le xiāngjiāo ma?,Did you eat a banana today?,banana,question,你 今天 吃 了 香蕉 吗,
+香蕉,xiāngjiāo,HSK 3,10,这些香蕉一点儿也不贵。,Zhèxiē xiāngjiāo yìdiǎnr yě bú guì.,These bananas are not expensive at all.,banana,statement,这些 香蕉 一点儿 也 不 贵,
+香蕉,xiāngjiāo,HSK 3,11,吃香蕉对身体很好。,Chī xiāngjiāo duì shēntǐ hěn hǎo.,Eating bananas is very good for health.,banana,statement,吃 香蕉 对 身体 很 好,
+香蕉,xiāngjiāo,HSK 3,12,桌子上的香蕉甜不甜？,Zhuōzi shàng de xiāngjiāo tián bu tián?,Are the bananas on the table sweet or not?,banana,question,桌子 上 的 香蕉 甜 不 甜,
+香蕉,xiāngjiāo,HSK 3,13,吃香蕉对我们的身体很好。,Chī xiāngjiāo duì wǒmen de shēntǐ hěn hǎo.,Eating bananas is very good for our health.,banana,statement,吃 香蕉 对 我们 的 身体 很 好,
+香蕉,xiāngjiāo,HSK 3,14,商店里的香蕉卖完了吗？,Shāngdiàn lǐ de xiāngjiāo mài wán le ma?,Have the bananas in the shop sold out?,banana,question,商店 里 的 香蕉 卖 完 了 吗,
+香蕉,xiāngjiāo,HSK 3,15,桌子上放着几个香蕉。,Zhuōzi shàng fàngzhe jǐ gè xiāngjiāo.,There are a few bananas on the table.,banana,statement,桌子 上 放 着 几个 香蕉,out-of-level tokens: 几个

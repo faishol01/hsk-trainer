@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+角,jiǎo,HSK 3,1,妈妈给了我三角买本子。,Māma gěi le wǒ sān jiǎo mǎi běnzi.,Mom gave me three jiao to buy a notebook.,jiao; unit of currency,statement,妈妈 给 了 我 三 角 买 本子,
+角,jiǎo,HSK 3,2,九角钱能买什么东西？,Jiǔ jiǎo qián néng mǎi shénme dōngxi?,What can you buy with nine jiao?,jiao; unit of currency,question,九 角 钱 能 买 什么 东西,
+角,jiǎo,HSK 3,3,桌子上放着七角钱。,Zhuōzi shàng fàng zhe qī jiǎo qián.,There is seven jiao on the table.,jiao; unit of currency,statement,桌子 上 放 着 七 角 钱,
+角,jiǎo,HSK 3,4,这张报纸只要五角。,Zhè zhāng bàozhǐ zhǐyào wǔ jiǎo.,This newspaper only costs five jiao.,jiao; unit of currency,statement,这 张 报纸 只要 五 角,
+角,jiǎo,HSK 3,5,买个练习本要三角。,Mǎi ge liànxíběn yào sān jiǎo.,Buying an exercise book costs three jiao.,jiao; unit of currency,statement,买 个 练习 本 要 三 角,
+角,jiǎo,HSK 3,6,妈妈给了我七角钱买水果。,Māma gěi le wǒ qī jiǎo qián mǎi shuǐguǒ.,Mom gave me seven jiao to buy fruit.,jiao; unit of currency,statement,妈妈 给 了 我 七 角 钱 买 水果,
+角,jiǎo,HSK 3,7,哥哥只有一角零钱。,Gēge zhǐ yǒu yì jiǎo língqián.,Older brother only has one jiao in change.,jiao; unit of currency,statement,哥哥 只 有 一 角 零钱,
+角,jiǎo,HSK 3,8,商店里的红茶只要九角。,Shūndiàn lǐ de hóngchá zhǐ yào jiǔ jiǎo.,The black tea in the store is only nine jiao.,jiao; unit of currency,statement,商店 里 的 红茶 只要 九 角,
+角,jiǎo,HSK 3,9,你要花几角买这个？,Nǐ yào huā jǐ jiǎo mǎi zhège?,How many jiao do you want to spend to buy this?,jiao; unit of currency,question,你 要 花 几 角 买 这个,
+角,jiǎo,HSK 3,10,你还有四角零钱吗？,Nǐ hái yǒu sì jiǎo língqián ma?,Do you still have four jiao in change?,jiao; unit of currency,question,你 还 有 四 角 零钱 吗,
+角,jiǎo,HSK 3,11,买本子花了六角。,Mǎi běnzi huā le liù jiǎo.,Buying the notebook cost six jiao.,jiao; unit of currency,statement,买 本子 花 了 六 角,
+角,jiǎo,HSK 3,12,八角买不到什么水果。,Bā jiǎo mǎi bù dào shénme shuǐguǒ.,You cannot buy any fruit with eight jiao.,jiao; unit of currency,negation,八 角 买 不 到 什么 水果,
+角,jiǎo,HSK 3,13,妈妈给了我三角。,Māma gěi le wǒ sān jiǎo.,Mom gave me three jiao.,jiao; unit of currency,statement,妈妈 给 了 我 三 角,
+角,jiǎo,HSK 3,14,这块橡皮只要五角钱。,Zhè kuài xiàngpí zhǐyào wǔ jiǎo qián.,This eraser only costs five jiao.,jiao; unit of currency,statement,这 块 橡皮 只要 五 角 qian,"out-of-level tokens: 橡皮, qian"
+角,jiǎo,HSK 3,15,买瓶水花了两角钱。,Mǎi píng shuǐ huā le liǎng jiǎo qián.,Buying a bottle of water cost two jiao.,jiao; unit of currency,statement,买 瓶 水 花 了 两 角 钱,out-of-level tokens: 瓶

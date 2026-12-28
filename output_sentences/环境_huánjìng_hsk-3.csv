@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+环境,huánjìng,HSK 3,1,大学的校园环境非常安静。,Dàxué de xiàoyuán huánjìng fēicháng ānjìng.,The campus environment of the university is very quiet.,environment,statement,大学 的 校园 环境 非常 安静,
+环境,huánjìng,HSK 3,2,图书馆的学习环境特别好。,Túshūguǎn de xuéxí huánjìng tèbié hǎo.,The study environment of the library is exceptionally good.,environment,statement,图书馆 的 学习 环境 特别 好,
+环境,huánjìng,HSK 3,3,搬家以后，生活环境变好了。,"Bānjiā yǐhòu, shēnghuó huánjìng biàn hǎo le.","After moving, the living environment has become better.",environment,statement,搬家 以后 生活 环境 变 好 了,
+环境,huánjìng,HSK 3,4,安静的环境对读书很有帮助。,Ānjìng de huánjìng duì dúshū hěn yǒu bāngzhù.,A quiet environment is very helpful for reading books.,environment,statement,安静 的 环境 对 读书 很 有 帮助,
+环境,huánjìng,HSK 3,5,为了孩子，我们要选择好环境。,"Wèile háizi, wǒmen yào xuǎnzé hǎo huánjìng.","For the sake of the child, we need to choose a good environment.",environment,statement,为了 孩子 我们 要 选择 好 环境,
+环境,huánjìng,HSK 3,6,这家酒店的房间环境非常干净。,Zhè jiā jiǔdiàn de fángjiān huánjìng fēicháng gānjìng.,The room environment of this hotel is extremely clean.,environment,statement,这 家 酒店 的 房间 环境 非常 干净,
+环境,huánjìng,HSK 3,7,我们学校的校园环境很漂亮。,Wǒmen xuéxiào de xiàoyuán huánjìng hěn piàoliang.,Our school's campus environment is very beautiful.,environment,statement,我们 学校 的 校园 环境 很 漂亮,
+环境,huánjìng,HSK 3,8,安静的环境对学习汉语很有用。,Ānjìng de huánjìng duì xuéxí hànyǔ hěn yǒuyòng.,A quiet environment is very useful for studying Chinese.,environment,statement,安静 的 环境 对 学习 汉语 很 有用,
+环境,huánjìng,HSK 3,9,搬家以后，我们的生活环境变好了。,"Bānjiā yǐhòu, wǒmen de shēnghuó huánjìng biàn hǎo le.","After moving, our living environment has become better.",environment,statement,搬家 以后 我们 的 生活 环境 变 好 了,
+环境,huánjìng,HSK 3,10,为了健康，我们要选择好的生活环境。,"Wèile jiànkāng, wǒmen yào xuǎnzé hǎo de shēnghuó huánjìng.","For our health, we need to choose a good living environment.",environment,statement,为了 健康 我们 要 选择 好 的 生活 环境,
+环境,huánjìng,HSK 3,11,孩子们需要在安全的环境里长大。,Háizimen xūyào zài ānquán de huánjìng lǐ zhǎng dà.,Children need to grow up in a safe environment.,environment,statement,孩子 们 需要 在 安全 的 环境 里 长 大,
+环境,huánjìng,HSK 3,12,这家饭店的吃饭环境很好。,Zhè jiā fàndiàn de chīfàn huánjìng hěn hǎo.,The dining environment of this restaurant is very good.,environment,statement,这 家 饭店 的 吃饭 环境 很 好,out-of-level tokens: 吃饭
+环境,huánjìng,HSK 3,13,我们应该一起保护自然环境。,Wǒmen yīnggāi yìqǐ bǎohù zìrán huánjìng.,We should protect the natural environment together.,environment,suggestion,我们 应该 一起 保护 自然 环境,"out-of-level tokens: 保护, 自然"
+环境,huánjìng,HSK 3,14,这里的居住环境真的很不错。,Zhèlǐ de jūzhù huánjìng zhēn de hěn búcuò.,The residential environment here is really not bad.,environment,statement,这里 的 居住 环境 真的 很 不错,"out-of-level tokens: 居住, 真的"
+环境,huánjìng,HSK 3,15,你觉得这家公司的办公环境怎么样？,Nǐ juéde zhè jiā gōngsī de bàngōng huánjìng zěnmeyàng?,How do you find the office environment of this company?,environment,question,你 觉得 这 家 公司 的 办公 环境 怎么样,out-of-level tokens: 办公

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+右,yòu,HSK 2,1,请看右边的那个商店。,Qǐng kàn yòubian de nà gè shāngdiàn.,Please look at the store on the right.,right,suggestion,请 看 右边 的 那 个 商店,
+右,yòu,HSK 2,2,学校在路右边。,Xuéxiào zài lù yòubian.,The school is on the right side of the road.,right,statement,学校 在 路 右边,
+右,yòu,HSK 2,3,医院在商场的右边。,Yīyuàn zài shāngchǎng de yòubian.,The hospital is to the right of the mall.,right,statement,医院 在 商场 的 右边,
+右,yòu,HSK 2,4,请往右走，不要往左。,"Qǐng wǎng yòu zǒu, bú yào wǎng zuǒ.","Please walk to the right, don't go left.",right,suggestion,请 往 右 走 不 要 往 左,
+右,yòu,HSK 2,5,我的右边坐着一个医生。,Wǒ de yòubian zuò zhe yí gè yīshēng.,A doctor is sitting on my right.,right,statement,我 的 右边 坐 着 一 个 医生,
+右,yòu,HSK 2,6,你在左边，他在右边。,"Nǐ zài zuǒbiān, tā zài yòubian.","You are on the left, and he is on the right.",right,statement,你 在 左边 他 在 右边,
+右,yòu,HSK 2,7,书店在饭馆的右边。,Shūdiàn zài fànguǎn de yòubian.,The bookstore is to the right of the restaurant.,right,statement,书店 在 饭馆 的 右边,
+右,yòu,HSK 2,8,桌子的右边有一本书。,Zhuōzi de yòubian yǒu yì běn shū.,There is a book on the right side of the desk.,right,statement,桌子 的 右边 有 一 本 书,
+右,yòu,HSK 2,9,车站就在前面右边。,Chēzhàn jiù zài qiánmiàn yòubian.,The station is right ahead on the right.,right,statement,车站 就 在 前面 右边,
+右,yòu,HSK 2,10,请看右，那边有一个大超市。,"Qǐng kàn yòu, nàbiān yǒu yí gè dà chāoshì.",Please look to the right; there is a big supermarket over there.,right,suggestion,请 看 右 那边 有 一 个 大 超市,
+右,yòu,HSK 2,11,学校在路的右，很好找。,"Xuéxiào zài lù de yòu, hěn hǎo zhǎo.",The school is on the right of the road and is very easy to find.,right,statement,学校 在 路 的 右 很 好 找,
+右,yòu,HSK 2,12,请往右走，不要往左边去。,"Qǐng wǎng yòu zǒu, bú yào wǎng zuǒbiān qù.",Please walk to the right and do not go to the left side.,right,suggestion,请 往 右 走 不 要 往 左边 去,
+右,yòu,HSK 2,13,医院在商店的右。,Yīyuàn zài shāngdiàn de yòu.,The hospital is to the right of the store.,right,statement,医院 在 商店 的 右,
+右,yòu,HSK 2,14,你看，那个人坐在右。,"Nǐ kàn, nà gè rén zuò zài yòu.","Look, that person is sitting on the right.",right,statement,你 看 那 个 人 坐 在 右,
+右,yòu,HSK 2,15,你的右手拿什么东西？,Nǐ de yòushǒu ná shénme dōngxi?,What are you holding in your right hand?,right,question,你 的 右手 拿 什么 东西,out-of-level tokens: 右手

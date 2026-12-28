@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+酒店,jiǔdiàn,HSK 2,1,这家酒店非常漂亮。,Zhè jiā jiǔdiàn fēicháng piàoliang.,This hotel is extremely beautiful.,hotel,statement,这 家 酒店 非常 漂亮,
+酒店,jiǔdiàn,HSK 2,2,朋友住在前面的酒店。,Péngyou zhù zài qiánmian de jiǔdiàn.,My friend lives in the hotel ahead.,hotel,statement,朋友 住 在 前面 的 酒店,
+酒店,jiǔdiàn,HSK 2,3,这家酒店的菜很好吃。,Zhè jiā jiǔdiàn de cài hěn hǎochī.,The dishes at this hotel are delicious.,hotel,statement,这 家 酒店 的 菜 很 好吃,
+酒店,jiǔdiàn,HSK 2,4,我们在酒店休息一下。,Wǒmen zài jiǔdiàn xiūxi yíxià.,Let's rest a bit at the hotel.,hotel,statement,我们 在 酒店 休息 一下,
+酒店,jiǔdiàn,HSK 2,5,旅游的时候我住在酒店。,Lǚyóu de shíhou wǒ zhù zài jiǔdiàn.,I stay at a hotel when traveling.,hotel,statement,旅游 的 时候 我 住 在 酒店,
+酒店,jiǔdiàn,HSK 2,6,那家酒店有大房间吗？,Nà jiā jiǔdiàn yǒu dà fángjiān ma?,Does that hotel have big rooms?,hotel,question,那 家 酒店 有 大 房间 吗,
+酒店,jiǔdiàn,HSK 2,7,哥哥在酒店里工作。,Gēge zài jiǔdiàn lǐ gōngzuò.,My older brother works in a hotel.,hotel,statement,哥哥 在 酒店 里 工作,
+酒店,jiǔdiàn,HSK 2,8,我们坐车去酒店吧。,Wǒmen zuò chē qù jiǔdiàn ba.,Let's take a car to go to the hotel.,hotel,suggestion,我们 坐 车 去 酒店 吧,
+酒店,jiǔdiàn,HSK 2,9,你们旅游时住在哪个酒店？,Nǐmen lǚyóu shí zhù zài nǎge jiǔdiàn?,Which hotel do you stay at when traveling?,hotel,question,你们 旅游 时 住 在 哪个 酒店,
+酒店,jiǔdiàn,HSK 2,10,不要去那么贵的酒店睡觉。,Bú yào qù nàme guì de jiǔdiàn shuìjiào.,Don't go to sleep in such an expensive hotel.,hotel,negation,不 要 去 那么 贵 的 酒店 睡觉,
+酒店,jiǔdiàn,HSK 2,11,请问前面有大的酒店吗？,Qǐngwèn qiánmiàn yǒu dà de jiǔdiàn ma?,"Excuse me, is there a big hotel ahead?",hotel,question,请问 前面 有 大 的 酒店 吗,
+酒店,jiǔdiàn,HSK 2,12,我们在市中心住酒店。,Wǒmen zài shìzhōngxīn zhù jiǔdiàn.,We are staying at a hotel in the city center.,hotel,statement,我们 在 市 中间 住 酒店,"out-of-level tokens: 市, 中间"
+酒店,jiǔdiàn,HSK 2,13,爸爸订好了大酒店。,Bàba dìng hǎo le dà jiǔdiàn.,Dad has booked a big hotel.,hotel,statement,爸爸 订 好 了 大 酒店,out-of-level tokens: 订
+酒店,jiǔdiàn,HSK 2,14,机场附近有很多酒店。,Jīchǎng fùjìn yǒu hěn duō jiǔdiàn.,There are many hotels near the airport.,hotel,statement,机场 附近 有 很 多 酒店,out-of-level tokens: 附近
+酒店,jiǔdiàn,HSK 2,15,明天我们要去酒店吃饭。,Míngtiān wǒmen yào qù jiǔdiàn chīfàn.,Tomorrow we are going to eat at a hotel.,hotel,statement,明天 我们 要 去 酒店 吃饭,out-of-level tokens: 吃饭

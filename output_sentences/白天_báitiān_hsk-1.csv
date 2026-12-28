@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+白天,báitiān,HSK 1,1,白天天气很好。,Báitiān tiānqì hěn hǎo.,The weather is very nice during the day.,daytime,statement,白天 天气 很 好,
+白天,báitiān,HSK 1,2,他在白天上班。,Tā zài báitiān shàngbān.,He works during the daytime.,daytime,statement,他 在 白天 上班,
+白天,báitiān,HSK 1,3,白天猫在睡觉。,Báitiān māo zài shuìjiào.,The cat is sleeping during the day.,daytime,statement,白天 猫 在 睡觉,
+白天,báitiān,HSK 1,4,白天热，晚上冷。,"Báitiān rè, wǎnshang lěng.",It is hot in the day and cold at night.,daytime,statement,白天 热 晚上 冷,
+白天,báitiān,HSK 1,5,你白天去学校吗？,Nǐ báitiān qù xuéxiào ma?,Do you go to school during the day?,daytime,question,你 白天 去 学校 吗,
+白天,báitiān,HSK 1,6,狗白天不睡觉。,Gǒu báitiān bú shuìjiào.,The dog does not sleep during the day.,daytime,negation,狗 白天 不 睡觉,
+白天,báitiān,HSK 1,7,白天的商店很多人。,Báitiān de shūdiàn hěn duō rén.,There are many people in the shop during the day.,daytime,statement,白天 的 商店 很 多 人,
+白天,báitiān,HSK 1,8,妈妈白天做饭。,Māma báitiān zuòfàn.,Mom cooks during the day.,daytime,statement,妈妈 白天 做饭,
+白天,báitiān,HSK 1,9,弟弟白天不学习。,Dìdi báitiān bù xuéxí.,Younger brother doesn't study during the day.,daytime,negation,弟弟 白天 不 学习,
+白天,báitiān,HSK 1,10,白天外面下雨了。,Báitiān wàimiàn xià yǔ le.,It rained outside during the day.,daytime,statement,白天 外边 下雨 了,
+白天,báitiān,HSK 1,11,白天你在家吗？,Báitiān nǐ zài jiā ma?,Are you at home during the day?,daytime,question,白天 你 在 家 吗,
+白天,báitiān,HSK 1,12,爸爸白天开车去公司。,Bàba báitiān kāichē qù gōngsī.,Dad drives to the company during the day.,daytime,statement,爸爸 白天 开车 去 公司,
+白天,báitiān,HSK 1,13,白天外面下雨，晚上天气很好。,"Báitiān wàimiàn xià yǔ, wǎnshang tiānqì hěn hǎo.","It rains outside during the day, and the weather is very good at night.",daytime; day,statement,白天 外边 下 雨 晚上 天气 很 好,
+白天,báitiān,HSK 1,14,你白天要去学校学习吗？,Nǐ báitiān yào qù xuéxiào xuéxí ma?,Do you need to go to school to study during the day?,daytime; day,question,你 白天 要 去 学校 学习 吗,
+白天,báitiān,HSK 1,15,白天家里没有人。,Báitiān jiālǐ méiyǒu rén.,There is nobody at home during the day.,daytime,statement,白天 家里 没有 人,out-of-level tokens: 家里

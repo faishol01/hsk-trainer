@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+星期天,xīngqītiān,HSK 1,1,星期天你在家吗？,Xīngqītiān nǐ zài jiā ma?,Are you at home on Sunday?,Sunday,question,星期天 你 在 家 吗,
+星期天,xīngqītiān,HSK 1,2,今天是星期天。,Jīntiān shì xīngqītiān.,Today is Sunday.,Sunday,statement,今天 是 星期天,
+星期天,xīngqītiān,HSK 1,3,明天是星期天吗？,Míngtiān shì xīngqītiān ma?,Is tomorrow Sunday?,Sunday,question,明天 是 星期天 吗,
+星期天,xīngqītiān,HSK 1,4,我们星期天去买东西。,Wǒmen xīngqītiān qù mǎi dōngxi.,We are going shopping on Sunday.,Sunday,statement,我们 星期天 去 买 东西,
+星期天,xīngqītiān,HSK 1,5,星期天下午去看电影吧。,Xīngqītiān xiàwǔ qù kàn diànyǐng ba.,Let's go watch a movie on Sunday afternoon.,Sunday,suggestion,星期天 下午 去 看 电影 吧,
+星期天,xīngqītiān,HSK 1,6,爸爸星期天在家休息。,Bàba xīngqītiān zài jiā xiūxi.,Dad rests at home on Sunday.,Sunday,statement,爸爸 星期天 在 家 休息,
+星期天,xīngqītiān,HSK 1,7,上个星期天天气很好。,Shàng gè xīngqītiān tiānqì hěn hǎo.,The weather was very good last Sunday.,Sunday,statement,上 个 星期天 天气 很 好,
+星期天,xīngqītiān,HSK 1,8,你星期天想吃什么？,Nǐ xīngqītiān xiǎng chī shénme?,What do you want to eat on Sunday?,Sunday,question,你 星期天 想 吃 什么,
+星期天,xīngqītiān,HSK 1,9,星期天我不去公司上班。,Xīngqītiān wǒ bú qù gōngsī shàngbān.,I don't go to the company to work on Sunday.,Sunday,negation,星期天 我 不 去 公司 上班,
+星期天,xīngqītiān,HSK 1,10,弟弟星期天和朋友玩。,Dìdi xīngqītiān hé péngyou wán.,Younger brother plays with friends on Sunday.,Sunday,statement,弟弟 星期天 和 朋友 玩,
+星期天,xīngqītiān,HSK 1,11,那个星期天下了大雨。,Nà gè xīngqītiān xià le dàyǔ.,It rained heavily that Sunday.,Sunday,statement,那 个 星期天 下 了 大 雨,
+星期天,xīngqītiān,HSK 1,12,星期天早上我八点起床。,Xīngqītiān zǎoshang wǒ bā diǎn qǐchuáng.,I get up at eight o'clock on Sunday morning.,Sunday,statement,星期天 早上 我 八 点 起床,
+星期天,xīngqītiān,HSK 1,13,下个星期天你来我家吧。,Xià gè xīngqītiān nǐ lái wǒ jiā ba.,Come to my house next Sunday.,Sunday,suggestion,下 个 星期天 你 来 我 家 吧,
+星期天,xīngqītiān,HSK 1,14,你们星期天去哪儿喝茶？,Nǐmen xīngqītiān qù nǎr hē chá?,Where are you going to drink tea on Sunday?,Sunday,question,你们 星期天 去 哪儿 喝 茶,
+星期天,xīngqītiān,HSK 1,15,星期天我不用去学校。,Xīngqītiān wǒ bú yòng qù xuéxiào.,I don't need to go to school on Sunday.,Sunday,negation,星期天 我 不 用 去 学校,out-of-level tokens: 用

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+中学,zhōngxué,HSK 1,1,弟弟在中学读书。,Dìdi zài zhōngxué dú shū.,Younger brother studies in middle school.,middle school; secondary school,statement,弟弟 在 中学 读书,
+中学,zhōngxué,HSK 1,2,那个中学非常大。,Nà ge zhōngxué fēicháng dà.,That middle school is exceptionally big.,middle school; secondary school,statement,那个 中学 非常 大,
+中学,zhōngxué,HSK 1,3,这是我们以前的中学。,Zhè shì wǒmen yǐqián de zhōngxué.,This is our former middle school.,middle school; secondary school,statement,这 是 我们 前 的 中学,
+中学,zhōngxué,HSK 1,4,中学里有很多学生。,Zhōngxué lǐ yǒu hěn duō xuésheng.,There are many students in the middle school.,middle school; secondary school,statement,中学 里 有 很 多 学生,
+中学,zhōngxué,HSK 1,5,妹妹明年去中学上课。,Mèimei míngnián qù zhōngxué shàng kè.,Younger sister will go to middle school for class next year.,middle school; secondary school,statement,妹妹 明年 去 中学 上课,
+中学,zhōngxué,HSK 1,6,哪个中学有中文课？,Nǎ ge zhōngxué yǒu zhōngwén kè?,Which middle school has Chinese classes?,middle school; secondary school,question,哪个 中学 有 中文 课,
+中学,zhōngxué,HSK 1,7,中学的汉字书很厚。,Zhōngxué de hànzì shū hěn hòu.,The Chinese character books in middle school are thick.,middle school; secondary school,statement,中学 的 汉字 书 很 多,
+中学,zhōngxué,HSK 1,8,他们在中学门口见。,Tāmen zài zhōngxué ménkǒu jiàn.,They meet at the middle school entrance.,middle school; secondary school,statement,他们 在 中学 外边 见,
+中学,zhōngxué,HSK 1,9,中学下午四点下课。,Zhōngxué xiàwǔ sì diǎn xià kè.,Middle school finishes class at four in the afternoon.,middle school; secondary school,statement,中学 下午 四 点 下课,
+中学,zhōngxué,HSK 1,10,我的朋友在中学工作。,Wǒ de péngyou zài zhōngxué gōngzuò.,My friend works at a middle school.,middle school; secondary school,statement,我 的 朋友 在 中学 工作,
+中学,zhōngxué,HSK 1,11,这个中学有两千个学生。,Zhège zhōngxué yǒu liǎng qiān gè xuéshēng.,This middle school has two thousand students.,middle school; secondary school,statement,这个 中学 有 两 千 个 学生,
+中学,zhōngxué,HSK 1,12,妹妹明年要去中学上课。,Mèimei míngnián yào qù zhōngxué shàngkè.,My younger sister is going to attend middle school next year.,middle school; secondary school,statement,妹妹 明年 要 去 中学 上课,
+中学,zhōngxué,HSK 1,13,那个中学有很多学生。,Nàge zhōngxué yǒu hěn duō xuésheng.,That middle school has many students.,middle school; secondary school,statement,那个 中学 有 很 多 学生,
+中学,zhōngxué,HSK 1,14,弟弟明年去中学上学。,Dìdi míngnián qù zhōngxué shàngxué.,Younger brother will go to middle school next year.,middle school; secondary school,statement,弟弟 明年 去 中学 上学,
+中学,zhōngxué,HSK 1,15,我的儿子上中学了。,Wǒ de érzi shàng zhōngxué le.,My son has entered middle school.,middle school; secondary school,statement,我 的 儿子 上中学 了,out-of-level tokens: 上中学

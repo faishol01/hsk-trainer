@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+我们,wǒmen,HSK 1,1,我们是中国人。,Wǒmen shì Zhōngguó rén.,We are Chinese people.,we; us,statement,我们 是 中国 人,
+我们,wǒmen,HSK 1,2,明天我们去商店买东西。,Míngtiān wǒmen qù shāngdiàn mǎi dōngxi.,Tomorrow we are going to the store to buy things.,we; us,statement,明天 我们 去 商店 买 东西,
+我们,wǒmen,HSK 1,3,老师认识我们。,Lǎoshī rènshi wǒmen.,The teacher knows us.,we; us,statement,老师 认识 我们,
+我们,wǒmen,HSK 1,4,这是我们的学校。,Zhè shì wǒmen de xuéxiào.,This is our school.,we; us,statement,这 是 我们 的 学校,
+我们,wǒmen,HSK 1,5,你们去哪儿？我们回家。,Nǐmen qù nǎ'r? Wǒmen huí jiā.,Where are you going? We are going home.,we; us,question,你们 去 哪儿 我们 回 家,
+我们,wǒmen,HSK 1,6,我们都很喜欢汉语。,Wǒmen dōu hěn xǐhuan Hànyǔ.,We all like the Chinese language very much.,we; us,statement,我们 都 很 喜欢 汉语,
+我们,wǒmen,HSK 1,7,妈妈给我们做饭。,Māma gěi wǒmen zuò fàn.,Mom cooks meals for us.,we; us,statement,妈妈 给 我们 做 饭,
+我们,wǒmen,HSK 1,8,这是我们的新房间。,Zhè shì wǒmen de xīn fángjiān.,This is our new room.,we; us,statement,这 是 我们 的 新 房间,
+我们,wǒmen,HSK 1,9,我们今天中午吃包子。,Wǒmen jīntiān zhōngwǔ chī bāozi.,We are eating steamed buns for lunch today.,we; us,statement,我们 今天 中午 吃 包子,
+我们,wǒmen,HSK 1,10,他们是我们的好朋友。,Tāmen shì wǒmen de hǎo péngyou.,They are our good friends.,we; us,statement,他们 是 我们 的 好 朋友,
+我们,wǒmen,HSK 1,11,我们现在去看电影。,Wǒmen xiànzài qù kàn diànyǐng.,We are going to watch a movie now.,we; us,statement,我们 现在 去 看 电影,
+我们,wǒmen,HSK 1,12,请问我们可以坐这儿吗？,Qǐngwèn wǒmen kěyǐ zuò zhè'r ma?,"Excuse me, can we sit here?",we; us,question,请问 我们 可以 坐 这儿 吗,
+我们,wǒmen,HSK 1,13,老师叫我们写汉字。,Lǎoshī jiào wǒmen xiě hànzì.,The teacher tells us to write Chinese characters.,we; us,statement,老师 叫 我们 写 汉字,
+我们,wǒmen,HSK 1,14,这是我们买的新电视。,Zhè shì wǒmen mǎi de xīn diànshì.,This is the new television we bought.,we; us,statement,这 是 我们 买 的 新 电视,
+我们,wǒmen,HSK 1,15,下午我们一起喝茶吧。,Xiàwǔ wǒmen yìqǐ hē chá ba.,Let's drink tea together this afternoon.,we; us,suggestion,下午 我们 一起 喝 茶 吧,out-of-level tokens: 一起

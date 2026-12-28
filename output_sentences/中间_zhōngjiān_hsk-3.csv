@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+中间,zhōngjiān,HSK 3,1,请坐在我们中间吧。,Qǐng zuò zài wǒmen zhōngjiān ba.,Please sit in the middle of us.,middle; center,suggestion,请 坐 在 我们 中间 吧,
+中间,zhōngjiān,HSK 3,2,小明坐在教室的中间。,Xiǎomíng zuò zài jiàoshì de zhōngjiān.,Xiaoming sits in the middle of the classroom.,middle; center,statement,小明 坐 在 教室 的 中间,
+中间,zhōngjiān,HSK 3,3,书店在医院和银行中间。,Shūdiàn zài yīyuàn hé yínháng zhōngjiān.,The bookstore is between the hospital and the bank.,middle; center,statement,书店 在 医院 和 银行 中间,
+中间,zhōngjiān,HSK 3,4,他们在房间中间聊天。,Tāmen zài fángjiān zhōngjiān liáotiānr.,They are chatting in the middle of the room.,middle; center,statement,他们 在 房间 中间 聊天儿,
+中间,zhōngjiān,HSK 3,5,老师站在学生中间。,Lǎoshī zhàn zài xuésheng zhōngjiān.,The teacher is standing among the students.,middle; center,statement,老师 站 在 学生 中间,
+中间,zhōngjiān,HSK 3,6,你能不能坐在中间？,Nǐ néng bù néng zuò zài zhōngjiān?,Can you sit in the middle?,middle; center,question,你 能 不 能 坐 在 中间,
+中间,zhōngjiān,HSK 3,7,我们在比赛中间休息。,Wǒmen zài bǐsài zhōngjiān xiūxí.,We took a rest in the middle of the competition.,middle; center,statement,我们 在 比赛 中间 休息,
+中间,zhōngjiān,HSK 3,8,爸爸站在妈妈和弟弟中间。,Bàba zhàn zài māmā hé dìdi zhōngjiān.,Dad is standing between Mom and younger brother.,middle; center,statement,爸爸 站 在 妈妈 和 弟弟 中间,
+中间,zhōngjiān,HSK 3,9,你能不能坐在床中间？,Nǐ néng bu néng zuò zài chuáng zhōngjiān?,Can you sit in the middle of the bed?,middle; center,question,你 能 不 能 坐 在 床 中间,
+中间,zhōngjiān,HSK 3,10,请把这张桌子放在房间中间。,Qǐng bǎ zhè zhāng zhuōzi fàng zài fángjiān zhōngjiān.,Please put this table in the middle of the room.,middle; center,suggestion,请 把 这 张 桌子 放 在 房间 中间,
+中间,zhōngjiān,HSK 3,11,弟弟坐在爸爸和妈妈中间。,Dìdi zuò zài bàba hé māmā zhōngjiān.,The younger brother sits between Dad and Mom.,middle; center,statement,弟弟 坐 在 爸爸 和 妈妈 中间,
+中间,zhōngjiān,HSK 3,12,电影中间有十分钟的休息。,Diànyǐng zhōngjiān yǒu shí fēnzhōng de xiūxí.,There is a ten-minute break in the middle of the movie.,middle; center,statement,电影 中间 有 十 分钟 的 休息,
+中间,zhōngjiān,HSK 3,13,桌子中间放着一杯水。,Zhuōzi zhōngjiān fàngzhe yì bēi shuǐ.,A cup of water is placed in the middle of the table.,middle; center,statement,桌子 中间 放 着 一 杯 水,out-of-level tokens: 杯
+中间,zhōngjiān,HSK 3,14,我和朋友站在队伍中间。,Wǒ hé péngyou zhàn zài duìwǔ zhōngjiān.,My friend and I are standing in the middle of the line.,middle; center,statement,我 和 朋友 站 在 队伍 中间,out-of-level tokens: 队伍
+中间,zhōngjiān,HSK 3,15,公园中间有一个大花坛。,Gōngyuán zhōngjiān yǒu yí gè dà huātán.,There is a big flower bed in the center of the park.,middle; center,statement,公园 中间 有 一 个 大 花坛,out-of-level tokens: 花坛

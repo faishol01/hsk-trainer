@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+左边,zuǒbian,HSK 2,1,医院在商场的左边。,Yīyuàn zài shāngchǎng de zuǒbiān.,The hospital is to the left of the mall.,left side,statement,医院 在 商场 的 左边,
+左边,zuǒbian,HSK 2,2,请站在我的左边。,Qǐng zhàn zài wǒ de zuǒbiān.,Please stand on my left side.,left side,suggestion,请 站 在 我 的 左边,
+左边,zuǒbian,HSK 2,3,爸爸坐在我的左边。,Bàba zuò zài wǒ de zuǒbiān.,Dad sits on my left side.,left side,statement,爸爸 坐 在 我 的 左边,
+左边,zuǒbian,HSK 2,4,手机在桌子的左边。,Shǒujī zài zhuōzi de zuǒbiān.,The mobile phone is on the left side of the table.,left side,statement,手机 在 桌子 的 左边,
+左边,zuǒbian,HSK 2,5,左边的衣服好看吗？,Zuǒbiān de yīfu hǎokàn ma?,Are the clothes on the left nice-looking?,left side,question,左边 的 衣服 好看 吗,
+左边,zuǒbian,HSK 2,6,他家在超市的左边。,Tā jiā zài chāoshì de zuǒbiān.,His home is to the left of the supermarket.,left side,statement,他 家 在 超市 的 左边,
+左边,zuǒbian,HSK 2,7,左边那个人是谁？,Zuǒbiān nà ge rén shì shuí?,Who is that person on the left?,left side,question,左边 那个 人 是 谁,
+左边,zuǒbian,HSK 2,8,左边那个红色的好看。,Zuǒbiān nà ge hóngsè de hǎokàn.,The red one on the left looks nice.,left side,statement,左边 那个 红色 的 好看,
+左边,zuǒbian,HSK 2,9,别坐在左边，来这里。,"Bié zuò zài zuǒbiān, lái zhèlǐ.","Don't sit on the left, come here.",left side,suggestion,别 坐 在 左边 来 这里,
+左边,zuǒbian,HSK 2,10,药店在医院的左边。,Yàodiàn zài yīyuàn de zuǒbian.,The pharmacy is on the left side of the hospital.,left side,statement,药店 在 医院 的 左边,
+左边,zuǒbian,HSK 2,11,妈妈坐在我左边看书。,Māma zuò zài wǒ zuǒbian kàn shū.,Mother is sitting on my left side reading a book.,left side,statement,妈妈 坐 在 我 左边 看 书,
+左边,zuǒbian,HSK 2,12,我的手机在桌子的左边。,Wǒ de shǒujī zài zhuōzi de zuǒbian.,My mobile phone is on the left side of the table.,left side,statement,我 的 手机 在 桌子 的 左边,
+左边,zuǒbian,HSK 2,13,左边的那个杯子是我的。,Zuǒbian de nà gè bēizi shì wǒ de.,That cup on the left side is mine.,left side,statement,左边 的 那 个 杯子 是 我 的,
+左边,zuǒbian,HSK 2,14,请问药店在医院的左边吗？,Qǐngwèn yàodiàn zài yīyuàn de zuǒbian ma?,"Excuse me, is the pharmacy on the left side of the hospital?",left side,question,请问 药店 在 医院 的 左边 吗,
+左边,zuǒbian,HSK 2,15,左边那个是我的座位。,Zuǒbian nà ge shì wǒ de zuòwèi.,The one on the left is my seat.,left side,statement,左边 那个 是 我 的 座位,out-of-level tokens: 座位

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+工作,gōngzuò,HSK 1,1,爸爸的工作非常多。,Bàba de gōngzuò fēicháng duō.,Father's work is extremely much.,job; work,statement,爸爸 的 工作 非常 多,
+工作,gōngzuò,HSK 1,2,这是一个很好看的工作吗？,Zhè shì yí gè hěn hǎokàn de gōngzuò ma?,Is this a very good-looking job?,job; work,question,这 是 一 个 很 好看 的 工作 吗,
+工作,gōngzuò,HSK 1,3,你喜欢现在的工作吗？,Nǐ xǐhuan xiànzài de gōngzuò ma?,Do you like your current job?,job; work,question,你 喜欢 现在 的 工作 吗,
+工作,gōngzuò,HSK 1,4,找工作是一件大事。,Zhǎo gōngzuò shì yí jiàn dà shì.,Looking for a job is a big matter.,job; work,statement,找 工作 是 一 件 大 事,
+工作,gōngzuò,HSK 1,5,弟弟的工作在电视里。,Dìdi de gōngzuò zài diànshì lǐ.,Younger brother's work is in television.,job; work,statement,弟弟 的 工作 在 电视 里,
+工作,gōngzuò,HSK 1,6,朋友的工作在医院里。,Péngyou de gōngzuò zài yīyuàn lǐ.,My friend's job is in the hospital.,job; work,statement,朋友 的 工作 在 医院 里,
+工作,gōngzuò,HSK 1,7,明年的工作会很好。,Míngnián de gōngzuò huì hěn hǎo.,Next year's job will be very good.,job; work,statement,明年 的 工作 会 很 好,
+工作,gōngzuò,HSK 1,8,你的工作是什么？,Nǐ de gōngzuò shì shénme?,What is your job?,job; work,question,你 的 工作 是 什么,
+工作,gōngzuò,HSK 1,9,我非常喜欢现在的工作。,Wǒ fēicháng xǐhuan xiànzài de gōngzuò.,I like my current job very much.,job; work,statement,我 非常 喜欢 现在 的 工作,
+工作,gōngzuò,HSK 1,10,哥哥的工作很忙。,Gēge de gōngzuò hěn máng.,My older brother's work is very busy.,job; work,statement,哥哥 的 工作 很 忙,
+工作,gōngzuò,HSK 1,11,姐姐的工作是什么？,Jiějie de gōngzuò shì shénme?,What is your older sister's job?,job; work,question,姐姐 的 工作 是 什么,
+工作,gōngzuò,HSK 1,12,妈妈的工作非常多。,Māma de gōngzuò fēicháng duō.,Mom has a lot of work.,job; work,statement,妈妈 的 工作 非常 多,
+工作,gōngzuò,HSK 1,13,哥哥的工作在学校里。,Gēge de gōngzuò zài xuéxiào lǐ.,Older brother's job is at the school.,job; work,statement,哥哥 的 工作 在 学校 里,
+工作,gōngzuò,HSK 1,14,妈妈的工作很累吗？,Māmā de gōngzuò hěn lèi ma?,Is mother's job very tiring?,job; work,question,妈妈 的 工作 很 累 吗,out-of-level tokens: 累
+工作,gōngzuò,HSK 1,15,哥哥的工作离家很远。,Gēge de gōngzuò lí jiā hěn yuǎn.,Older brother's workplace is very far from home.,job; work,statement,哥哥 的 工作 离 家 很 远,"out-of-level tokens: 离, 远"

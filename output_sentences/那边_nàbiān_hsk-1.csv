@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+那边,nàbiān,HSK 1,1,那边有一个商店。,Nàbiān yǒu yí gè shāngdiàn.,There is a shop over there.,over there,statement,那边 有 一 个 商店,
+那边,nàbiān,HSK 1,2,我的手机在那边。,Wǒ de shǒujī zài nàbiān.,My mobile phone is over there.,over there,statement,我 的 手机 在 那边,
+那边,nàbiān,HSK 1,3,你想去那边吗？,Nǐ xiǎng qù nàbiān ma?,Do you want to go over there?,over there,question,你 想 去 那边 吗,
+那边,nàbiān,HSK 1,4,那边的人很多。,Nàbiān de rén hěn duō.,There are many people over there.,over there,statement,那边 的 人 很 多,
+那边,nàbiān,HSK 1,5,请坐在那边。,Qǐng zuò zài nàbiān.,Please sit over there.,over there,suggestion,请 坐 在 那边,
+那边,nàbiān,HSK 1,6,那边是我的学校。,Nàbiān shì wǒ de xuéxiào.,My school is over there.,over there,statement,那边 是 我 的 学校,
+那边,nàbiān,HSK 1,7,妈妈在那边做饭。,Māma zài nàbiān zuòfàn.,Mom is cooking over there.,over there,statement,妈妈 在 那边 做饭,
+那边,nàbiān,HSK 1,8,你看那边有猫！,Nǐ kàn nàbiān yǒu māo!,"Look, there is a cat over there!",over there,statement,你 看 那边 有 猫,
+那边,nàbiān,HSK 1,9,那边那本书是谁的？,Nàbiān nà běn shū shì shuí de?,Whose book is that one over there?,that side,question,那边 那 本 书 是 谁 的,
+那边,nàbiān,HSK 1,10,那边天气怎么样？,Nàbiān tiānqì zěnmeyàng?,How is the weather over there?,over there,question,那边 天气 怎么样,
+那边,nàbiān,HSK 1,11,我和朋友在那边。,Wǒ hé péngyou zài nàbiān.,My friend and I are over there.,over there,statement,我 和 朋友 在 那边,
+那边,nàbiān,HSK 1,12,那边有什么东西？,Nàbiān yǒu shénme dōngxi?,What things are there over there?,over there,question,那边 有 什么 东西,
+那边,nàbiān,HSK 1,13,那边有一家医院。,Nàbiān yǒu yì jiā yīyuàn.,There is a hospital over there.,over there,statement,那边 有 一 家 医院,
+那边,nàbiān,HSK 1,14,我的朋友在桥那边。,Wǒ de péngyou zài qiáo nàbiān.,My friend is over there.,over there,statement,我 的 朋友 在 那边,
+那边,nàbiān,HSK 1,15,那边停着一辆车。,Nàbiān tíngzhe yí liàng chē.,A car is parked over there.,over there,statement,那边 停 着 一 辆 车,"out-of-level tokens: 停, 着, 辆"

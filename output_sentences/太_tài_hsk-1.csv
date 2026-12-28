@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+太,tài,HSK 1,1,今天天气太热了。,Jīntiān tiānqì tài rè le.,Today's weather is too hot.,too; very,statement,今天 天气 太 热 了,
+太,tài,HSK 1,2,这件衣服太贵了。,Zhè jiàn yīfu tài guì le.,This piece of clothing is too expensive.,too; very,statement,这 件 衣服 太 贵 了,
+太,tài,HSK 1,3,爸爸今天工作太忙了。,Bàba jīntiān gōngzuò tài máng le.,Dad is too busy working today.,too; very,statement,爸爸 今天 工作 太 忙 了,
+太,tài,HSK 1,4,桌子上的水太多了。,Zhuōzi shàng de shuǐ tài duō le.,There is too much water on the table.,too; very,statement,桌子 上 的 水 太 多 了,
+太,tài,HSK 1,5,电影院里的人太多了。,Diànyǐngyuàn lǐ de rén tài duō le.,There are too many people in the cinema.,too; very,statement,电影院 里 的 人 太 多 了,
+太,tài,HSK 1,6,妈妈做的饭太好吃了。,Māma zuò de fàn tài hǎochī le.,The food Mom cooked is too delicious.,too; very,statement,妈妈 做 的 饭 太 好吃 了,
+太,tài,HSK 1,7,今天真高兴，太谢谢你了。,"Jīntiān zhēn gāoxīng, tài xièxie nǐ le.","So happy today, thank you very much.",too; very,statement,今天 真 高兴 太 谢谢 你 了,
+太,tài,HSK 1,8,这个手机太贵了，我不买。,"Zhège shǒujī tài guì le, wǒ bù mǎi.","This mobile phone is too expensive, I am not buying it.",too; very,statement,这个 手机 太 贵 了 我 不 买,
+太,tài,HSK 1,9,妈妈做的包子太好吃了。,Māma zuò de bāozi tài hǎochī le.,The stuffed buns mom made are extremely delicious.,too; very,statement,妈妈 做 的 包子 太 好吃 了,
+太,tài,HSK 1,10,那家商店里的人太多了。,Nà jiā shāngdiàn lǐ de rén tài duō le.,There are too many people in that store.,too; very,statement,那 家 商店 里 的 人 太 多 了,
+太,tài,HSK 1,11,今天的工作不太忙。,Jīntiān de gōngzuò bú tài máng.,Today's work is not too busy.,too; very,negation,今天 的 工作 不 太 忙,
+太,tài,HSK 1,12,谢谢你，你人太好了。,"Xièxie nǐ, nǐ rén tài hǎo le.","Thank you, you are so kind.",too; very,statement,谢谢 你 你 人 太 好 了,
+太,tài,HSK 1,13,妈妈做的米饭太好吃了。,Māma zuò de mǐfàn tài hǎochī le.,The rice cooked by mom is extremely delicious.,very; extremely,statement,妈妈 做 的 米饭 太 好吃 了,
+太,tài,HSK 1,14,今天的工作不太忙，我们去喝茶吧。,"Jīntiān de gōngzuò bú tài máng, wǒmen qù hē chá ba.",Today's work is not too busy; let's go drink tea.,too (in negation),suggestion,今天 的 工作 不 太 忙 我们 去 喝 茶 吧,
+太,tài,HSK 1,15,这个苹果太大吃不完。,Zhè gè píngguǒ tài dà chī bù wán.,This apple is too big to finish eating.,too; very,statement,这 个 苹果 太 大 吃 不 完,out-of-level tokens: 完

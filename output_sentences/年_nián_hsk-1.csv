@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+年,nián,HSK 1,1,今年是二零二四年。,Jīnnián shì èr líng èr sì nián.,This year is 2024.,year,statement,今年 是 二零二四年,
+年,nián,HSK 1,2,明年是哪一年？,Míngnián shì nǎ yì nián?,What year is next year?,year,question,明年 是 哪 一 年,
+年,nián,HSK 1,3,去年不是好年。,Qùnián bú shì hǎo nián.,Last year was not a good year.,year,negation,去年 不 是 好 年,
+年,nián,HSK 1,4,那一年天气非常冷。,Nà yì nián tiānqì fēicháng lěng.,That year the weather was extremely cold.,year,statement,那 一 年 天气 非常 冷,
+年,nián,HSK 1,5,这几年的天气怎么了？,Zhè jǐ nián de tiānqì zěnme le?,What is going on with the weather these past few years?,year,question,这 几 年 的 天气 怎么 了,
+年,nián,HSK 1,6,今年是二零二六年。,Jīnnián shì èr líng èr liù nián.,This year is 2026.,year,statement,今年 是 二 零 二 六 年,
+年,nián,HSK 1,7,明年是什么年？,Míngnián shì shénme nián?,What year is next year?,year,question,明年 是 什么 年,
+年,nián,HSK 1,8,去年是一个好年。,Qùnián shì yí gè hǎo nián.,Last year was a good year.,year,statement,去年 是 一 个 好 年,
+年,nián,HSK 1,9,那一年的天气很热。,Nà yì nián de tiānqì hěn rè.,The weather was very hot that year.,year,statement,那 一 年 的 天气 很 热,
+年,nián,HSK 1,10,这几年的苹果真便宜。,Zhè jǐ nián de píngguǒ zhēn piányi.,Apples these past few years are really cheap.,year,statement,这 几 年 的 苹果 真 便宜,
+年,nián,HSK 1,11,他在中国住了几年。,Tā zài Zhōngguó zhù le jǐ nián.,He lived in China for several years.,year,statement,他 在 中国 住 了 几 年,
+年,nián,HSK 1,12,明年的天气怎么样？,Míngnián de tiānqì zěnmeyàng?,How will the weather be next year?,year,question,明年 的 天气 怎么样,
+年,nián,HSK 1,13,去年的苹果非常便宜。,Qùnián de píngguǒ fēicháng piányi.,Apples were very cheap last year.,year,statement,去年 的 苹果 非常 便宜,
+年,nián,HSK 1,14,中国的一年有四季。,Zhōngguó de yì nián yǒu sì jì.,A year in China has four seasons.,year,statement,中国 的 一 年 有 四 季,out-of-level tokens: 季
+年,nián,HSK 1,15,这一年过得很快。,Zhè yì nián guò de hěn kuài.,This year passed very quickly.,year,statement,这 一 年 过 得 很 快,"out-of-level tokens: 过, 得, 快"

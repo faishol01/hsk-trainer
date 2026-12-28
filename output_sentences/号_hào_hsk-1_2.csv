@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+号,hào,HSK 1,1,今天几号？,Jīntiān jǐ hào?,What date is today?,date,question,今天 几 号,
+号,hào,HSK 1,2,明天是十号。,Míngtiān shì shí hào.,Tomorrow is the tenth.,date,statement,明天 是 十 号,
+号,hào,HSK 1,3,你的房间是几号？,Nǐ de fángjiān shì jǐ hào?,What number is your room?,number,question,你 的 房间 是 几 号,
+号,hào,HSK 1,4,我的手机号是多少？,Wǒ de shǒujī hào shì duōshao?,What is my cell phone number?,number,question,我 的 手机 号 是 多少,
+号,hào,HSK 1,5,今天是九月五号。,Jīntiān shì jiǔ yuè wǔ hào.,Today is September fifth.,date,statement,今天 是 九 月 五 号,
+号,hào,HSK 1,6,昨天是八月几号？,Zuótiān shì bā yuè jǐ hào?,What date was yesterday?,date,question,昨天 是 八 月 几 号,
+号,hào,HSK 1,7,那本书是八号吗？,Nà běn shū shì bā hào ma?,Is that book number eight?,number,question,那 本 书 是 八 号 吗,
+号,hào,HSK 1,8,爸爸的车是三号。,Bàba de chē shì sān hào.,Dad's car is number three.,number,statement,爸爸 的 车 是 三 号,
+号,hào,HSK 1,9,明天不是六号。,Míngtiān bú shì liù hào.,Tomorrow is not the sixth.,date,negation,明天 不 是 六 号,
+号,hào,HSK 1,10,今天不是十号。,Jīntiān bú shì shí hào.,Today is not the tenth.,date,negation,今天 不 是 十 号,
+号,hào,HSK 1,11,那个桌子是二号吗？,Nà gè zhuōzi shì èr hào ma?,Is that desk number two?,number,question,那个 桌子 是 二 号 吗,
+号,hào,HSK 1,12,椅子是四号吗？,Yǐzi shì sì hào ma?,Is the chair number four?,number,question,椅子 是 四 号 吗,
+号,hào,HSK 1,13,妈妈的生日是七号。,Māma de shēngrì shì qī hào.,Mom's birthday is the seventh.,date,statement,妈妈 的 生日 是 七 号,out-of-level tokens: 生日
+号,hào,HSK 1,14,老师的办公室是九号。,Lǎoshī de bàngōngshì shì jiǔ hào.,The teacher's office is number nine.,number,statement,老师 的 办公室 是 九 号,out-of-level tokens: 办公室
+号,hào,HSK 1,15,飞机票是几号？,Fēijī piào shì jǐ hào?,What date is the plane ticket?,date,question,飞机 票 是 几 号,out-of-level tokens: 票

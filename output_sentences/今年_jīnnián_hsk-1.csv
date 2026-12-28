@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+今年,jīnnián,HSK 1,1,今年是二零二六年。,Jīnnián shì èr líng èr liù nián.,This year is 2026.,this year,statement,今年 是 二 零 二 六 年,
+今年,jīnnián,HSK 1,2,你今年多大？,Nǐ jīnnián duō dà?,How old are you this year?,this year,question,你 今年 多 大,
+今年,jīnnián,HSK 1,3,我今年十八岁。,Wǒ jīnnián shíbā suì.,I am eighteen years old this year.,this year,statement,我 今年 今年 十八 岁,
+今年,jīnnián,HSK 1,4,今年天气很冷。,Jīnnián tiānqì hěn lěng.,The weather is very cold this year.,this year,statement,今年 天气 很 冷,
+今年,jīnnián,HSK 1,5,弟弟今年上小学。,Dìdi jīnnián shàng xiǎoxué.,Younger brother is starting primary school this year.,this year,statement,弟弟 今年 上 小学,
+今年,jīnnián,HSK 1,6,今年有很多工作。,Jīnnián yǒu hěn duō gōngzuò.,There is a lot of work this year.,this year,statement,今年 有 很 多 工作,
+今年,jīnnián,HSK 1,7,你们今年学习汉语吗？,Nǐmen jīnnián xuéxí hànyǔ ma?,Are you studying Chinese this year?,this year,question,你们 今年 学习 汉语 吗,
+今年,jīnnián,HSK 1,8,我今年认识了很多朋友。,Wǒ jīnnián rènshi le hěn duō péngyou.,I made many friends this year.,this year,statement,我 今年 认识 了 很 多 朋友,
+今年,jīnnián,HSK 1,9,今年学校来了很多学生。,Jīnnián xuéxiào lái le hěn duō xuésheng.,Many students came to the school this year.,this year,statement,今年 学校 来 了 很 多 学生,
+今年,jīnnián,HSK 1,10,妈妈今年不买新衣服。,Māma jīnnián bù mǎi xīn yīfu.,Mom is not buying new clothes this year.,this year,negation,妈妈 今年 不 买 新 衣服,
+今年,jīnnián,HSK 1,11,今年是一个好年。,Jīnnián shì yī gè hǎo nián.,This year is a good year.,this year,statement,今年 是 一 个 好 年,
+今年,jīnnián,HSK 1,12,今年我们要去中国学习汉语。,Jīnnián wǒmen yào qù Zhōngguó xuéxí Hànyǔ.,This year we are going to China to study Chinese.,this year,statement,今年 我们 要 去 中国 学习 汉语,
+今年,jīnnián,HSK 1,13,你今年买的新手机很漂亮。,Nǐ jīnnián mǎi de xīn shǒujī hěn piàoliang.,The new mobile phone you bought this year is very pretty.,this year,statement,你 今年 买 的 新 手机 很 漂亮,
+今年,jīnnián,HSK 1,14,爸爸今年不去北京。,Bàba jīnnián bù qù Běijīng.,Dad is not going to Beijing this year.,this year,negation,爸爸 今年 不 去 北京,out-of-level tokens: 北京
+今年,jīnnián,HSK 1,15,姐姐今年买了一辆车。,Jiějie jīnnián mǎi le yī liàng chē.,Older sister bought a car this year.,this year,statement,姐姐 今年 买 了 一 辆 车,out-of-level tokens: 辆

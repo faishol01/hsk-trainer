@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+说,shuō,HSK 1,1,你会说英语吗？,Nǐ huì shuō yīngyǔ ma?,Can you speak English?,to speak,question,你 会 说 汉语 吗,
+说,shuō,HSK 1,2,他说了什么？,Tā shuō le shénme?,What did he say?,to say,question,他 说 了 什么,
+说,shuō,HSK 1,3,妈妈说明天去买衣服。,Māma shuō míngtiān qù mǎi yīfu.,Mom says we will go buy clothes tomorrow.,to say,statement,妈妈 说 明天 去 买 衣服,
+说,shuō,HSK 1,4,中国人说汉语。,Zhōngguó rén shuō hànyǔ.,Chinese people speak Chinese.,to speak,statement,中国 人 说 汉语,
+说,shuō,HSK 1,5,不要在电影院里说。,Búyào zài diànyǐngyuàn lǐ shuō.,Don't speak inside the movie theater.,to speak,negation,不要 在 电影院 里 说,
+说,shuō,HSK 1,6,这个字怎么说？,Zhège zì zěnme shuō?,How do you say this character?,to say,question,这个 字 怎么 说,
+说,shuō,HSK 1,7,朋友说今天天气很好。,péngyou shuō jīntiān tiānqì hěn hǎo.,My friend says the weather is very good today.,to say,statement,朋友 说 今天 天气 很 好,
+说,shuō,HSK 1,8,她说她喜欢吃包子。,Tā shuō tā xǐhuan chī bāozi.,She says she likes eating steamed buns.,to say,statement,她 说 她 喜欢 吃 包子,
+说,shuō,HSK 1,9,大家听我说是吗？,Dàjiā tīng wǒ shuō shì ma?,"Everyone listen to me, is that right?",to speak,question,大家 听 我 说 是 吗,
+说,shuō,HSK 1,10,他会说一点儿汉语。,Tā huì shuō yìdiǎnr hànyǔ.,He can speak a little bit of Chinese.,to speak,statement,他 会 说 一点儿 汉语,
+说,shuō,HSK 1,11,我的同学会说汉语。,Wǒ de tóngxué huì shuō hànyǔ.,My classmate can speak Chinese.,to speak,statement,我 的 同学 会 说 汉语,
+说,shuō,HSK 1,12,你会说一点儿中文吗？,Nǐ huì shuō yìdiǎnr zhōngwén ma?,Can you speak a little Chinese?,to speak,question,你 会 说 一点儿 中文 吗,
+说,shuō,HSK 1,13,妈妈说明天去看电影。,Māma shuō míngtiān qù kàn diànyǐng.,Mom said we are going to see a movie tomorrow.,to say,statement,妈妈 说 明天 去 看 电影,
+说,shuō,HSK 1,14,那个中国朋友说汉语。,Nàge zhōngguó péngyou shuō hànyǔ.,That Chinese friend speaks Mandarin.,to speak,statement,那个 中国 朋友 说 汉语,
+说,shuō,HSK 1,15,老师说汉字很难。,Lǎoshī shuō hànzì hěn nán.,The teacher says that Chinese characters are very difficult.,to say,statement,老师 说 汉字 很 难,out-of-level tokens: 难

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+好久,hǎojiǔ,HSK 3,1,我们在公园里等了他好久。,Wǒmen zài gōngyuán lǐ děng le tā hǎojiǔ.,We waited for him for a long time in the park.,a long time,statement,我们 在 公园 里 等 了 他 好久,
+好久,hǎojiǔ,HSK 3,2,这本书我已经看了好久。,Zhè běn shū wǒ yǐjīng kàn le hǎojiǔ.,I have already read this book for a long time.,a long time,statement,这 本 书 我 已经 看 了 好久,
+好久,hǎojiǔ,HSK 3,3,下雨了，我们在商店门口站了好久。,"Xià yǔ le, wǒmen zài shāngdiàn ménkǒu zhàn le hǎojiǔ.","It rained, and we stood at the store entrance for a long time.",a long time,complex,下雨 了 我们 在 商店 门口 站 了 好久,
+好久,hǎojiǔ,HSK 3,4,弟弟生病住院已经好久了。,Dìdi shēngbìng zhùyuàn yǐjīng hǎojiǔ le.,Younger brother has been sick in the hospital for a long time.,a long time,statement,弟弟 生病 住院 已经 好久 了,
+好久,hǎojiǔ,HSK 3,5,我找这本字典找了好久。,Wǒ zhǎo zhè běn zìdiǎn zhǎo le hǎojiǔ.,I looked for this dictionary for a long time.,a long time,statement,我 找 这 本 字典 找 了 好久,
+好久,hǎojiǔ,HSK 3,6,爷爷在沙发上休息了好久。,Yéyé zài shāfā shàng xiūxi le hǎojiǔ.,Grandpa rested on the sofa for a long time.,a long time,statement,爷爷 在 沙发 上 休息 了 好久,
+好久,hǎojiǔ,HSK 3,7,这个电影我看了解了好久。,Zhè gè diànyǐng wǒ kàn jiěle hǎojiǔ.,I watched and understood this movie after a long time.,a long time,statement,这个 电影 我 看 了解 了 好久,
+好久,hǎojiǔ,HSK 3,8,他想去中国旅游已经好久了。,Tā xiǎng qù zhōngguó lǚyóu yǐjīng hǎojiǔ le.,He has wanted to travel to China for a long time.,a long time,statement,他 想 去 中国 旅游 已经 好久 了,
+好久,hǎojiǔ,HSK 3,9,你在房间里找什么找了好久？,Nǐ zài fángjiān lǐ zhǎo shénme zhǎole hǎojiǔ?,What were you looking for in the room for so long?,a long time,question,你 在 房间 里 找 什么 找 了 好久,
+好久,hǎojiǔ,HSK 3,10,朋友出国已经好久了。,péngyǒu chūguó yǐjīng hǎojiǔ le.,My friend has been abroad for a long time.,a long time,statement,朋友 出国 已经 好久 了,
+好久,hǎojiǔ,HSK 3,11,为了考试，他准备了好久。,"Wèile kǎoshì, tā zhǔnbèile hǎojiǔ.",He prepared for the exam for a long time.,a long time,statement,为了 考试 他 准备 了 好久,
+好久,hǎojiǔ,HSK 3,12,好久不见，你最近身体好吗？,"Hǎojiǔ bú jiàn, nǐ zuìjìn shēntǐ hǎo ma?","Long time no see, how is your health recently?",a long time,question,好久不见 你 最近 身体 好 吗,out-of-level tokens: 好久不见
+好久,hǎojiǔ,HSK 3,13,他去国外旅游已经好久了。,Tā qù guówài lǚyóu yǐjīng hǎojiǔ le.,He has gone abroad for tourism for a long time already.,a long time,statement,他 去 国外 旅游 已经 好久 了,out-of-level tokens: 国外
+好久,hǎojiǔ,HSK 3,14,这道难题我想了好久才懂。,Zhè dào nántí wǒ xiǎng le hǎojiǔ cái dǒng.,I thought about this difficult problem for a long time before understanding it.,a long time,complex,这 道 难题 我 想 了 好久 才 懂,out-of-level tokens: 道
+好久,hǎojiǔ,HSK 3,15,好久没有吃这么好吃的菜了。,Hǎojiǔ méiyǒu chī zhème hǎochī de cài le.,It's been a long time since I ate such delicious food.,a long time,statement,好久 没有 吃 这么 好吃 的 菜 了,

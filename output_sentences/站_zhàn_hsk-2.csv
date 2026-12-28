@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+站,zhàn,HSK 2,1,他在前面那个车站等车。,Tā zài qiánmian nà ge chēzhàn děng chē.,He is waiting for the bus at the station ahead.,station; stop,statement,他 在 前面 那个 车站 等 车,
+站,zhàn,HSK 2,2,坐地铁下一站就到了。,Zuò dìtiě xià yí zhàn jiù dào le.,"Taking the subway, it will arrive at the next station.",station; stop,statement,坐 地铁 下 一 站 就 到 了,
+站,zhàn,HSK 2,3,机场站到了，请大家下车。,"Jīchǎng zhàn dào le, qǐng dàjiā xià chē.","Airport station has arrived, please get off everyone.",station; stop,statement,机场 站 到 了 请 大家 下 车,
+站,zhàn,HSK 2,4,公交车站就在商店旁边。,Gōngjiāochē zhàn jiù zài shāngdiàn pángbiān.,The bus stop is right beside the shop.,station; stop,statement,公交车 站 就 在 商店 旁边,
+站,zhàn,HSK 2,5,从这一站到那一站很近。,Cóng zhè yí zhàn dào nà yí zhàn hěn jìn.,From this station to that station is very close.,station; stop,statement,从 这 一 站 到 那 一 站 很 近,
+站,zhàn,HSK 2,6,前面的车站有很多人。,Qiánmian de chēzhàn yǒu hěn duō rén.,There are many people at the station ahead.,station; stop,statement,前面 的 车站 有 很 多 人,
+站,zhàn,HSK 2,7,你坐几站地铁去学校？,Nǐ zuò jǐ zhàn dìtiě qù xuéxiào?,How many subway stations do you take to school?,station; stop,question,你 坐 几 站 地铁 去 学校,
+站,zhàn,HSK 2,8,这家酒店离车站很近。,Zhè jiā jiǔdiàn lí chēzhàn hěn jìn.,This hotel is very close to the station.,station; stop,statement,这 家 酒店 离 车站 很 近,
+站,zhàn,HSK 2,9,我们在哪个车站等公交车？,Wǒmen zài nǎge chēzhàn děng gōngjiāochē?,At which station/stop are we waiting for the bus?,station; stop,question,我们 在 哪个 车站 等 公交车,
+站,zhàn,HSK 2,10,坐地铁再过两站就到了。,Zuò dìtiě zài guò liǎng zhàn jiù dào le.,Take the subway and pass two more stops to arrive.,station; stop,statement,坐 地铁 再 过 两 站 就 到 了,
+站,zhàn,HSK 2,11,从这一站坐车去机场很远。,Cóng zhè yī zhàn zuò chē qù jīchǎng hěn yuǎn.,Taking a vehicle to the airport from this station is very far.,station; stop,statement,从 这 一 站 坐 车 去 机场 很 远,
+站,zhàn,HSK 2,12,下一站是医院还是学校？,Xià yí zhàn shì yīyuàn háishì xuéxiào?,Is the next stop the hospital or the school?,station; stop,question,下 一 站 是 医院 还是 学校,
+站,zhàn,HSK 2,13,从前一站到这儿很近。,Cóng qián yí zhàn dào zhèr hěn jìn.,It is very close from the previous stop to here.,station; stop,statement,从 前 一 站 到 这儿 很 近,
+站,zhàn,HSK 2,14,我们在哪个火车站下车？,Wǒmen zài nǎ ge huǒchēzhàn xià chē?,Which railway station are we getting off at?,station; stop,question,我们 在 哪 个 火车站 下 车,out-of-level tokens: 火车站
+站,zhàn,HSK 2,15,前面就是一个汽车站。,Qiánmian jiù shì yí ge qìchēzhàn.,Ahead is just a bus station.,station; stop,statement,前面 就 是 一 个 汽车站,out-of-level tokens: 汽车站

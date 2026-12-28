@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+黑色,hēisè,HSK 2,1,这件黑色衣服非常漂亮。,Zhè jiàn hēisè yīfu fēicháng piàoliang.,This black piece of clothing is extremely pretty.,black,statement,这 件 黑色 衣服 非常 漂亮,
+黑色,hēisè,HSK 2,2,桌子上有一只黑色的猫。,Zhuōzi shàng yǒu yì zhǐ hēisè de māo.,There is a black cat on the table.,black,statement,桌子 上 有 一 只 黑色 的 猫,
+黑色,hēisè,HSK 2,3,黑色和白色我都非常喜欢。,Hēisè hé báisè wǒ dōu fēicháng xǐhuan.,I like both black and white very much.,black,statement,黑色 和 白色 我 都 非常 喜欢,
+黑色,hēisè,HSK 2,4,请给我看一下那个黑色包。,Qǐng gěi wǒ kàn yí xià nàge hēisè bāo.,Please show me that black bag.,black,suggestion,请 给 我 看 一下 那个 黑色 包,
+黑色,hēisè,HSK 2,5,商店里有很多黑色的衣服。,Shāngdiàn lǐ yǒu hěn duō hēisè de yīfu.,There are many black clothes in the store.,black,statement,商店 里 有 很 多 黑色 的 衣服,
+黑色,hēisè,HSK 2,6,那个黑色的手机是谁的？,Nàge hēisè de shǒujī shì shuí de?,Whose black cell phone is that?,black,question,那个 黑色 的 手机 是 谁 的,
+黑色,hēisè,HSK 2,7,你喜欢白色还是黑色？,Nǐ xǐhuan báisè háishi hēisè?,Do you like white or black?,black,question,你 喜欢 白色 还是 黑色,
+黑色,hēisè,HSK 2,8,这个黑色杯子是妈妈送我的。,Zhège hēisè bēizi shì māma sòng wǒ de.,This black cup was given to me by Mom.,black,statement,这个 黑色 杯子 是 妈妈 送 我 的,
+黑色,hēisè,HSK 2,9,商店里的黑色裤子卖完了。,Shāngdiàn lǐ de hēisè kùzi mài wán le.,The black trousers in the store are sold out.,black,statement,商店 里 的 黑色 裤子 卖 完 了,
+黑色,hēisè,HSK 2,10,桌子旁边的黑色椅子是谁的？,Zhuōzi pángbiān de hēisè yǐzi shì shéi de?,Whose is the black chair beside the table?,black,question,桌子 旁边 的 黑色 椅子 是 谁 的,
+黑色,hēisè,HSK 2,11,我最喜欢穿黑色的运动衣服。,Wǒ zuì xǐhuan chuān hēisè de yùndòng yīfu.,I like wearing black sports clothes the most.,black,statement,我 最 喜欢 穿 黑色 的 运动 衣服,
+黑色,hēisè,HSK 2,12,他喜欢穿黑色的裤子。,Tā xǐhuan chuān hēisè de kùzi.,He likes to wear black pants.,black,statement,Tā 喜欢 穿 黑色 的 裤子,out-of-level tokens: Tā
+黑色,hēisè,HSK 2,13,那辆黑色的车是你的吗？,Nà liàng hēisè de chē shì nǐ de ma?,Is that black car yours?,black,question,那 辆 黑色 的 车 是 你 的 吗,out-of-level tokens: 辆
+黑色,hēisè,HSK 2,14,我买了一双黑色的鞋。,Wǒ mǎi le yì shuāng hēisè de xié.,I bought a pair of black shoes.,black,statement,我 买 了 一 双 黑色 的 鞋,"out-of-level tokens: 双, 鞋"
+黑色,hēisè,HSK 2,15,老师用黑色的笔写汉字。,Lǎoshī yòng hēisè de bǐ xiě hànzì.,The teacher uses a black pen to write Chinese characters.,black,statement,老师 用 黑色 的 笔 写 汉字,out-of-level tokens: 用

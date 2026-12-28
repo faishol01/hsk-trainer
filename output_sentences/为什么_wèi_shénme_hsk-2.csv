@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+为什么,wèi shénme,HSK 2,1,你今天为什么不高兴？,Nǐ jīntiān wèi shénme bù gāoxìng?,Why are you unhappy today?,why; for what reason,question,你 今天 为什么 不 高兴,
+为什么,wèi shénme,HSK 2,2,你为什么喜欢学汉语？,Nǐ wèi shénme xǐhuan xué hànyǔ?,Why do you like learning Chinese?,why; for what reason,question,你 为什么 喜欢 学 汉语,
+为什么,wèi shénme,HSK 2,3,你为什么要买这么贵的衣服？,Nǐ wèi shénme yào mǎi zhème guì de yīfu?,Why do you want to buy such expensive clothes?,why; for what reason,question,你 为什么 要 买 这么 贵 的 衣服,
+为什么,wèi shénme,HSK 2,4,大家为什么都看着我？,Dàjiā wèi shénme dōu kàn zhe wǒ?,Why is everyone looking at me?,why; for what reason,question,大家 为什么 都 看 着 我,
+为什么,wèi shénme,HSK 2,5,今天店里人很多，你知道为什么吗？,"Jīntiān diàn lǐ rén hěn duō, nǐ zhīdào wèi shénme ma?","There are many people in the shop today, do you know why?",why; for what reason,question,今天 店 里 人 很 多 你 知道 为什么 吗,
+为什么,wèi shénme,HSK 2,6,你问我为什么，我也不知道。,"Nǐ wèn wǒ wèi shénme, wǒ yě bù zhīdào.","You ask me why, I don't know either.",why; for what reason,statement,你 问 我 为什么 我 也 不 知道,
+为什么,wèi shénme,HSK 2,7,大家都吃过饭了，你为什么不吃？,"Djiā dōu chī guò fàn le, nǐ wèi shénme bù chī?","Everyone has already eaten, why aren't you eating?",why; for what reason,question,大家 都 吃 过 饭 了 你 为什么 不 吃,
+为什么,wèi shénme,HSK 2,8,老师，我想知道为什么要学汉字。,"Lǎoshī, wǒ xiǎng zhīdào wèi shénme yào xué hànzì.","Teacher, I want to know why we need to learn Chinese characters.",why; for what reason,question,老师 我 想 知道 为什么 要 学 汉字,
+为什么,wèi shénme,HSK 2,9,你买这么多苹果，为什么不吃呢？,"Nǐ mǎi zhème duō píngguǒ, wèi shénme bù chī ne?","You bought so many apples, why aren't you eating them?",why; for what reason,question,你 买 这么 多 苹果 为什么 不 吃 呢,
+为什么,wèi shénme,HSK 2,10,外面冷得很，你为什么穿这么少？,"Wàimiàn lěng de hěn, nǐ wèi shénme chuān zhème shǎo?","It is very cold outside, why are you wearing so little?",why; for what reason,question,外面 冷 得 很 你 为什么 穿 这么 少,
+为什么,wèi shénme,HSK 2,11,你今天晚到了半个小时，为什么？,"Nǐ jīntiān wǎn dào le bàn gè xiǎoshí, wèi shénme?","You arrived half an hour late today, why?",why; for what reason,question,你 今天 晚 到 了 半 个 小时 为什么,
+为什么,wèi shénme,HSK 2,12,他为什么没来上课？,Tā wèi shénme méi lái shàngkè?,Why didn't he come to class?,why; for what reason,question,他 为什么 没 来 上课,
+为什么,wèi shénme,HSK 2,13,外面下雨了，你为什么不带伞？,"Wàimiàn xià yǔ le, nǐ wèi shénme bú dài sǎn?","It is raining outside, why aren't you bringing an umbrella?",why; for what reason,question,外面 下 雨 了 你 为什么 不 带 伞,"out-of-level tokens: 带, 伞"
+为什么,wèi shénme,HSK 2,14,请告诉我你为什么这么晚回家。,Qǐng gàosù wǒ nǐ wèi shénme zhème wǎn huíjiā.,Please tell me why you came home so late.,why; for what reason,question,请 告诉 我 你 为什么 这么 晚 回家,out-of-level tokens: 回家
+为什么,wèi shénme,HSK 2,15,这块表便宜，你为什么不买？,"Zhè kuài biǎo piányi, nǐ wèi shénme bù mǎi?","This watch is cheap, why aren't you buying it?",why; for what reason,question,这 块 表 便宜 你 为什么 不 买,out-of-level tokens: 表

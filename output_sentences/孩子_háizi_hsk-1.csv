@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+孩子,háizi,HSK 1,1,那个孩子在学校学习。,Nà gè háizi zài xuéxiào xuéxí.,That child is studying at school.,child,statement,那个 孩子 在 学校 学习,
+孩子,háizi,HSK 1,2,您的孩子今年几岁了？,Nín de háizi jīnnián jǐ suì le?,How old is your child this year?,child,question,您 的 孩子 今年 几 岁 了,
+孩子,háizi,HSK 1,3,这个孩子喜欢吃苹果。,Zhè gè háizi xǐhuan chī píngguǒ.,This child likes to eat apples.,child,statement,这个 孩子 喜欢 吃 苹果,
+孩子,háizi,HSK 1,4,商店里有很多小孩子。,Shūndiàn lǐ yǒu hěn duō xiǎo háizi.,There are many little children in the store.,child,statement,商店 里 有 很 多 小 孩子,
+孩子,háizi,HSK 1,5,医生在看那个生病的孩子。,Yīshēng zài kàn nà gè shēngbìng de háizi.,The doctor is seeing that sick child.,child,statement,医生 在 看 那个 生病 的 孩子,
+孩子,háizi,HSK 1,6,你是谁家的好孩子？,Nǐ shì shuí jiā de hǎo háizi?,Whose good child are you?,child,question,你 是 谁 家 的 好 孩子,
+孩子,háizi,HSK 1,7,这个孩子会说汉字吗？,Zhè gè háizi huì shuō Hànzì ma?,Can this child speak Chinese characters?,child,question,这个 孩子 会 说 汉字 吗,
+孩子,háizi,HSK 1,8,老师和孩子们都在学校里。,Lǎoshī hé háizimen dōu zài xuéxiào lǐ.,The teachers and children are all at school.,child,statement,老师 和 孩子 们 都 在 学校 里,
+孩子,háizi,HSK 1,9,这个小孩子喜欢喝牛奶。,Zhège xiǎo háizi xǐhuan hē niúnǎi.,This little child likes to drink milk.,child,statement,这个 小 孩子 喜欢 喝 牛奶,
+孩子,háizi,HSK 1,10,那边的孩子在做什么呢？,Nàbiān de háizi zài zuò shénme ne?,What are the children over there doing?,child,question,那边 的 孩子 在 做 什么 呢,
+孩子,háizi,HSK 1,11,那个孩子今年多大了？,Nàge háizi jīnnián duō dà le?,How old is that child this year?,child,question,那个 孩子 今年 多 大 了,
+孩子,háizi,HSK 1,12,家里有两个快乐的孩子。,Jiālǐ yǒu liǎng gè kuàilè de háizi.,There are two happy children in the family.,child,statement,家里 有 两个 快乐 的 孩子,"out-of-level tokens: 家里, 两个, 快乐"
+孩子,háizi,HSK 1,13,小明是一个好孩子。,Xiǎomíng shì yí gè hǎo háizi.,Xiaoming is a good child.,child,statement,小明 是 一个 好 孩子,out-of-level tokens: 一个
+孩子,háizi,HSK 1,14,老师和孩子们在说话。,Lǎoshī hé háizimen zài shuōhuà.,The teacher and the children are talking.,child,statement,老师 和 孩子们 在 说话,out-of-level tokens: 孩子们
+孩子,háizi,HSK 1,15,那个孩子的名字叫大伟。,Nà gè háizi de míngzi jiào Dàwěi.,That child's name is Dawei.,child,statement,那个 孩子 的 名字 叫 大伟,out-of-level tokens: 大伟

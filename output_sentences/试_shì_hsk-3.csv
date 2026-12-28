@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+试,shì,HSK 3,1,我想试一试这件衣服。,Wǒ xiǎng shì yī shì zhè jiàn yīfu.,I want to try on this piece of clothing.,to try,statement,我 想 试 一 试 这 件 衣服,
+试,shì,HSK 3,2,你快把这双新鞋穿上试一试。,Nǐ kuài bǎ zhè shuāng xīn xié chuān shàng shì yī shì.,Quickly put on these new shoes and try them out.,to try,suggestion,你 快 把 这 双 新 鞋 穿 上 试 一 试,
+试,shì,HSK 3,3,学生们正在教室里认真地考试。,Xuéshengmen zhèngzài jiàoshì lǐ rènzhēn de kǎoshì.,The students are seriously taking an exam in the classroom.,to take a test,statement,学生 们 正在 教室 里 认真 地 考试,
+试,shì,HSK 3,4,医生正在给病人做身体检查。,Yīshēng zhèngzài gěi bìngrén zuò shēntǐ jiǎnchá.,The doctor is giving the patient a physical check-up.,to examine/test,statement,医生 正在 给 病人 做 身体 检查,
+试,shì,HSK 3,5,这件裙子真好看，我去试一下。,"Zhè jiàn qúnzi zhēn hǎokàn, wǒ qù shì yīxià.","This skirt is really nice, I'll go try it on.",to try,statement,这 件 裙子 真 好看 我 去 试 一下,
+试,shì,HSK 3,6,你可以把这双鞋穿上试一试。,Nǐ kěyǐ bǎ zhè shuāng xié chuān shàng shì yī shì.,You can put on this pair of shoes and try them.,to try,suggestion,你 可以 把 这 双 鞋 穿 上 试 一 试,
+试,shì,HSK 3,7,我们先试一下这个新电脑。,Wǒmen xiān shì yīxià zhège xīn diànnǎo.,Let's test this new computer first.,to test / to experiment,suggestion,我们 先 试 一下 这个 新 电脑,
+试,shì,HSK 3,8,新买的手机需要试一试。,Xīn mǎi de shǒujī xūyào shì yī shì.,The newly bought mobile phone needs to be tested.,to test / to experiment,statement,新 买 的 手机 需要 试 一 试,
+试,shì,HSK 3,9,明天的考试大家准备好了吗？,Míngtiān de kǎoshì dàjiā zhǔnbèi hǎole ma?,Is everyone ready for tomorrow's exam?,to take a test,question,明天 的 考试 大家 准备 好 了 吗,
+试,shì,HSK 3,10,哥哥今天去参加汉语考试。,Gēgē jīntiān qù cānjiā hànyǔ kǎoshì.,Older brother went to take the Chinese test today.,to take a test,statement,哥哥 今天 去 参加 汉语 考试,
+试,shì,HSK 3,11,你快来试一下这个新买的耳机。,Nǐ kuài lái shì yīxià zhè gè xīn mǎi de ěrjī.,Come and try this newly bought earphone.,to test,suggestion,你 快 来 试 一下 这 个 新 买 的 耳机,
+试,shì,HSK 3,12,老师说下周五我们要数学考试。,Lǎoshī shuō xià zhōuwǔ wǒmen yào shùxué kǎoshì.,The teacher said we will have a math test next Friday.,to take a test,statement,老师 说 下 周五 我们 要 数学 考试,
+试,shì,HSK 3,13,老师让我回答一个问题试试。,Lǎoshī ràng wǒ huídá yī gè wèntí shì shì.,The teacher asked me to answer a question to give it a try.,to try,statement,老师 让 我 回答 一个 问题 试 试,out-of-level tokens: 一个
+试,shì,HSK 3,14,这道菜很好吃，你也尝尝试试。,"Zhè dào cài hěn hǎochī, nǐ yě chángchang shì shì.","This dish is delicious, you should also taste and try it.",to try,suggestion,这 道 菜 很 好吃 你 也 尝尝 试 试,"out-of-level tokens: 道, 尝尝"
+试,shì,HSK 3,15,遇到困难时我们要勇敢去尝试。,Yùdào kùnnán shí wǒmen yào yǒnggǎn qù chángshì.,"When encountering difficulties, we must bravely try.",to try/attempt,statement,遇到 困难 时 我们 要 勇敢 去 尝试,"out-of-level tokens: 困难, 勇敢, 尝试"

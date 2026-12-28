@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+不用,búyòng,HSK 3,1,作业我已经写完了，不用担心。,"Zuòyè wǒ yǐjīng xiě wán le, búyòng dānxīn.","I have already finished my homework, no need to worry.",no need to,statement,作业 我 已经 写 完 了 不用 担心,
+不用,búyòng,HSK 3,2,今天天气很好，不用带伞。,"Jīntiān tiānqì hěn hǎo, búyòng dài sǎn.","Today the weather is very good, no need to bring an umbrella.",don't need to,statement,今天 天气 很 好 不用 带 伞,
+不用,búyòng,HSK 3,3,房间很干净，不用打扫了。,"Fángjiān hěn gānjìng, búyòng dǎsǎo le.","The room is very clean, no need to clean it.",don't need to,statement,房间 很 干净 不用 打扫 了,
+不用,búyòng,HSK 3,4,这块手表不用花太多钱。,Zhè kuài shǒubiǎo búyòng huā tài duō qián.,This watch doesn't need to spend too much money.,don't need to,statement,这 块 手表 不用 花 太 多 钱,
+不用,búyòng,HSK 3,5,机场离这儿很近，不用坐车。,"Jīchǎng lí zhèr hěn jìn, búyòng zuò chē.","The airport is very close to here, no need to take a car.",no need to,statement,机场 离 这儿 很 近 不用 坐 车,
+不用,búyòng,HSK 3,6,冰箱里有牛奶，不用去买。,"Bīngxiāng lǐ yǒu niúnǎi, búyòng qù mǎi.","There is milk in the fridge, no need to go buy some.",don't need to,statement,冰箱 里 有 牛奶 不用 去 买,
+不用,búyòng,HSK 3,7,现在时间还早，不用着急。,"Xiànzài shíjiān hái zǎo, búyòng zháojí.","The time is still early now, no need to worry.",no need to,statement,现在 时间 还 早 不用 着急,
+不用,búyòng,HSK 3,8,身体已经好了，不用吃药。,"Shēntǐ yǐjīng hǎo le, búyòng chī yào.","The body is already better, no need to take medicine.",don't need to,statement,身体 已经 好 了 不用 吃 药,
+不用,búyòng,HSK 3,9,哥哥今天休息，不用去公司。,"Gēgē jīntiān xiūxí, búyòng qù gōngsī.","Older brother rests today, no need to go to the company.",don't need to,statement,哥哥 今天 休息 不用 去 公司,
+不用,búyòng,HSK 3,10,咖啡已经做好了，你不用再买。,"Kāfēi yǐjīng zuò hǎo le, nǐ búyòng zài mǎi.",The coffee is already made; you don't need to buy any more.,don't need to,statement,咖啡 已经 做 好 了 你 不用 再 买,
+不用,búyòng,HSK 3,11,弟弟长大了，穿衣服不用妈妈帮忙。,"Dìdi zhǎng dà le, chuān yīfu búyòng māmā bāngmáng.",Little brother has grown up and doesn't need Mom's help putting on clothes.,no need to,statement,弟弟 长 大 了 穿 衣服 不用 妈妈 帮忙,
+不用,búyòng,HSK 3,12,这几本书我刚看完，你不用借了。,"Zhè jǐ běn shū wǒ gāng kàn wán, nǐ búyòng jiè le.",I just finished reading these few books; you don't need to borrow them.,don't need to,statement,这 几 本 书 我 刚 看 完 你 不用 借 了,
+不用,búyòng,HSK 3,13,作业很简单，半小时不用就能写完。,"Zuòyè hěn jiǎndān, bàn xiǎoshí búyòng jiù néng xiě wán.",The homework is very simple; you can finish writing it in less than half an hour.,don't need to,statement,作业 很 简单 半 小时 不用 就 能 写 完,
+不用,búyòng,HSK 3,14,外面雨很大，你不用出去了。,"Wàimiàn yǔ hěn dà, nǐ búyòng chūqù le.","It's raining heavily outside, you don't need to go out.",don't need to,statement,外面 雨 很 大 你 búyòng 出qù 了,"out-of-level tokens: búyòng, 出qù"
+不用,búyòng,HSK 3,15,这杯茶很热，你不用喝了。,"Zhè bēi chá hěn rè, nǐ búyòng hē le.","This cup of tea is very hot, you don't need to drink it.",no need to,statement,这 杯 茶 很 热 你 不用 喝 了,out-of-level tokens: 杯

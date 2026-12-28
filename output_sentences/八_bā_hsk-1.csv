@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+八,bā,HSK 1,1,我有八个苹果。,Wǒ yǒu bā gè píngguǒ.,I have eight apples.,number eight,statement,我 有 八 个 苹果,
+八,bā,HSK 1,2,现在是八点。,Xiànzài shì bā diǎn.,Now it is eight o'clock.,number eight,statement,现在 是 八 点,
+八,bā,HSK 1,3,学校有八个老师。,Xuéxiào yǒu bā gè lǎoshī.,The school has eight teachers.,number eight,statement,学校 有 八 个 老师,
+八,bā,HSK 1,4,桌子上有八本书。,Zhuōzi shàng yǒu bā běn shū.,There are eight books on the table.,number eight,statement,桌子 上 有 八 本 书,
+八,bā,HSK 1,5,他今年八岁了。,Tā jīnnián bā suì le.,He is eight years old this year.,number eight,statement,他 今年 八 岁 了,
+八,bā,HSK 1,6,商店里有很多八块钱的东西。,Shūdiàn lǐ yǒu hěn duō bā kuài qián de dōngxi.,There are many things costing eight yuan in the shop.,number eight,statement,商店 里 有 很 多 八 块 钱 的 东西,
+八,bā,HSK 1,7,妈妈买了八个包子。,Māma mǎi le bā gè bāozi.,Mom bought eight steamed buns.,number eight,statement,妈妈 买 了 八 个 包子,
+八,bā,HSK 1,8,八月的天气很热。,Bā yuè de tiānqì hěn rè.,The weather in August is very hot.,number eight,statement,八 月 的 天气 很 热,
+八,bā,HSK 1,9,狗吃八个鸡蛋。,Gǒu chī bā gè jīdàn.,The dog eats eight eggs.,number eight,statement,狗 吃 八 个 鸡蛋,
+八,bā,HSK 1,10,学校里有八个中国老师。,Xuéxiào lǐ yǒu bā gè Zhōngguó lǎoshī.,There are eight Chinese teachers in the school.,number eight,statement,学校 里 有 八 个 中国 老师,
+八,bā,HSK 1,11,我的手机里有八个汉字。,Wǒ de shǒujī lǐ yǒu bā gè hànzì.,There are eight Chinese characters in my mobile phone.,number eight,statement,我 的 手机 里 有 八 个 汉字,
+八,bā,HSK 1,12,弟弟今年八岁读小学了。,Dìdi jīnnián bā suì dú xiǎoxué le.,Younger brother is eight years old this year and goes to primary school.,number eight,statement,弟弟 今年 八 岁 读 小学 了,
+八,bā,HSK 1,13,那个公司有八十个人。,Nà gè gōngsī yǒu bāshí gè rén.,That company has eighty people.,number eight,statement,那 个 公司 有 八十 个 人,
+八,bā,HSK 1,14,房间里有八把椅子。,Fángjiān lǐ yǒu bā bǎ yǐzi.,There are eight chairs in the room.,number eight,statement,房间 里 有 八 把 椅子,out-of-level tokens: 把
+八,bā,HSK 1,15,我们班有八个学生。,Wǒmen bān yǒu bā gè xuésheng.,Our class has eight students.,number eight,statement,我们 班 有 八 个 学生,out-of-level tokens: 班

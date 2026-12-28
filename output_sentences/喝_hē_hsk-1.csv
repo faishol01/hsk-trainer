@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+喝,hē,HSK 1,1,你在喝什么东西？,Nǐ zài hē shénme dōngxī?,What are you drinking?,to drink,question,你 在 喝 什么 东西,
+喝,hē,HSK 1,2,天气很热，我想喝水。,"Tiānqì hěn rè, wǒ xiǎng hē shuǐ.","The weather is very hot, I want to drink water.",to drink,statement,天气 很 热 我 想 喝 水,
+喝,hē,HSK 1,3,中国人都喜欢喝茶。,Zhōngguó rén dōu xǐhuān hē chá.,Chinese people all like to drink tea.,to drink,statement,中国 人 都 喜欢 喝 茶,
+喝,hē,HSK 1,4,猫不喝茶，猫喝水。,"Māo bù hē chá, māo hē shuǐ.",Cats do not drink tea; cats drink water.,to drink,statement,猫 不 喝 茶 猫 喝 水,
+喝,hē,HSK 1,5,下午我们去买水喝。,Xiàwǔ wǒmen qù mǎi shuǐ hē.,In the afternoon we go buy water to drink.,to drink,statement,下午 我们 去 买 水 喝,
+喝,hē,HSK 1,6,医生说要多喝水。,Yīshēng shuō yào duō hē shuǐ.,The doctor said to drink more water.,to drink,statement,医生 说 要 多 喝 水,
+喝,hē,HSK 1,7,桌子上有水，你喝吧。,"Zhuōzi shàng yǒu shuǐ, nǐ hē ba.","There is water on the table, drink it.",to drink,suggestion,桌子 上 有 水 你 喝 吧,
+喝,hē,HSK 1,8,早饭的时候我喜欢喝牛奶。,Zǎofàn de shíhòu wǒ xǐhuan hē niúnǎi.,I like to drink milk at breakfast time.,to drink,statement,早饭 的 时候 我 喜欢 喝 牛奶,
+喝,hē,HSK 1,9,天气很热，我想喝冰水。,"Tiānqì hěn rè, wǒ xiǎng hē bīngshuǐ.","The weather is very hot, I want to drink ice water.",to drink,statement,天气 很 热 我 想 喝 水,
+喝,hē,HSK 1,10,小猫不喝水，它要喝牛奶。,"Xiǎo māo bù hē shuǐ, tā yào hē niúnǎi.","The kitten doesn't drink water, it wants to drink milk.",to drink,statement,小 猫 不 喝 水 它 要 喝 牛奶,
+喝,hē,HSK 1,11,下午我们去商店买茶喝。,Xiàwǔ wǒmen qù shāngdiàn mǎi chá hē.,In the afternoon we go to the store to buy tea to drink.,to drink,statement,下午 我们 去 商店 买 茶 喝,
+喝,hē,HSK 1,12,桌子上有茶，你想喝吗？,"Zhuōzi shàng yǒu chá, nǐ xiǎng hē ma?","There is tea on the table, would you like to drink some?",to drink,question,桌子 上 有 茶 你 想 喝 吗,
+喝,hē,HSK 1,13,我想喝一杯热茶。,Wǒ xiǎng hē yì bēi rè chá.,I want to drink a cup of hot tea.,to drink,statement,我 想 喝 一 杯 热 茶,out-of-level tokens: 杯
+喝,hē,HSK 1,14,弟弟每天早上喝牛奶。,Dìdi měitiān zǎoshang hē niúnǎi.,Younger brother drinks milk every morning.,to drink,statement,弟弟 每天 早上 喝 牛奶,out-of-level tokens: 每天
+喝,hē,HSK 1,15,请喝一杯热牛奶吧。,Qǐng hē yì bēi rè niúnǎi ba.,Please drink a cup of hot milk.,to drink,suggestion,请 喝 一 杯 热 牛奶 吧,out-of-level tokens: 杯

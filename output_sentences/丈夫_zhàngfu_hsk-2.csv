@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+丈夫,zhàngfu,HSK 2,1,我丈夫在医院工作。,Wǒ zhàngfu zài yīyuàn gōngzuò.,My husband works at the hospital.,husband,statement,我 丈夫 在 医院 工作,
+丈夫,zhàngfu,HSK 2,2,我丈夫今天很累。,Wǒ zhàngfu jīntiān hěn lèi.,My husband is very tired today.,husband,statement,我 丈夫 今天 很 累,
+丈夫,zhàngfu,HSK 2,3,你丈夫会做饭吗？,Nǐ zhàngfu huì zuò fàn ma?,Can your husband cook?,husband,question,你 丈夫 会 做饭 吗,
+丈夫,zhàngfu,HSK 2,4,我和丈夫一起喝茶。,Wǒ hé zhàngfu yìqǐ hē chá.,My husband and I drink tea together.,husband,statement,我 和 丈夫 一起 喝 茶,
+丈夫,zhàngfu,HSK 2,5,她丈夫的手机坏了。,Tā zhàngfu de shǒujī huài le.,Her husband's mobile phone is broken.,husband,statement,她 丈夫 的 手机 坏 了,
+丈夫,zhàngfu,HSK 2,6,我丈夫在前面走路。,Wǒ zhàngfu zài qiánmian zǒulù.,My husband is walking in front.,husband,statement,我 丈夫 在 前面 走路,
+丈夫,zhàngfu,HSK 2,7,我丈夫送我一件衣服。,Wǒ zhàngfu sòng wǒ yí jiàn yīfu.,My husband gave me a piece of clothing as a gift.,husband,statement,我 丈夫 送 我 件 衣服,
+丈夫,zhàngfu,HSK 2,8,你丈夫今年多大年纪了？,Nǐ zhàngfu jīnnián duō dà niánji le?,How old is your husband this year?,husband,question,你 丈夫 今年 多少 岁 了,
+丈夫,zhàngfu,HSK 2,9,我丈夫喜欢看电影。,Wǒ zhàngfu xǐhuan kàn diànyǐng.,My husband likes watching movies.,husband,statement,我 丈夫 喜欢 看 电影,
+丈夫,zhàngfu,HSK 2,10,我丈夫买了一块手表。,Wǒ zhàngfu mǎi le yí kuài shǒubiǎo.,My husband bought a watch.,husband,statement,我 丈夫 买 了 块 手表,
+丈夫,zhàngfu,HSK 2,11,你丈夫喜欢喝什么茶？,Nǐ zhàngfu xǐhuan hē shénme chá?,What tea does your husband like to drink?,husband,question,你 丈夫 喜欢 喝 什么 茶,
+丈夫,zhàngfu,HSK 2,12,王先生和丈夫去超市了。,Wáng xiānsheng hé zhàngfu qù chāoshì le.,Mr. Wang and her husband went to the supermarket.,husband,statement,王先生 和 丈夫 去 超市 了,
+丈夫,zhàngfu,HSK 2,13,他丈夫是一名医生。,Tā zhàngfu shì yì míng yīshēng.,Her husband is a doctor.,husband,statement,他 丈夫 是 一 名 医生,
+丈夫,zhàngfu,HSK 2,14,我丈夫今天晚上做饭。,Wǒ zhàngfu jītiān wǎnshang zuò fàn.,My husband is cooking dinner tonight.,husband,statement,我 丈夫 今天 晚上 做饭,
+丈夫,zhàngfu,HSK 2,15,她的丈夫是一个医生。,Tā de zhàngfu shì yí gè yīshēng.,Her husband is a doctor.,husband,statement,她 的 丈夫 是 一个 医生,out-of-level tokens: 一个

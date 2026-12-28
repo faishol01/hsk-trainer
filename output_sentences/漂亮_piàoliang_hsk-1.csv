@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+漂亮,piàoliang,HSK 1,1,那件衣服非常漂亮。,Nà jiàn yīfú fēicháng piàoliang.,That piece of clothing is extremely pretty.,pretty,statement,那 件 衣服 非常 漂亮,
+漂亮,piàoliang,HSK 1,2,这个房间真漂亮。,Zhège fángjiān zhēn piàoliang.,This room is really beautiful.,beautiful,statement,这个 房间 真 漂亮,
+漂亮,piàoliang,HSK 1,3,那个女孩子很漂亮。,Nàge nǚ háizi hěn piàoliang.,That girl is very pretty.,pretty,statement,那个 女 孩子 很 漂亮,
+漂亮,piàoliang,HSK 1,4,妈妈买的书很好看很漂亮。,Māma mǎi de shū hěn hǎokàn hěn piàoliang.,The books mom bought are good-looking and pretty.,pretty,statement,妈妈 买 的 书 很 好看 很 漂亮,
+漂亮,piàoliang,HSK 1,5,商店里的苹果很漂亮。,Shāngdiàn lǐ de píngguǒ hěn piàoliang.,The apples in the store look very nice.,pretty,statement,商店 里 的 苹果 很 漂亮,
+漂亮,piàoliang,HSK 1,6,你会写漂亮的汉字吗？,Nǐ huì xiě piàoliang de hànzì ma?,Can you write beautiful Chinese characters?,beautiful,question,你 会 写 漂亮 的 汉字 吗,
+漂亮,piàoliang,HSK 1,7,老师的衣服真漂亮。,Lǎoshī de yīfú zhēn piàoliang.,The teacher's clothes are really pretty.,pretty,statement,老师 的 衣服 真 漂亮,
+漂亮,piàoliang,HSK 1,8,我觉得这个杯子很漂亮。,Wǒ juéde zhège bēizi hěn piàoliang.,I think this cup is very pretty.,pretty,statement,我 觉得 这个 杯子 很 漂亮,
+漂亮,piàoliang,HSK 1,9,你今天穿的衣服真漂亮。,Nǐ jīntiān chuān de yīfu zhēn piàoliang.,The clothes you are wearing today are really pretty.,pretty,statement,你 今天 穿 的 衣服 真 漂亮,
+漂亮,piàoliang,HSK 1,10,我的房间非常漂亮。,Wǒ de fángjiān fēicháng piàoliang.,My room is very beautiful.,beautiful,statement,我 的 房间 非常 漂亮,
+漂亮,piàoliang,HSK 1,11,他写的汉字很漂亮。,Tā xiě de hànzì hěn piàoliang.,The Chinese characters he writes are very beautiful.,beautiful,statement,他 写 的 汉字 很 漂亮,
+漂亮,piàoliang,HSK 1,12,你的新衣服非常漂亮。,Nǐ de xīn yīfu fēicháng piàoliang.,Your new clothes are very pretty.,pretty,statement,你 的 新 衣服 非常 漂亮,
+漂亮,piàoliang,HSK 1,13,这个杯子很好看也很漂亮。,Zhège bēizi hěn hǎokàn yě hěn piàoliang.,This cup looks good and is also very pretty.,pretty,statement,这 个 杯子 很 好看 也 很 漂亮,
+漂亮,piàoliang,HSK 1,14,她今天穿得很漂亮。,Tā jīntiān chuān de hěn piàoliang.,She is dressed very prettily today.,pretty,statement,她 今天 穿 得 很 漂亮,out-of-level tokens: 得
+漂亮,piàoliang,HSK 1,15,你的女儿真漂亮啊！,Nǐ de nǚ'ér zhēn piàoliang a!,Your daughter is really pretty!,pretty,statement,你 的 女儿 真 漂亮 啊,out-of-level tokens: 啊

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+课本,kèběn,HSK 3,1,请大家打开中文课本。,Qǐng dàjiā dǎkāi zhōngwén kèběn.,Please everyone open your Chinese textbook.,textbook,suggestion,请 大家 打开 中文 课本,
+课本,kèběn,HSK 3,2,这本课本我看了两遍。,Zhè běn kèběn wǒ kànle liǎng biàn.,I have read this textbook twice.,textbook,statement,这 本 课本 我 看 了 两 遍,
+课本,kèběn,HSK 3,3,老师，新课本在哪儿买？,"Lǎoshī, xīn kèběn zài nǎr mǎi?","Teacher, where can I buy the new textbook?",textbook,question,老师 新 课本 在 哪儿 买,
+课本,kèběn,HSK 3,4,别忘了把课本带回家去。,Bié wàngle bǎ kèběn dài huí jiā qù.,Don't forget to take your textbook home.,textbook,suggestion,别 忘 了 把 课本 带 回 家 去,
+课本,kèběn,HSK 3,5,哥哥正在认真地读课本。,Gēgē zhèngzài rènzhēn de dú kèběn.,Elder brother is reading the textbook carefully.,textbook,statement,哥哥 正在 认真 地 读 课本,
+课本,kèběn,HSK 3,6,我帮妹妹找一下历史课本。,Wǒ bāng mèimei zhǎo yīxià lìshǐ kèběn.,I'll help my younger sister find her history textbook.,textbook,statement,我 帮 妹妹 找 一下 历史 课本,
+课本,kèběn,HSK 3,7,这门课需要买什么课本？,Zhè mén kè xūyào mǎi shénme kèběn?,What textbooks do we need to buy for this course?,textbook,question,这 门 课 需要 买 什么 课本,
+课本,kèběn,HSK 3,8,课本里的故事非常有意思。,Kèběn lǐ de gùshì fēicháng yǒuyìsi.,The stories in the textbook are very interesting.,textbook,statement,课本 里 的 故事 非常 有意思,
+课本,kèběn,HSK 3,9,同学们把新课本发下去了。,Tóngxuémen bǎ xīn kèběn fā xiàqùle.,The students distributed the new textbooks.,textbook,statement,同学 们 把 新 课本 发 下去 了,
+课本,kèběn,HSK 3,10,这本课本的颜色真漂亮。,Zhè běn kèběn de yánsè zhēn piàoliang.,The color of this textbook is really pretty.,textbook,statement,这 本 课本 的 颜色 真 漂亮,
+课本,kèběn,HSK 3,11,快把课本放在桌子上吧。,Kuài bǎ kèběn fàng zài zhuōzi shàng ba.,Quickly put the textbook on the table.,textbook,suggestion,快 把 课本 放 在 桌子 上 吧,
+课本,kèběn,HSK 3,12,桌子上有一本旧课本。,Zhuōzi shàng yǒuyī běn jiù kèběn.,There is an old textbook on the table.,textbook,statement,桌子 上 有 一本 旧 课本,out-of-level tokens: 一本
+课本,kèběn,HSK 3,13,小明把课本落在教室里了。,Xiǎomíng bǎ kèběn là zài jiàoshì lǐle.,Xiaoming left his textbook in the classroom.,textbook,statement,小明 把 课本 落 在 教室 里 了,out-of-level tokens: 落
+课本,kèběn,HSK 3,14,这本书不是我们的课本。,Zhè běn shū bú shì wǒmen de kèběn.,This book is not our textbook.,textbook,negation,这 本 书 不是 我们 的 课本,out-of-level tokens: 不是
+课本,kèběn,HSK 3,15,我在书店里买到了课本。,Wǒ zài shūdiàn lǐ mǎidàole kèběn.,I bought the textbook in the bookstore.,textbook,statement,我 在 书店 里 买到 了 课本,out-of-level tokens: 买到

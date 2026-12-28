@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+可能,kěnéng,HSK 2,1,明天下午可能下雨。,Míngtiān xiàwǔ kěnéng xià yǔ.,It might rain tomorrow afternoon.,might,statement,明天 下午 可能 下雨,
+可能,kěnéng,HSK 2,2,他今天可能不来学校。,Tā jīntiān kěnéng bù lái xuéxiào.,He might not come to school today.,might,negation,他 今天 可能 不 来 学校,
+可能,kěnéng,HSK 2,3,你可能走错路了。,Nǐ kěnéng zǒu cuò lù le.,You might have taken the wrong road.,might,statement,你 可能 走 错 路 了,
+可能,kěnéng,HSK 2,4,学好汉语有可能是真的。,Xué hǎo hànyǔ yǒu kěnéng shì zhēn de.,It is possible to learn Chinese well.,possible,statement,学 好 汉语 有 可能 是 真 的,
+可能,kěnéng,HSK 2,5,他今天可能不来上课了。,Tā jīntiān kěnéng bù lái shàngkè le.,He might not come to class today.,might,negation,他 今天 可能 不 来 上课 了,
+可能,kěnéng,HSK 2,6,我们明天可能去看电影。,Wǒmen míngtiān kěnéng qù kàn diànyǐng.,We might go see a movie tomorrow.,might,statement,我们 明天 可能 去 看 电影,
+可能,kěnéng,HSK 2,7,老师可能已经回家了。,Lǎoshī kěnéng yǐjīng huí jiā le.,The teacher might have already gone home.,might,statement,老师 可能 已经 回 家 了,
+可能,kěnéng,HSK 2,8,这件事有可能是真的吗？,Zhè jiàn shì yǒu kěnéng shì zhēn de ma?,Is it possible that this matter is true?,possible,question,这 件 事 有 可能 是 真 的 吗,
+可能,kěnéng,HSK 2,9,今天晚上有可能下雪。,Jīntiān wǎnshang yǒu kěnéng xià xuě.,It is possible to snow tonight.,possible,statement,今天 晚上 有 可能 下 雪,
+可能,kěnéng,HSK 2,10,我们明年有可能去中国旅游。,Wǒmen míngnián yǒu kěnéng qù Zhōngguó lǚyóu.,We have the possibility of traveling to China next year.,possible,statement,我们 明年 有 可能 去 中国 旅游,
+可能,kěnéng,HSK 2,11,你明天有可能来学校吗？,Nǐ míngtiān yǒu kěnéng lái xuéxiào ma?,Is it possible for you to come to school tomorrow?,possible,question,你 明天 有 可能 来 学校 吗,
+可能,kěnéng,HSK 2,12,这本书有可能很快卖完。,Zhè běn shū yǒu kěnéng hěn kuài mài wán.,This book is likely to sell out very soon.,possible,statement,这 本 书 有 可能 很 快 卖 完,
+可能,kěnéng,HSK 2,13,这件事情有可能是真的吗？,Zhè jiàn shìqing yǒu kěnéng shì zhēn de ma?,Is it possible that this matter is true?,possible,question,这 件 事情 有 可能 是 真 的 吗,
+可能,kěnéng,HSK 2,14,弟弟今天可能不回家吃饭。,Dìdi jīntiān kěnéng bù huí jiā chī fàn.,Younger brother might not come home for dinner today.,might,negation,弟弟 今天 可能 不 回 家 吃 饭,
+可能,kěnéng,HSK 2,15,这件事情可能很难。,Zhè jiàn shìqing kěnéng hěn nán.,This matter might be very difficult.,might,statement,这 件 事情 可能 很 难,out-of-level tokens: 难

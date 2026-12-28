@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+吃,chī,HSK 1,1,你喜欢吃什么？,Nǐ xǐhuan chī shénme?,What do you like to eat?,to eat,question,你 喜欢 吃 什么,
+吃,chī,HSK 1,2,我不想吃东西。,Wǒ bù xiǎng chī dōngxi.,I don't want to eat anything.,to eat,negation,我 不 想 吃 东西,
+吃,chī,HSK 1,3,弟弟在吃苹果。,Dìdi zài chī píngguǒ.,Younger brother is eating an apple.,to eat,statement,弟弟 在 吃 苹果,
+吃,chī,HSK 1,4,中国菜很好吃。,Zhōngguó cài hěn hǎochī.,Chinese food is delicious.,to eat,statement,中国 菜 很 好吃,
+吃,chī,HSK 1,5,中午我们吃米饭。,Zhōngwǔ wǒmen chī mǐfàn.,We eat rice at noon.,to eat,statement,中午 我们 吃 米饭,
+吃,chī,HSK 1,6,妈妈做的饺子真好吃。,Māma zuò de jiǎozi zhēn hǎochī.,Mom-made dumplings are truly delicious.,to eat,statement,妈妈 做 的 饺子 真 好吃,
+吃,chī,HSK 1,7,他们在饭店吃晚饭。,Tāmen zài fàndiàn chī wǎnfàn.,They are eating dinner at the restaurant.,to eat,statement,他们 在 饭店 吃 晚饭,
+吃,chī,HSK 1,8,我不吃鸡蛋。,Wǒ bù chī jīdàn.,I do not eat eggs.,to eat,negation,我 不 吃 鸡蛋,
+吃,chī,HSK 1,9,小朋友喜欢吃面包。,Xiǎopéngyou xǐhuan chī miànbāo.,Children like to eat bread.,to eat,statement,小朋友 喜欢 吃 面包,
+吃,chī,HSK 1,10,姐姐在吃面条儿。,Jiějie zài chī miàntiáor.,Older sister is eating noodles.,to eat,statement,姐姐 在 吃 面条儿,
+吃,chī,HSK 1,11,生病了不能吃多。,Shēngbìng le bù néng chī duō.,"Being sick, one cannot eat much.",to eat,negation,生病 了 不 能 吃 多,
+吃,chī,HSK 1,12,请问你要吃什么？,Qǐngwèn nǐ yào chī shénme?,"Excuse me, what would you like to eat?",to eat,question,请问 你 要 吃 什么,
+吃,chī,HSK 1,13,我们现在去吃晚饭。,Wǒmen xiànzài qù chī wǎnfàn.,We are going to eat dinner now.,to eat,statement,我们 现在 去 吃 晚饭,
+吃,chī,HSK 1,14,猫不吃苹果。,Māo bù chī píngguǒ.,Cats do not eat apples.,to eat,negation,猫 不 吃 苹果,
+吃,chī,HSK 1,15,你吃过早饭了吗？,Nǐ chī guò zǎofàn le ma?,Have you eaten breakfast?,to eat,question,你 吃 过 早饭 了 吗,out-of-level tokens: 过

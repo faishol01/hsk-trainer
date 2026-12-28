@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+关心,guānxīn,HSK 3,1,谢谢你一直关心我的身体健康。,Xièxie nǐ yìzhí guānxīn wǒ de shēntǐ jiànkāng.,Thank you for always caring about my health.,to care about,statement,谢谢 你 一直 关心 我 的 身体 健康,
+关心,guānxīn,HSK 3,2,大家都很关心明天的天气怎么样。,Dàjiā dōu hěn guānxīn míngtiān de tiānqì zěnmeyàng.,Everyone is very concerned about what the weather will be like tomorrow.,to be concerned about,statement,大家 都 很 关心 明天 的 天气 怎么样,
+关心,guānxīn,HSK 3,3,我们要多关心身边的老朋友。,Wǒmen yào duō guānxīn shēnbiān de lǎo péngyou.,We should care more about the old friends around us.,to care about,suggestion,我们 要 多 关心 身边 的 老 朋友,
+关心,guānxīn,HSK 3,4,你最近在关心什么新闻呢？,Nǐ zuìjìn zài guānxīn shénme xīnwén ne?,What news are you following recently?,to be concerned about,question,你 最近 在 关心 什么 新闻 呢,
+关心,guānxīn,HSK 3,5,姐姐很关心我考试的成绩。,Jiějie hěn guānxīn wǒ kǎoshì de chéngjī.,Older sister cares a lot about my exam results.,to care about,statement,姐姐 很 关心 我 考试 的 成绩,
+关心,guānxīn,HSK 3,6,你为什么要关心这件事情？,Nǐ wèishénme yào guānxīn zhè jiàn shìqing?,Why do you want to care about this matter?,to care about,question,你 为什么 要 关心 这 件 事情,
+关心,guānxīn,HSK 3,7,请多关心一下新来的同事。,Qǐng duō guānxīn yíxià xīn lái de tóngshì.,Please care a bit more about the newly arrived colleague.,to care about,suggestion,请 多 关心 一下 新 来 的 同事,
+关心,guānxīn,HSK 3,8,哥哥非常关心足球比赛。,Gēge fēicháng guānxīn zúqiú bǐsài.,Older brother is very concerned about football matches.,to be concerned about,statement,哥哥 非常 关心 足球 比赛,
+关心,guānxīn,HSK 3,9,谢谢你一直关心我的工作。,Xièxie nǐ yìzhí guānxīn wǒ de gōngzuò.,Thank you for always caring about my work.,to care about,statement,谢谢 你 一直 关心 我 的 工作,
+关心,guānxīn,HSK 3,10,你最近在关心什么新闻？,Nǐ zuìjìn zài guānxīn shénme xīnwén?,What news are you concerned about recently?,to be concerned about,question,你 最近 在 关心 什么 新闻,
+关心,guānxīn,HSK 3,11,我们不应该只关心自己。,Wǒmen bù yīnggāi zhǐ guānxīn zìjǐ.,We should not only care about ourselves.,to care about,negation,我们 不 应该 只 关心 自己,
+关心,guānxīn,HSK 3,12,老师常常关心我们的生活。,Lǎoshī chángcháng guānxīn wǒmen de shēnghuó.,Teachers often care about our lives.,to care about,statement,老师 常常 关心 我们 的 生活,
+关心,guānxīn,HSK 3,13,老师非常关心我们每一个学生。,Lǎoshī fēicháng guānxīn wǒmen měi yí gè xuéshēng.,The teacher cares very much about every one of our students.,to care about,statement,老师 非常 关心 我们 每个 学生,out-of-level tokens: 每个
+关心,guānxīn,HSK 3,14,父母总是关心我们的生活和学习。,Fùmǔ zǒngshì guānxīn wǒmen de shēnghuó hé xuéxí.,Parents always care about our life and studies.,to care about,statement,父母 总是 关心 我们 的 生活 和 学习,out-of-level tokens: 父母
+关心,guānxīn,HSK 3,15,他是一个特别关心别人的人。,Tā shì yí gè tèbié guānxīn biérén de rén.,He is a person who especially cares about others.,to care about,statement,他 是 一个 特别 关心 别人 的 人,out-of-level tokens: 一个

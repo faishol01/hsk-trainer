@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+坏,huài,HSK 2,1,吃了坏的水果会生病的。,Chī le huài de shuǐguǒ huì shēngbìng de.,Eating bad fruit will cause you to get sick.,bad (spoiled),statement,吃 了 坏 的 水果 会 生病 的,
+坏,huài,HSK 2,2,外面天气那么坏，不要出去了。,"Wàimiàn tiānqì nàme huài, bù yào chūqu le.",The weather outside is so bad; don't go out.,bad,suggestion,外面 天气 那么 坏 不要 出去 了,
+坏,huài,HSK 2,3,那个门坏了，请从这边走。,"Nà gè mén huài le, qǐng cóng zhèbiān zǒu.",That door is broken; please walk from this side.,bad (broken),statement,那个 门 坏 了 请 从 这边 走,
+坏,huài,HSK 2,4,今天天气这么坏，别跑步了。,"Jīntiān tiānqì zhème huài, bié pǎobù le.",Today's weather is so bad; don't go running.,bad,suggestion,今天 天气 这么 坏 别 跑步 了,
+坏,huài,HSK 2,5,今天外面的天气非常坏。,jīntiān wàimiàn de tiānqì fēicháng huài.,The weather outside today is extremely bad.,bad,statement,今天 外面 的 天气 非常 坏,
+坏,huài,HSK 2,6,教室的门坏了，怎么进去？,"jiàoshì de mén huài le, zěnme jìn qù?","The classroom door is broken, how do we go inside?",bad (broken),question,教室 的 门 坏 了 怎么 进 去,
+坏,huài,HSK 2,7,这么坏的天气别去跑步了。,zhème huài de tiānqì bié qù pǎobù le.,"With such bad weather, don't go running.",bad,suggestion,这么 坏 的 天气 别 去 跑步 了,
+坏,huài,HSK 2,8,今天天气这样坏，不要出门。,"jīntiān tiānqì zhèyàng huài, bú yào chūmén.","The weather is bad like this today, do not go out.",bad,suggestion,今天 天气 这样 坏 不要 出门,
+坏,huài,HSK 2,9,椅子坏了就不要坐上面了。,yǐzi huài le jiù bú yào zuò shàngmiàn le.,"Since the chair is broken, don't sit on it.",bad (broken),suggestion,椅子 坏 了 就 不要 坐 上面 了,
+坏,huài,HSK 2,10,今天外面的天气这么坏，别去跑步了。,"Jīntiān wàimiàn de tiānqì zhème huài, bié qù pǎobù le.","Today's weather outside is so bad, don't go running.",bad,suggestion,今天 外面 的 天气 这么 坏 别 去 跑步 了,
+坏,huài,HSK 2,11,椅子坏了就不要坐在上面了。,Yǐzi huài le jiù bùyào zuò zài shàngmiàn le.,"The chair is broken, so don't sit on it.",bad (broken),suggestion,椅子 坏 了 就 不要 坐 在 上面 了,
+坏,huài,HSK 2,12,我的电脑坏了，不能上网了。,"Wǒ de diànnǎo huài le, bù néng shàngwǎng le.",My computer is broken and cannot go online anymore.,bad (broken),statement,我 的 电脑 坏 了 不能 上网 了,out-of-level tokens: 不能
+坏,huài,HSK 2,13,今天的天气真坏，一直下雨。,"Jīntiān de tiānqì zhēn huài, yīzhí xià yǔ.",Today's weather is really bad; it keeps raining.,bad,statement,今天 的 天气 真 坏 一直 下雨,out-of-level tokens: 一直
+坏,huài,HSK 2,14,这辆车太旧了，已经坏了。,"Zhè liàng chē tài jiù le, yǐjīng huài le.",This car is too old and is already broken.,bad (broken),statement,这 辆 车 太 旧 了 已经 坏 了,"out-of-level tokens: 辆, 旧"
+坏,huài,HSK 2,15,手机坏了以后怎么打电话？,Shǒujī huài le yǐhòu zěnme dǎ diànhuà?,How to make phone calls after the cell phone is broken?,bad (broken),question,手机 坏 了 以后 怎么 打 电话,out-of-level tokens: 以后

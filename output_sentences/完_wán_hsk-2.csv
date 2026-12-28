@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+完,wán,HSK 2,1,我今天的工作做完了。,Wǒ jīntiān de gōngzuò zuò wán le.,I have finished today's work.,to finish,statement,我 今天 的 工作 做 完 了,
+完,wán,HSK 2,2,这本书你看了吗？,Zhè běn shū nǐ kàn wán le ma?,Have you finished reading this book?,to finish,question,这 本 书 你 看 完 了 吗,
+完,wán,HSK 2,3,大家快吃，饭快要完了。,"Dàjiā kuài chī, fàn kuài yào wán le.","Everyone eat quickly, the food is almost finished.",to complete,suggestion,大家 快 吃 饭 快要 完 了,
+完,wán,HSK 2,4,弟弟的午饭吃完了。,Dìdi de wǔfàn chī wán le.,Younger brother has finished his lunch.,to finish,statement,弟弟 的 午饭 吃 完 了,
+完,wán,HSK 2,5,老师，考试做完了吗？,"Lǎoshī, kǎoshì zuò wán le ma?","Teacher, is the exam finished?",to finish,question,老师 考试 做 完 了 吗,
+完,wán,HSK 2,6,妈妈买的苹果吃完了。,Māma mǎi de píngguǒ chī wán le.,The apples mom bought are all eaten.,to complete,statement,妈妈 买 的 苹果 吃 完 了,
+完,wán,HSK 2,7,你们的汉语书学完了吗？,Nǐmen de hànyǔ shū xué wán le ma?,Have you finished studying your Chinese textbook?,to finish,question,你们 的 汉语 书 学 完 了 吗,
+完,wán,HSK 2,8,今天的事情已经做完了。,Jīntiān de shìqing yǐjīng zuò wán le.,Today's matters have already been completed.,to complete,statement,今天 的 事情 已经 做 完 了,
+完,wán,HSK 2,9,买完东西我们就回去。,Mǎi wán dōngxi wǒmen jiù huí qù.,"After finishing shopping, we will go back.",to finish,complex,买 完 东西 我们 就 回 去,
+完,wán,HSK 2,10,这本书你看完了吗？,Zhè běn shū nǐ kàn wán le ma?,Have you finished reading this book?,to finish,question,这 本 书 你 看 完 了 吗,
+完,wán,HSK 2,11,我们学完第四课了。,Wǒmen xué wán dì-sì kè le.,We have finished studying Lesson Four.,to finish,statement,我们 学 完 第 四 课 了,
+完,wán,HSK 2,12,我的作业还没写完呢。,Wǒ de zuòyè hái méi xiě wán ne.,My homework is not finished yet.,to finish,negation,我 的 作业 还 没 写 完 呢,out-of-level tokens: 作业
+完,wán,HSK 2,13,这瓶水我已经喝完了。,Zhè píng shuǐ wǒ yǐjīng hē wán le.,I have already finished drinking this bottle of water.,to finish,statement,这 瓶 水 我 已经 hē 完 了,"out-of-level tokens: 瓶, hē"
+完,wán,HSK 2,14,电影还没放完，别走。,"Diànyǐng hái méi fàng wán, bié zǒu.","The movie hasn't finished showing yet, don't leave.",to finish,negation,电影 还 没 放 完 别 走,out-of-level tokens: 放
+完,wán,HSK 2,15,这首歌我已经听完了。,Zhè shǒu gē wǒ yǐjīng tīng wán le.,I have already finished listening to this song.,to finish,statement,这 首 歌 我 已经 听 完 了,out-of-level tokens: 首

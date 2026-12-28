@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+些,xiē,HSK 1,1,我买了一些苹果和水。,Wǒ mǎi le yì xiē píngguǒ hé shuǐ.,I bought some apples and water.,some,statement,我 买 了 一些 苹果 和 水,
+些,xiē,HSK 1,2,妈妈在商店买了一些菜。,Māma zài shāngdiàn mǎi le yì xiē cài.,Mom bought some vegetables at the store.,some,statement,妈妈 在 商店 买 了 一些 菜,
+些,xiē,HSK 1,3,桌子上有一些什么东西？,Zhuōzi shang yǒu yì xiē shénme dōngxi?,What kinds of things are on the desk?,some,question,桌子 上 有 一些 什么 东西,
+些,xiē,HSK 1,4,请给我买一些面包。,Qǐng gěi wǒ mǎi yì xiē miànbāo.,Please buy me some bread.,some,suggestion,请 给 我 买 一些 面包,
+些,xiē,HSK 1,5,那些学生都很喜欢中文。,Nà xiē xuésheng dōu hěn xǐhuān zhōngwén.,Those students all like Chinese very much.,a few,statement,那 些 学生 都 很 喜欢 中文,
+些,xiē,HSK 1,6,这些衣服都非常漂亮。,Zhè xiē yīfu dōu fēicháng piàoliang.,These clothes are all extremely pretty.,a few,statement,这 些 衣服 都 非常 漂亮,
+些,xiē,HSK 1,7,你会写这些汉字吗？,Nǐ huì xiě zhè xiē hànzì ma?,Can you write these Chinese characters?,a few,question,你 会 写 这 些 汉字 吗,
+些,xiē,HSK 1,8,我想吃一些热米饭。,Wǒ xiǎng chī yì xiē rè mǐfàn.,I want to eat a little hot rice.,a little,statement,我 想 吃 一些 热 米饭,
+些,xiē,HSK 1,9,这儿有些人我不认识。,Zhèr yǒu xiē rén wǒ bú rènshi.,There are some people here that I do not know.,some,statement,这儿 有 些 人 我 不 认识,
+些,xiē,HSK 1,10,你有这些书的手机号吗？,Nǐ yǒu zhè xiē shū de shǒujī hào ma?,Do you have the phone number for these books?,a few,question,你 有 这 些 书 的 手机 号 吗,
+些,xiē,HSK 1,11,休息一些时候再开车吧。,Xiūxi yì xiē shíhou zài kāichē ba.,Rest for a little while and then drive.,a little,suggestion,休息 一些 时候 再 开车 吧,
+些,xiē,HSK 1,12,下午我想喝一些冷牛奶。,Xiàwǔ wǒ xiǎng hē yì xiē lěng niúnǎi.,I want to drink a little cold milk this afternoon.,a little,statement,下午 我 想 喝 一些 冷 牛奶,
+些,xiē,HSK 1,13,店里有那些新衣服吗？,Diàn li yǒu nà xiē xīn yī fu ma?,Are there those few new clothes in the shop?,a few,question,店 里 有 那些 新 衣服 吗,
+些,xiē,HSK 1,14,我想吃一点儿米饭。,Wǒ xiǎng chī yī diǎnr mǐ fàn.,I want to eat a little rice.,a little,statement,我 想 吃 一点儿 米饭,
+些,xiē,HSK 1,15,老师说了一点儿，大家听懂了一些。,"Lǎoshī shuō le yìdiǎnr, dàjiā tīng dǒng le yì xiē.","The teacher said a bit, and everyone understood some of it.",some,complex,老师 说 了 一点儿 大家 听 懂 了 一些,out-of-level tokens: 懂

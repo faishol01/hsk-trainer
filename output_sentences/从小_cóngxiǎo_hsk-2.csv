@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+从小,cóngxiǎo,HSK 2,1,妹妹从小就很爱吃苹果。,Mèimei cóngxiǎo jiù hěn ài chī píngguǒ.,Younger sister has loved eating apples since she was young.,since childhood; from a young age,statement,妹妹 从小 就 很 爱 吃 苹果,
+从小,cóngxiǎo,HSK 2,2,哥哥从小喜欢打篮球。,Gēge cóngxiǎo xǐhuān dǎ lánqiú.,Older brother has liked playing basketball since childhood.,since childhood; from a young age,statement,哥哥 从小 喜欢 打 篮球,
+从小,cóngxiǎo,HSK 2,3,你从小就学汉语吗？,Nǐ cóngxiǎo jiù xué Hànyǔ ma?,Did you learn Chinese since you were a child?,since childhood; from a young age,question,你 从小 就 学 汉语 吗,
+从小,cóngxiǎo,HSK 2,4,小明从小身体非常好。,Xiǎomíng cóngxiǎo shēntǐ fēicháng hǎo.,Xiaoming's physical health has been very good since childhood.,since childhood; from a young age,statement,小明 从小 身体 非常 好,
+从小,cóngxiǎo,HSK 2,5,她从小跟着妈妈学做菜。,Tā cóngxiǎo gēn zhe māma xué zuò cài.,She has followed her mom to learn cooking since she was little.,since childhood; from a young age,statement,她 从小 跟 着 妈妈 学 做 菜,
+从小,cóngxiǎo,HSK 2,6,我从小就认识这位医生。,Wǒ cóngxiǎo jiù rènshi zhè wèi yīshēng.,I have known this doctor since I was a child.,since childhood; from a young age,statement,我 从小 就 认识 这 位 医生,
+从小,cóngxiǎo,HSK 2,7,你从小也爱喝茶吗？,Nǐ cóngxiǎo yě ài hē chá ma?,Did you also love drinking tea since childhood?,since childhood; from a young age,question,你 从小 也 爱 喝 茶 吗,
+从小,cóngxiǎo,HSK 2,8,哥哥从小喜欢看书。,Gēge cóngxiǎo xǐhuan kànshū.,Older brother has liked reading books since childhood.,since childhood; from a young age,statement,哥哥 从小 喜欢 读书,
+从小,cóngxiǎo,HSK 2,9,朋友从小学习画画。,Péngyou cóngxiǎo xuéxí huàhuà.,The friend has studied painting since childhood.,since childhood; from a young age,statement,朋友 从小 学习 画,
+从小,cóngxiǎo,HSK 2,10,哥哥从小喜欢踢足球。,Gēge cóngxiǎo xǐhuan tī zúqiú.,Older brother has liked playing football since childhood.,since childhood; from a young age,statement,哥哥 从小 喜欢 踢 足球,
+从小,cóngxiǎo,HSK 2,11,你从小也学汉语吗？,Nǐ cóngxiǎo yě xué hànyǔ ma?,Did you also learn Chinese from a young age?,since childhood; from a young age,question,你 从小 也 学 汉语 吗,
+从小,cóngxiǎo,HSK 2,12,他从小就喜欢唱歌。,Tā cóngxiǎo jiù xǐhuān chànggē.,He has liked singing since he was a child.,since childhood; from a young age,statement,他 从小 就 喜欢 唱歌,out-of-level tokens: 唱歌
+从小,cóngxiǎo,HSK 2,13,我从小在北京长大。,Wǒ cóngxiǎo zài Běijīng zhǎng dà.,I grew up in Beijing since I was little.,since childhood; from a young age,statement,我 从小 就 在 北京 长 大,out-of-level tokens: 北京
+从小,cóngxiǎo,HSK 2,14,动物园里的熊猫从小吃竹子。,Dòngwùyuán lǐ de xióngmāo cóngxiǎo chī zhúzi.,The pandas in the zoo eat bamboo from a young age.,since childhood; from a young age,statement,动物园 里 的 熊猫 从小 吃 竹子,"out-of-level tokens: 动物园, 熊猫, 竹子"
+从小,cóngxiǎo,HSK 2,15,他从小就很聪明懂事。,Tā cóngxiǎo jiù hěn cōngmíng dǒngshì.,He has been very smart and sensible since childhood.,since childhood; from a young age,statement,他 从小 就 很 聪明 懂事,"out-of-level tokens: 聪明, 懂事"

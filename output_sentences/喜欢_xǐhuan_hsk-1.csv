@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+喜欢,xǐhuan,HSK 1,1,我非常喜欢吃苹果。,Wǒ fēicháng xǐhuan chī píngguǒ.,I like eating apples very much.,to like,statement,我 非常 喜欢 吃 苹果,
+喜欢,xǐhuan,HSK 1,2,妹妹不喜欢看电影。,Mèimei bù xǐhuan kàn diànyǐng.,Younger sister does not like watching movies.,to be fond of,negation,妹妹 不 喜欢 看 电影,
+喜欢,xǐhuan,HSK 1,3,你喜欢哪一件衣服？,Nǐ xǐhuan nǎ yí jiàn yīfu?,Which piece of clothing do you like?,to like,question,你 喜欢 哪 一 件 衣服,
+喜欢,xǐhuan,HSK 1,4,大家都很喜欢汉语老师。,Dàjiā dōu hěn xǐhuan hànyǔ lǎoshī.,Everyone likes the Chinese teacher very much.,to like,statement,大家 都 很 喜欢 汉语 老师,
+喜欢,xǐhuan,HSK 1,5,我喜欢在房间里看书。,Wǒ xǐhuan zài fángjiān lǐ kàn shū.,I like reading books in the room.,to like,statement,我 喜欢 在 房间 里 看 书,
+喜欢,xǐhuan,HSK 1,6,爸爸喜欢喝热茶。,Bàba xǐhuan hē rè chá.,Dad likes drinking hot tea.,to like,statement,爸爸 喜欢 喝 热 茶,
+喜欢,xǐhuan,HSK 1,7,学生们喜欢看中国电影。,Xuéshengmen xǐhuan kàn Zhōngguó diànyǐng.,The students like watching Chinese movies.,to like,statement,学生 们 喜欢 看 中国 电影,
+喜欢,xǐhuan,HSK 1,8,大家都很喜欢这个电影院。,Dàjiā dōu hěn xǐhuan zhège diànyǐngyuàn.,Everyone really likes this movie theater.,to like,statement,大家 都 很 喜欢 这个 电影院,
+喜欢,xǐhuan,HSK 1,9,老师非常喜欢这个学生。,Lǎoshī fēicháng xǐhuan zhè ge xuésheng.,The teacher is very fond of this student.,to be fond of,statement,老师 非常 喜欢 这个 学生,
+喜欢,xǐhuan,HSK 1,10,小朋友们都喜欢唱歌。,Xiǎopéngyoumen dōu xǐhuan chàng gē.,The little kids all like to sing songs.,to like,statement,小朋友 们 都 喜欢 唱 歌,
+喜欢,xǐhuan,HSK 1,11,我爸爸不喜欢吃面包。,Wǒ bàba bù xǐhuan chī miànbāo.,My dad does not like eating bread.,to like,negation,我 爸爸 不 喜欢 吃 面包,
+喜欢,xǐhuan,HSK 1,12,你喜欢喝茶还是喝水？,Nǐ xǐhuan hē chá háishì hē shuǐ?,Do you like drinking tea or drinking water?,to like,question,你 喜欢 喝 茶 还是 喝 水,out-of-level tokens: 还是
+喜欢,xǐhuan,HSK 1,13,这只小猫真让人喜欢。,Zhè zhī xiǎo māo zhēn ràng rén xǐhuan.,This little cat is really endearing.,to be fond of,statement,这 只 小 猫 真 让 人 喜欢,out-of-level tokens: 让
+喜欢,xǐhuan,HSK 1,14,老师喜欢听中国音乐。,Lǎoshī xǐhuan tīng Zhōngguó yīnyuè.,The teacher likes listening to Chinese music.,to like,statement,老师 喜欢 听 中国 音乐,out-of-level tokens: 音乐
+喜欢,xǐhuan,HSK 1,15,小狗是我们的好朋友，我喜欢它。,"Xiǎogǒu shì wǒmen de hǎo péngyou, wǒ xǐhuan tā.",The puppy is our good friend; I am fond of it.,to be fond of,statement,小狗 是 我们 的 好 朋友 我 喜欢 它,out-of-level tokens: 小狗

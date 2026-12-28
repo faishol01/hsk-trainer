@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+星期,xīngqī,HSK 1,1,今天星期几？,Jīntiān xīngqī jǐ?,What day of the week is today?,day of the week,question,今天 星期 几,
+星期,xīngqī,HSK 1,2,明天是星期一。,Míngtiān shì xīngqīyī.,Tomorrow is Monday.,week,statement,明天 是 星期一,
+星期,xīngqī,HSK 1,3,我在学校学习两个星期。,Wǒ zài xuéxiào xuéxí liǎng gè xīngqī.,I study at the school for two weeks.,week,statement,我 在 学校 学习 两 个 星期,
+星期,xīngqī,HSK 1,4,这一个星期我很忙。,Zhè yí gè xīngqī wǒ hěn máng.,I am very busy this week.,week,statement,这 一 个 星期 我 很 忙,
+星期,xīngqī,HSK 1,5,妈妈星期五去超市买东西。,Māma xīngqīwǔ qù chāoshì mǎi dōngxi.,Mom goes to the supermarket to buy things on Friday.,day of the week,statement,妈妈 星期五 去 超市 买 东西,
+星期,xīngqī,HSK 1,6,下个星期我去中国。,Xià gè xīngqī wǒ qù Zhōngguó.,I am going to China next week.,week,statement,下 个 星期 我 去 中国,
+星期,xīngqī,HSK 1,7,上个星期天气很冷。,Shàng gè xīngqī tiānqì hěn lěng.,The weather was very cold last week.,week,statement,上 个 星期 天气 很 冷,
+星期,xīngqī,HSK 1,8,女儿星期二不上学。,Nǚ'ér xīngqī'èr bú shàngxué.,Daughter does not go to school on Tuesday.,day of the week,statement,女儿 星期二 不 上学,
+星期,xīngqī,HSK 1,9,你喜欢星期几？,Nǐ xǐhuan xīngqī jǐ?,Which day of the week do you like?,day of the week,question,你 喜欢 星期 几,
+星期,xīngqī,HSK 1,10,他在家休息三个星期。,Tā zài jiā xiūxi sān gè xīngqī.,He rests at home for three weeks.,week,statement,他 在 家 休息 三 个 星期,
+星期,xīngqī,HSK 1,11,今天是我学习汉语的第二星期。,Jīntiān shì wǒ xuéxí Hànyǔ de dì èr xīngqī.,Today is my second week of learning Chinese.,week,statement,今天 是 我 学习 汉语 的 第二 星期,
+星期,xīngqī,HSK 1,12,你们星期六上学吗？,Nǐmen xīngqīliù shàngxué ma?,Do you go to school on Saturday?,day of the week,question,你们 星期六 上学 吗,
+星期,xīngqī,HSK 1,13,这个星期天气非常热。,Zhè ge xīngqī tiānqì fēicháng rè.,The weather is extremely hot this week.,week,statement,这个 星期 天气 非常 热,
+星期,xīngqī,HSK 1,14,妈妈星期三去买苹果。,Māma xīngqīsān qù mǎi píngguǒ.,Mom is going to buy apples on Wednesday.,day of the week,statement,妈妈 星期三 去 买 苹果,
+星期,xīngqī,HSK 1,15,一个星期有七天。,Yí gè xīngqī yǒu qī tiān.,A week has seven days.,week,statement,一个 星期 有 七 天,out-of-level tokens: 一个

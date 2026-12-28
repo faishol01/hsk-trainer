@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+去,qù,HSK 1,1,我想去中国学汉语。,Wǒ xiǎng qù zhōngguó xué hànyǔ.,I want to go to China to study Chinese.,to go,statement,我 想 去 中国 学 汉语,
+去,qù,HSK 1,2,下午我去商店买书。,Xiàwǔ wǒ qù shāngdiàn mǎi shū.,This afternoon I am going to the store to buy books.,to go,statement,下午 我 去 商店 买 书,
+去,qù,HSK 1,3,姐姐今天不去学校。,Jiějiě jīntiān bú qù xuéxiào.,Older sister is not going to school today.,to go,negation,姐姐 今天 不 去 学校,
+去,qù,HSK 1,4,爸爸开车去公司上班。,Bàba kāichē qù gōngsī shàngbān.,Dad drives to the company to work.,to go,statement,爸爸 开车 去 公司 上班,
+去,qù,HSK 1,5,你什么时候去超市？,Nǐ shénme shíhòu qù chāoshì?,When are you going to the supermarket?,to go,question,你 什么 时候 去 超市,
+去,qù,HSK 1,6,妈妈去饭店买面条儿。,Māmā qù fàndiàn mǎi miàntiáor.,Mom is going to the restaurant to buy noodles.,to go,statement,妈妈 去 饭店 买 面条儿,
+去,qù,HSK 1,7,弟弟去书店看书。,Dìdi qù shūdiàn kàn shū.,Younger brother goes to the bookstore to read books.,to go,statement,弟弟 去 书店 看 书,
+去,qù,HSK 1,8,今天下午我去买菜。,Jīntiān xiàwǔ wǒ qù mǎi cài.,This afternoon I am going to buy groceries.,to go,statement,今天 下午 我 去 买 菜,
+去,qù,HSK 1,9,明天你和小红去哪儿？,Míngtiān nǐ hé xiǎohóng qù nǎr?,Where are you and Xiaohong going tomorrow?,to go,question,明天 你 和 小红 去 哪儿,
+去,qù,HSK 1,10,下午我们要去医院看病。,Xiàwǔ wǒmen yào qù yīyuàn kànbìng.,This afternoon we are going to the hospital to see a doctor.,to go,statement,下午 我们 要 去 医院 看病,
+去,qù,HSK 1,11,哥哥明天去大学上课。,Gēge míngtiān qù dàxué shàngkè.,Older brother is going to the university to attend class tomorrow.,to go,statement,哥哥 明天 去 大学 上课,
+去,qù,HSK 1,12,你今天晚上去谁家玩？,Nǐ jīntiān wǎnshang qù shéi jiā wán?,Whose house are you going to play at tonight?,to go,question,你 今天 晚上 去 谁 家 玩,
+去,qù,HSK 1,13,弟弟不想去商店买衣服。,Dìdi bù xiǎng qù shāngdiàn mǎi yīfu.,Younger brother does not want to go to the store to buy clothes.,to go,negation,弟弟 不 想 去 商店 买 衣服,
+去,qù,HSK 1,14,今天下午我去买苹果。,Jīntiān xiàwǔ wǒ qù mǎi píngguǒ.,This afternoon I am going to buy apples.,to go,statement,今天 下午 我 去 买 苹果,
+去,qù,HSK 1,15,明天你跟他去医院吗？,Míngtiān nǐ gēn tā qù yīyuàn ma?,Are you going to the hospital with him tomorrow?,to go,question,明天 你 跟 ta 去 医院 吗,"out-of-level tokens: 跟, ta"

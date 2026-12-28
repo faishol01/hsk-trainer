@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+礼物,lǐwù,HSK 3,1,这是我送给你的生日礼物。,Zhè shì wǒ sòng gěi nǐ de shēngrì lǐwù.,This is a birthday gift I am giving you.,gift; present,statement,这 是 我 送 给 你 的 生日 礼物,
+礼物,lǐwù,HSK 3,2,谢谢你送我的漂亮礼物。,Xièxiè nǐ sòng wǒ de piàoliang lǐwù.,Thank you for the beautiful gift you gave me.,gift; present,statement,谢谢 你 送 我 的 漂亮 礼物,
+礼物,lǐwù,HSK 3,3,你喜欢什么生日礼物？,Nǐ xǐhuān shénme shēngrì lǐwù?,What kind of birthday gift do you like?,gift; present,question,你 喜欢 什么 生日 礼物,
+礼物,lǐwù,HSK 3,4,朋友收到了我买的礼物。,Péngyǒu shōudào le wǒ mǎi de lǐwù.,My friend received the gift I bought.,gift; present,statement,朋友 收到 了 我 买 的 礼物,
+礼物,lǐwù,HSK 3,5,这个礼物太贵了，我不要。,"Zhège lǐwù tài guì le, wǒ bú yào.","This gift is too expensive, I don't want it.",gift; present,negation,这个 礼物 太 贵 了 我 不 要,
+礼物,lǐwù,HSK 3,6,老师很高兴收到同学的礼物。,Lǎoshī hěn gāoxìng shōudào tóngxué de lǐwù.,The teacher is very happy to receive gifts from the students.,gift; present,statement,老师 很 高兴 收到 同学 的 礼物,
+礼物,lǐwù,HSK 3,7,你准备好给他的礼物了吗？,Nǐ zhǔnbèi hǎo gěi tā de lǐwù le ma?,Have you prepared the gift for him?,gift; present,question,你 准备 好 给 他 的 礼物 了 吗,
+礼物,lǐwù,HSK 3,8,中国人过节喜欢带小礼物。,Zhōngguó rén guòjié xǐhuān dài xiǎo lǐwù.,Chinese people like to bring small gifts when celebrating festivals.,gift; present,statement,中国 人 过节 喜欢 带 小 礼物,
+礼物,lǐwù,HSK 3,9,她把礼物打开看了看。,Tā bǎ lǐwù dǎkāi kàn le kàn.,She opened the gift and took a look.,gift; present,statement,她 把 礼物 打开 看 了 看,
+礼物,lǐwù,HSK 3,10,买什么礼物比较合适？,Mǎi shénme lǐwù bǐjiào héshì?,What kind of gift is relatively appropriate to buy?,gift; present,question,买 什么 礼物 比较 合适,
+礼物,lǐwù,HSK 3,11,你收到谁的生日礼物了？,Nǐ shōudào shuí de shēngrì lǐwù le?,Whose birthday gift did you receive?,gift; present,question,你 收到 谁 的 生日 礼物 了,
+礼物,lǐwù,HSK 3,12,桌子上的礼物是谁送的？,Zhuōzi shàng de lǐwù shì shuí sòng de?,Whose gift is on the table?,gift; present,question,桌子 上 的 礼物 是 谁 送 的,
+礼物,lǐwù,HSK 3,13,爸爸买的礼物真好看。,Bàba mǎi de lǐwù zhēn hǎokàn.,The gift Dad bought is really nice-looking.,gift; present,statement,爸爸 买 的 礼物 真 好看,
+礼物,lǐwù,HSK 3,14,我想买一个礼物送给妈妈。,Wǒ xiǎng mǎi yí gè lǐwù sòng gěi māma.,I want to buy a gift to give to Mom.,gift; present,statement,我 想 买 一个 礼物 送 给 妈妈,out-of-level tokens: 一个
+礼物,lǐwù,HSK 3,15,桌子上面放着很多礼物。,Zhuōzi shàngmiàn fàngzhe hěnduō lǐwù.,There are many gifts placed on the table.,gift; present,statement,桌子 上面 放着 很多 礼物,"out-of-level tokens: 放着, 很多"

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+做饭,zuò fàn,HSK 1,1,爸爸今天晚上下班回家做饭。,Bàba jīntiān wǎnshang xiàbān huí jiā zuò fàn.,Dad is coming home from work tonight to cook.,to cook,statement,爸爸 今天 晚上 下班 回 家 做 饭 。,
+做饭,zuò fàn,HSK 1,2,我会做饭，也会买菜。,"Wǒ huì zuò fàn, yě huì mǎi cài.","I can cook, and I can also buy groceries.",to cook,statement,我 会 做 饭 ， 也 会 买 菜 。,
+做饭,zuò fàn,HSK 1,3,今天中午我来做饭给你们吃。,Jīntiān zhōngwǔ wǒ lái zuò fàn gěi nǐmen chī.,I will cook lunch for you all to eat today.,to cook,statement,今天 中午 我 来 做 饭 给 你们 吃 。,
+做饭,zuò fàn,HSK 1,4,你会不会做中国饭？,Nǐ huì bu huì zuò zhōngguó fàn?,Can you cook Chinese food?,to cook,question,你 会 不 会 做 中国 饭,
+做饭,zuò fàn,HSK 1,5,爸爸做饭非常好吃。,Bàba zuò fàn fēicháng hǎochī.,Dad cooks extremely delicious food.,to cook,statement,爸爸 做饭 非常 好吃,
+做饭,zuò fàn,HSK 1,6,今天晚上是谁做饭？,Jīntiān wǎnshang shì shéi zuò fàn?,Who is cooking tonight?,to cook,question,今天 晚上 是 谁 做饭,
+做饭,zuò fàn,HSK 1,7,我喜欢看妈妈做饭。,Wǒ xǐhuan kàn māmā zuò fàn.,I like watching Mom cook.,to cook,statement,我 喜欢 看 妈妈 做饭,
+做饭,zuò fàn,HSK 1,8,你会做面条儿吗？,Nǐ huì zuò miàntiáor ma?,Can you cook noodles?,to cook,question,你 会 做 面条儿 吗,
+做饭,zuò fàn,HSK 1,9,我喜欢在家做饭吃。,Wǒ xǐhuan zài jiā zuò fàn chī.,I like to cook and eat at home.,to cook,statement,我 喜欢 在 家 做 饭 吃,
+做饭,zuò fàn,HSK 1,10,你会不会做饭？,Nǐ huì bu huì zuò fàn?,Can you cook or not?,to cook,question,你 会 不 会 做 饭,
+做饭,zuò fàn,HSK 1,11,今天晚上我来做饭。,Jīntiān wǎnshang wǒ lái zuò fàn.,I will do the cooking tonight.,to cook,statement,今天 晚上 我 来 做 饭,
+做饭,zuò fàn,HSK 1,12,爸爸做饭很好吃。,Bàba zuò fàn hěn hǎochī.,Dad cooks very deliciously.,to cook,statement,爸爸 做 饭 很 好吃,
+做饭,zuò fàn,HSK 1,13,姐姐下班回家做饭。,Jiějie xiàbān huí jiā zuò fàn.,Older sister comes home from work to cook.,to cook,statement,姐姐 下班 回 家 做 饭,
+做饭,zuò fàn,HSK 1,14,妈妈在厨房里做饭，真香啊。,"Māma zài chúfáng lǐ zuò fàn, zhēn xiāng a.","Mom is cooking in the kitchen, it smells so good.",to cook,statement,妈妈 在 厨房 里 做 饭 ， 真 香 啊 。,"out-of-level tokens: 厨房, 香, 啊"
+做饭,zuò fàn,HSK 1,15,你喜欢自己在家做饭吗？,Nǐ xǐhuān zìjǐ zài jiā zuò fàn ma?,Do you like to cook by yourself at home?,to cook,question,你 喜欢 自己 在 家 做 饭 吗 ？,out-of-level tokens: 自己

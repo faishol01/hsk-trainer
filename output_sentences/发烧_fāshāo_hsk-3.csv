@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+发烧,fāshāo,HSK 3,1,如果发烧了就必须去医院。,Rúguǒ fāshāo le jiù bìxū qù yīyuàn.,"If you have a fever, you must go to the hospital.",to have a fever,complex,如果 发烧 了 就 必须 去 医院,
+发烧,fāshāo,HSK 3,2,孩子发烧时吃不下东西。,Háizi fāshāo shí chī bù xià dōngxi.,The child cannot eat anything when having a fever.,to have a fever,statement,孩子 发烧 时 吃 不 下 东西,
+发烧,fāshāo,HSK 3,3,发烧的时候多喝水比较好。,Fāshāo de shíhou duō hē shuǐ bǐjiào hǎo.,It's better to drink more water when you have a fever.,to have a fever,suggestion,发烧 的 时候 多 喝 水 比较 好,
+发烧,fāshāo,HSK 3,4,妹妹生病发烧，妈妈很担心。,"Mèimei shēngbìng fāshāo, māma hěn dānxīn.","Younger sister is sick with a fever, Mom is very worried.",to have a fever,statement,妹妹 生病 发烧 妈妈 很 担心,
+发烧,fāshāo,HSK 3,5,医生说我只是感冒发烧。,Yīshēng shuō wǒ zhǐ shì gǎnmào fāshāo.,The doctor said I just have a cold and fever.,to have a fever,statement,医生 说 我 只 是 感冒 发烧,
+发烧,fāshāo,HSK 3,6,身体发烧时不要去跑步。,Shēntǐ fāshāo shí bù yào qù pǎobù.,Don't go running when your body has a fever.,to have a fever,suggestion,身体 发烧 时 不 要 去 跑步,
+发烧,fāshāo,HSK 3,7,为什么一到冬天就容易发烧？,Wèishénme yī dào dōngtiān jiù róngyì fāshāo?,Why is it easy to get a fever as soon as winter comes?,to have a fever,question,为什么 一 到 冬天 就 容易 发烧,
+发烧,fāshāo,HSK 3,8,你今天发烧了吗？,Nǐ jīntiān fāshāole ma?,Did you have a fever today?,to have a fever,question,你 今天 发烧 了 吗,
+发烧,fāshāo,HSK 3,9,吃药以后就不发烧了。,Chī yào yǐhòu jiù bù fāshāo le.,"After taking medicine, the fever stopped.",to have a fever,statement,吃 药 以后 就 不 发烧 了,
+发烧,fāshāo,HSK 3,10,感冒发烧时要听医生的。,Gǎnmào fāshāo shí yào tīng yīshēng de.,"When you have a cold and fever, you must listen to the doctor.",to have a fever,suggestion,感冒 发烧 时 要 听 医生 的,
+发烧,fāshāo,HSK 3,11,你发烧的时候吃药了吗？,Nǐ fāshāo de shíhou chī yào le ma?,Did you take medicine when you had a fever?,to have a fever,question,你 发烧 的 时候 吃 药 了 吗,
+发烧,fāshāo,HSK 3,12,如果一直发烧就要看医生。,Rúguǒ yìzhí fāshāo jiù yào kàn yīshēng.,"If the fever continues, you must see a doctor.",to have a fever,complex,如果 一直 发烧 就 要 看 医生,
+发烧,fāshāo,HSK 3,13,我昨天有点发烧，今天好多了。,"Wǒ zuótiān yǒu diǎn fāshāo, jīntiān hǎo duō le.","I had a slight fever yesterday, and I feel much better today.",to have a fever,statement,我 昨天 有 点 发烧 今天 好 多 了,
+发烧,fāshāo,HSK 3,14,弟弟感冒了，今天有点发烧。,"Dìdi gǎnmào le, jīntiān yǒudiǎn fāshāo.",Younger brother caught a cold and has a slight fever today.,to have a fever,statement,弟弟 感冒 了 今天 有点 发烧,out-of-level tokens: 有点
+发烧,fāshāo,HSK 3,15,你发烧了吗？快去量体温。,Nǐ fāshāo le ma? Kuài qù liáng tǐwēn.,Do you have a fever? Go take your temperature quickly.,to have a fever,question,你 发烧 了 吗 快 去 量 体温,"out-of-level tokens: 量, 体温"

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+高中,gāozhōng,HSK 2,1,那个高中门口有很好吃的面包。,Nàge gāozhōng ménkǒu yǒu hěn hǎochī de miànbāo.,There is very delicious bread at the gate of that high school.,high school,statement,那个 高中 门口 有 很 好吃 的 面包,
+高中,gāozhōng,HSK 2,2,妹妹下个月就要去高中上课了。,Mèimei xià gè yuè jiù yào qù gāozhōng shàngkè le.,Younger sister is going to start high school classes next month.,high school,statement,妹妹 下 个 月 就 要 去 高中 上课 了,
+高中,gāozhōng,HSK 2,3,我的弟弟今年开始上高中了。,Wǒ de dìdi jīnnián kāishǐ shàng gāozhōng le.,My younger brother started attending high school this year.,high school,statement,我 的 弟弟 今年 开始 上 高中 了,
+高中,gāozhōng,HSK 2,4,那个高中离我们家非常近。,Nàge gāozhōng lí wǒmen jiā fēicháng jìn.,That high school is very close to our home.,high school,statement,那个 高中 离 我们 家 非常 近,
+高中,gāozhōng,HSK 2,5,她在高中时就喜欢学汉语。,Tā zài gāozhōng shí jiù xǐhuan xué hànyǔ.,She already liked learning Chinese when she was in high school.,high school,statement,她 在 高中 时 就 喜欢 学 汉语,
+高中,gāozhōng,HSK 2,6,姐姐的高中老师对大家都很好。,Jiějie de gāozhōng lǎoshī duì dàjiā dōu hěn hǎo.,Older sister's high school teacher is very nice to everyone.,high school,statement,姐姐 的 高中 老师 对 大家 都 很 好,
+高中,gāozhōng,HSK 2,7,你是什么时候在这个高中学习的？,Nǐ shì shénme shíhou zài zhège gāozhōng xuéxí de?,When did you study in this high school?,high school,question,你 是 什么 时候 在 这个 高中 学习 的,
+高中,gāozhōng,HSK 2,8,这家书店离我们高中不太远。,Zhè jiā shūdiàn lí wǒmen gāozhōng bú tài yuǎn.,This bookstore is not too far from our high school.,high school,statement,这 家 书店 离 我们 高中 不 太 远,
+高中,gāozhōng,HSK 2,9,这家饭馆的高中学生非常多。,Zhè jiā fànguǎn de gāozhōng xuésheng fēicháng duō.,There are many high school students in this restaurant.,high school,statement,这 家 饭馆 的 高中 学生 非常 多,
+高中,gāozhōng,HSK 2,10,我的弟弟明年就要上高中了。,Wǒ de dìdi míngnián jiù yào shàng gāozhōng le.,My younger brother is going to start high school next year.,high school,statement,我 的 弟弟 明年 就 要 上 高中 了,
+高中,gāozhōng,HSK 2,11,你还记得你的高中老师叫什么吗？,Nǐ hái jìde nǐ de gāozhōng lǎoshī jiào shénme ma?,Do you still remember what your high school teacher was called?,high school,question,你 还 记得 你 的 高中 老师 叫 什么 吗,
+高中,gāozhōng,HSK 2,12,哥哥今年读高中一年级。,Gēge jīnnián dú gāozhōng yì niánjí.,Older brother is in the first year of high school this year.,high school,statement,哥哥 今年 读 高中 一 年级,out-of-level tokens: 年级
+高中,gāozhōng,HSK 2,13,我的姐姐是一个高中数学老师。,Wǒ de jiějie shì yí gè gāozhōng shùxué lǎoshī.,My older sister is a high school math teacher.,high school,statement,我 的 姐姐 是 一 个 高中 数学 老师,out-of-level tokens: 数学
+高中,gāozhōng,HSK 2,14,那所高中离我们家非常近。,Nà suǒ gāozhōng lí wǒmen jiā fēicháng jìn.,That high school is very close to our home.,high school,statement,那 所 高中 离 我们 家 非常 近,out-of-level tokens: 所
+高中,gāozhōng,HSK 2,15,他在那所高中认识了很多朋友。,Tā zài nà suǒ gāozhōng rènshi le hěn duō péngyou.,He made a lot of friends at that high school.,high school,statement,他 在 那 所 高中 认识 了 很 多 朋友,out-of-level tokens: 所

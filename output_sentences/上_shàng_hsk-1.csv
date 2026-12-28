@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+上,shàng,HSK 1,1,书在桌子上。,Shū zài zhuōzi shàng.,The book is on the table.,upper; top,statement,书 在 桌子 上,
+上,shàng,HSK 1,2,今天早上我七点起床。,Jīntiān zǎoshang wǒ qī diǎn qǐchuáng.,This morning I got up at seven o'clock.,upper; top,statement,今天 早上 我 七 点 起床,
+上,shàng,HSK 1,3,下午我们要去上课。,Xiàwǔ wǒmen yào qù shàngkè.,In the afternoon we are going to attend class.,upper; top,statement,下午 我们 要 去 上课,
+上,shàng,HSK 1,4,你什么时候去上班？,Nǐ shénme shíhou qù shàngbān?,When do you go to work?,upper; top,question,你 什么 时候 去 上班,
+上,shàng,HSK 1,5,电视上有很好看的电影。,Diànshì shàng yǒu hěn hǎokàn de diànyǐng.,There is a very good movie on TV.,upper; top,statement,电视 上 有 很 好看 的 电影,
+上,shàng,HSK 1,6,明天上午我们不上课。,Míngtiān shàngwǔ wǒmen bú shàngkè.,Tomorrow morning we don't have class.,upper; top,negation,明天 上午 我们 不 上课,
+上,shàng,HSK 1,7,书和手机都在桌子上。,Shū hé shǒujī dōu zài zhuōzi shàng.,Both the book and the mobile phone are on the table.,upper; top,statement,书 和 手机 都 在 桌子 上,
+上,shàng,HSK 1,8,明天上午我们有中文课。,Míngtiān shàngwǔ wǒmen yǒu zhōngwén kè.,Tomorrow morning we have a Chinese class.,upper; top,statement,明天 上午 我们 有 中文 课,
+上,shàng,HSK 1,9,电视上有好看的电影吗？,Diànshì shàng yǒu hǎokàn de diànyǐng ma?,Are there any good-looking movies on TV?,upper; top,question,电视 上 有 好看 的 电影 吗,
+上,shàng,HSK 1,10,手机和书都在桌子上。,Shǒujī hé shū dōu zài zhuōzi shàng.,Both the mobile phone and book are on the table.,upper; top,statement,手机 和 书 都 在 桌子 上,
+上,shàng,HSK 1,11,猫在椅子上睡觉。,Māo zài yǐzi shàng shuìjiào.,The cat is sleeping on the chair.,upper; top,statement,猫 在 椅子 上 睡觉,
+上,shàng,HSK 1,12,猫在椅子上面睡觉。,Māo zài yǐzi shàngmiàn shuìjiào.,The cat is sleeping on top of the chair.,upper; top,statement,猫 在 椅子 上面 睡 觉,"out-of-level tokens: 上面, 觉"
+上,shàng,HSK 1,13,电脑在桌子上边。,Diànnǎo zài zhuōzi shàngbian.,The computer is on the table.,upper; top,statement,电脑 在 桌子 上边,out-of-level tokens: 上边
+上,shàng,HSK 1,14,爸爸已经去上班了。,Bàba yǐjīng qù shàngbān le.,Dad has already gone to work.,upper; top,statement,爸爸 已经 去 上班 了,out-of-level tokens: 已经
+上,shàng,HSK 1,15,弟弟每天早上都要去上学。,Dìdi měitiān zǎoshang dōu yào qù shàngxué.,Younger brother goes to school every morning.,upper; top,statement,弟弟 每天 早上 都 要 去 上学,out-of-level tokens: 每天

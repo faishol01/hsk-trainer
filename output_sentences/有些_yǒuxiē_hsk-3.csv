@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+有些,yǒuxiē,HSK 3,1,桌子上有有些苹果，你想吃吗？,"Zhuōzi shàng yǒu yǒuxiē píngguǒ, nǐ xiǎng chī ma?","There are some apples on the table, do you want to eat one?",some; a few,question,桌子 上 有 有些 苹果 你 想 吃 吗,
+有些,yǒuxiē,HSK 3,2,这本汉字书有些难，我看不懂。,"Zhè běn hànzì shū yǒuxiē nán, wǒ kàn bù dǒng.","This Chinese character book is a bit difficult, I cannot read and understand it.",some; a few,statement,这 本 汉字 书 有些 难 我 看 不 懂,
+有些,yǒuxiē,HSK 3,3,今天天气有些冷，你多穿一件衣服。,"Jīntiān tiānqì yǒuxiē lěng, nǐ duō chuān yī jiàn yīfu.","Today's weather is a little cold, you should put on another piece of clothing.",some; a few,suggestion,今天 天气 有些 冷 你 多 穿 一 件 衣服,
+有些,yǒuxiē,HSK 3,4,商店里有些衣服非常便宜。,Shāngdiàn lǐ yǒuxiē yīfu fēicháng piányi.,There are some clothes in the store that are very cheap.,some; a few,statement,商店 里 有些 衣服 非常 便宜,
+有些,yǒuxiē,HSK 3,5,他今天有些累，不想去跑步了。,"Tā jīntiān yǒuxiē lèi, bù xiǎng qù pǎobù le.",He is a bit tired today and doesn't want to go running.,some; a few,statement,他 今天 有些 累 不 想 去 跑步 了,
+有些,yǒuxiē,HSK 3,6,公园里有些人正在跳舞。,Gōngyuán lǐ yǒuxiē rén zhèngzài tiàowǔ.,There are some people dancing in the park.,some; a few,statement,公园 里 有些 人 正在 跳舞,
+有些,yǒuxiē,HSK 3,7,我对这个汉字有些不明白。,Wǒ duì zhège hànzì yǒuxiē bù míngbái.,I am a bit unclear about this Chinese character.,some; a few,statement,我 对 这个 汉字 有些 不 明白,
+有些,yǒuxiē,HSK 3,8,冰箱里有些牛奶和水果。,Bīngxiāng lǐ yǒuxiē niúnǎi hé shuǐguǒ.,There is some milk and fruit in the refrigerator.,some; a few,statement,冰箱 里 有些 牛奶 和 水果,
+有些,yǒuxiē,HSK 3,9,今天的工作有些多，我得快点做。,"Jīntiān de gōngzuò yǒuxiē duō, wǒ děi kuài diǎn zuò.","Today's work is a bit much, I must do it quickly.",some; a few,statement,今天 的 工作 有些 多 我 得 快 点 做,
+有些,yǒuxiē,HSK 3,10,他有些担心明天的考试。,Tā yǒuxiē dānxīn míngtiān de kǎoshì.,He is a bit worried about tomorrow's exam.,some; a few,statement,他 有些 担心 明天 的 考试,
+有些,yǒuxiē,HSK 3,11,书包里有些新书和笔记本。,Shūbāo lǐ yǒuxiē xīn shū hé bǐjìběn.,There are some new books and notebooks in the schoolbag.,some; a few,statement,书包 里 有些 新 书 和 笔记本,
+有些,yǒuxiē,HSK 3,12,外面有些下雨，你带伞了吗？,"Wàimiàn yǒuxiē xià yǔ, nǐ dài sǎn le ma?","It's raining a bit outside, did you bring an umbrella?",some; a few,question,外面 有些 下雨 你 带 伞 了 吗,
+有些,yǒuxiē,HSK 3,13,桌子上面有些红色的苹果。,Zhuōzi shàngmiàn yǒuxiē hóngsè de píngguǒ.,There are some red apples on top of the table.,some; a few,statement,桌子 上面 有些 红色 的 苹果,
+有些,yǒuxiē,HSK 3,14,这道数学题有些复杂，我再想想。,"Zhè dào shùxué tí yǒuxiē fùzá, wǒ zài xiǎng xiǎng.","This math problem is a bit complicated, I'll think about it more.",some; a few,statement,这 道 数学 题 有些 复杂 我 再 想 想,"out-of-level tokens: 道, 复杂"
+有些,yǒuxiē,HSK 3,15,老师手里有些考试试卷。,Lǎoshī shǒu lǐ yǒuxiē kǎoshì shìjuàn.,The teacher has some exam papers in hand.,some; a few,statement,老师 手 里 有些 考试 试卷,out-of-level tokens: 试卷

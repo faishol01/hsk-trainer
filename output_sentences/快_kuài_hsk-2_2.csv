@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+快,kuài,HSK 2,1,请你快一点儿吃早饭。,Qǐng nǐ kuài yīdiǎnr chī zǎofàn.,Please eat your breakfast a bit faster.,quickly; fast,suggestion,请 你 快 一点儿 吃 早饭,
+快,kuài,HSK 2,2,大家快进来，外面下雨了。,"Dàjiā kuài jìn lái, wàimiàn xià yǔ le.","Everyone come in quickly, it's raining outside.",quickly; fast,suggestion,大家 快 进 来 外面 下 雨 了,
+快,kuài,HSK 2,3,你快去医院看医生吧。,Nǐ kuài qù yīyuàn kàn yīshēng ba.,Go quickly to the hospital to see a doctor.,quickly; fast,suggestion,你 快 去 医院 看 医生 吧,
+快,kuài,HSK 2,4,快来看，这只小狗真漂亮！,"Kuài lái kàn, zhè zhǐ xiǎo gǒu zhēn piàoliang!","Come and look quickly, this puppy is so pretty!",quickly; fast,suggestion,快 来 看 这 只 小 狗 真 漂亮,
+快,kuài,HSK 2,5,火车快开了吧？,Huǒchē kuài kāi le ba?,"The train is about to depart soon, right?",quickly; fast,question,火车 快 开 了 吧,
+快,kuài,HSK 2,6,快坐下，我们要上课了。,"Kuài zuò xià, wǒmen yào shàngkè le.","Sit down quickly, we are about to have class.",quickly; fast,suggestion,快 坐 下 我们 要 上课 了,
+快,kuài,HSK 2,7,妈妈快做好晚饭了。,Māma kuài zuò hǎo wǎnfàn le.,Mom is almost finished making dinner.,quickly; fast,statement,妈妈 快 做 好 晚饭 了,
+快,kuài,HSK 2,8,快帮我找一下那本汉语书。,Kuài bāng wǒ zhǎo yīxià nà běn hànyǔ shū.,Quickly help me look for that Chinese book.,quickly; fast,suggestion,快 帮 我 找 一下 那 本 汉语 书,
+快,kuài,HSK 2,9,请大家快进来，外面下雨了。,"Qǐng dàjiā kuài jìn lái, wàimiàn xià yǔ le.","Please come in quickly, it is raining outside.",quickly; fast,suggestion,请 大家 快 进 来 外面 下雨 了,
+快,kuài,HSK 2,10,快坐下，老师要开始上课了。,"Kuài zuò xià, lǎoshī yào kāishǐ shàng kè le.","Sit down quickly, the teacher is about to start class.",quickly; fast,suggestion,快 坐 下 老师 要 开始 上课 了,
+快,kuài,HSK 2,11,妈妈快做好晚饭了，我们等一下。,"Māma kuài zuò hǎo wǎnfàn le, wǒmen děng yíxià.","Mom is quickly finishing dinner, let's wait a moment.",quickly; fast,statement,妈妈 快 做 好 晚饭 了 我们 等 一下,
+快,kuài,HSK 2,12,快把手机给我看一下。,Kuài bǎ shǒujī gěi wǒ kàn yīxià.,Quickly give me the mobile phone to take a look.,quickly; fast,suggestion,快 把 手机 给 我 看 一下,out-of-level tokens: 把
+快,kuài,HSK 2,13,弟弟快把作业写完了。,Dìdi kuài bǎ zuòyè xiě wán le.,Younger brother is almost done writing his homework.,quickly; fast,statement,弟弟 快 把 作业 写 完 了,"out-of-level tokens: 把, 作业"
+快,kuài,HSK 2,14,新年快到了，大家高兴吗？,"Xīnnián kuài dào le, dàjiā gāoxìng ma?","The New Year is coming soon, is everyone happy?",quickly; fast,question,新年 快 到 了 大家 高兴 吗,out-of-level tokens: 新年
+快,kuài,HSK 2,15,你快尝尝这个中国菜。,Nǐ kuài chángchang zhège zhōngguó cài.,Taste this Chinese dish quickly.,quickly; fast,suggestion,你 快 尝尝 这个 中国 菜,out-of-level tokens: 尝尝

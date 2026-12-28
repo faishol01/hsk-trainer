@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+读书,dúshū,HSK 1,1,学生在学校里读书。,Xuéshēng zài xuéxiào lǐ dúshū.,Students read books in the school.,to read books,statement,学生 在 学校 里 读书,
+读书,dúshū,HSK 1,2,你在房间里读书吗？,Nǐ zài fángjiān lǐ dúshū ma?,Are you reading books in the room?,to read books,question,你 在 房间 里 读书 吗,
+读书,dúshū,HSK 1,3,弟弟不喜欢读书。,Dìdi bù xǐhuān dúshū.,Younger brother doesn't like reading books.,to read books,negation,弟弟 不 喜欢 读书,
+读书,dúshū,HSK 1,4,你什么时候读书？,Nǐ shénme shíhòu dúshū?,When do you read books?,to read books,question,你 什么 时候 读书,
+读书,dúshū,HSK 1,5,老师叫我们要多读书。,Lǎoshī jiào wǒmen yào duō dúshū.,The teacher tells us to read more books.,to read books,statement,老师 叫 我们 要 多 读书,
+读书,dúshū,HSK 1,6,姐姐今天下午不读书。,Jiějie jīntiān xiàwǔ bù dúshū.,Older sister is not reading books this afternoon.,to read books,negation,姐姐 今天 下午 不 读书,
+读书,dúshū,HSK 1,7,我在书店买书回家读书。,Wǒ zài shūdiàn mǎi shū huí jiā dúshū.,I buy books at the bookstore and return home to read.,to read books,statement,我 在 书店 买 书 回 家 读书,
+读书,dúshū,HSK 1,8,你在哪里读书？,Nǐ zài nǎlǐ dúshū?,Where do you study / read books?,to read books,question,你 在 哪里 读书,
+读书,dúshū,HSK 1,9,晚上八点我在家读书。,Wǎnshàng bā diǎn wǒ zài jiā dúshū.,At eight in the evening I read books at home.,to read books,statement,晚上 八 点 我 在 家 读书,
+读书,dúshū,HSK 1,10,朋友喜欢在午饭后读书。,Péngyou xǐhuān zài wǔfàn hòu dúshū.,The friend likes reading books after lunch.,to read books,statement,朋友 喜欢 在 午饭 后 读书,
+读书,dúshū,HSK 1,11,你在书店里读书吗？,Nǐ zài shūdiàn lǐ dúshū ma?,Are you reading books inside the bookstore?,to read books,question,你 在 书店 里 读书 吗,
+读书,dúshū,HSK 1,12,哥哥去大学读书了。,Gēge qù dàxué dúshū le.,Older brother went to university to study.,to read books,statement,哥哥 去 大学 读书 了,
+读书,dúshū,HSK 1,13,多读书能认识很多汉字。,Duō dúshū néng rènshi hěn duō hànzì.,Reading more books can help you know many Chinese characters.,to read books,statement,多 读书 能 认识 很 多 汉字,
+读书,dúshū,HSK 1,14,哥哥去大学里读书了。,Gēge qù dàxué lǐ dúshū le.,Older brother went to university to study.,to read books,statement,哥哥 去 大学 里 读书 了,
+读书,dúshū,HSK 1,15,哥哥每天早起读书。,Gēge měitiān zǎoqǐ dúshū.,Older brother gets up early every day to read books.,to read books,statement,哥哥 每天 早起 读书,"out-of-level tokens: 每天, 早起"

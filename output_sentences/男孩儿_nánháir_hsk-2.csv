@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+男孩儿,nánháir,HSK 2,1,那个男孩儿正在踢足球呢。,Nàge nánháir zhèngzài tī zúqiú ne.,That boy is playing soccer right now.,boy,statement,那个 男孩儿 正在 踢 足球 呢,
+男孩儿,nánháir,HSK 2,2,这个男孩儿的汉语说得真好。,Zhège nánháir de hànyǔ shuō de zhēn hǎo.,This boy speaks Chinese really well.,boy,statement,这个 男孩儿 的 汉语 说 得 真 好,
+男孩儿,nánháir,HSK 2,3,跑步的男孩儿是谁的学生？,Pǎobù de nánháir shì shuí de xuésheng?,Who is the running boy a student of?,boy,question,跑步 的 男孩儿 是 谁 的 学生,
+男孩儿,nánháir,HSK 2,4,那个男孩儿今年十岁了。,Nàge nánháir jīnnián shí suì le.,That boy is ten years old this year.,boy,statement,那个 男孩儿 今年 十 岁 了,
+男孩儿,nánháir,HSK 2,5,这个男孩儿最喜欢吃苹果。,Zhège nánháir zuì xǐhuān chī píngguǒ.,This boy likes eating apples most.,boy,statement,这个 男孩儿 最 喜欢 吃 苹果,
+男孩儿,nánháir,HSK 2,6,那个男孩儿在前面买苹果。,Nàge nánháir zài qiánmian mǎi píngguǒ.,That boy is buying apples ahead.,boy,statement,那个 男孩儿 在 前面 买 苹果,
+男孩儿,nánháir,HSK 2,7,这个男孩儿的爱好是画画。,Zhège nánháir de àihào shì huà huà.,This boy's hobby is painting.,boy,statement,这个 男孩儿 的 爱好 是 画 画,
+男孩儿,nánháir,HSK 2,8,老师在教那个男孩儿汉字。,Lǎoshī zài jiào nàge nánháir hànzì.,The teacher is teaching that boy Chinese characters.,boy,statement,老师 在 教 那个 男孩儿 汉字,
+男孩儿,nánháir,HSK 2,9,昨天生病的男孩儿今天来上课了。,Zuótiān shēngbìng de nánháir jīntiān lái shàng kè le.,The boy who was sick yesterday came to class today.,boy,statement,昨天 生病 的 男孩儿 今天 来 上 课 了,
+男孩儿,nánháir,HSK 2,10,那个男孩儿在飞机上喝水呢。,Nàge nánháir zài fēijī shàng hē shuǐ ne.,That boy is drinking water on the airplane.,boy,statement,那个 男孩儿 在 飞机 上 喝 水 呢,
+男孩儿,nánháir,HSK 2,11,这个男孩儿的爸爸是医生。,Zhège nánháir de bàba shì yīshēng.,This boy's father is a doctor.,boy,statement,这个 男孩儿 的 爸爸 是 医生,
+男孩儿,nánháir,HSK 2,12,桌子旁边的男孩儿是谁？,Zhuōzi pángbiān de nánháir shì shéi?,Who is the boy beside the table?,boy,question,桌子 旁边 的 男孩儿 是 谁,
+男孩儿,nánháir,HSK 2,13,那个男孩儿想去商店买电脑。,Nàge nánháir xiǎng qù shāngdiàn mǎi diànnǎo.,That boy wants to go to the store to buy a computer.,boy,statement,那个 男孩儿 想 去 商店 买 电脑,
+男孩儿,nánháir,HSK 2,14,请让那个男孩儿进来吧。,Qǐng ràng nàge nánháir jìn lái ba.,Please let that boy come in.,boy,suggestion,请 让 那个 男孩儿 进 来 吧,
+男孩儿,nánháir,HSK 2,15,门外站着一个高个子男孩儿。,Mén wài zhànzhe yí gè gāo gèzi nánháir.,A tall boy is standing outside the door.,boy,statement,门 外 站着 一个 高 个子 男孩儿,"out-of-level tokens: 站着, 一个"

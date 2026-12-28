@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+面包,miànbāo,HSK 1,1,我想去商店买一些面包。,Wǒ xiǎng qù shāngdiàn mǎi yìxiē miànbāo.,I want to go to the shop to buy some bread.,bread,statement,我 想 去 商店 买 一些 面包,
+面包,miànbāo,HSK 1,2,今天的早饭是牛奶和面包。,Jīntiān de zǎofàn shì niúnǎi hé miànbāo.,Today's breakfast is milk and bread.,bread,statement,今天 的 早饭 是 牛奶 和 面包,
+面包,miànbāo,HSK 1,3,桌子上有两个好吃的面包。,Zhuōzi shàng yǒu liǎng gè hǎochī de miànbāo.,There are two delicious breads on the table.,bread,statement,桌子 上 有 两 个 好吃 的 面包,
+面包,miànbāo,HSK 1,4,妈妈早上做了很多面包。,Māma zǎoshang zuòle hěn duō miànbāo.,Mom made a lot of bread in the morning.,bread,statement,妈妈 早上 做 了 很 多 面包,
+面包,miànbāo,HSK 1,5,超市里的面包很便宜。,Chāoshì lǐ de miànbāo hěn piányi.,The bread in the supermarket is very cheap.,bread,statement,超市 里 的 面包 很 便宜,
+面包,miànbāo,HSK 1,6,这块面包真好吃。,Zhè kuài miànbāo zhēn hǎochī.,This piece of bread is really delicious.,bread,statement,这 块 面包 真 好吃,
+面包,miànbāo,HSK 1,7,中午我们吃面包好吗？,Zhōngwǔ wǒmen chī miànbāo hǎo ma?,Shall we eat bread for lunch?,bread,suggestion,中午 我们 吃 面包 好 吗,
+面包,miànbāo,HSK 1,8,老师买了一些面包给学生。,Lǎoshī mǎi le yìxiē miànbāo gěi xuésheng.,The teacher bought some bread for the students.,bread,statement,老师 买 了 一些 面包 给 学生,
+面包,miànbāo,HSK 1,9,女儿不吃早饭，只吃面包。,"Nǚ'ér bù chī zǎofàn, zhǐ chī miànbāo.","Daughter doesn't eat breakfast, she only eats bread.",bread,statement,女儿 不 吃 早饭 只 吃 面包,
+面包,miànbāo,HSK 1,10,你喜欢吃什么面包？,Nǐ xǐhuān chī shénme miànbāo?,What kind of bread do you like to eat?,bread,question,你 喜欢 吃 什么 面包,
+面包,miànbāo,HSK 1,11,桌子上的面包是谁买的？,Zhuōzi shàng de miànbāo shì shéi mǎi de?,Who bought the bread on the table?,bread,question,桌子 上 的 面包 是 谁 买 的,
+面包,miànbāo,HSK 1,12,你在哪里买的面包？,Nǐ zài nǎlǐ mǎi de miànbāo?,Where did you buy the bread?,bread,question,你 在 哪里 买 的 面包,
+面包,miànbāo,HSK 1,13,我们要买三个大面包。,Wǒmen yào mǎi sān gè dà miànbāo.,We want to buy three big loaves of bread.,bread,statement,我们 要 买 三 个 大 面包,
+面包,miànbāo,HSK 1,14,我不喜欢吃这种面包。,Wǒ bù xǐhuān chī zhè zhǒng miànbāo.,I don't like eating this kind of bread.,bread,negation,我 不 喜欢 吃 这 种 面包,out-of-level tokens: 种
+面包,miànbāo,HSK 1,15,弟弟正在吃一个大面包。,Dìdì zhèngzài chī yí gè dà miànbāo.,Younger brother is eating a big piece of bread.,bread,statement,弟弟 正在 吃 一个 大 面包,out-of-level tokens: 一个

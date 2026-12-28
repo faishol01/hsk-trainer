@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+教,jiāo,HSK 2,1,妈妈教我做中国菜。,Māma jiāo wǒ zuò zhōngguó cài.,Mom teaches me to make Chinese dishes.,to teach,statement,妈妈 教 我 做 中国 菜,
+教,jiāo,HSK 2,2,谁教你学游泳的？,Shéi jiāo nǐ xué yóuyǒng de?,Who taught you how to swim?,to teach,question,谁 教 你 学 游泳 的,
+教,jiāo,HSK 2,3,你可以教我写这个字吗？,Nǐ kěyǐ jiāo wǒ xiě zhège zì ma?,Can you teach me how to write this character?,to teach,question,你 可以 教 我 写 这个 字 吗,
+教,jiāo,HSK 2,4,请教我怎么买飞机票。,Qǐng jiāo wǒ zěnme mǎi fēijī piào.,Please teach me how to buy plane tickets.,to teach,suggestion,请 教 我 怎么 买 飞机 票,
+教,jiāo,HSK 2,5,哥哥教我开车去公司。,Gēge jiāo wǒ kāichē qù gōngsī.,Older brother taught me to drive to the company.,to teach,statement,哥哥 教 我 开车 去 公司,
+教,jiāo,HSK 2,6,老师教我们写汉字。,Lǎoshī jiāo wǒmen xiě hànzì.,The teacher teaches us to write Chinese characters.,to teach,statement,老师 教 我们 写 汉字,
+教,jiāo,HSK 2,7,谁教你学汉语的？,Shéi jiāo nǐ xué hànyǔ de?,Who taught you to learn Chinese?,to teach,question,谁 教 你 学 汉语 的,
+教,jiāo,HSK 2,8,你可以教我做饺子吗？,Nǐ kěyǐ jiāo wǒ zuò jiǎozi ma?,Can you teach me how to make dumplings?,to teach,question,你 可以 教 我 做 饺子 吗,
+教,jiāo,HSK 2,9,请教我怎么上网买东西。,Qǐng jiāo wǒ zěnme shàngwǎng mǎi dōngxi.,Please teach me how to buy things online.,to teach,suggestion,请 教 我 怎么 上网 买 东西,
+教,jiāo,HSK 2,10,哥哥教朋友踢足球。,Gēge jiāo péngyou tī zúqiú.,Older brother teaches friends to play football.,to teach,statement,哥哥 教 朋友 踢 足球,
+教,jiāo,HSK 2,11,奶奶教我唱中国歌。,Nǎinai jiāo wǒ chàng zhōngguó gē.,Grandma teaches me to sing Chinese songs.,to teach,statement,奶奶 教 我 唱 中国 歌,
+教,jiāo,HSK 2,12,你会教我游泳吗？,Nǐ huì jiāo wǒ yóuyǒng ma?,Will you teach me how to swim?,to teach,question,你 会 教 我 游泳 吗,
+教,jiāo,HSK 2,13,王老师教我们汉字。,Wáng lǎoshī jiāo wǒmen hànzì.,Teacher Wang teaches us Chinese characters.,to teach,statement,王 老师 教 我们 汉字,out-of-level tokens: 王
+教,jiāo,HSK 2,14,李老师教汉语很认真。,Lǐ lǎoshī jiāo hànyǔ hěn rènzhēn.,Teacher Li teaches Chinese very seriously.,to teach,statement,李 老师 教 汉语 很 认真,"out-of-level tokens: 李, 认真"
+教,jiāo,HSK 2,15,姐姐教我唱歌和跳舞。,Jiějie jiāo wǒ chànggē hé tiàowǔ.,Older sister teaches me singing and dancing.,to teach,statement,姐姐 教 我 唱歌 和 跳舞,out-of-level tokens: 唱歌

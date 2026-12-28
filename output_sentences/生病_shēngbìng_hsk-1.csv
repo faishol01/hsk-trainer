@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+生病,shēngbìng,HSK 1,1,我的朋友生病了，我去医院看他。,"Wǒ de péngyou shēngbìng le, wǒ qù yīyuàn kàn tā.","My friend got sick, I am going to the hospital to see him.",to fall ill,statement,我 的 朋友 生病 了 ， 我 去 医院 看 他 。,
+生病,shēngbìng,HSK 1,2,妈妈生病的时候，爸爸在家做饭。,"Māma shēngbìng de shíhòu, bàba zài jiā zuò fàn.","When mom was sick, dad cooked at home.",to fall ill,statement,妈妈 生病 的 时候 ， 爸爸 在 家 做 饭 。,
+生病,shēngbìng,HSK 1,3,弟弟生病了，不能去上学。,"Dìdi shēngbìng le, bù néng qù shàngxué.",Younger brother got sick and cannot go to school.,to get sick,statement,弟弟 生病 了 不 能 去 上学,
+生病,shēngbìng,HSK 1,4,老师生病在家休息。,Lǎoshī shēngbìng zài jiā xiūxi.,The teacher is sick and resting at home.,to fall ill,statement,老师 生病 在 家 休息,
+生病,shēngbìng,HSK 1,5,姐姐生病了，我来做饭。,"Jiějie shēngbìng le, wǒ lái zuò fàn.","Older sister is sick, I will cook.",to get sick,statement,姐姐 生病 了 我 来 做饭,
+生病,shēngbìng,HSK 1,6,你生病的时候要多喝水。,Nǐ shēngbìng de shíhou yào duō hē shuǐ.,"When you are sick, you should drink more water.",to fall ill,complex,你 生病 的 时候 要 多 喝 水,
+生病,shēngbìng,HSK 1,7,爸爸今天生病了，在家休息。,"Bàba jīntiān shēngbìng le, zài jiā xiūxi.",Dad got sick today and is resting at home.,to get sick,statement,爸爸 今天 生病 了 在 家 休息,
+生病,shēngbìng,HSK 1,8,妹妹生病了，不能去学校。,"Mèimei shēngbìng le, bù néng qù xuéxiào.",Younger sister fell ill and cannot go to school.,to fall ill,statement,妹妹 生病 了 不 能 去 学校,
+生病,shēngbìng,HSK 1,9,你生病的时候要喝水。,Nǐ shēngbìng de shíhou yào hē shuǐ.,"When you are sick, you need to drink water.",to get sick,statement,你 生病 的 时候 要 喝 水,
+生病,shēngbìng,HSK 1,10,老师生病了，我们去看他。,"Lǎoshī shēngbìng le, wǒmen qù kàn tā.","The teacher fell ill, and we went to see him.",to fall ill,statement,老师 生病 了 我们 去 看 他,
+生病,shēngbìng,HSK 1,11,猫生病了，不吃东西。,"Māo shēngbìng le, bù chī dōngxi.",The cat got sick and is not eating anything.,to get sick,statement,猫 生病 了 不 吃 东西,
+生病,shēngbìng,HSK 1,12,朋友生病了，我想买苹果看他。,"Péngyou shēngbìng le, wǒ xiǎng mǎi píngguǒ kàn tā.","A friend is sick, and I want to buy apples to visit him.",to get sick,statement,朋友 生病 了 我 想 买 苹果 看 他,
+生病,shēngbìng,HSK 1,13,妈妈生病了，爸爸做晚饭。,"Māma shēngbìng le, bàba zuò wǎnfàn.","Mom fell ill, and Dad is making dinner.",to fall ill,statement,妈妈 生病 了 爸爸 做 晚饭,
+生病,shēngbìng,HSK 1,14,弟弟今天生病了，不能去学校。,"Dìdi jīntiān shēngbìng le, bù néng qù xuéxiào.",Younger brother got sick today and cannot go to school.,to get sick,statement,弟弟 今天 生病 了 ， 不能 去 学校 。,out-of-level tokens: 不能
+生病,shēngbìng,HSK 1,15,昨天下午她生病了，在家里休息。,"Zuótiān xiàwǔ tā shēngbìng le, zài jiālǐ xiūxī.",She got sick yesterday afternoon and is resting at home.,to fall ill,statement,昨天 下午 她 生病 了 ， 在 家里 休息 。,out-of-level tokens: 家里

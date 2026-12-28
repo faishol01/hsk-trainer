@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+爱好,àihào,HSK 2,1,我的爱好是看书和跑步。,Wǒ de àihào shì kàn shū hé pǎobù.,My hobbies are reading books and running.,hobby; interest,statement,我 的 爱好 是 看 书 和 跑步,
+爱好,àihào,HSK 2,2,同学们的爱好非常多。,Tóngxuémen de àihào fēicháng duō.,The classmates have a lot of hobbies.,hobby; interest,statement,同学 们 的 爱好 非常 多,
+爱好,àihào,HSK 2,3,运动是老师的爱好。,Yùndòng shì lǎoshī de àihào.,Sports is the teacher's hobby.,hobby; interest,statement,运动 是 老师 的 爱好,
+爱好,àihào,HSK 2,4,我喜欢旅游这个爱好。,Wǒ xǐhuan lǚyóu zhège àihào.,I like the hobby of traveling.,hobby; interest,statement,我 喜欢 旅游 这 个 爱好,
+爱好,àihào,HSK 2,5,姐姐的爱好是买东西。,Jiějie de àihào shì mǎi dōngxi.,Older sister's hobby is shopping.,hobby; interest,statement,姐姐 的 爱好 是 买 东西,
+爱好,àihào,HSK 2,6,你哥哥有什么爱好吗？,Nǐ gēge yǒu shénme àihào ma?,What hobbies does your older brother have?,hobby; interest,question,你 哥哥 有 什么 爱好 吗,
+爱好,àihào,HSK 2,7,我们爱好打篮球。,Wǒmen àihào dǎ lánqiú.,We like playing basketball.,to like; to be fond of,statement,我们 爱好 打 篮球,
+爱好,àihào,HSK 2,8,大家都爱好吃中国菜。,Dàjiā dōu àihào chī Zhōngguó cài.,Everyone is fond of eating Chinese food.,to like; to be fond of,statement,大家 都 爱好 吃 中国 菜,
+爱好,àihào,HSK 2,9,你爱好喝茶还是咖啡？,Nǐ àihào hē chá háishì kāfēi?,Do you like drinking tea or coffee?,to like; to be fond of,question,你 爱好 喝 茶 还是 咖啡,
+爱好,àihào,HSK 2,10,他们爱好去外面旅游。,Tāmen àihào qù wàimiàn lǚyóu.,They like to go traveling outside.,to like; to be fond of,statement,他们 爱好 去 外面 旅游,
+爱好,àihào,HSK 2,11,老师最大的爱好是旅游。,Lǎoshī zuì dà de àihào shì lǚyóu.,The teacher's biggest hobby is traveling.,hobby; interest,statement,老师 最 大 的 爱好 是 旅游,
+爱好,àihào,HSK 2,12,弟弟的爱好是踢足球。,Dìdi de àihào shì tī zúqiú.,My younger brother's hobby is playing football.,hobby; interest,statement,弟弟 的 爱好 是 踢 足球,
+爱好,àihào,HSK 2,13,听音乐是弟弟的爱好。,Tīng yīnyuè shì dìdi de àihào.,Listening to music is younger brother's hobby.,hobby; interest,statement,听 音乐 是 弟弟 的 爱好,out-of-level tokens: 音乐
+爱好,àihào,HSK 2,14,你有什么好爱好吗？,Nǐ yǒu shénme hǎo àihào ma?,Do you have any good hobbies?,hobby; interest,question,你 有什么 好 爱好 吗,out-of-level tokens: 有什么
+爱好,àihào,HSK 2,15,他的爱好是画画儿。,Tā de àihào shì huà huà'er.,His hobby is painting.,hobby; interest,statement,他 的 爱好 是 画 画儿,out-of-level tokens: 画儿

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+早上,zǎoshang,HSK 1,1,他早上七点去学校。,Tā zǎoshang qī diǎn qù xuéxiào.,He goes to school at seven in the morning.,morning,statement,他 早上 七 点 去 学校,
+早上,zǎoshang,HSK 1,2,妈妈早上要去商店买水果。,Māma zǎoshang yào qù shāngdiàn mǎi shuǐguǒ.,Mom is going to the store to buy fruit in the morning.,morning,statement,妈妈 早上 要 去 商店 买 水果,
+早上,zǎoshang,HSK 1,3,你早上几点起床？,Nǐ zǎoshang jǐ diǎn qǐchuáng?,What time do you get up in the morning?,morning,question,你 早上 几 点 起床,
+早上,zǎoshang,HSK 1,4,今天早上下了很大的雨。,Jīntiān zǎoshang xià le hěn dà de yǔ.,It rained very heavily this morning.,morning,statement,今天 早上 下 了 很 大 的 雨,
+早上,zǎoshang,HSK 1,5,弟弟早上在家读书。,Dìdi zǎoshang zài jiā dúshū.,Younger brother reads books at home in the morning.,morning,statement,弟弟 早上 在 家 读书,
+早上,zǎoshang,HSK 1,6,老师早上八点半上课。,Lǎoshī zǎoshang bā diǎn bàn shàngkè.,The teacher starts class at half past eight in the morning.,morning,statement,老师 早上 八 点 半 上课,
+早上,zǎoshang,HSK 1,7,我早上看见了我的朋友。,Wǒ zǎoshang kànjiàn le wǒ de péngyou.,I saw my friend in the morning.,morning,statement,我 早上 看见 了 我 的 朋友,
+早上,zǎoshang,HSK 1,8,爸爸早上开车去公司。,Bàba zǎoshang kāichē qù gōngsī.,Dad drives to the company in the morning.,morning,statement,爸爸 早上 开车 去 公司,
+早上,zǎoshang,HSK 1,9,你今天早上做什么了？,Nǐ jīntiān zǎoshang zuò shénme le?,What did you do this morning?,morning,question,你 今天 早上 做 什么 了,
+早上,zǎoshang,HSK 1,10,早上外面有一点儿冷。,Zǎoshang wàimiàn yǒu yīdiǎnr lěng.,It is a bit cold outside in the morning.,morning,statement,早上 外边 有 一点儿 冷,
+早上,zǎoshang,HSK 1,11,妹妹早上不高兴。,Mèimei zǎoshang bù gāoxìng.,Younger sister was not happy in the morning.,morning,statement,妹妹 早上 不 高兴,
+早上,zǎoshang,HSK 1,12,明天的早上我要去医院。,Míngtiān de zǎoshang wǒ yào qù yīyuàn.,Tomorrow morning I want to go to the hospital.,morning,statement,明天 的 早上 我 要 去 医院,
+早上,zǎoshang,HSK 1,13,今天早上你在家做什么呢？,Jīntiān zǎoshang nǐ zài jiā zuò shénme ne?,What were you doing at home this morning?,morning,question,今天 早上 你 在 家 做 什么 呢,
+早上,zǎoshang,HSK 1,14,早上好，今天的天气真不错。,"Zǎoshang hǎo, jīntiān de tiānqì zhēn búcuò.","Good morning, today's weather is really not bad.",morning,statement,早上 好 今天 的 天气 真 不错,out-of-level tokens: 不错
+早上,zǎoshang,HSK 1,15,我早上喜欢喝一杯牛奶。,Wǒ zǎoshang xǐhuan hē yībēi niúnǎi.,I like to drink a cup of milk in the morning.,morning,statement,我 早上 喜欢 喝 一 杯 牛奶,out-of-level tokens: 杯

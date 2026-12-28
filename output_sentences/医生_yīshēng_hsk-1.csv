@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+医生,yīshēng,HSK 1,1,我爸爸是医生。,Wǒ bàba shì yīshēng.,My dad is a doctor.,doctor,statement,我 爸爸 是 医生,
+医生,yīshēng,HSK 1,2,那个医生很好。,Nà ge yīshēng hěn hǎo.,That doctor is very good.,doctor,statement,那 个 医生 很 好,
+医生,yīshēng,HSK 1,3,医生在医院工作。,Yīshēng zài yīyuàn gōngzuò.,The doctor works at the hospital.,doctor,statement,医生 在 医院 工作,
+医生,yīshēng,HSK 1,4,我生病去看医生。,Wǒ shēngbìng qù kàn yīshēng.,I go to see a doctor when I am sick.,doctor,statement,我 生病 去 看 医生,
+医生,yīshēng,HSK 1,5,你是医生吗？,Nǐ shì yīshēng ma?,Are you a doctor?,doctor,question,你 是 医生 吗,
+医生,yīshēng,HSK 1,6,我想认识一个医生。,Wǒ xiǎng rènshi yí ge yīshēng.,I want to know a doctor.,doctor,statement,我 想 认识 一 个 医生,
+医生,yīshēng,HSK 1,7,明天我要找医生。,Míngtiān wǒ yào zhǎo yīshēng.,Tomorrow I want to look for a doctor.,doctor,statement,明天 我 要 找 医生,
+医生,yīshēng,HSK 1,8,他的妈妈是医生。,Tā de māma shì yīshēng.,His mother is a doctor.,doctor,statement,他 的 妈妈 是 医生,
+医生,yīshēng,HSK 1,9,医院里有很多医生。,Yīyuàn lǐ yǒu hěn duō yīshēng.,There are many doctors in the hospital.,doctor,statement,医院 里 有 很 多 医生,
+医生,yīshēng,HSK 1,10,那个医生在医院工作。,Nàge yīshēng zài yīyuàn gōngzuò.,That doctor works at the hospital.,doctor,statement,那个 医生 在 医院 工作,
+医生,yīshēng,HSK 1,11,请问您是医生吗？,Qǐngwèn nín shì yīshēng ma?,"Excuse me, are you a doctor?",doctor,question,请问 您 是 医生 吗,
+医生,yīshēng,HSK 1,12,我生病了，要看医生。,"Wǒ shēngbìng le, yào kàn yīshēng.",I am sick and need to see a doctor.,doctor,statement,我 生病 了 要 看 医生,
+医生,yīshēng,HSK 1,13,明天我去找个医生。,Míngtiān wǒ qǔ zhǎo gè yīshēng.,Tomorrow I will go find a doctor.,doctor,statement,明天 我 去 找 个 医生,
+医生,yīshēng,HSK 1,14,我今天生病了，下午要去看医生。,"Wǒ jīntiān shēngbìng le, xiàwǔ yào qù kàn yīshēng.","I am sick today, and I am going to see a doctor this afternoon.",doctor,statement,我 今天 生病 了 下午 要 去 看 医生,
+医生,yīshēng,HSK 1,15,李医生不在医院。,Lǐ yīshēng bú zài yīyuàn.,Dr. Li is not at the hospital.,doctor,negation,李 医生 不 在 医院,out-of-level tokens: 李

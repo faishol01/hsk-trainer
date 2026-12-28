@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+地铁,dìtiě,HSK 2,1,我们今天坐地铁去机场。,Wǒmen jīntiān zuò dìtiě qù jīchǎng.,We are taking the subway to the airport today.,subway,statement,我们 今天 坐 地铁 去 机场,
+地铁,dìtiě,HSK 2,2,前面的地铁站怎么走？,Qiánmian de dìtiě zhàn zěnme zǒu?,How do I get to the subway station in front?,subway,question,前面 的 地铁 站 怎么 走,
+地铁,dìtiě,HSK 2,3,坐地铁比开车快得多。,Zuò dìtiě bǐ kāichē kuài de duō.,Taking the subway is much faster than driving.,subway,statement,坐 地铁 比 开车 快 得 多,
+地铁,dìtiě,HSK 2,4,坐地铁去那家商场吧。,Zuò dìtiě qù nà jiā shāngchǎng ba.,Let's take the subway to that shopping mall.,subway,suggestion,坐 地铁 去 那 家 商场 吧,
+地铁,dìtiě,HSK 2,5,晚上的地铁里人非常多。,Wǎnshang de dìtiě lǐ rén fēicháng duō.,There are a lot of people in the subway in the evening.,subway,statement,晚上 的 地铁 里 人 非常 多,
+地铁,dìtiě,HSK 2,6,明天我们一起坐地铁去吧。,Míngtiān wǒmen yìqǐ zuò dìtiě qù ba.,Let's take the subway together tomorrow.,subway,suggestion,明天 我们 一起 坐 地铁 去 吧,
+地铁,dìtiě,HSK 2,7,坐地铁去那儿非常快。,Zuò dìtiě qù nàr fēicháng kuài.,Going there by subway is extremely fast.,subway,statement,坐 地铁 去 那儿 非常 快,
+地铁,dìtiě,HSK 2,8,哥哥今天为什么坐地铁？,Gēge jīntiān wèishénme zuò dìtiě?,Why is older brother taking the subway today?,subway,question,哥哥 今天 为什么 坐 地铁,
+地铁,dìtiě,HSK 2,9,我不喜欢坐地铁上班。,Wǒ bù xǐhuan zuò dìtiě shàngbān.,I don't like taking the subway to work.,subway,negation,我 不 喜欢 坐 地铁 上班,
+地铁,dìtiě,HSK 2,10,坐地铁比坐公交车快。,Zuò dìtiě bǐ zuò gōngjiāochē kuài.,Taking the subway is faster than taking the bus.,subway,statement,坐 地铁 比 坐 公交车 快,
+地铁,dìtiě,HSK 2,11,下午的地铁里人少一点儿。,Xiàwǔ de dìtiě lǐ rén shǎo yìdiǎnr.,There are fewer people in the subway in the afternoon.,subway,statement,下午 的 地铁 里 人 少 一点儿,
+地铁,dìtiě,HSK 2,12,外面的雨太大，我们坐地铁去商场吧。,"Wàimiàn de yǔ tài dà, wǒmen zuò dìtiě qù shāngchǎng ba.","It's raining too hard outside, let's take the subway to the mall.",subway,suggestion,外面 的 雨 太 大 我们 坐 地铁 去 商场 吧,
+地铁,dìtiě,HSK 2,13,今天坐地铁的人怎么这么多？,Jīntiān zuò dìtiě de rén zěnme zhème duō?,Why are there so many people taking the subway today?,subway,question,今天 坐 地铁 的 人 怎么 这么 多,
+地铁,dìtiě,HSK 2,14,坐地铁去学校很方便。,Zuò dìtiě qù xuéxiào hěn fāngbiàn.,Taking the subway to school is very convenient.,subway,statement,坐 地铁 去 学校 很 方便,out-of-level tokens: 方便
+地铁,dìtiě,HSK 2,15,他每天都坐地铁上下班。,Tā měitiān dōu zuò dìtiě shàng xiàbān.,He takes the subway to and from work every day.,subway,statement,他 每天 都 坐 地铁 上下班,"out-of-level tokens: 每天, 上下班"

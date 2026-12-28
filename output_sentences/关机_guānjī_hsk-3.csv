@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+关机,guānjī,HSK 3,1,上课的时候请把手机关机。,Shàngkè de shíhou qǐng bǎ shǒujī guānjī.,Please turn off your cell phone during class.,to shut down,suggestion,上课 的 时候 请 把 手机 关机,
+关机,guānjī,HSK 3,2,你怎么把手机关机了？,Nǐ zěnme bǎ shǒujī guānjī le?,Why did you turn off your cell phone?,to turn off,question,你 怎么 把 手机 关机 了,
+关机,guānjī,HSK 3,3,电影院里必须把手机关机。,Diànyǐngyuàn lǐ bìxū bǎ shǒujī guānjī.,You must turn off your phone inside the cinema.,to shut down,statement,电影院 里 必须 把 手机 关机,
+关机,guānjī,HSK 3,4,他昨天晚上很早就关机了。,Tā zuótiān wǎnshang hěn zǎo jiù guānjī le.,He turned off his phone very early last night.,to turn off,statement,他 昨天 晚上 很 早 就 关机 了,
+关机,guānjī,HSK 3,5,开会前别忘了把手机关机。,Kāihuì qián bié wàng le bǎ shǒujī guānjī.,Don't forget to turn off your phone before the meeting.,to turn off,suggestion,开会 前 别 忘 了 把 手机 关机,
+关机,guānjī,HSK 3,6,飞机要起飞了请把手机关机。,Fēijī yào qǐfēi le qǐng bǎ shǒujī guānjī.,"The plane is about to take off, please turn off your phone.",to shut down,suggestion,飞机 要 起飞 了 请 把 手机 关机,
+关机,guānjī,HSK 3,7,你为什么总是关机？,Nǐ wèishénme zǒngshì guānjī?,Why are you always turning off your phone?,to turn off,question,你 为什么 总是 关机,
+关机,guānjī,HSK 3,8,睡觉以前习惯把电脑关机。,Shuìjiào yǐqián xíguàn bǎ diànnǎo guānjī.,Accustomed to shutting down the computer before sleeping.,to shut down,statement,睡觉 以前 习惯 把 电脑 关机,
+关机,guānjī,HSK 3,9,他生病休息所以手机关机了。,Tā shēngbìng xiūxī suǒyǐ shǒujī guānjī le.,"He is resting because he's sick, so his phone is turned off.",to turn off,statement,他 生病 休息 所以 手机 关机 了,
+关机,guānjī,HSK 3,10,找不到他因为他关机了。,Zhǎo bú dào tā yīnwèi tā guānjī le.,Can't find him because he turned off his phone.,to shut down,statement,找 不 到 他 因为 他 关机 了,
+关机,guānjī,HSK 3,11,离开办公室记得把电脑关机。,Líkāi bàngōngshì jìde bǎ diànnǎo guānjī.,Remember to shut down the computer when leaving the office.,to shut down,suggestion,离开 办公室 记得 把 电脑 关机,
+关机,guānjī,HSK 3,12,晚上休息时习惯关机。,Wǎnshang xiūxī shí xíguàn guānjī.,Accustomed to turning off the phone when resting at night.,to turn off,statement,晚上 休息 时 习惯 关机,
+关机,guānjī,HSK 3,13,你现在可以开机了吗？刚才为什么要关机？,Nǐ xiànzài kěyǐ kāijī le ma? Gāngcái wèishénme yào guānjī?,Can you turn on your phone now? Why did you turn it off just now?,to turn off,question,你 现在 可以 开机 了 吗 刚才 为什么 要 关机,
+关机,guānjī,HSK 3,14,我的手机没电自动关机了。,Wǒ de shǒujī méi diàn zìdòng guānjī le.,My phone ran out of battery and shut down automatically.,to shut down,statement,我 的 手机 没 电 自动 关机 了,out-of-level tokens: 自动
+关机,guānjī,HSK 3,15,考试时如果发现手机没关机要扣分。,Kǎoshì shí rúguǒ fāxiàn shǒujī méi guānjī yào kòufēn.,"During the exam, points will be deducted if a phone is found not turned off.",to turn off,statement,考试 时 如果 发现 手机 没 关机 要 扣分,out-of-level tokens: 扣分

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+进来,jìnlái,HSK 2,1,外面太冷了，快进来吧。,"Wàimiàn tài lěng le, kuài jìnlái ba.","It's too cold outside, come on inside.",to come in,suggestion,外面 太 冷 了 快 进来 吧,
+进来,jìnlái,HSK 2,2,老师，我可以进来吗？,"Lǎoshī, wǒ kěyǐ jìnlái ma?","Teacher, may I come in?",to enter,question,老师 我 可以 进来 吗,
+进来,jìnlái,HSK 2,3,你怎么不进来？,Nǐ zěnme bù jìnlái?,Why aren't you coming inside?,to come in,question,你 怎么 不 进来,
+进来,jìnlái,HSK 2,4,朋友到门口了，快请他进来。,"Péngyou dào ménkǒu le, kuài qǐng tā jìnlái.","The friend has reached the door, please invite him in quickly.",to come in,suggestion,朋友 到 门口 了 快 请 他 进来,
+进来,jìnlái,HSK 2,5,医生叫名字后，他走进来了。,"Yīshēng jiào míngzi hòu, tā zǒu jìnlái le.","After the doctor called the name, he walked in.",to enter,statement,医生 叫 名字 后 他 走 进来 了,
+进来,jìnlái,HSK 2,6,外面有人找你，请他进来吧。,"Wàimiàn yǒurén zhǎo nǐ, qǐng tā jìnlái ba.","Someone outside is looking for you, please ask him to come in.",to come in,suggestion,外面 有 人 找 你 请 他 进来 吧,
+进来,jìnlái,HSK 2,7,妈妈在做饭，你不要进来。,"Māma zài zuòfàn, nǐ búyào jìnlái.","Mom is cooking, don't you come in.",to come in,negation,妈妈 在 做饭 你 不要 进来,
+进来,jìnlái,HSK 2,8,老师，我们现在可以进来吗？,"Lǎoshī, wǒmen xiànzài kěyǐ jìnlái ma?","Teacher, can we come in now?",to enter,question,老师 我们 现在 可以 进来 吗,
+进来,jìnlái,HSK 2,9,外面下雨了，快跑进来吧。,"Wàimiàn xiàyǔ le, kuài pǎo jìnlái ba.","It's raining outside, run in quickly.",to come in,suggestion,外面 下雨 了 快 跑 进来 吧,
+进来,jìnlái,HSK 2,10,朋友来了，快请他进来喝茶。,"péngyou lái le, kuài qǐng tā jìnlái hē chá.","A friend has come, please invite him in to drink tea.",to come in,suggestion,朋友 来 了 快 请 他 进来 喝 茶,
+进来,jìnlái,HSK 2,11,请问我可以进来问个问题吗？,Qǐngwèn wǒ kěyǐ jìnlái wèn gè wèntí ma?,May I come in and ask a question?,to enter,question,请问 我 可以 进来 问 个 问题 吗,
+进来,jìnlái,HSK 2,12,请快点进来坐吧。,Qǐng kuài diǎn jìnlái zuò ba.,Please come in quickly and sit down.,to come in,suggestion,请 快点 进来 坐 吧,out-of-level tokens: 快点
+进来,jìnlái,HSK 2,13,听到敲门声，我让他进来了。,"Tīngdào qiāomén shēng, wǒ ràng tā jìnlái le.","Hearing the knock, I let him come in.",to come in,statement,听到 敲门 声 我 让 他 进来 了,"out-of-level tokens: 听到, 敲门, 声"
+进来,jìnlái,HSK 2,14,快进来喝杯热茶吧。,Kuài jìnlái hē bēi rè chá ba.,Come inside and drink a cup of hot tea.,to come in,suggestion,快 进来 喝 杯 热 茶 吧,out-of-level tokens: 杯
+进来,jìnlái,HSK 2,15,他刚买完东西走进来。,Tā gāng mǎi wán dōngxi zǒu jìnlái.,He just finished shopping and walked in.,to enter,statement,他 刚 买 完 东西 走 进来,out-of-level tokens: 刚

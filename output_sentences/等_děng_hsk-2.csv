@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+等,děng,HSK 2,1,请在这里等一下朋友。,Qǐng zài zhèlǐ děng yíxià péngyou.,Please wait here for a moment for your friend.,to wait,suggestion,请 在 这里 等 一下 朋友,
+等,děng,HSK 2,2,我们在车站等车呢。,Wǒmen zài chēzhàn děng chē ne.,We are waiting for the bus at the station.,to wait,statement,我们 在 车站 等 车 呢,
+等,děng,HSK 2,3,你为什么不等等我？,Nǐ wèishénme bù děng děng wǒ?,Why won't you wait for me?,to wait,question,你 为什么 不 等 等 我,
+等,děng,HSK 2,4,大家在门口等老师。,Dàjiā zài ménkǒu děng lǎoshī.,Everyone is waiting for the teacher at the doorway.,to wait,statement,大家 在 门口 等 老师,
+等,děng,HSK 2,5,他还在医院等医生。,Tā hái zài yīyuàn děng yīshēng.,He is still waiting for the doctor at the hospital.,to wait,statement,他 还 在 医院 等 医生,
+等,děng,HSK 2,6,妈妈在超市门口等我。,Māma zài chāoshì ménkǒu děng wǒ.,Mom is waiting for me at the supermarket entrance.,to wait,statement,妈妈 在 超市 门口 等 我,
+等,děng,HSK 2,7,你等一下，我去拿手机。,"Nǐ děng yíxià, wǒ qù ná shǒujī.","Wait a moment, I will go get my phone.",to wait,suggestion,你 等 一下 我 去 拿 手机,
+等,děng,HSK 2,8,大家都在等开学吗？,Dàjiā dōu zài děng kāixué ma?,Is everyone waiting for school to start?,to wait,question,大家 都 在 等 开学 吗,
+等,děng,HSK 2,9,我想等天气好再去旅游。,Wǒ xiǎng děng tiānqì hǎo zài qù lǚyóu.,I want to wait for the weather to be good before going traveling.,to wait,statement,我 想 等 天气 好 再 去 旅游,
+等,děng,HSK 2,10,我在学校门口等你。,Wǒ zài xuéxiào ménkǒu děng nǐ.,I am waiting for you at the school gate.,to wait,statement,我 在 学校 门口 等 你,
+等,děng,HSK 2,11,请你在这里等一会儿。,Qǐng nǐ zài zhèlǐ děng yíhuìr.,Please wait here for a moment.,to wait,request,请 你 在 这里 等 一会儿,
+等,děng,HSK 2,12,爸爸还在公司等妈妈。,Bàba hái zài gōngsī děng māma.,Dad is still waiting for Mom at the company.,to wait,statement,爸爸 还 在 公司 等 妈妈,
+等,děng,HSK 2,13,我们在车站等公交车。,Wǒmen zài chēzhàn děng gōngjiāochē.,We are waiting for the bus at the station.,to wait,statement,我们 在 车站 等 公交车,
+等,děng,HSK 2,14,大家都在等老师进教室。,Djiā dōu zài děng lǎoshī jìn jiàoshì.,Everyone is waiting for the teacher to enter the classroom.,to wait,statement,大家 都 在 等 老师 进 教室,
+等,děng,HSK 2,15,我在路口等你一会儿。,Wǒ zài lùkǒu děng nǐ yíhuìr.,I will wait for you at the intersection for a little while.,to wait,statement,我 在 路口 等 你 一会儿,out-of-level tokens: 路口

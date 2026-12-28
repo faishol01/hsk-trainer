@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+什么,shénme,HSK 1,1,你在看什么书？,Nǐ zài kàn shénme shū?,What book are you reading?,what,question,你 在 看 什么 书,
+什么,shénme,HSK 1,2,桌子上有什么？,Zhuōzi shàng yǒu shénme?,What is on the table?,what,question,桌子 上 有 什么,
+什么,shénme,HSK 1,3,今天晚上吃什么？,Jīntiān wǎnshang chī shénme?,What are we eating tonight?,what,question,今天 晚上 吃 什么,
+什么,shénme,HSK 1,4,这是什么东西？,Zhè shì shénme dōngxi?,What thing is this?,what,question,这 是 什么 东西,
+什么,shénme,HSK 1,5,你叫什么名字？,Nǐ jiào shénme míngzi?,What is your name?,what,question,你 叫 什么 名字,
+什么,shénme,HSK 1,6,房间里有什么？,Fángjiān lǐ yǒu shénme?,What is inside the room?,what,question,房间 里 有 什么,
+什么,shénme,HSK 1,7,你明天做什么？,Nǐ míngtiān zuò shénme?,What are you doing tomorrow?,what,question,你 明天 做 什么,
+什么,shénme,HSK 1,8,她买了几件什么衣服？,Tā mǎi le jǐ jiàn shénme yīfu?,What pieces of clothing did she buy?,what,question,她 买 了 几 件 什么 衣服,
+什么,shénme,HSK 1,9,你在说什么呢？,Nǐ zài shuō shénme ne?,What are you talking about?,what,question,你 在 说 什么 呢,
+什么,shénme,HSK 1,10,你有什么问题吗？,Nǐ yǒu shénme wèntí ma?,Do you have any questions?,what,question,你 有 什么 问题 吗,
+什么,shénme,HSK 1,11,商店里有什么水果？,Shāngdiàn lǐ yǒu shénme shuǐguǒ?,What fruits are there in the shop?,what,question,商店 里 有 什么 水果,
+什么,shénme,HSK 1,12,妈妈在做饭吃什么？,Māma zài zuòfàn chī shénme?,What is Mom cooking for food?,what,question,妈妈 在 做饭 吃 什么,
+什么,shénme,HSK 1,13,你喜欢吃什么水果？,Nǐ xǐhuān chī shénme shuǐguǒ?,What fruit do you like to eat?,what,question,你 喜欢 吃 什么 水果,
+什么,shénme,HSK 1,14,哥哥在买什么东西？,Gēge zài mǎi shénme dōngxi?,What things is older brother buying?,what,question,哥哥 在 买 什么 东西,
+什么,shénme,HSK 1,15,你喜欢喝什么茶？,Nǐ xǐhuan hē shénme chá?,What tea do you like to drink?,what,question,你 喜欢 hē 什么 茶,out-of-level tokens: hē

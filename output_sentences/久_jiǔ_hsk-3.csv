@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+久,jiǔ,HSK 3,1,你在这里等了多久？,Nǐ zài zhèlǐ děng le duǒ jiǔ?,How long have you been waiting here?,long time,question,你 在 这里 等 了 多 久,
+久,jiǔ,HSK 3,2,学汉语需要很长时间吗？,Xué hànyǔ xūyào hěn cháng shíjiān ma?,Does learning Chinese take a long time?,for a long time,question,学 汉语 需要 很 长 时间 吗,
+久,jiǔ,HSK 3,3,这件事已经过去很久了。,Zhè jiàn shì yǐjīng guòqù hěn jiǔ le.,This matter passed a long time ago.,long time,statement,这 件 事 已经 过去 很 久 了,
+久,jiǔ,HSK 3,4,外面下雨下了很久。,Wàimiàn xià yǔ xià le hěn jiǔ.,It rained outside for a long time.,for a long time,statement,外面 下 雨 下 了 很 久,
+久,jiǔ,HSK 3,5,这本书我看得很久。,Zhè běn shū wǒ kàn de hěn jiǔ.,I read this book for a long time.,for a long time,statement,这 本 书 我 看 得 很 久,
+久,jiǔ,HSK 3,6,老师说考试时间不会久。,Lǎoshī shuō kǎoshì shíjiān bú huì jiǔ.,The teacher said the exam time will not be long.,long time,statement,老师 说 考试 时间 不 会 久,
+久,jiǔ,HSK 3,7,我们认识的时间不短了，很久了。,"Wǒmen rènshi de shíjiān bù duǎn le, hěn jiǔ le.",The time we've known each other is not short; it's been a long time.,long time,statement,我们 认识 的 时间 不 短 了 很 久 了,
+久,jiǔ,HSK 3,8,他病了很久才去医院。,Tā bìng le hěn jiǔ cái qù yīyuàn.,He was sick for a long time before going to the hospital.,for a long time,statement,他 病 了 很 久 才 去 医院,
+久,jiǔ,HSK 3,9,你在这里等了我多久？,Nǐ zài zhèlǐ děng le wǒ duǒ jiǔ?,How long did you wait for me here?,long time,question,你 在 这里 等 了 我 多 久,
+久,jiǔ,HSK 3,10,这个会议不会开很久吧。,Zhè gè huìyì bú huì kāi hěn jiǔ ba.,"This meeting won't last for a long time, right?",long time,question,这 个 会议 不 会 开 很 久 吧,
+久,jiǔ,HSK 3,11,他生病在医院住了很久。,Tā shēngbìng zài yīyuàn zhù le hěn jiǔ.,He was sick and stayed in the hospital for a long time.,for a long time,statement,他 生病 在 医院 住 了 很 久,
+久,jiǔ,HSK 3,12,我们好久没有见面了。,Wǒmen hǎojiǔ méiyǒu jiànmiàn le.,We haven't seen each other for a long time.,long time,statement,我们 好久 没有 见面 了,
+久,jiǔ,HSK 3,13,他在北京住了很久。,Tā zài Běijīng zhù le hěn jiǔ.,He lived in Beijing for a long time.,for a long time,statement,他 在 北京 住 了 很 久,out-of-level tokens: 北京
+久,jiǔ,HSK 3,14,你还要等多久才能好？,Nǐ háiyào děng duǒ jiǔ cái néng hǎo?,How much longer do you have to wait before you're ready?,long time,question,你 还要 等 多 久 才 能 好,out-of-level tokens: 还要
+久,jiǔ,HSK 3,15,我不久就会去上海。,Wǒ bùjiǔ jiù huì qù Shànghǎi.,I will go to Shanghai before long.,long time,statement,我 不久 就 会 去 上海,out-of-level tokens: 上海

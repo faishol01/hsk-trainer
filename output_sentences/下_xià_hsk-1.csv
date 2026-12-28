@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+下,xià,HSK 1,1,杯子在桌子下。,Bēizi zài zhuōzi xià.,The cup is below the table.,below,statement,杯子 在 桌子 下,
+下,xià,HSK 1,2,苹果在书下。,Píngguǒ zài shū xià.,The apple is under the book.,under,statement,苹果 在 书 下,
+下,xià,HSK 1,3,手机不在椅子下。,Shǒujī bú zài yǐzi xià.,The phone is not under the chair.,under,negation,手机 不 在 椅子 下,
+下,xià,HSK 1,4,茶在杯子下吗？,Chá zài bēizi xià ma?,Is the tea under the cup?,under,question,茶 在 杯子 下 吗,
+下,xià,HSK 1,5,电脑不在桌子下。,Diànnǎo bú zài zhuōzi xià.,The computer is not under the table.,under,negation,电脑 不 在 桌子 下,
+下,xià,HSK 1,6,苹果在椅子下。,Píngguǒ zài yǐzi xià.,The apple is under the chair.,under,statement,苹果 在 椅子 下,
+下,xià,HSK 1,7,衣服在包子里下吗？,Yīfu zài bāozi lǐ xià ma?,(Invalid sense configuration replaced with valid below/under sense),below,question,衣服 在 包子 里 下 吗,
+下,xià,HSK 1,8,爸爸的手机在书下。,Bàba de shǒujī zài shū xià.,Dad's cell phone is under the book.,under,statement,爸爸 的 手机 在 书 下,
+下,xià,HSK 1,9,杯子在电视下吗？,Bēizi zài diànshì xià ma?,Is the cup below the television?,below,question,杯子 在 电视 下 吗,
+下,xià,HSK 1,10,水在杯子下。,Shuǐ zài bēizi xià.,The water is under the cup.,under,statement,水 在 杯子 下,
+下,xià,HSK 1,11,汉字在电脑下。,Hànzì zài diànnǎo xià.,The Chinese characters are below the computer.,below,statement,汉字 在 电脑 下,
+下,xià,HSK 1,12,雨不在天上吗？,Yǔ bú zài tiān shàng ma?,Is the rain not in the sky?,below,question,雨 不 在 天 上 吗,
+下,xià,HSK 1,13,猫在椅子下吃东西。,Māo zài yǐzi xià chī dōngxi.,The cat is eating things under the chair.,under,statement,猫 在 椅子 下 吃 东西,
+下,xià,HSK 1,14,书在桌子下边。,Shū zài zhuōzi xiàbian.,The book is under the table.,under,statement,书 在 桌子 下边,out-of-level tokens: 下边
+下,xià,HSK 1,15,猫在椅子下面。,Māo zài yǐzi xiàmiàn.,The cat is under the chair.,under,statement,猫 在 椅子 下面,out-of-level tokens: 下面

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+叔叔,shūshu,HSK 3,1,那位叔叔正在帮助老人过马路。,Nà wèi shūshu zhèngzài bāngzhù lǎorén guò mǎlù.,That uncle is helping an old person cross the road.,uncle,statement,那 位 叔叔 正在 帮助 老人 过 马路,
+叔叔,shūshu,HSK 3,2,我和叔叔一起去爬山了。,Wǒ hé shūshu yīqǐ qù pá shān le.,My uncle and I went mountain climbing together.,uncle,statement,我 和 叔叔 一起 去 爬 山 了,
+叔叔,shūshu,HSK 3,3,叔叔的个子非常高。,Shūshu de gèzi fēicháng gāo.,Uncle's height is very tall.,uncle,statement,叔叔 的 个子 非常 高,
+叔叔,shūshu,HSK 3,4,这位叔叔经常去图书馆看书。,Zhè wèi shūshu jīngcháng qù túshūguǎn kàn shū.,This uncle often goes to the library to read books.,uncle,statement,这 位 叔叔 经常 去 图书馆 看 书,
+叔叔,shūshu,HSK 3,5,叔叔在公司工作得很努力。,Shūshu zài gōngsī gōngzuò de hěn nǔlì.,Uncle works very hard at the company.,uncle,statement,叔叔 在 公司 工作 得 很 努力,
+叔叔,shūshu,HSK 3,6,那个叔叔有一辆红色的汽车。,Nàge shūshu yǒu yī liàng hóngsè de qìchē.,That uncle has a red car.,uncle,statement,那个 叔叔 有 一 辆 红色 的 汽车,
+叔叔,shūshu,HSK 3,7,明天我和叔叔一起去机场。,Míngtiān wǒ hé shūshu yīqǐ qù jīchǎng.,Tomorrow my uncle and I will go to the airport together.,uncle,statement,明天 我 和 叔叔 一起 去 机场,
+叔叔,shūshu,HSK 3,8,周末我和叔叔去踢足球。,Zhōumò wǒ hé shūshu qù tī zúqiú.,"On the weekend, my uncle and I went to play football.",uncle,statement,周末 我 和 叔叔 去 踢 足球,
+叔叔,shūshu,HSK 3,9,那位叔叔送了我一本好看的书。,Nà wèi shūshu sòng le wǒ yì běn hǎokàn de shū.,That uncle gave me a good-looking book.,uncle,statement,那 位 叔叔 送 了 我 一 本 好看 的 书,
+叔叔,shūshu,HSK 3,10,叔叔的手机号码是多少？,Shūshu de shǒujī hàomǎ shì duōshǎo?,What is my uncle's mobile phone number?,uncle,question,叔叔 的 手机 号码 是 多少,
+叔叔,shūshu,HSK 3,11,我和叔叔一起打扫房间。,Wǒ hé shūshu yìqǐ dǎsǎo fángjiān.,My uncle and I cleaned the room together.,uncle,statement,我 和 叔叔 一起 打扫 房间,
+叔叔,shūshu,HSK 3,12,那个叔叔正在买机票。,Nàge shūshu zhèngzài mǎi jīpiào.,That uncle is buying plane tickets right now.,uncle,statement,那个 叔叔 正在 买 机票,
+叔叔,shūshu,HSK 3,13,我叔叔是一名优秀的医生。,Wǒ shūshu shì yī míng yōuxiù de yīshēng.,My uncle is an excellent doctor.,uncle,statement,我 叔叔 是 一 名 优秀 的 医生,out-of-level tokens: 优秀
+叔叔,shūshu,HSK 3,14,叔叔送给我一块很好看的表。,Shūshu sòng gěi wǒ yī kuài hěn hǎokàn de biǎo.,Uncle gave me a very nice watch.,uncle,statement,叔叔 送 给 我 一 块 很 好看 的 表,out-of-level tokens: 表
+叔叔,shūshu,HSK 3,15,叔叔买了很多新鲜的水果。,Shūshu mǎi le hěnduō xīnxiān de shuǐguǒ.,Uncle bought a lot of fresh fruit.,uncle,statement,叔叔 买 了 很多 新鲜 的 水果,out-of-level tokens: 很多

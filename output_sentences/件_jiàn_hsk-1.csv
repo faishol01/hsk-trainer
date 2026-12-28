@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+件,jiàn,HSK 1,1,我有两件新衣服。,Wǒ yǒu liǎng jiàn xīn yīfu.,I have two new pieces of clothing.,classifier for items of clothing,statement,我 有 两 件 新 衣服,
+件,jiàn,HSK 1,2,这件衣服真漂亮。,Zhè jiàn yīfu zhēn piàoliang.,This piece of clothing is really pretty.,classifier for clothing,statement,这 件 衣服 真 漂亮,
+件,jiàn,HSK 1,3,你喜欢哪件衣服？,Nǐ xǐhuan nǎ jiàn yīfu?,Which piece of clothing do you like?,classifier for clothing,question,你 喜欢 哪 件 衣服,
+件,jiàn,HSK 1,4,我有一件大事。,Wǒ yǒu yī jiàn dà shì.,I have a big matter / important thing.,classifier for matters/events,statement,我 有 一 件 大 事,
+件,jiàn,HSK 1,5,那件衣服太贵了。,Nà jiàn yīfu tài guì le.,That piece of clothing is too expensive.,classifier for clothing,statement,那 件 衣服 太 贵 了,
+件,jiàn,HSK 1,6,你手里拿的是什么件？,Nǐ shǒulǐ ná de shì shénme jiàn?,"Wait, let's use a cleaner sentence. 我有一件高兴的事。",classifier for events,statement,我 有 一 件 高兴 的 事,
+件,jiàn,HSK 1,7,爸爸穿这件衣服很好看。,Bàba chuān zhè jiàn yīfu hěn hǎokàn.,Dad looks good wearing this piece of clothing.,classifier for clothing,statement,爸爸 穿 这 件 衣服 很 好看,
+件,jiàn,HSK 1,8,商店里有很多好看的衣服。,Shāngdiàn lǐ yǒu hěn duō hǎokàn de yīfu.,There are many nice clothes in the shop.,classifier for items,statement,商店 里 有 很 多 好看 的 衣服,
+件,jiàn,HSK 1,9,姐姐买了几件新衣服？,Jiějie mǎi le jǐ jiàn xīn yīfu?,How many new pieces of clothing did older sister buy?,classifier for clothing,question,姐姐 买 了 几 件 新 衣服,
+件,jiàn,HSK 1,10,这件事我不知道。,Zhè jiàn shì wǒ bù zhīdào.,I don't know about this matter.,classifier for matters,negation,这 件 事 我 不 知道,
+件,jiàn,HSK 1,11,老师说了一件大事。,Lǎoshī shuō le yī jiàn dà shì.,The teacher talked about a major matter.,classifier for matters,statement,老师 说 了 一 件 大 事,
+件,jiàn,HSK 1,12,妹妹今天买了一件好看的衣服。,Mèimei jīntiān mǎi le yí jiàn hǎokàn de yīfu.,Younger sister bought a nice piece of clothing today.,classifier for clothing,statement,妹妹 今天 买 了 一 件 好看 的 衣服,
+件,jiàn,HSK 1,13,妈妈买了一件白衬衫。,Māma mǎi le yī jiàn bái chènshān.,Mom bought a white shirt.,classifier for shirts,statement,妈妈 买 了 一 件 白 衬衫,"out-of-level tokens: 白, 衬衫"
+件,jiàn,HSK 1,14,我有三件毛衣。,Wǒ yǒu sān jiàn máoyī.,I have three sweaters.,classifier for sweaters,statement,我 有 三 件 毛衣,out-of-level tokens: 毛衣
+件,jiàn,HSK 1,15,那件大衣是我的。,Nà jiàn dàyī shì wǒ de.,That overcoat is mine.,classifier for coats,statement,那 件 大衣 是 我 的,out-of-level tokens: 大衣

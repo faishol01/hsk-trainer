@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+三,sān,HSK 1,1,桌子上有三个杯子。,Zhuōzi shàng yǒu sān ge bēizi.,There are three cups on the table.,three,statement,桌子 上 有 三 个 杯子,
+三,sān,HSK 1,2,现在是下午三点。,Xiànzài shì xiàwǔ sān diǎn.,It is three o'clock in the afternoon now.,three,statement,现在 是 下午 三 点,
+三,sān,HSK 1,3,我有三个好朋友。,Wǒ yǒu sān ge hǎo péngyou.,I have three good friends.,three,statement,我 有 三 个 好 朋友,
+三,sān,HSK 1,4,这本书三十二块钱。,Zhè běn shū sānshíèr kuài qián.,This book costs thirty-two yuan.,three,statement,这 本 书 三十二 块 钱,
+三,sān,HSK 1,5,弟弟吃了三个苹果。,Dìdi chī le sān ge píngguǒ.,Younger brother ate three apples.,three,statement,弟弟 吃 了 三 个 苹果,
+三,sān,HSK 1,6,今天星期三。,Jīntiān xīngqīsān.,Today is Wednesday.,three,statement,今天 星期三,
+三,sān,HSK 1,7,明天是星期三吗？,Míngtiān shì xīngqīsān ma?,Is tomorrow Wednesday?,three,question,明天 是 星期三 吗,
+三,sān,HSK 1,8,这里有三个苹果给你。,Zhèlǐ yǒu sān ge píngguǒ gěi nǐ.,There are three apples here for you.,three,statement,这里 有 三 个 苹果 给 你,
+三,sān,HSK 1,9,这件衣服三百块钱。,Zhè jiàn yīfu sānbǎi kuài qián.,This piece of clothing costs three hundred yuan.,three,statement,这 件 衣服 三百 块 钱,
+三,sān,HSK 1,10,桌子上有三个大苹果。,Zhuōzi shàng yǒu sān gè dà píngguǒ.,There are three big apples on the table.,three,statement,桌子 上 有 三 个 大 苹果,
+三,sān,HSK 1,11,这件衣服要三百块钱。,Zhè jiàn yīfu yào sānbǎi kuài qián.,This piece of clothing costs three hundred yuan.,three,statement,这 件 衣服 要 三 百 块 钱,
+三,sān,HSK 1,12,下午三点我们去学校。,Xiàwǔ sān diǎn wǒmen qù xuéxiào.,We are going to school at three o'clock in the afternoon.,three,statement,下午 三 点 我们 去 学校,
+三,sān,HSK 1,13,我家里有三个人。,Wǒ jiālǐ yǒu sān ge rén.,There are three people in my family.,three,statement,我 家里 有 三 个 人,out-of-level tokens: 家里
+三,sān,HSK 1,14,哥哥买了一台电脑和三本书。,Gēge mǎi le yì tái diànnǎo hé sān běn shū.,Older brother bought a computer and three books.,three,statement,哥哥 买 了 一 台 电脑 和 三 本 书,out-of-level tokens: 台
+三,sān,HSK 1,15,商店里有三种苹果。,Shāngdiàn lǐ yǒu sān zhǒng píngguǒ.,There are three kinds of apples in the shop.,three,statement,商店 里 有 三 种 苹果,out-of-level tokens: 种

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+不,bù,HSK 1,1,我今天不去学校。,Wǒ jīn tiān bú qù xué xiào.,I am not going to school today.,not; no,negation,我 今天 不 去 学校,
+不,bù,HSK 1,2,他不是我的老师。,Tā bú shì wǒ de lǎo shī.,He is not my teacher.,not; no,negation,他 不 是 我 的 老师,
+不,bù,HSK 1,3,桌子上的书不多。,Zhuō zi shàng de shū bù duō.,There are not many books on the table.,not; no,negation,桌子 上 的 书 不 多,
+不,bù,HSK 1,4,外面天气不冷。,Wài miàn tiān qì bù lěng.,The weather outside is not cold.,not; no,negation,外边 天气 不 冷,
+不,bù,HSK 1,5,妹妹不喝牛奶。,Mèi mei bù hē niú nǎi.,Younger sister does not drink milk.,not; no,negation,妹妹 不 喝 牛奶,
+不,bù,HSK 1,6,这本书一点儿也不贵。,Zhè běn shū yì diǎnr yě bú guì.,This book is not expensive at all.,not; no,negation,这 本 书 一点儿 也 不 贵,
+不,bù,HSK 1,7,爸爸今天不上班。,Bà ba jīn tiān bú shàng bān.,Dad is not going to work today.,not; no,negation,爸爸 今天 不 上班,
+不,bù,HSK 1,8,那个商店的东西不便宜。,Nà gè shāng diàn de dōng xi bù pián yi.,The things in that store are not cheap.,not; no,negation,那个 商店 的 东西 不 便宜,
+不,bù,HSK 1,9,我不会开车。,Wǒ bú huì kāi chē.,I don't know how to drive a car.,not; no,negation,我 不 会 开车,
+不,bù,HSK 1,10,他现在不在家。,Tā xiàn zài bú zài jiā.,He is not at home now.,not; no,negation,他 现在 不 在 家,
+不,bù,HSK 1,11,这只猫一点儿也不大。,Zhè zhǐ māo yì diǎnr yě bú dà.,This cat is not big at all.,not; no,negation,这 只 猫 一点儿 也 不 大,
+不,bù,HSK 1,12,你明天去学校吗？我不去。,Nǐ míng tiān qù xué xiào ma? Wǒ bú qù.,Are you going to school tomorrow? I am not going.,not; no,negation,你 明天 去 学校 吗 我 不 去,
+不,bù,HSK 1,13,这个苹果不甜。,Zhè gè píng guǒ bù tián.,This apple is not sweet.,not; no,negation,这个 苹果 不 甜,out-of-level tokens: 甜
+不,bù,HSK 1,14,我看不清那个字。,Wǒ kàn bù qīng nà gè zì.,I cannot see that character clearly.,not; no,negation,我 看 不 清 那个 字,out-of-level tokens: 清
+不,bù,HSK 1,15,妈妈做的菜很好吃，我吃不完。,"Mā ma zuò de cài hěn hǎo chī, wǒ chī bù wán.","Mom's dishes are delicious, I cannot finish eating.",not; no,negation,妈妈 做 的 菜 很 好吃 我 吃 不 完,out-of-level tokens: 完

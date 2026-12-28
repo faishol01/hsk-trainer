@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+时候,shíhou,HSK 1,1,你是什么时候来的？,Nǐ shì shénme shíhou lái de?,When did you come?,when,question,你 是 什么 时候 来 的,
+时候,shíhou,HSK 1,2,妈妈做饭的时候我在听歌。,Māma zuòfàn de shíhou wǒ zài tīng gē.,I was listening to music while mom was cooking.,time; when,statement,妈妈 做饭 的 时候 我 在 听 歌,
+时候,shíhou,HSK 1,3,你什么时候回家？,Nǐ shénme shíhou huí jiā?,When are you going back home?,when,question,你 什么 时候 回 家,
+时候,shíhou,HSK 1,4,我买苹果的时候看见他了。,Wǒ mǎi píngguǒ de shíhou kànjiàn tā le.,I saw him when I was buying apples.,time; when,statement,我 买 苹果 的 时候 看见 他 了,
+时候,shíhou,HSK 1,5,他们什么时候去学校？,Tāmen shénme shíhou qù xuéxiào?,When are they going to school?,when,question,他们 什么 时候 去 学校,
+时候,shíhou,HSK 1,6,生病的时候要多喝水。,Shēngbìng de shíhou yào duō hē shuǐ.,You should drink more water when you are sick.,time; when,suggestion,生病 的 时候 要 多 喝 水,
+时候,shíhou,HSK 1,7,你是什么时候认识他的？,Nǐ shì shénme shíhou rènshi tā de?,When did you get to know him?,when,question,你 是 什么 时候 认识 他 的,
+时候,shíhou,HSK 1,8,老师说话的时候请听。,Lǎoshī shuōhuà de shíhou qǐng tīng.,Please listen when the teacher is speaking.,time; when,suggestion,老师 说话 的 时候 请 听,
+时候,shíhou,HSK 1,9,他买手机的时候我也去了。,Tā mǎi shǒujī de shíhou wǒ yě qù le.,I also went when he bought a mobile phone.,time; when,statement,他 买 手机 的 时候 我 也 去 了,
+时候,shíhou,HSK 1,10,你是什么时候起车的？,Nǐ shì shénme shíhou qǐ chē de?,When did you start driving?,when,question,你 是 什么 时候 开 车 的,
+时候,shíhou,HSK 1,11,你是什么时候学习汉语的？,Nǐ shì shénme shíhou xuéxí Hànyǔ de?,When did you study Chinese?,when,question,你 是 什么 时候 学习 汉语 的,
+时候,shíhou,HSK 1,12,他是什么时候来中国的？,Tā shì shénme shíhou lái Zhōngguó de?,When did he come to China?,when,question,他 是 什么 时候 来 中国 的,
+时候,shíhou,HSK 1,13,你们是什么时候买手机的？,Nǐmen shì shénme shíhou mǎi shǒujī de?,When did you guys buy mobile phones?,when,question,你们 是 什么 时候 买 手机 的,
+时候,shíhou,HSK 1,14,那个时候天气非常冷。,Nà gè shíhou tiānqì fēicháng lěng.,At that time the weather was extremely cold.,time,statement,那个 时候 天气 非常 冷,
+时候,shíhou,HSK 1,15,你什么时候去北京？,Nǐ shénme shíhou qù Běijīng?,When are you going to Beijing?,when,question,你 什么 时候 去 北京,out-of-level tokens: 北京

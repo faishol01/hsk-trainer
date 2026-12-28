@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+公园,gōngyuán,HSK 3,1,星期天我们去公园跑步吧。,Xīngqītiān wǒmen qù gōngyuán pǎobù ba.,Let's go running in the park on Sunday.,park,suggestion,星期天 我们 去 公园 跑步 吧,
+公园,gōngyuán,HSK 3,2,离我家不远的地方有一个公园。,Lí wǒ jiā bù yuǎn de dìfang yǒu yī gè gōngyuán.,There is a park not far from my home.,park,statement,离 我 家 不 远 的 地方 有 一 个 公园,
+公园,gōngyuán,HSK 3,3,公园里的花开得非常漂亮。,Gōngyuán lǐ de huā kāi de fēicháng piàoliang.,The flowers in the park are blooming very beautifully.,park,statement,公园 里 的 花 开 得 非常 漂亮,
+公园,gōngyuán,HSK 3,4,孩子们在公园里高兴地玩游戏。,Háizimen zài gōngyuán lǐ gāoxìng de wán yóuxì.,The children are happily playing games in the park.,park,statement,孩子 们 在 公园 里 高兴 地 玩 游戏,
+公园,gōngyuán,HSK 3,5,这个公园不收门票，真好。,"Zhège gōngyuán bù shōuménpiào, zhēn hǎo.","This park doesn't charge for tickets, that's great.",park,statement,这 个 公园 不 收 门票 真 好,
+公园,gōngyuán,HSK 3,6,下午我们一起去公园玩吧。,Xiàwǔ wǒmen yīqǐ qù gōngyuán wán ba.,Let's go play in the park together this afternoon.,park,suggestion,下午 我们 一起 去 公园 玩 吧,
+公园,gōngyuán,HSK 3,7,周末的公园里人山人海。,Zhōumò de gōngyuán lǐ rénshānhénhǎi.,The park is crowded with people on weekends.,park,statement,周末 的 公园 里 人 山 人 海,
+公园,gōngyuán,HSK 3,8,你会骑自行车去公园吗？,Nǐ huì qí zìxíngchē qù gōngyuán ma?,Will you ride a bicycle to the park?,park,question,你 会 骑 自行车 去 公园 吗,
+公园,gōngyuán,HSK 3,9,姐姐在公园里拍照。,Jiějie zài gōngyuán lǐ pāizhào.,Older sister is taking photos in the park.,park,statement,姐姐 在 公园 里 拍照,
+公园,gōngyuán,HSK 3,10,我们坐地铁去那个公园吧。,Wǒmen zuò dìtiě qù nà ge gōngyuán ba.,Let's take the subway to that park.,park,suggestion,我们 坐 地铁 去 那个 公园 吧,
+公园,gōngyuán,HSK 3,11,你在哪个公园等朋友？,Nǐ zài nǎ ge gōngyuán děng péngyou?,Which park are you waiting for your friend at?,park,question,你 在 哪 个 公园 等 朋友,
+公园,gōngyuán,HSK 3,12,我和妈妈一起去公园买花。,Wǒ hé māma yìqǐ qù gōngyuán mǎi huā.,Mom and I went to the park together to buy flowers.,park,statement,我 和 妈妈 一起 去 公园 买 花,
+公园,gōngyuán,HSK 3,13,爷爷每天早上去公园打太极。,Yéye měitiān zǎoshang qù gōngyuán dǎ tàijí.,Grandpa goes to the park every morning to do Tai Chi.,park,statement,爷爷 每天 早上 去 公园 打 太极,"out-of-level tokens: 每天, 太极"
+公园,gōngyuán,HSK 3,14,这座城市有很多美丽的公园。,Zhè zuò chéngshì yǒu hěn duō měilì de gōngyuán.,This city has many beautiful parks.,park,statement,这 座 城市 有 很 多 美丽 的 公园,"out-of-level tokens: 座, 美丽"
+公园,gōngyuán,HSK 3,15,你昨天去哪个公园散步了？,Nǐ zuótiān qù nǎge gōngyuán sànbù le?,Which park did you go for a walk in yesterday?,park,question,你 昨天 去 哪个 公园 散步 了,out-of-level tokens: 散步

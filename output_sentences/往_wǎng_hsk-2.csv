@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+往,wǎng,HSK 2,1,请往前面走一下。,Qǐng wǎng qiánmiàn zǒu yíxià.,Please walk forward a bit.,to go towards,suggestion,请 往 前面 走 一下,
+往,wǎng,HSK 2,2,你往那边看什么？,Nǐ wǎng nàbiān kàn shénme?,What are you looking at over there?,to go towards,question,你 往 那边 看 什么,
+往,wǎng,HSK 2,3,大家快往里面走。,Dàjiā kuài wǎng lǐmiàn zǒu.,Everyone walk inside quickly.,to go towards,suggestion,大家 快 往 里面 走,
+往,wǎng,HSK 2,4,别往外面走，外面下雨呢。,"Bié wǎng wàimiàn zǒu, wàimiàn xià yǔ ne.","Don't walk outside, it's raining outside.",to go towards,suggestion,别 往 外面 走 外面 下雨 呢,
+往,wǎng,HSK 2,5,妈妈往商场走去。,Māma wǎng shāngchǎng zǒu qù.,Mom walks towards the shopping mall.,to go towards,statement,妈妈 往 商场 走 去,
+往,wǎng,HSK 2,6,你为什么往后看？,Nǐ wèishénme wǎng hòu kàn?,Why are you looking back?,to go towards,question,你 为什么 往 后 看,
+往,wǎng,HSK 2,7,请往左边走。,Qǐng wǎng zuǒbian zǒu.,Please walk to the left side.,to go towards,suggestion,请 往 左边 走,
+往,wǎng,HSK 2,8,飞机正往机场飞去。,Fēijī zhèng wǎng jīchǎng fēi qù.,The airplane is flying towards the airport.,to go towards,statement,飞机 正 往 机场 飞 去,
+往,wǎng,HSK 2,9,大家快往教室走去。,Djiā kuài wǎng jiàoshì zǒu qù.,Everyone is walking quickly towards the classroom.,to go towards,statement,大家 快 往 教室 走 去,
+往,wǎng,HSK 2,10,狗往门口跑去。,Gǒu wǎng ménkǒu pǎo qù.,The dog ran towards the door.,to go towards,statement,狗 往 门口 跑 去,
+往,wǎng,HSK 2,11,姐姐往商店走去。,Jiějie wǎng shāngdiàn zǒu qù.,Elder sister is walking towards the store.,to go towards,statement,姐姐 往 商店 走 去,
+往,wǎng,HSK 2,12,弟弟拿着新书包往学校走去。,dìdi ná zhe xīn shūbāo wǎng xuéxiào zǒu qù.,Little brother is holding his new schoolbag and walking toward the school.,to go towards,statement,弟弟 拿 着 新 书包 往 学校 走 去,
+往,wǎng,HSK 2,13,他每天都往学校跑。,Tā měitiān dōu wǎng xuéxiào pǎo.,He runs to school every day.,to go towards,statement,他 每天 都 往 学校 跑,out-of-level tokens: 每天
+往,wǎng,HSK 2,14,飞机往天上飞去。,Fēijī wǎng tiānshang fēi qù.,The airplane flies up towards the sky.,to go towards,statement,飞机 往 天上 飞 去,out-of-level tokens: 天上
+往,wǎng,HSK 2,15,弟弟往家里跑来。,Dìdi wǎng jiālǐ pǎo lái.,Younger brother runs towards home.,to go towards,statement,弟弟 往 家里 跑 来,out-of-level tokens: 家里

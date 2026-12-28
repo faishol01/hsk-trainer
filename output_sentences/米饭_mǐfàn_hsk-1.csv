@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+米饭,mǐfàn,HSK 1,1,中国人喜欢吃米饭。,Zhōngguó rén xǐhuan chī mǐfàn.,Chinese people like to eat cooked rice.,cooked rice,statement,中国 人 喜欢 吃 米饭,
+米饭,mǐfàn,HSK 1,2,妈妈在做米饭。,Māma zài zuò mǐfàn.,Mom is making cooked rice.,cooked rice,statement,妈妈 在 做 米饭,
+米饭,mǐfàn,HSK 1,3,你今天吃了米饭吗？,Nǐ jīntiān chī le mǐfàn ma?,Did you eat cooked rice today?,cooked rice,question,你 今天 吃 了 米饭 吗,
+米饭,mǐfàn,HSK 1,4,午饭我们吃米饭。,Wǔfàn wǒmen chī mǐfàn.,We eat cooked rice for lunch.,cooked rice,statement,午饭 我们 吃 米饭,
+米饭,mǐfàn,HSK 1,5,我不喜欢吃米饭。,Wǒ bù xǐhuan chī mǐfàn.,I don't like eating cooked rice.,cooked rice,negation,我 不 喜欢 吃 米饭,
+米饭,mǐfàn,HSK 1,6,桌子上有米饭和菜。,Zhuōzi shàng yǒu mǐfàn hé cài.,There is cooked rice and dishes on the table.,cooked rice,statement,桌子 上 有 米饭 和 菜,
+米饭,mǐfàn,HSK 1,7,今天的米饭很好吃。,Jīntiān de mǐfàn hěn hǎochī.,Today's cooked rice is very delicious.,cooked rice,statement,今天 的 米饭 很 好吃,
+米饭,mǐfàn,HSK 1,8,爸爸不爱吃米饭。,Bàba bú ài chī mǐfàn.,Dad doesn't love eating cooked rice.,cooked rice,negation,爸爸 不 爱 吃 米饭,
+米饭,mǐfàn,HSK 1,9,你会做米饭吗？,Nǐ huì zuò mǐfàn ma?,Can you make cooked rice?,cooked rice,question,你 会 做 米饭 吗,
+米饭,mǐfàn,HSK 1,10,晚饭我想吃米饭。,Wǎnfàn wǒ xiǎng chī mǐfàn.,I want to eat cooked rice for dinner.,cooked rice,statement,晚饭 我 想 吃 米饭,
+米饭,mǐfàn,HSK 1,11,这家饭店的米饭真贵。,Zhè jiā fàndiàn de mǐfàn zhēn guì.,The cooked rice at this restaurant is really expensive.,cooked rice,statement,这 家 饭店 的 米饭 真 贵,
+米饭,mǐfàn,HSK 1,12,买一点儿米饭回家吧。,Mǎi yìdiǎnr mǐfàn huí jiā ba.,Let's buy some cooked rice to take home.,cooked rice,suggestion,买 一点儿 米饭 回 家 吧,
+米饭,mǐfàn,HSK 1,13,桌子上有菜和米饭。,Zhuōzi shàng yǒu cài hé mǐfàn.,There are dishes and cooked rice on the table.,cooked rice,statement,桌子 上 有 菜 和 米饭,
+米饭,mǐfàn,HSK 1,14,哥哥今天中午不吃米饭。,Gēge jītiān zhōngwǔ bù chī mǐfàn.,Older brother is not eating cooked rice this noon.,cooked rice,negation,哥哥 今天 中午 不 吃 米饭,
+米饭,mǐfàn,HSK 1,15,我想吃一碗米饭。,Wǒ xiǎng chī yì wǎn mǐfàn.,I want to eat a bowl of cooked rice.,cooked rice,statement,我 想 吃 一 碗 米饭,out-of-level tokens: 碗

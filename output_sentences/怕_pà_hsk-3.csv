@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+怕,pà,HSK 3,1,你别怕，有我在这儿呢。,"Nǐ bié pà, yǒu wǒ zài zhè'er ne.","Don't be afraid, I am here.",to be afraid,suggestion,你 别 怕 有 我 在 这儿 呢,
+怕,pà,HSK 3,2,我最怕考试考不好。,Wǒ zuì pà kǎoshì kǎo bù hǎo.,I am most afraid of doing poorly on exams.,to fear,statement,我 最 怕 考试 考 不 好,
+怕,pà,HSK 3,3,外面雨太大了，我怕你感冒。,"Wàimiàn yǔ tài dà le, wǒ pà nǐ gǎnmào.","It is raining too hard outside, I am afraid you will catch a cold.",to fear,statement,外面 雨 太 大 了 我 怕 你 感冒,
+怕,pà,HSK 3,4,你怕不怕生病？,Nǐ pà bú pà shēngbìng?,Are you afraid of getting sick?,to be afraid,question,你 怕 不 怕 生病,
+怕,pà,HSK 3,5,老师，我怕回答错问题。,"Lǎoshī, wǒ pà huídá cuò wèntí.","Teacher, I am afraid of answering the question wrong.",to fear,statement,老师 我 怕 回答 错 问题,
+怕,pà,HSK 3,6,快把伞带上，怕一会儿下雨。,"Kuài bǎ sǎn dài shàng, pà yíhuìr xiàyǔ.","Quickly bring your umbrella, I'm afraid it will rain in a moment.",to fear,suggestion,快 把 伞 带 上 怕 一会儿 下雨,
+怕,pà,HSK 3,7,她怕冷，所以冬天很少出门。,"Tā pà lěng, suǒyǐ dōngtiān hěn shǎo chūmén.","She is afraid of the cold, so she rarely goes out in winter.",to be afraid,statement,她 怕 冷 所以 冬天 很 少 出门,
+怕,pà,HSK 3,8,你不用怕，我一定会帮你。,"Nǐ búyòng pà, wǒ yí dìng huì bāng nǐ.","You don't need to be afraid, I will definitely help you.",to be afraid,statement,你 不用 怕 我 一定 会 帮 你,
+怕,pà,HSK 3,9,多穿一点衣服，怕你会生病。,"Duō chuān yì diǎn yīfu, pà nǐ huì shēngbìng.","Wear a bit more clothing, I'm afraid you'll get sick.",to fear,suggestion,多 穿 一点 衣服 怕 你 会 生病,
+怕,pà,HSK 3,10,他怕把事情做错，所以很认真。,"Tā pà bǎ shìqing zuò cuò, suǒyǐ hěn rènzhēn.","He is afraid of doing things wrong, so he is very serious.",to fear,statement,他 怕 把 事情 做 错 所以 很 认真,
+怕,pà,HSK 3,11,他怕迟到，所以早上起得很早。,"Tā pà chídào, suǒyǐ zǎoshang qǐ de hěn zǎo.","He was afraid of being late, so he got up very early in the morning.",to fear,complex,他 怕 迟到 所以 早上 起 得 很 早,
+怕,pà,HSK 3,12,小妹妹很怕黑，不敢自己睡。,"Xiǎo mèimei hěn pà hēi, bù gǎn zìjǐ shuì.",The little younger sister is very afraid of the dark and dares not sleep by herself.,to be afraid,statement,小 妹妹 很 怕 hēi 不 gǎn 自己 shuì,"out-of-level tokens: hēi, gǎn, shuì"
+怕,pà,HSK 3,13,他什么都不怕，特别勇敢。,"Tā shénme dōu bú pà, tèbié yǒnggǎn.",He is not afraid of anything and is especially brave.,to be afraid,statement,他 什么 都 不 怕 特别 勇敢,out-of-level tokens: 勇敢
+怕,pà,HSK 3,14,小狗看起来很凶，我有点儿怕。,"Xiǎogǒu kàn qǐlái hěn xiōng, wǒ yǒu diǎnr pà.","The puppy looks very fierce, I am a bit afraid.",to be afraid,statement,小狗 看 起来 很 xiōng 我 有 一点儿 怕,"out-of-level tokens: 小狗, xiōng"
+怕,pà,HSK 3,15,你为什么怕见生人？,Nǐ wèishénme pà jiàn shēngrén?,Why are you afraid of meeting strangers?,to be afraid,question,你 为什么 怕 见 生人,out-of-level tokens: 生人

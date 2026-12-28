@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+个子,gèzi,HSK 2,1,弟弟的个子长得真快。,Dìdi de gèzi zhǎng de zhēn kuài.,Younger brother is growing in height really fast.,height,statement,弟弟 的 个子 长 得 真 快,
+个子,gèzi,HSK 2,2,你弟弟的个子有多高？,Nǐ dìdi de gèzi yǒu duō gāo?,How tall is your younger brother?,height,question,你 弟弟 的 个子 有 多 高,
+个子,gèzi,HSK 2,3,姐姐的个子比我高一点儿。,Jiějie de gèzi bǐ wǒ gāo yìdiǎnr.,Older sister is a bit taller than me.,height,statement,姐姐 的 个子 比 我 高 一点儿,
+个子,gèzi,HSK 2,4,班里同学们的个子都很高。,Bān lǐ tóngxuémen de gèzi dōu hěn gāo.,The classmates in the class are all quite tall.,height,statement,班 里 同学 们 的 个子 都 很 高,
+个子,gèzi,HSK 2,5,爸爸的个子比妈妈高。,Bàba de gèzi bǐ māmā gāo.,Dad is taller than mom.,height,statement,爸爸 的 个子 比 妈妈 高,
+个子,gèzi,HSK 2,6,虽然他个子小，但是跑得快。,"Suīrán tā gèzi xiǎo, dànshì pǎo de kuài.","Although he is short in stature, he runs fast.",stature,complex,虽然 他 个子 小 但是 跑 得 快,
+个子,gèzi,HSK 2,7,医生说他的个子还会再长。,Yīshēng shuō tā de gèzi hái huì zài zhǎng.,The doctor says he will still grow taller.,height,statement,医生 说 他 的 个子 还 会 再 长,
+个子,gèzi,HSK 2,8,弟弟的个子比哥哥高了一点儿。,Dìdi de gèzi bǐ gēge gāo le yīdiǎnr.,Younger brother is a bit taller in height than older brother.,height,statement,弟弟 的 个子 比 哥哥 高 了 一点儿,
+个子,gèzi,HSK 2,9,新来的男同学个子非常高。,Xīn lái de nán tóngxué gèzi fēicháng gāo.,The newly arrived male student is very tall in stature.,stature,statement,新 来 的 男 同学 个子 非常 高,
+个子,gèzi,HSK 2,10,你班里谁的个子最高？,Nǐ bān lǐ shuí de gèzi zuì gāo?,Whose height is the highest in your class?,height,question,你 班 里 谁 的 个子 最 高,
+个子,gèzi,HSK 2,11,妹妹的个子长得真快啊！,Mèimei de gèzi zhǎng de zhēn kuài a!,Younger sister's height is growing really fast!,height,statement,妹妹 的 个子 长 得 真 快 啊,
+个子,gèzi,HSK 2,12,那个新同学的个子很高。,Nà gè xīn tóngxué de gèzi hěn gāo.,That new classmate is very tall in stature.,stature,statement,那个 新 同学 的 个子 很 高,
+个子,gèzi,HSK 2,13,你妹妹的个子长得真快。,Nǐ mèimei de gèzi zhǎng de zhēn kuài.,Your younger sister is growing in height really fast.,height,statement,你 妹妹 的 个子 长 得 真 快,
+个子,gèzi,HSK 2,14,我们班里谁的个子最高？,Wǒmen bān lǐ shéi de gèzi zuì gāo?,Whose height is the highest in our class?,height,question,我们 班 里 谁 的 个子 最 高,
+个子,gèzi,HSK 2,15,那个男孩子的个子很高。,Nàge nánháizi de gèzi hěn gāo.,That boy is very tall.,height,statement,那个 男孩子 的 个子 很 高,out-of-level tokens: 男孩子

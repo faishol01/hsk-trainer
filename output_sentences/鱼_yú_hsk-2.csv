@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+鱼,yú,HSK 2,1,我喜欢吃鱼肉。,Wǒ xǐhuan chī yú ròu.,I like eating fish meat.,fish,statement,我 喜欢 吃 鱼 肉,
+鱼,yú,HSK 2,2,妈妈买了两条鱼。,Māmā mǎi le liǎng tiáo yú.,Mom bought two fish.,fish,statement,妈妈 买 了 两 条 鱼,
+鱼,yú,HSK 2,3,猫非常喜欢吃鱼。,Māo fēicháng xǐhuan chī yú.,Cats like eating fish very much.,fish,statement,猫 非常 喜欢 吃 鱼,
+鱼,yú,HSK 2,4,你会做鱼吗？,Nǐ huì zuò yú ma?,Can you cook fish?,fish,question,你 会 做 鱼 吗,
+鱼,yú,HSK 2,5,那条鱼游得很快。,Nà tiáo yú yóu de hěn kuài.,That fish swims very fast.,fish,statement,那 条 鱼 游 得 很 快,
+鱼,yú,HSK 2,6,今天午饭吃鱼。,Jīntiān wǔfàn chī yú.,Today's lunch is fish.,fish,statement,今天 午饭 吃 鱼,
+鱼,yú,HSK 2,7,爸爸做的鱼很好吃。,Bàba zuò de yú hěn hǎochī.,The fish Dad makes is delicious.,fish,statement,爸爸 做 的 鱼 很 好吃,
+鱼,yú,HSK 2,8,这只猫在看鱼。,Zhè zhī māo zài kàn yú.,This cat is looking at the fish.,fish,statement,这 只 猫 在 看 鱼,
+鱼,yú,HSK 2,9,中国人在过年时吃鱼。,Zhōngguó rén zài guònián shí chī yú.,Chinese people eat fish during the Chinese New Year.,fish,statement,中国 人 在 过年 时 吃 鱼,
+鱼,yú,HSK 2,10,晚饭我们吃米饭和鱼。,Wǎnfàn wǒmen chī mǐfàn hé yú.,We eat rice and fish for dinner.,fish,statement,晚饭 我们 吃 米饭 和 鱼,
+鱼,yú,HSK 2,11,奶奶做的鱼真好吃。,Nǎinai zuò de yú zhēn hǎochī.,Grandma's cooked fish is really delicious.,fish,statement,奶奶 做 的 鱼 真 好吃,
+鱼,yú,HSK 2,12,你喜欢吃红烧鱼吗？,Nǐ xǐhuan chī hóngshāo yú ma?,Do you like eating braised fish?,fish,question,你 喜欢 吃 鱼 吗,
+鱼,yú,HSK 2,13,猫看着桌子上的鱼。,Māo kàn zhe zhuōzi shàng de yú.,The cat is looking at the fish on the table.,fish,statement,猫 看 着 桌子 上 的 鱼,
+鱼,yú,HSK 2,14,水里有一条鱼。,Shuǐ lǐ yǒu yì tiáo yú.,There is a fish in the water.,fish,statement,水 里 有 一条 鱼,out-of-level tokens: 一条
+鱼,yú,HSK 2,15,商店里没有鱼卖。,Shāngdiàn lǐ méiyǒu yú mài.,There is no fish for sale in the store.,fish,negation,商店 里 没有 鱼 卖,

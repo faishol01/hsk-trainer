@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+啊,a,HSK 2,1,啊，今天天气真好！,"A, jīntiān tiānqì zhēn hǎo!","Oh, the weather is so nice today!",expression of surprise,exclamation,啊 今天 天气 真 好,
+啊,a,HSK 2,2,啊，你怎么在这儿？,"A, nǐ zěnme zài zhè'er?","Ah, why are you here?",expression of surprise,question,啊 你 怎么 在 这儿,
+啊,a,HSK 2,3,啊，这块手表真贵！,"A, zhè kuài shǒubiǎo zhēn guì!","Ah, this watch is so expensive!",expression of surprise,exclamation,啊 这 块 手表 真 贵,
+啊,a,HSK 2,4,啊，你买了很多苹果。,"A, nǐ mǎi le hěn duō píngguǒ.","Oh, you bought a lot of apples.",expression of realization,statement,啊 你 买 了 很 多 苹果,
+啊,a,HSK 2,5,啊，外面正在下雨呢。,"A, wàimiàn zhèngzài xiàyǔ ne.","Oh, it is raining outside.",expression of realization,statement,啊 外面 正在 下雨 呢,
+啊,a,HSK 2,6,啊，弟弟已经长高了。,"A, dìdi yǐjīng zhǎng gāo le.","Oh, younger brother has already grown taller.",expression of realization,statement,啊 弟弟 已经 长 高 了,
+啊,a,HSK 2,7,啊，火车快要开了！,"A, huǒchē kuàiyào kāi le!","Ah, the train is about to leave!",expression of surprise,exclamation,啊 火车 快要 开 了,
+啊,a,HSK 2,8,啊，你的字写得真好！,"A, nǐ de zì xiě de zhēn hǎo!","Ah, you write characters so well!",expression of surprise,statement,啊 你 的 字 写 得 真 好,
+啊,a,HSK 2,9,啊，今天有考试吗？,"A, jīntiān yǒu kǎoshì ma?","Oh, is there an exam today?",expression of surprise,question,啊 今天 有 考试 吗,
+啊,a,HSK 2,10,啊，我看错了时间。,"A, wǒ kàn cuò le shíjiān.","Ah, I looked at the time wrong.",expression of realization,statement,啊 我 看 错 了 时间,
+啊,a,HSK 2,11,啊，哥哥已经回家了。,"A, gēge yǐjīng huí jiā le.","Oh, older brother has already gone home.",expression of realization,statement,啊 哥哥 已经 回 家 了,
+啊,a,HSK 2,12,啊，今天有这么多的菜！,"A, jīntiān yǒu zhème duō de cài!","Ah, there are so many dishes today!",expression of surprise,statement,啊 今天 有 这么 多 的 菜,
+啊,a,HSK 2,13,啊，原来是你！,"A, yuánlái shì nǐ!","Ah, so it's you!",expression of realization,exclamation,啊 原来 是 你,out-of-level tokens: 原来
+啊,a,HSK 2,14,啊，我忘记带书了。,"A, wǒ wàngjì dài shū le.","Oh, I forgot to bring my book.",expression of realization,statement,啊 我 忘记 带 书 了,"out-of-level tokens: 忘记, 带"
+啊,a,HSK 2,15,啊，我听见你的声音了。,"A, wǒ tīngjiàn nǐ de shēngyīn le.","Ah, I heard your voice.",expression of realization,statement,啊 我 听见 你 的 声音 了,out-of-level tokens: 声音

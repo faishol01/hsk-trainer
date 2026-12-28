@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+这里,zhèlǐ,HSK 1,1,这里的天气很好。,Zhèlǐ de tiānqì hěn hǎo.,The weather here is very good.,here,statement,这里 的 天气 很 好,
+这里,zhèlǐ,HSK 1,2,请坐在这里。,Qǐng zuò zài zhèlǐ.,Please sit here.,here,suggestion,请 坐 在 这里,
+这里,zhèlǐ,HSK 1,3,我和妈妈在这里。,Wǒ hé māma zài zhèlǐ.,Mom and I are here.,here,statement,我 和 妈妈 在 这里,
+这里,zhèlǐ,HSK 1,4,这里的人非常多。,Zhèlǐ de rén fēicháng duō.,There are a lot of people here.,here,statement,这里 的 人 非常 多,
+这里,zhèlǐ,HSK 1,5,这里有一本书。,Zhèlǐ yǒu yī běn shū.,There is a book here.,here,statement,这里 有 一 本 书,
+这里,zhèlǐ,HSK 1,6,不要在这里睡觉。,Bùyào zài zhèlǐ shuìjiào.,Don't sleep here.,here,suggestion,不要 在 这里 睡觉,
+这里,zhèlǐ,HSK 1,7,猫在桌子这里。,Māo zài zhuōzi zhèlǐ.,The cat is right here by the table.,here,statement,猫 在 桌子 这里,
+这里,zhèlǐ,HSK 1,8,你认识这里的医生吗？,Nǐ rènshi zhèlǐ de yīshēng ma?,Do you know the doctor here?,here,question,你 认识 这里 的 医生 吗,
+这里,zhèlǐ,HSK 1,9,这里是我的学校。,Zhèlǐ shì wǒ de xuéxiào.,This place is my school.,here,statement,这里 是 我 的 学校,
+这里,zhèlǐ,HSK 1,10,他们在这里学习汉语。,Tāmen zài zhèlǐ xuéxí hànyǔ.,They are studying Chinese here.,here,statement,他们 在 这里 学习 汉语,
+这里,zhèlǐ,HSK 1,11,这里的水果很便宜。,Zhèlǐ de shuǐguǒ hěn piányi.,The fruit here is very cheap.,here,statement,这里 的 水果 很 便宜,
+这里,zhèlǐ,HSK 1,12,请问这里能买苹果吗？,Qǐngwèn zhèlǐ néng mǎi píngguǒ ma?,"Excuse me, can one buy apples here?",here,question,请问 这里 能 买 苹果 吗,
+这里,zhèlǐ,HSK 1,13,爸爸不在这里上班。,Bàba bù zài zhèlǐ shàngbān.,Dad doesn't work here.,here,negation,爸爸 不 在 这里 上班,
+这里,zhèlǐ,HSK 1,14,我们在这里看书。,Wǒmen zài zhèlǐ kànshū.,We are reading books here.,here,statement,我们 在 这里 看 书,
+这里,zhèlǐ,HSK 1,15,你什么时候来这里？,Nǐ shénme shíhòu lái zhèlǐ?,When are you coming here?,here,question,你 什么时候 来 这里,out-of-level tokens: 什么时候

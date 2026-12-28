@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+饭馆,fànguǎn,HSK 2,1,前面有一家饭馆。,Qiánmian yǒu yì jiā fànguǎn.,There is a restaurant ahead.,restaurant,statement,前面 有 一 家 饭馆,
+饭馆,fànguǎn,HSK 2,2,这家饭馆的菜很好吃。,Zhè jiā fànguǎn de cài hěn hǎochī.,The food in this restaurant is very delicious.,restaurant,statement,这 家 饭馆 的 菜 很 好吃,
+饭馆,fànguǎn,HSK 2,3,学校外面有一家中国饭馆。,Xuéxiào wàimian yǒu yì jiā Zhōngguó fànguǎn.,There is a Chinese restaurant outside the school.,restaurant,statement,学校 外面 有 一 家 中国 饭馆,
+饭馆,fànguǎn,HSK 2,4,那家饭馆的菜太贵了。,Nà jiā fànguǎn de cài tài guì le.,The dishes in that restaurant are too expensive.,restaurant,statement,那 家 饭馆 的 菜 太 贵 了,
+饭馆,fànguǎn,HSK 2,5,你喜欢去哪家饭馆？,Nǐ xǐhuan qù nǎ jiā fànguǎn?,Which restaurant do you like to go to?,restaurant,question,你 喜欢 去 哪 家 饭馆,
+饭馆,fànguǎn,HSK 2,6,今天晚上我们在饭馆吃。,Jīntiān wǎnshang wǒmen zài fànguǎn chī.,Tonight we will eat at the restaurant.,restaurant,statement,今天 晚上 我们 在 饭馆 吃,
+饭馆,fànguǎn,HSK 2,7,那家饭馆离公司很近。,Nà jiā fànguǎn lí gōngsī hěn jìn.,That restaurant is very close to the company.,restaurant,statement,那 家 饭馆 离 公司 很 近,
+饭馆,fànguǎn,HSK 2,8,中午我们去那家饭馆吧。,Zhōngwǔ wǒmen qù nà jiā fànguǎn ba.,Let's go to that restaurant at noon.,restaurant,suggestion,中午 我们 去 那 家 饭馆 吧,
+饭馆,fànguǎn,HSK 2,9,车站旁边有一家饭馆。,Chēzhàn pángbiān yǒu yì jiā fànguǎn.,There is a restaurant beside the station.,restaurant,statement,车站 旁边 有 一 家 饭馆,
+饭馆,fànguǎn,HSK 2,10,我们去前面那家饭馆喝茶吧。,Wǒmen qù qiánmiàn nà jiā fànguǎn hē chá ba.,Let's go to that restaurant in front to drink tea.,restaurant,suggestion,我们 去 前面 那 家 饭馆 喝 茶 吧,
+饭馆,fànguǎn,HSK 2,11,这家饭馆的面条儿非常好吃。,Zhè jiā fànguǎn de miàntiáor fēicháng hǎochī.,The noodles at this restaurant are extremely delicious.,restaurant,statement,这 家 饭馆 的 面条儿 非常 好吃,
+饭馆,fànguǎn,HSK 2,12,车站后面的饭馆有很多菜。,Chēzhàn hòumiàn de fànguǎn yǒu hěn duō cài.,The restaurant behind the bus station has a lot of dishes.,restaurant,statement,车站 后面 的 饭馆 有 很 多 菜,
+饭馆,fànguǎn,HSK 2,13,你们想去哪家饭馆吃午饭？,Nǐmen xiǎng qù nǎ jiā fànguǎn chī wǔfàn?,Which restaurant do you want to go to eat lunch?,restaurant,question,你们 想 去 哪 家 饭馆 吃 午饭,
+饭馆,fànguǎn,HSK 2,14,我们去那家饭馆吃饭吧。,Wǒmen qù nà jiā fànguǎn chīfàn ba.,Let's go to that restaurant to eat.,restaurant,suggestion,我们 去 那 家 饭馆 吃饭 吧,out-of-level tokens: 吃饭
+饭馆,fànguǎn,HSK 2,15,这家饭馆里有很多客人。,Zhè jiā fànguǎn lǐ yǒu hěn duō kèrén.,There are many guests inside this restaurant.,restaurant,statement,这 家 饭馆 里 有 很 多 客人,out-of-level tokens: 客人

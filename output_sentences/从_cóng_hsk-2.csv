@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+从,cóng,HSK 2,1,妈妈从商店买了很多水果。,Māma cóng shāngdiàn mǎi le hěn duō shuǐguǒ.,Mom bought a lot of fruit from the store.,from,statement,妈妈 从 商店 买 了 很 多 水果,
+从,cóng,HSK 2,2,你从哪儿买的新手机？,Nǐ cóng nǎr mǎi de xīn shǒujī?,Where did you buy the new mobile phone from?,from,question,你 从 哪儿 买 的 新 手机,
+从,cóng,HSK 2,3,老师从桌子上拿了一本书。,Lǎoshī cóng zhuōzi shàng ná le yī běn shū.,The teacher took a book from the table.,from,statement,老师 从 桌子 上 拿 了 一 本 书,
+从,cóng,HSK 2,4,猫从椅子下面跑出来了。,Māo cóng yǐzi xiàmiàn pǎo chūlái le.,The cat ran out from under the chair.,from,statement,猫 从 椅子 下面 跑 出来 了,
+从,cóng,HSK 2,5,弟弟从外面进房间了。,Dìdi cóng wàimiàn jìn fángjiān le.,Younger brother entered the room from outside.,from,statement,弟弟 从 外面 进 房间 了,
+从,cóng,HSK 2,6,我从昨天开始学习汉语。,Wǒ cóng zuótiān kāishǐ xuéxí Hànyǔ.,I started learning Chinese since yesterday.,since,statement,我 从 昨天 开始 学习 汉语,
+从,cóng,HSK 2,7,你从什么时候认识他的？,Nǐ cóng shénme shíhou rènshi tā de?,Since when have you known him?,since,question,你 从 什么 时候 认识 他 的,
+从,cóng,HSK 2,8,他从去年就在这儿上班。,Tā cóng qùnián jiù zài zhè'er shàngbān.,He has been working here since last year.,since,statement,他 从 去年 就 在 这儿 上班,
+从,cóng,HSK 2,9,姐姐从医院拿了一些药。,Jiějie cóng yīyuàn ná le yīxiē yào.,Older sister got some medicine from the hospital.,from,statement,姐姐 从 医院 拿 了 一些 药,
+从,cóng,HSK 2,10,你从哪儿买的牛奶？,Nǐ cóng nǎr mǎi de niúnǎi?,Where did you buy the milk from?,from,question,你 从 哪儿 买 的 牛奶,
+从,cóng,HSK 2,11,我从去年开始学汉语。,Wǒ cóng qùnián kāishǐ xué Hànyǔ.,I began learning Chinese since last year.,since,statement,我 从 去年 开始 学 汉语,
+从,cóng,HSK 2,12,哥哥从商店买了很多水果。,Gēge cóng shāngdiàn mǎi le hěn duō shuǐguǒ.,Older brother bought a lot of fruit from the store.,from,statement,哥哥 从 商店 买 了 很 多 水果,
+从,cóng,HSK 2,13,我从家里走到学校。,Wǒ cóng jiālǐ zǒu dào xuéxiào.,I walked from home to school.,from,statement,我 从 家里 走 到 学校,out-of-level tokens: 家里
+从,cóng,HSK 2,14,他从北京坐飞机去上海。,Tā cóng Běijīng zuò fēijī qù Shànghǎi.,He takes a plane from Beijing to Shanghai.,from,statement,他 从 北京 坐 飞机 去 上海,"out-of-level tokens: 北京, 上海"
+从,cóng,HSK 2,15,爸爸从早上一直在工作。,Bàba cóng zǎoshang yīzhí zài gōngzuò.,Dad has been working since early morning.,since,statement,爸爸 从 早上 一直 在 工作,out-of-level tokens: 一直

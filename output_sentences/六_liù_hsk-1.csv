@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+六,liù,HSK 1,1,我弟弟今年六岁了。,Wǒ dì di jīn nián liù suì le.,My younger brother is six years old this year.,six,statement,我 弟弟 今年 六 岁 了,
+六,liù,HSK 1,2,现在是下午六点半。,Xiàn zài shì xià wǔ liù diǎn bàn.,Now it is half past six in the afternoon.,six,statement,现在 是 下午 六 点 半,
+六,liù,HSK 1,3,学校里有六个汉语老师。,Xué xiào lǐ yǒu liù ge hàn yǔ lǎo shī.,There are six Chinese teachers in the school.,six,statement,学校 里 有 六 个 汉语 老师,
+六,liù,HSK 1,4,妹妹买了一件六十块的衣服。,Mèi mei mǎi le yí jiàn liù shí kuài de yī fu.,Younger sister bought a piece of clothing for sixty yuan.,six,statement,妹妹 买 了 一 件 六十 块 的 衣服,
+六,liù,HSK 1,5,你认识那六个同学吗？,Nǐ rèn shi nà liù ge tóng xué ma?,Do you know those six classmates?,six,question,你 认识 那 六 个 同学 吗,
+六,liù,HSK 1,6,爸爸的手机买了两千六百元。,Bà ba de shǒu jī mǎi le liǎng qiān liù bǎi yuán.,"Dad's mobile phone was bought for 2,600 yuan.",six,statement,爸爸 的 手机 买 了 两千 六百 元,
+六,liù,HSK 1,7,那个房间里住了六个人。,Nà ge fáng jiān lǐ zhù le liù ge rén.,Six people live in that room.,six,statement,那个 房间 里 住 了 六 个 人,
+六,liù,HSK 1,8,下午六点我们去商店买东西。,Xiàwǔ liù diǎn wǒmen qù shāngdiàn mǎi dōngxī.,At six in the afternoon we go to the shop to buy things.,six,statement,下午 六 点 我们 去 商店 买 东西,
+六,liù,HSK 1,9,那个学校有六百个学生。,Nàge xuéxiào yǒu liùbǎi gè xuéshēng.,That school has six hundred students.,six,statement,那个 学校 有 六百 个 学生,
+六,liù,HSK 1,10,我家有六口人都在中国。,Wǒ jiā yǒu liù kǒu rén dōu zài Zhōngguó.,My family of six people are all in China.,six,statement,我 家 有 六 口 人 都 在 中国,
+六,liù,HSK 1,11,弟弟今年六岁了，很喜欢猫。,"Dìdi jīnnián liù suì le, hěn xǐhuān māo.",Younger brother is six years old this year and likes cats very much.,six,statement,弟弟 今年 六 岁 了 很 喜欢 猫,
+六,liù,HSK 1,12,爸爸的车开了六个小时。,Bàba de chē kāile liù gè xiǎoshí.,Dad's car drove for six hours.,six,statement,爸爸 的 车 开 了 六 个 小时,
+六,liù,HSK 1,13,桌子上面有六个苹果。,Zhuō zi shàng miàn yǒu liù ge píng guǒ.,There are six apples on the table.,six,statement,桌子 上面 有 六 个 苹果,out-of-level tokens: 上面
+六,liù,HSK 1,14,妈妈买了两斤六两的面条儿。,Mā ma mǎi le liǎng jīn liù liǎng de miàn tiáo r.,Mom bought two jin and six liang of noodles.,six,statement,妈妈 买 了 两 斤 六 两 的 面条儿,out-of-level tokens: 斤
+六,liù,HSK 1,15,今天是一个星期里的第六天。,Jīn tiān shì yí ge xīng qī lǐ de dì liù tiān.,Today is the sixth day of the week.,six,statement,今天 是 一个 星期 里 的 第六 天,out-of-level tokens: 一个

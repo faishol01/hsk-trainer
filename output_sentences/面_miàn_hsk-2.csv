@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+面,miàn,HSK 2,1,桌子上面有什么？,Zhuōzi shàngmiàn yǒu shénme?,What is on top of the table?,aspect; side,question,桌子 上面 有 什么,
+面,miàn,HSK 2,2,请看书的后面。,Qǐng kàn shū de hòumiàn.,Please look at the back side of the book.,aspect; side,suggestion,请 看 书 的 后面,
+面,miàn,HSK 2,3,里面非常冷，请出来吧。,"Lǐmiàn fēicháng lěng, qǐng chūlái ba.","Inside is extremely cold, please come out.",aspect; side,suggestion,里面 非常 冷 请 出来 吧,
+面,miàn,HSK 2,4,外面正在下雨。,Wàimiàn zhèngzài xiàyǔ.,Outside is currently raining.,aspect; side,statement,外面 正在 下雨,
+面,miàn,HSK 2,5,这件事情有很多面。,Zhè jiàn shìqing yǒu hěn duō miàn.,This matter has many aspects.,aspect; side,statement,这 件 事情 有 很 多 面,
+面,miàn,HSK 2,6,学校里面有很多学生。,Xuéxiào lǐmiàn yǒu hěn duō xuésheng.,Inside the school there are many students.,aspect; side,statement,学校 里面 有 很 多 学生,
+面,miàn,HSK 2,7,手机在床上面吗？,Shǒujī zài chuáng shàngmiàn ma?,Is the mobile phone on top of the bed?,aspect; side,question,手机 在 床 上面 吗,
+面,miàn,HSK 2,8,椅子下面有一只猫。,Yǐzi xiàmiàn yǒu yì zhī māo.,There is a cat underneath the chair.,aspect; side,statement,椅子 下面 有 一 只 猫,
+面,miàn,HSK 2,9,请看这一面。,Qǐng kàn zhè yí miàn.,Please look at this side.,aspect; side,suggestion,请 看 这 一 面,
+面,miàn,HSK 2,10,这件事情有不好的一面。,Zhè jiàn shìqing yǒu bù hǎo de yí miàn.,This matter has a bad side.,aspect; side,statement,这 件 事情 有 不 好 的 一 面,
+面,miàn,HSK 2,11,老师站在我们前面。,Lǎoshī zhàn zài wǒmen qiánmiàn.,The teacher is standing in front of us.,aspect; side,statement,老师 站 在 我们 前面,
+面,miàn,HSK 2,12,桌子上面有一本中文书。,Zhuōzi shàngmiàn yǒu yì běn zhōngwén shū.,There is a Chinese book on top of the table.,aspect; side,statement,桌子 上面 有 一 本 中文 书,
+面,miàn,HSK 2,13,老师站在我们前面说话。,Lǎoshī zhàn zài wǒmen qiánmiàn shuōhuà.,The teacher is standing in front of us talking.,aspect; side,statement,老师 站 在 我们 前面 说话,
+面,miàn,HSK 2,14,河的对面是一个公园。,Hé de duìmiàn shì yí gè gōngyuán.,The opposite side of the river is a park.,aspect; side,statement,河 的 对面 是 一 个 公园,"out-of-level tokens: 河, 对面, 公园"
+面,miàn,HSK 2,15,房子前面有一棵树。,Fángzi qiánmiàn yǒu yì kē shù.,There is a tree in front of the house.,aspect; side,statement,房子 前面 有 一 棵 树,"out-of-level tokens: 房子, 棵, 树"

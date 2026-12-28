@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+本子,běnzi,HSK 2,1,这个本子是白色的。,Zhège běnzi shì báisè de.,This notebook is white.,notebook; notepad,statement,这 个 本子 是 白色 的,
+本子,běnzi,HSK 2,2,学生的本子在书包里。,Xuésheng de běnzi zài shūbāo lǐ.,The student's notebook is in the schoolbag.,notebook; notepad,statement,学生 的 本子 在 书包 里,
+本子,běnzi,HSK 2,3,你看见我的本子了吗？,Nǐ kànjiàn wǒ de běnzi le ma?,Did you see my notebook?,notebook; notepad,question,你 看见 我 的 本子 了 吗,
+本子,běnzi,HSK 2,4,这个本子写汉字很好。,Zhège běnzi xiě hànzì hěn hǎo.,This notebook is very good for writing Chinese characters.,notebook; notepad,statement,这 个 本子 写 汉字 很 好,
+本子,běnzi,HSK 2,5,爸爸给我买了一些本子。,Bàba gěi wǒ mǎi le yìxiē běnzi.,Dad bought me some notebooks.,notebook; notepad,statement,爸爸 给 我 买 了 一些 本子,
+本子,běnzi,HSK 2,6,那个本子多少钱一块？,Nàgè běnzi duōshǎo qián yí kuài?,How much is that notebook?,notebook; notepad,question,那个 本子 多少 钱 一块,
+本子,běnzi,HSK 2,7,他们的本子都在教室里。,Tāmen de běnzi dōu zài jiàoshì lǐ.,Their notebooks are all in the classroom.,notebook; notepad,statement,他们 的 本子 都 在 教室 里,
+本子,běnzi,HSK 2,8,这个本子是谁的呢？,Zhège běnzi shì shuí de ne?,Whose notebook is this?,notebook; notepad,question,这个 本子 是 谁 的 呢,
+本子,běnzi,HSK 2,9,红色的本子在书包里。,Hóngsè de běnzi zài shūbāo lǐ.,The red notebook is in the schoolbag.,notebook; notepad,statement,红色 的 本子 在 书包 里,
+本子,běnzi,HSK 2,10,商店里的本子很便宜。,Shāngdiàn lǐ de běnzi hěn piányi.,The notebooks in the store are very cheap.,notebook; notepad,statement,商店 里 的 本子 很 便宜,
+本子,běnzi,HSK 2,11,那个本子上写了汉字。,Nàge běnzi shàng xiě le hànzì.,Chinese characters are written in that notebook.,notebook; notepad,statement,那个 本子 上 写 了 汉字,
+本子,běnzi,HSK 2,12,桌子上有一个本子。,Zhuōzi shàng yǒu yí gè běnzi.,There is a notebook on the table.,notebook; notepad,statement,桌子 上 有 一个 本子,out-of-level tokens: 一个
+本子,běnzi,HSK 2,13,请把你的本子给我。,Qǐng bǎ nǐ de běnzi gěi wǒ.,Please give your notebook to me.,notebook; notepad,suggestion,请 把 你 的 本子 给 我,out-of-level tokens: 把
+本子,běnzi,HSK 2,14,我在商店买了一个本子。,Wǒ zài shāngdiàn mǎi le yí gè běnzi.,I bought a notebook at the store.,notebook; notepad,statement,我 在 商店 买 了 一个 本子,out-of-level tokens: 一个
+本子,běnzi,HSK 2,15,老师手里有一个本子。,Lǎoshī shǒu lǐ yǒu yí gè běnzi.,The teacher has a notebook in hand.,notebook; notepad,statement,老师 手 里 有 一个 本子,out-of-level tokens: 一个

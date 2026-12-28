@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+找,zhǎo,HSK 1,1,我在找我的手机。,Wǒ zài zhǎo wǒ de shǒujī.,I am looking for my mobile phone.,to look for,statement,我 在 找 我 的 手机,
+找,zhǎo,HSK 1,2,你在找什么呢？,Nǐ zài zhǎo shénme ne?,What are you looking for?,to look for,question,你 在 找 什么 呢,
+找,zhǎo,HSK 1,3,老师在找小王。,Lǎoshī zài zhǎo Xiǎo Wáng.,The teacher is looking for Little Wang.,to look for,statement,老师 在 找 小王,
+找,zhǎo,HSK 1,4,妈妈在找那本书。,Māma zài zhǎo nà běn shū.,Mom is looking for that book.,to look for,statement,妈妈 在 找 那 本 书,
+找,zhǎo,HSK 1,5,我来找我的朋友。,Wǒ lái zhǎo wǒ de péngyou.,I came to look for my friend.,to look for,statement,我 来 找 我 的 朋友,
+找,zhǎo,HSK 1,6,弟弟在找他的狗。,Dìdi zài zhǎo tā de gǒu.,Younger brother is looking for his dog.,to look for,statement,弟弟 在 找 他 的 狗,
+找,zhǎo,HSK 1,7,你去找医生看病吧。,Nǐ qù zhǎo yīshēng kànbìng ba.,Go find a doctor to see an illness.,to find,suggestion,你 去 找 医生 看病 吧,
+找,zhǎo,HSK 1,8,请问你在找谁？,Qǐngwèn nǐ zài zhǎo shéi?,"Excuse me, who are you looking for?",to look for,question,请问 你 在 找 谁,
+找,zhǎo,HSK 1,9,姐姐在找她的衣服。,Jiějie zài zhǎo tā de yīfu.,Older sister is looking for her clothes.,to look for,statement,姐姐 在 找 她 的 衣服,
+找,zhǎo,HSK 1,10,买东西要找钱。,Mǎi dōngxī yào zhǎo qián.,Buying things requires giving change.,to give change,statement,买 东西 要 找 钱,
+找,zhǎo,HSK 1,11,哥哥在找他的手机。,Gēge zài zhǎo tā de shǒujī.,Older brother is looking for his mobile phone.,to look for,statement,哥哥 在 找 他 的 手机,
+找,zhǎo,HSK 1,12,我去医院找医生。,Wǒ qù yīyuàn zhǎo yīshēng.,I am going to the hospital to find a doctor.,to find,statement,我 去 医院 找 医生,
+找,zhǎo,HSK 1,13,我在找工作呢。,Wǒ zài zhǎo gōngzuò ne.,I am looking for a job.,to look for,statement,我 在 找 工作 ね,out-of-level tokens: ね
+找,zhǎo,HSK 1,14,爸爸去商店找老板了。,Bàba qù shāngdiàn zhǎo lǎobǎn le.,Dad went to the store to look for the boss.,to look for,statement,爸爸 去 商店 找 老板 了,out-of-level tokens: 老板
+找,zhǎo,HSK 1,15,你快去房间找一找。,Nǐ kuài qù fángjiān zhǎo yī zhǎo.,Go quickly to the room and look for it.,to look for,suggestion,你 快 去 房间 找 一 找,out-of-level tokens: 快

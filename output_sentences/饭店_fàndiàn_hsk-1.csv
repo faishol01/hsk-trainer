@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+饭店,fàndiàn,HSK 1,1,这家饭店很大。,Zhè jiā fàndiàn hěn dà.,This restaurant is very big.,restaurant,statement,这 家 饭店 很 大,
+饭店,fàndiàn,HSK 1,2,我们在饭店吃午饭。,Wǒmen zài fàndiàn chī wǔfàn.,We are having lunch at the restaurant.,restaurant,statement,我们 在 饭店 吃 午饭,
+饭店,fàndiàn,HSK 1,3,那个饭店人很多。,Nà gè fàndiàn rén hěn duō.,That restaurant has a lot of people.,restaurant,statement,那个 饭店 人 很 多,
+饭店,fàndiàn,HSK 1,4,爸爸去饭店买包子。,Bàba qù fàndiàn mǎi bāozi.,Dad goes to the restaurant to buy steamed buns.,restaurant,statement,爸爸 去 饭店 买 包子,
+饭店,fàndiàn,HSK 1,5,这家饭店的菜很贵。,Zhè jiā fàndiàn de cài hěn guì.,The dishes at this restaurant are very expensive.,restaurant,statement,这 家 饭店 的 菜 很 贵,
+饭店,fàndiàn,HSK 1,6,你会去那个饭店吗？,Nǐ huì qù nà gè fàndiàn ma?,Will you go to that restaurant?,restaurant,question,你 会 去 那个 饭店 吗,
+饭店,fàndiàn,HSK 1,7,我的朋友在饭店工作。,Wǒ de péngyou zài fàndiàn gōngzuò.,My friend works in a restaurant.,restaurant,statement,我 的 朋友 在 饭店 工作,
+饭店,fàndiàn,HSK 1,8,妈妈不在那家饭店。,Māma bù zài nà jiā fàndiàn.,Mom is not at that restaurant.,restaurant,negation,妈妈 不 在 那 家 饭店,
+饭店,fàndiàn,HSK 1,9,你想去哪个饭店？,Nǐ xiǎng qù nǎ gè fàndiàn?,Which restaurant do you want to go to?,restaurant,question,你 想 去 哪个 饭店,
+饭店,fàndiàn,HSK 1,10,这家饭店的菜很好吃。,Zhè jiā fàndiàn de cài hěn hǎochī.,The dishes at this restaurant are very delicious.,restaurant,statement,这 家 饭店 的 菜 很 好吃,
+饭店,fàndiàn,HSK 1,11,明天我们在饭店见朋友。,Míngtiān wǒmen zài fàndiàn jiàn péngyǒu.,Tomorrow we will meet friends at the restaurant.,restaurant,statement,明天 我们 在 饭店 见 朋友,
+饭店,fàndiàn,HSK 1,12,这家饭店的饺子真好吃。,Zhè jiā fàndiàn de jiǎozi zhēn hǎochī.,The dumplings at this restaurant are really delicious.,restaurant,statement,这 家 饭店 的 饺子 真 好吃,
+饭店,fàndiàn,HSK 1,13,爸爸和妈妈去饭店买包子。,Bàba hé māmā qù fàndiàn mǎi bāozi.,Dad and mom went to the restaurant to buy steamed stuffed buns.,restaurant,statement,爸爸 和 妈妈 去 饭店 买 包子,
+饭店,fàndiàn,HSK 1,14,我们今天晚上去饭店吃饭。,Wǒmen jīntiān wǎnshang qù fàndiàn chīfàn.,We are going to a restaurant to eat tonight.,restaurant,statement,我们 今天 晚上 去 饭店 吃 饭,
+饭店,fàndiàn,HSK 1,15,前面有一家好饭店。,Qiánmian yǒu yī jiā hǎo fàndiàn.,There is a good restaurant ahead.,restaurant,statement,前面 有 一 家 好 饭店,out-of-level tokens: 前面

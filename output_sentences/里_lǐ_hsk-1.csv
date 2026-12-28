@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+里,lǐ,HSK 1,1,学校里有很多学生。,Xuéxiào lǐ yǒu hěn duō xuésheng.,There are many students inside the school.,inside,statement,学校 里 有 很 多 学生,
+里,lǐ,HSK 1,2,商店里有人买衣服。,Shāngdiàn lǐ yǒu rén mǎi yīfu.,There are people buying clothes inside the store.,inside,statement,商店 里 有 人 买 衣服,
+里,lǐ,HSK 1,3,医院里有很多医生。,Yīyuàn lǐ yǒu hěn duō yīshēng.,There are many doctors inside the hospital.,inside,statement,医院 里 有 很 多 医生,
+里,lǐ,HSK 1,4,电脑里有什么东西？,Diànnǎo lǐ yǒu shénme dōngxi?,What things are inside the computer?,inside,question,电脑 里 有 什么 东西,
+里,lǐ,HSK 1,5,书店里有很多书。,Shūdiàn lǐ yǒu hěn duō shū.,There are many books inside the bookstore.,inside,statement,书店 里 有 很 多 书,
+里,lǐ,HSK 1,6,房间里有一只猫。,Fángjiān lǐ yǒu yì zhī māo.,There is a cat inside the room.,inside,statement,房间 里 有 一 只 猫,
+里,lǐ,HSK 1,7,学校里有很多老师。,Xuéxiào lǐ yǒu hěnduō lǎoshī.,There are many teachers inside the school.,inside,statement,学校 里 有 很 多 老师,
+里,lǐ,HSK 1,8,商店里有很多衣服。,Shāngdiàn lǐ yǒu hěnduō yīfu.,There are many clothes inside the shop.,inside,statement,商店 里 有 很 多 衣服,
+里,lǐ,HSK 1,9,电脑里有什么电影？,Diànnǎo lǐ yǒu shénme diànyǐng?,What movies are there inside the computer?,inside,question,电脑 里 有 什么 电影,
+里,lǐ,HSK 1,10,桌子上有杯子吗？,Zhuōzi shàng yǒu bēizi ma?,Are there cups on the table?,inner,question,桌子 上 有 杯子 吗,
+里,lǐ,HSK 1,11,我们的学校很大。,Wǒmen de xuéxiào hěn dà.,Our school is very big.,inner,statement,我们 的 学校 很 大,
+里,lǐ,HSK 1,12,房间里有一张桌子。,Fángjiān lǐ yǒu yì zhāng zhuōzi.,There is a table inside the room.,inside,statement,房间 里 有 一 张 桌子,out-of-level tokens: 张
+里,lǐ,HSK 1,13,书包里有什么书？,Shūbāo lǐ yǒu shénme shū?,What books are inside the schoolbag?,inside,question,书包 里 有 什么 书,out-of-level tokens: 书包
+里,lǐ,HSK 1,14,杯子里没有水了。,Bēizi lǐ méiyǒu shuǐ le.,There is no water left inside the cup.,inside,negation,杯子 里 没有 水 了,
+里,lǐ,HSK 1,15,中国里有很大城市。,Zhōngguó lǐ yǒu hěn dà chéngshì.,There are very big cities within China.,inside,statement,中国 里 有 很 大 城市,out-of-level tokens: 城市

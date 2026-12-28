@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+相机,xiàngjī,HSK 3,1,旅游时别忘了带相机。,Lǚyóu shí bié wàngle dài xiàngjī.,Don't forget to bring a camera when traveling.,camera,suggestion,旅游 时 别 忘 了 带 相机,
+相机,xiàngjī,HSK 3,2,请把你的相机借给我。,Qǐng bǎ nǐ de xiàngjī jiè gěi wǒ.,Please lend your camera to me.,camera,suggestion,请 把 你 的 相机 借 给 我,
+相机,xiàngjī,HSK 3,3,小红的相机在房间里。,Xiǎohóng de xiàngjī zài fángjiān lǐ.,Xiaohong's camera is in the room.,camera,statement,小红 的 相机 在 房间 里,
+相机,xiàngjī,HSK 3,4,你可以用我的相机。,Nǐ kěyǐ yòng wǒ de xiàngjī.,You can use my camera.,camera,statement,你 可以 用 我 的 相机,
+相机,xiàngjī,HSK 3,5,弟弟喜欢红色的相机。,Dìdi xǐhuan hóngsè de xiàngjī.,Younger brother likes the red camera.,camera,statement,弟弟 喜欢 红色 的 相机,
+相机,xiàngjī,HSK 3,6,出门记得带好相机。,Chūmén jìde dài hǎo xiàngjī.,Remember to bring a camera when going out.,camera,suggestion,出门 记得 带 好 相机,
+相机,xiàngjī,HSK 3,7,爸爸的相机坏了吗？,Bàba de xiàngjī huài le ma?,Is father's camera broken?,camera,question,爸爸 的 相机 坏 了 吗,
+相机,xiàngjī,HSK 3,8,那家店有卖相机的吗？,Nà jiā diàn yǒu mài xiàngjī de ma?,Does that shop sell cameras?,camera,question,那 家 店 有 卖 相机 的 吗,
+相机,xiàngjī,HSK 3,9,朋友借走了我的相机。,Péngyou jiè zǒu le wǒ de xiàngjī.,A friend borrowed my camera.,camera,statement,朋友 借 走 了 我 的 相机,
+相机,xiàngjī,HSK 3,10,你是什么时候买的新相机？,Nǐ shì shénme shíhòu mǎi de xīn xiàngjī?,When did you buy the new camera?,camera,question,你 是 什么 时候 买 的 新 相机,
+相机,xiàngjī,HSK 3,11,请把你的相机借我用一下。,Qǐng bǎ nǐ de xiàngjī jiè wǒ yòng yíxià.,Please lend me your camera to use for a bit.,camera,suggestion,请 把 你 的 相机 借 我 用 一下,
+相机,xiàngjī,HSK 3,12,她把相机放在桌子上了。,Tā bǎ xiàngjī fàng zài zhuōzi shàng le.,She put the camera on the desk.,camera,statement,她 把 相机 放 在 桌子 上 了,
+相机,xiàngjī,HSK 3,13,哥哥买了一个新相机。,Gēgē mǎile yí gè xīn xiàngjī.,Older brother bought a new camera.,camera,statement,哥哥 买 了 一个 新 相机,out-of-level tokens: 一个
+相机,xiàngjī,HSK 3,14,这台相机拍照很清楚。,Zhè tái xiàngjī pāizhào hěn qīngchǔ.,This camera takes very clear photos.,camera,statement,这 台 相机 拍照 很 清楚,out-of-level tokens: 台
+相机,xiàngjī,HSK 3,15,你用什么牌子的相机？,Nǐ yòng shénme páizi de xiàngjī?,What brand of camera do you use?,camera,question,你 用 什么 牌子 的 相机,out-of-level tokens: 牌子

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+远,yuǎn,HSK 2,1,我家离学校很远。,Wǒ jiā lí xuéxiào hěn yuǎn.,My home is very far from the school.,far,statement,我 家 离 学校 很 远,
+远,yuǎn,HSK 2,2,这里离医院远不远？,Zhèlǐ lí yīyuàn yuǎn bù yuǎn?,Is it far from the hospital here?,far,question,这里 离 医院 远 不 远,
+远,yuǎn,HSK 2,3,超市离我们这儿很远。,Chāoshì lí wǒmen zhèr hěn yuǎn.,The supermarket is very far from us here.,far,statement,超市 离 我们 这儿 很 远,
+远,yuǎn,HSK 2,4,弟弟跑得不远就回来了。,Dìdi pǎo de bù yuǎn jiù huílái le.,Younger brother didn't run far before coming back.,far,statement,弟弟 跑 得 不 远 就 回来 了,
+远,yuǎn,HSK 2,5,前面那家商店很远吗？,Qiánmian nà jiā shāngdiàn hěn yuǎn ma?,Is that shop ahead very far?,far,question,前面 那 家 商店 很 远 吗,
+远,yuǎn,HSK 2,6,因为路太远，所以我坐车去。,"Yīnwèi lù tài yuǎn, suǒyǐ wǒ zuò chē qù.","Because the road is too far, I go by car.",far,complex,因为 路 太 远 所以 我 坐 车 去,
+远,yuǎn,HSK 2,7,我和他住得不太远。,Wǒ hé tā zhù de bú tài yuǎn.,He and I do not live too far apart.,far,statement,我 和 他 住 得 不 太 远,
+远,yuǎn,HSK 2,8,从这里去那个饭店很远。,Cóng zhèli qù nàge fàndiàn hěn yuǎn.,Going to that restaurant from here is very far.,far,statement,从 这里 去 那个 饭店 很 远,
+远,yuǎn,HSK 2,9,机场离我们住的酒店不远。,Jīchǎng lí wǒmen zhù de jiǔdiàn bù yuǎn.,The airport is not far from the hotel where we are staying.,far,statement,机场 离 我们 住 的 酒店 不 远,
+远,yuǎn,HSK 2,10,那家药店离这儿有一点儿远。,Nà jiā yàodiàn lí zhèrt yǒu yīdiǎnr yuǎn.,That pharmacy is a bit far from here.,far,statement,那 家 药店 离 这儿 有 一点儿 远,
+远,yuǎn,HSK 2,11,因为路太远，所以我们坐车去。,"Yīnwèi lù tài yuǎn, suǒyǐ wǒmen zuò chē qù.","Because the road is too far, so we go by vehicle.",far,complex,因为 路 太 远 所以 我们 坐 车 去,
+远,yuǎn,HSK 2,12,超市离学校不远，走几分钟就到。,"Chāoshì lí xuéxiào bù yuǎn, zǒu jǐ fēnzhōng jiù dào.","The supermarket is not far from the school, and it takes just a few minutes to walk there.",far,complex,超市 离 学校 不 远 走 几 分钟 就 到,
+远,yuǎn,HSK 2,13,那家好吃的饭店不远。,Nà jiā hǎochī de fàndiàn bù yuǎn.,That delicious restaurant is not far.,far,statement,那 家 好吃 的 饭店 不 远,
+远,yuǎn,HSK 2,14,机场离市中心太远了。,Jīchǎng lí shì zhōngxīn tài yuǎn le.,The airport is too far from the city center.,far,statement,机场 离 市中心 太 远 了,out-of-level tokens: 市中心
+远,yuǎn,HSK 2,15,火车站离这里有多远？,Huǒchēzhàn lí zhèlǐ yǒu duō yuǎn?,How far is the railway station from here?,far,question,火车站 离 这里 有 多 远,out-of-level tokens: 火车站

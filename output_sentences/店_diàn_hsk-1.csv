@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+店,diàn,HSK 1,1,那个店很大。,Nà gè diàn hěn dà.,That store is very big.,shop; store,statement,那个 店 很 大,
+店,diàn,HSK 1,2,我和妈妈去买东西的店。,Wǒ hé māma qù mǎi dōngxi de diàn.,The shop where Mom and I go to buy things.,shop; store,statement,我 和 妈妈 去 买 东西 的 店,
+店,diàn,HSK 1,3,这家店卖苹果和牛奶。,Zhè jiā diàn mài píngguǒ hé niúnǎi.,This shop sells apples and milk.,shop; store,statement,这 家 店 卖 苹果 和 牛奶,
+店,diàn,HSK 1,4,那家店的茶很便宜。,Nà jiā diàn de chá hěn piányi.,The tea at that shop is very cheap.,shop; store,statement,那 家 店 的 茶 很 便宜,
+店,diàn,HSK 1,5,这家店里有很多书。,Zhè jiā diàn lǐ yǒu hěn duō shū.,There are many books in this store.,shop; store,statement,这 家 店 里 有 很 多 书,
+店,diàn,HSK 1,6,我想去那家大饭店吃饭。,Wǒ xiǎng qù nà jiā dà fàndiàn chī fàn.,I want to go to that big restaurant to eat.,shop; store,statement,我 想 去 那 家 大 饭店 吃 饭,
+店,diàn,HSK 1,7,中国有很多大商店。,Zhōngguó yǒu hěn duō dà shāngdiàn.,There are many big stores in China.,shop; store,statement,中国 有 很 多 大 商店,
+店,diàn,HSK 1,8,那家店的衣服很漂亮。,Nà jiā diàn de yīfu hěn piàoliang.,The clothes in that shop are very pretty.,shop; store,statement,那 家 店 的 衣服 很 漂亮,
+店,diàn,HSK 1,9,这边的店有很多苹果。,Zhèbiān de diàn yǒu hěn duō píngguǒ.,The shops on this side have many apples.,shop; store,statement,这边 的 店 有 很 多 苹果,
+店,diàn,HSK 1,10,这家店的水果不太贵。,Zhè jiā diàn de shuǐguǒ bú tài guì.,The fruit in this store is not too expensive.,shop; store,statement,这 家 店 的 水果 不 太 贵,
+店,diàn,HSK 1,11,那个店里有很多书。,Nà gè diàn lǐ yǒu hěn duō shū.,There are many books inside that store.,shop; store,statement,那 个 店 里 有 很 多 书,
+店,diàn,HSK 1,12,那家店卖好吃的面包。,Nà jiā diàn mài hǎochī de miànbāo.,That store sells delicious bread.,shop; store,statement,那 家 店 卖 好吃 的 面包,
+店,diàn,HSK 1,13,这是一家很小的店。,Zhè shì yī jiā hěn xiǎo de diàn.,This is a very small shop.,shop; store,statement,这 是 一 家 很 小 的 店,
+店,diàn,HSK 1,14,那家店的衣服很便宜。,Nà jiā diàn de yīfu hěn piányi.,The clothes in that shop are very cheap.,shop; store,statement,那 家 店 的 衣服 很 便宜,
+店,diàn,HSK 1,15,这家店的衣服很漂亮。,Zhè jiā diàn de yīfu hěn piàoliang.,The clothes in this shop are very pretty.,shop; store,statement,这 家 diàn 的 衣服 很 漂亮,out-of-level tokens: diàn

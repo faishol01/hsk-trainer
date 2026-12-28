@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+市,shì,HSK 3,1,市里有很多大商场。,Shì lǐ yǒu hěnduō dà shāngchǎng.,There are many big malls in the city.,city,statement,市 里 有 很 多 大 商场,
+市,shì,HSK 3,2,这家超市的东西很便宜。,Zhè jiā chāoshì de dōngxī hěn piányi.,The things in this supermarket are very cheap.,market/supermarket,statement,这 家 超市 的 东西 很 便宜,
+市,shì,HSK 3,3,周末超市里人特别多。,Zhōumò chāoshì lǐ rén tèbié duō.,There are especially many people in the supermarket on weekends.,market/supermarket,statement,周末 超市 里 人 特别 多,
+市,shì,HSK 3,4,你喜欢住在大城市吗？,Nǐ xǐhuān zhù zài dà chéngshì ma?,Do you like living in a big city?,city,question,你 喜欢 住 在 大 城市 吗,
+市,shì,HSK 3,5,他去了市图书馆看书。,Tā qù le shì túshūguǎn kàn shū.,He went to the municipal library to read books.,municipal,statement,他 去 了 市 图书馆 看 书,
+市,shì,HSK 3,6,他们明天去市里开会。,Tāmen míngtiān qù shì lǐ kāihuì.,They are going to the city to attend a meeting tomorrow.,city,statement,他们 明天 去 市 里 开会,
+市,shì,HSK 3,7,那个超市的苹果很新鲜。,Nàge chāoshì de píngguǒ hěn xīnxiān.,The apples in that supermarket are very fresh.,supermarket,statement,那个 超市 的 苹果 很 新鲜,
+市,shì,HSK 3,8,家门口开了一家新超市。,Jiā ménkǒu kāile yī jiā xīn chāoshì.,A new supermarket opened at our doorstep.,supermarket,statement,家 门口 开 了 一 家 新 超市,
+市,shì,HSK 3,9,这家超市离我家很近。,Zhè jiā chāoshì lí wǒ jiā hěn jìn.,This supermarket is very close to my home.,supermarket,statement,这 家 超市 离 我 家 很 近,
+市,shì,HSK 3,10,市医院的医生非常热情。,Shì yīyuàn de yīshēng fēicháng rèqíng.,The doctors at the municipal hospital are very warm and enthusiastic.,municipal,statement,市 医院 的 医生 非常 热情,
+市,shì,HSK 3,11,爸爸去市公园跑步了。,Bàba qù shì gōngyuán pǎobù le.,Dad went to the municipal park for a run.,municipal,statement,爸爸 去 市 公园 跑步 了,
+市,shì,HSK 3,12,这座城市很美丽。,Zhè zuò chéngshì hěn měilì.,This city is very beautiful.,city,statement,这 座 城市 很 美丽,"out-of-level tokens: 座, 美丽"
+市,shì,HSK 3,13,北京市是中国的首都。,Běijīng Shì shì Zhōngguó de shǒudū.,Beijing Municipality is China's capital.,municipality,statement,北京 市 是 中国 的 首都,"out-of-level tokens: 北京, 首都"
+市,shì,HSK 3,14,我们要去市中心买东西。,Wǒmen yào qù shì zhōngxīn mǎi dōngxī.,We are going to the city center to buy things.,city,statement,我们 要 去 市 中心 买 东西,out-of-level tokens: 中心
+市,shì,HSK 3,15,他在市中心找了一份工作。,Tā zài shì zhōngxīn zhǎo le yī fèn gōngzuò.,He found a job in the city center.,city,statement,他 在 市 中心 找 了 一 份 工作,"out-of-level tokens: 中心, 份"

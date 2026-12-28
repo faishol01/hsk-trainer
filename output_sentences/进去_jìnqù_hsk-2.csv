@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+进去,jìnqù,HSK 2,1,外面太冷了，我们快进去吧。,"Wàimiàn tài lěng le, wǒmen kuài jìnqù ba.","It's too cold outside, let's go in quickly.",to go in,suggestion,外面 太 冷 了 ， 我们 快 进去 吧 。,
+进去,jìnqù,HSK 2,2,请大家走进房间里去休息。,Qǐng dàjiā zǒujìn fángjiān lǐ qù xiūxi.,"Everyone, please walk into the room to rest.",to go in,suggestion,请 大家 走 进 房间 里 去 休息 。,
+进去,jìnqù,HSK 2,3,老师在里面，你可以进去找他。,"Lǎoshī zài lǐmiàn, nǐ kěyǐ jìnqù zhǎo tā.","The teacher is inside, you can go in and look for him.",to enter,statement,老师 在 里面 ， 你 可以 进去 找 他 。,
+进去,jìnqù,HSK 2,4,大家别在外面站着，快进去坐。,"Dàjiā bié zài wàimiàn zhànzhe, kuài jìnqù zuò.","Everybody don't stand outside, go inside and sit down quickly.",to go in,suggestion,大家 别 在 外面 站 着 ， 快 进去 坐 。,
+进去,jìnqù,HSK 2,5,猫跑进房间里去了。,Māo pǎo jìn fángjiān lǐ qù le.,The cat ran into the room.,to enter,statement,猫 跑 进 房间 里 去 了,
+进去,jìnqù,HSK 2,6,医生在里面，你现在可以进去。,"Yīshēng zài lǐmiàn, nǐ xiànzài kěyǐ jìnqù.","The doctor is inside, you can go in now.",to enter,statement,医生 在 里面 你 现在 可以 进去,
+进去,jìnqù,HSK 2,7,电影快开始了，我们快进去坐。,"Diànyǐng kuài kāishǐ le, wǒmen kuài jìnqù zuò.","The movie is about to start, let's go inside and sit down.",to go in,suggestion,电影 快 开始 了 我们 快 进去 坐,
+进去,jìnqù,HSK 2,8,房间里很热，我们快点进去吧。,"Fángjiān lǐ hěn rè, wǒmen kuài diǎn jìnqù ba.","It is hot inside the room, let's go in quickly.",to go in,suggestion,房间 里 很 热 我们 快 点 进去 吧,
+进去,jìnqù,HSK 2,9,外面雨太大了，请快走进去。,"Wàimiàn yǔ tài dà le, qǐng kuài zǒu jìnqù.","It's raining too hard outside, please walk inside quickly.",to go in,suggestion,外面 雨 太 大 了 请 快 走 进去,
+进去,jìnqù,HSK 2,10,大家买好票了，现在就能进去。,"Dàjiā mǎi hǎo piào le, xiànzài jiù néng jìnqù.",Everyone has bought tickets and can go in now.,to enter,statement,大家 买 好 票 了 现在 就 能 进去,
+进去,jìnqù,HSK 2,11,电影已经开始了，快走进去看吧。,"Diànyǐng yǐjīng kāishǐ le, kuài zǒu jìnqù kàn ba.","The movie has already started, hurry in and watch it.",to go in,suggestion,电影 已经 开始 了 快 走 进去 看 吧,
+进去,jìnqù,HSK 2,12,那家商店开门了，我们进去看看。,"Nà jiā shāngdiàn kāimén le, wǒmen jìnqù kànkan.","That shop is open, let's go in and take a look.",to go in,suggestion,那 家 商店 开门 了 ， 我们 进去 kànkan 。,"out-of-level tokens: 开门, kànkan"
+进去,jìnqù,HSK 2,13,电影快开始了，快点走进去吧。,"Diànyǐng kuài kāishǐ le, kuàidiǎn zǒujìnqù ba.","The movie is about to start, hurry up and go inside.",to go in,suggestion,电影 快 开始 了 ， 快点 走 进去 吧 。,out-of-level tokens: 快点
+进去,jìnqù,HSK 2,14,他已经进去了，你稍等一下。,"Tā yǐjīng jìnqù le, nǐ shāo děng yīxià.","He has already gone in, please wait a moment.",to enter,statement,他 已经 进去 了 ， 你 稍 等 一下 。,out-of-level tokens: 稍
+进去,jìnqù,HSK 2,15,这里风很大，我们快点进去吧。,"Zhèli fēng hěn dà, wǒmen kuàidiǎn jìnqù ba.","The wind is very strong here, let's go in quickly.",to go in,suggestion,这里 风 很 大 ， 我们 快点 进去 吧 。,"out-of-level tokens: 风, 快点"

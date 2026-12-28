@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+车站,chēzhàn,HSK 2,1,我们在车站前面见吧。,Wǒmen zài chēzhàn qiánmian jiàn ba.,Let's meet in front of the station.,station,suggestion,我们 在 车站 前面 见 吧 。,
+车站,chēzhàn,HSK 2,2,公交车站在学校旁边。,Gōngjiāochē zhàn zài xuéxiào pángbiān.,The bus station is next to the school.,station,statement,公交车 站 在 学校 旁边 。,
+车站,chēzhàn,HSK 2,3,爸爸已经在车站等我了。,Bàba yǐjīng zài chēzhàn děng wǒ le.,Dad is already waiting for me at the station.,station,statement,爸爸 已经 在 车站 等 我 了 。,
+车站,chēzhàn,HSK 2,4,从这里到车站要多长时间？,Cóng zhèli dào chēzhàn yào duō cháng shíjiān?,How long does it take from here to the station?,station,question,从 这里 到 车站 要 多 长 时间 ？,
+车站,chēzhàn,HSK 2,5,那个车站离这里很远。,Nà gè chēzhàn lí zhèli hěn yuǎn.,That station is very far from here.,station,statement,那个 车站 离 这里 很 远 。,
+车站,chēzhàn,HSK 2,6,车站外面有很多人在跑步吗？,Chēzhàn wàimiàn yǒu hěn duō rén zài pǎobù ma?,Are there many people running outside the station?,station,question,车站 外面 有 很 多 人 在 跑步 吗 ？,
+车站,chēzhàn,HSK 2,7,我们在车站坐地铁去机场。,Wǒmen zài chēzhàn zuò dìtiě qù jīchǎng.,We take the subway to the airport at the station.,station,statement,我们 在 车站 坐 地铁 去 机场 。,
+车站,chēzhàn,HSK 2,8,那个车站的名字叫什么？,Nà gè chēzhàn de míngzi jiào shénme?,What is the name of that station?,station,question,那个 车站 的 名字 叫 什么 ？,
+车站,chēzhàn,HSK 2,9,明天早上七点我们在车站见。,Míngtiān zǎoshang qī diǎn wǒmen zài chēzhàn jiàn.,"Tomorrow morning at seven o'clock, we'll meet at the station.",station,statement,明天 早上 七 点 我们 在 车站 见,
+车站,chēzhàn,HSK 2,10,公交车站离学校很近，走路去吧。,"Gōngjiāochē zhàn lí xuéxiào hěn jìn, zǒulù qù ba.","The bus station is very close to the school, let's walk there.",bus station,suggestion,公交车 站 离 学校 很 近 走路 去 吧,
+车站,chēzhàn,HSK 2,11,爸爸现在在车站外面等我们。,Bàba xiànzài zài chēzhàn wàimiàn děng wǒmen.,Dad is waiting for us outside the station now.,station,statement,爸爸 现在 在 车站 外面 等 我们,
+车站,chēzhàn,HSK 2,12,那个车站里面有很多商店吗？,Nàge chēzhàn lǐmiàn yǒu hěn duō shāngdiàn ma?,Are there many shops inside that station?,station,question,那个 车站 里面 有 很 多 商店 吗,
+车站,chēzhàn,HSK 2,13,火车站里面有很多游客。,Huǒchēzhàn lǐmiàn yǒu hěn duō yóukè.,There are many tourists inside the train station.,station,statement,火车站 里面 有 很 多 游客 。,"out-of-level tokens: 火车站, 游客"
+车站,chēzhàn,HSK 2,14,请问最近的车站怎么走？,Qǐngwèn zuì jìn de chēzhàn zěnme zǒu?,"Excuse me, how do I get to the nearest station?",station,question,请问 最近 的 车站 怎么 走 ？,out-of-level tokens: 最近
+车站,chēzhàn,HSK 2,15,我和朋友在车站买票。,Wǒ hé péngyou zài chēzhàn mǎi piào.,My friend and I are buying tickets at the station.,station,statement,我 和 朋友 在 车站 买票 。,out-of-level tokens: 买票

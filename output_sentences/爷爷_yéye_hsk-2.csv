@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+爷爷,yéye,HSK 2,1,我爷爷今年七十岁了。,Wǒ yéye jīnnián qīshí suì le.,My grandfather is seventy years old this year.,grandfather,statement,我 爷爷 今年 七十 岁 了,
+爷爷,yéye,HSK 2,2,爷爷喜欢喝中国茶。,Yéye xǐhuan hē Zhōngguó chá.,Grandfather likes to drink Chinese tea.,grandfather,statement,爷爷 喜欢 喝 中国 茶,
+爷爷,yéye,HSK 2,3,那是我的爷爷和奶奶。,Nà shì wǒ de yéye hé nǎinai.,That is my grandfather and grandmother.,grandfather,statement,那 是 我 的 爷爷 和 奶奶,
+爷爷,yéye,HSK 2,4,爷爷在房间里看书。,Yéye zài fángjiān lǐ kàn shū.,Grandfather is reading a book in the room.,grandfather,statement,爷爷 在 房间 里 看 书,
+爷爷,yéye,HSK 2,5,爷爷做的菜非常好吃。,Yéye zuò de cài fēicháng hǎochī.,The dishes grandfather makes are extremely delicious.,grandfather,statement,爷爷 做 的 菜 非常 好吃,
+爷爷,yéye,HSK 2,6,你爷爷身体好吗？,Nǐ yéye shēntǐ hǎo ma?,Is your grandfather in good health?,grandfather,question,你 爷爷 身体 好 吗,
+爷爷,yéye,HSK 2,7,今天爷爷不在家。,Jīntiān yéye bú zài jiā.,Grandfather is not at home today.,grandfather,statement,今天 爷爷 不 在 家,
+爷爷,yéye,HSK 2,8,爷爷的字写得真漂亮。,Yéye de zì xiě de zhēn piàoliang.,Grandfather's handwriting is really pretty.,grandfather,statement,爷爷 的 字 写 得 真 漂亮,
+爷爷,yéye,HSK 2,9,这是爷爷送给我的书。,Zhè shì yéye sòng gěi wǒ de shū.,This is the book grandfather gave to me as a gift.,grandfather,statement,这 是 爷爷 送 给 我 的 书,
+爷爷,yéye,HSK 2,10,你认识我的爷爷吗？,Nǐ rènshi wǒ de yéye ma?,Do you know my grandfather?,grandfather,question,你 认识 我 的 爷爷 吗,
+爷爷,yéye,HSK 2,11,爷爷正在房间里看书呢。,Yéye zhèngzài fángjiān lǐ kàn shū ne.,Grandfather is reading a book in the room right now.,grandfather,statement,爷爷 正在 房间 里 看 书 呢,
+爷爷,yéye,HSK 2,12,爷爷教我写了很多汉字。,Yéye jiāo wǒ xiě le hěn duō hànzì.,Grandfather taught me to write many Chinese characters.,grandfather,statement,爷爷 教 我 写 了 很 多 汉字,
+爷爷,yéye,HSK 2,13,爷爷每天早上跑步。,Yéye měitiān zǎoshang pǎobù.,Grandfather runs every morning.,grandfather,statement,爷爷 每天 早安 跑步,"out-of-level tokens: 每天, 早安"
+爷爷,yéye,HSK 2,14,爷爷给小狗买了一个玩具。,Yéye gěi xiǎo gǒu mǎi le yí gè wánjù.,Grandfather bought a toy for the puppy.,grandfather,statement,爷爷 给 小 狗 买 了 一 个 玩具,out-of-level tokens: 玩具
+爷爷,yéye,HSK 2,15,我和爷爷一起去公园。,Wǒ hé yéye yìqǐ qù gōngyuán.,I go to the park together with grandfather.,grandfather,statement,我 和 爷爷 一起 去 公园,out-of-level tokens: 公园

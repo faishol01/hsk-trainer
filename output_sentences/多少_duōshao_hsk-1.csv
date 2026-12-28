@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+多少,duōshao,HSK 1,1,你家有几口人？,Nǐ jiā yǒu jǐ kǒu rén?,How many people are in your family?,how much; how many,question,你 家 有 几 口 人,
+多少,duōshao,HSK 1,2,这个杯子多少钱？,Zhè gè bēizi duōshao qián?,How much is this cup?,how much; how many,question,这个 杯子 多少 钱,
+多少,duōshao,HSK 1,3,学校里有多少学生？,Xuéxiào lǐ yǒu duōshao xuésheng?,How many students are there in the school?,how much; how many,question,学校 里 有 多少 学生,
+多少,duōshao,HSK 1,4,你买多少苹果？,Nǐ mǎi duōshao píngguǒ?,How many apples are you buying?,how much; how many,question,你 买 多少 苹果,
+多少,duōshao,HSK 1,5,桌子上有多少书？,Zhuōzi shàng yǒu duōshao shū?,How many books are on the desk?,how much; how many,question,桌子 上 有 多少 书,
+多少,duōshao,HSK 1,6,商店里有多少衣服？,Shāngdiàn lǐ yǒu duōshao yīfu?,How many clothes are in the store?,how much; how many,question,商店 里 有 多少 衣服,
+多少,duōshao,HSK 1,7,这里有多少人？,Zhèlǐ yǒu duōshao rén?,How many people are here?,how much; how many,question,这里 有 多少 人,
+多少,duōshao,HSK 1,8,你喝多少牛奶？,Nǐ hē duōshao niúnǎi?,How much milk do you drink?,how much; how many,question,你 喝 多少 牛奶,
+多少,duōshao,HSK 1,9,老师买多少茶？,Lǎoshī mǎi duōshao chá?,How much tea is the teacher buying?,how much; how many,question,老师 买 多少 茶,
+多少,duōshao,HSK 1,10,房间里有多少椅子？,Fángjiān lǐ yǒu duōshao yǐzi?,How many chairs are in the room?,how much; how many,question,房间 里 有 多少 椅子,
+多少,duōshao,HSK 1,11,中国有多少汉字？,Zhōngguó yǒu duōshao hànzì?,How many Chinese characters are there in China?,how much; how many,question,中国 有 多少 汉字,
+多少,duōshao,HSK 1,12,今天有多少钱？,Jīntiān yǒu duōshao qián?,How much money is there today?,how much; how many,question,今天 有 多少 钱,
+多少,duōshao,HSK 1,13,你吃多少米饭？,Nǐ chī duōshao mǐfàn?,How much rice do you eat?,how much; how many,question,你 吃 多少 米饭,
+多少,duōshao,HSK 1,14,包子多少钱一个？,Bāozi duōshao qián yí gè?,How much is each steamed bun?,how much; how many,question,包子 多少 钱 一个,out-of-level tokens: 一个
+多少,duōshao,HSK 1,15,飞机票多少钱？,Fēijī piào duōshao qián?,How much is the plane ticket?,how much; how many,question,飞机 票 多少 钱,out-of-level tokens: 票

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+女儿,nǚ'ér,HSK 1,1,我的女儿今年五岁了。,Wǒ de nǚ'ér jīnnián wǔ suì le.,My daughter is five years old this year.,daughter,statement,我 的 女儿 今年 五 岁 了,
+女儿,nǚ'ér,HSK 1,2,妈妈给女儿买了一件衣服。,Māma gěi nǚ'ér mǎi le yí jiàn yīfu.,Mom bought a piece of clothing for her daughter.,daughter,statement,妈妈 给 女儿 买 了 一 件 衣服,
+女儿,nǚ'ér,HSK 1,3,女儿今天晚上回家吃饭。,Nǚ'ér jīntiān wǎnshang huí jiā chī fàn.,My daughter is coming home for dinner tonight.,daughter,statement,女儿 今天 晚上 回 家 吃 饭,
+女儿,nǚ'ér,HSK 1,4,他有一个儿子和一个女儿。,Tā yǒu yí gè érzi hé yí gè nǚ'ér.,He has a son and a daughter.,daughter,statement,他 有 一 个 儿子 和 一 个 女儿,
+女儿,nǚ'ér,HSK 1,5,女儿正在房间里睡觉。,Nǚ'ér zhèngzài fángjiān lǐ shuìjiào.,My daughter is sleeping in the room.,daughter,statement,女儿 正在 房间 里 睡觉,
+女儿,nǚ'ér,HSK 1,6,这是我女儿的名字。,Zhè shì wǒ nǚ'ér de míngzi.,This is my daughter's name.,daughter,statement,这 是 我 女儿 的 名字,
+女儿,nǚ'ér,HSK 1,7,你家女儿多大了？,Nǐ jiā nǚ'ér duō dà le?,How old is your daughter?,daughter,question,你 家 女儿 多 大 了,
+女儿,nǚ'ér,HSK 1,8,我和女儿都很喜欢猫。,Wǒ hé nǚ'ér dōu hěn xǐhuān māo.,Both my daughter and I like cats very much.,daughter,statement,我 和 女儿 都 很 喜欢 猫,
+女儿,nǚ'ér,HSK 1,9,妈妈给小女儿买了一条新裙子。,Māma gěi xiǎo nǚ'ér mǎi le yì tiáo xīn qúnzi.,Mom bought a new skirt for her young daughter.,daughter,statement,妈妈 给 小 女儿 买 了 一 件 新 衣服,
+女儿,nǚ'ér,HSK 1,10,你的大女儿现在在哪儿工作？,Nǐ de dà nǚ'ér xiànzài nǎr gōngzuò?,Where is your eldest daughter working now?,daughter,question,你 的 大 女儿 现在 哪儿 工作,
+女儿,nǚ'ér,HSK 1,11,我的女儿在学汉语。,Wǒ de nǚ'ér zài xué hànyǔ.,My daughter is learning Chinese.,daughter,statement,我 的 女儿 在 学 汉语,
+女儿,nǚ'ér,HSK 1,12,李先生的女儿在学中文。,Lǐ xiānsheng de nǚ'ér zài xué zhōngwén.,Mr. Li's daughter is learning Chinese.,daughter,statement,李 先生 的 女儿 在 学 中文,out-of-level tokens: 李
+女儿,nǚ'ér,HSK 1,13,你女儿长得真漂亮。,Nǐ nǚ'ér zhǎng de zhēn piàoliang.,Your daughter is really pretty.,daughter,statement,你 女儿 长 得 真 漂亮,"out-of-level tokens: 长, 得"
+女儿,nǚ'ér,HSK 1,14,王医生的女儿是学生。,Wáng yīshēng de nǚ'ér shì xuésheng.,Doctor Wang's daughter is a student.,daughter,statement,王 医生 的 女儿 是 学生,out-of-level tokens: 王
+女儿,nǚ'ér,HSK 1,15,女儿喜欢喝苹果汁。,Nǚ'ér xǐhuān hē píngguǒ zhī.,My daughter likes to drink apple juice.,daughter,statement,女儿 喜欢 喝 苹果 汁,out-of-level tokens: 汁

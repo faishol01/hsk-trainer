@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+帮助,bāngzhù,HSK 3,1,老师常常帮助学习不好的学生。,Lǎoshī chángcháng bāngzhù xuéxí bù hǎo de xuésheng.,Teachers often help students who do not study well.,to help,statement,老师 常常 帮助 学习 不 好 的 学生,
+帮助,bāngzhù,HSK 3,2,你能帮助我一下吗？,Nǐ néng bāngzhù wǒ yíxià ma?,Can you help me for a moment?,to assist,question,你 能 帮助 我 一下 吗,
+帮助,bāngzhù,HSK 3,3,爸爸在工作上帮助了我很多。,Bàba zài gōngzuò shàng bāngzhù le wǒ hěn duō.,Dad helped me a lot in my work.,to assist,statement,爸爸 在 工作 上 帮助 了 我 很 多,
+帮助,bāngzhù,HSK 3,4,这本书对我学汉语很有帮助。,Zhè běn shū duì wǒ xué hànyǔ hěn yǒu bāngzhù.,This book is very helpful for my Chinese learning.,help (noun),statement,这 本 书 对 我 学 汉语 很 有 帮助,
+帮助,bāngzhù,HSK 3,5,同学们都愿意帮助新同学。,Tóngxuémen dōu yuànyì bāngzhù xīn tóngxué.,All the classmates are willing to help new students.,to help,statement,同学 们 都 愿意 帮助 新 同学,
+帮助,bāngzhù,HSK 3,6,我想请你帮助我买一张票。,Wǒ xiǎng qǐng nǐ bāngzhù wǒ mǎi yì zhāng piào.,I would like to ask you to help me buy a ticket.,to assist,statement,我 想 请 你 帮助 我 买 一 张 票,
+帮助,bāngzhù,HSK 3,7,如果需要帮助，请告诉我。,"Rúguǒ xūyào bāngzhù, qǐng gàosù wǒ.","If you need help, please tell me.",help,suggestion,如果 需要 帮助 请 告诉 我,
+帮助,bāngzhù,HSK 3,8,姐姐常常在家里帮助妈妈做饭。,Gēge chángcháng zài jiā lǐ bāngzhù māma zuòfàn.,Older sister often helps mom cook at home.,to help,statement,姐姐 常常 在 家 里 帮助 妈妈 做饭,
+帮助,bāngzhù,HSK 3,9,邻居常常热情地帮助我们。,Línjū chángcháng rèqíng de bāngzhù wǒmen.,The neighbor often warmly helps us.,to help,statement,邻居 常常 热情 地 帮助 我们,
+帮助,bāngzhù,HSK 3,10,哥哥在学习上帮助了妹妹。,Gēge zài xuéxí shàng bāngzhù le mèimei.,The older brother helped the younger sister in her studies.,to assist,statement,哥哥 在 学习 上 帮助 了 妹妹,
+帮助,bāngzhù,HSK 3,11,这本书对我的汉语学习很有帮助。,Zhè běn shū duì wǒ de hànyǔ xuéxí hěn yǒu bāngzhù.,This book is very helpful for my Chinese study.,help (noun),statement,这 本 书 对 我 的 汉语 学习 很 有 帮助,
+帮助,bāngzhù,HSK 3,12,请问你能帮助我找一下手机吗？,Qǐngwèn nǐ néng bāngzhù wǒ zhǎo yíxià shǒujī ma?,May I ask if you can help me find my phone?,to help,question,请问 你 能 帮助 我 找 一下 手机 吗,
+帮助,bāngzhù,HSK 3,13,哥哥常常帮助妹妹做数学作业。,Gēge chángcháng bāngzhù mèimei zuò shùxué zuòyè.,Older brother often helps younger sister with math homework.,to help,statement,哥哥 常常 帮助 妹妹 做 数学 作业,
+帮助,bāngzhù,HSK 3,14,非常感谢你的热心帮助。,Fēicháng gǎnxiè nǐ de rèxīn bāngzhù.,Thank you very much for your warm help.,help; assist (noun/verb),statement,非常 感谢 你 的 热心 帮助,"out-of-level tokens: 感谢, 热心"
+帮助,bāngzhù,HSK 3,15,我们需要互相帮助。,Wǒmen xūyào hùxiāng bāngzhù.,We need to help each other.,to help,statement,我们 需要 互相 帮助,out-of-level tokens: 互相

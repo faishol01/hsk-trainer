@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+最,zuì,HSK 2,1,我最喜欢吃苹果。,Wǒ zuì xǐhuan chī píngguǒ.,I like eating apples the most.,most,statement,我 最 喜欢 吃 苹果,
+最,zuì,HSK 2,2,汉语是我最喜欢的课。,Hànyǔ shì wǒ zuì xǐhuan de kè.,Chinese is my favorite class.,most,statement,汉语 是 我 最 喜欢 的 课,
+最,zuì,HSK 2,3,今天天气最好。,Jīntiān tiānqì zuì hǎo.,Today's weather is the best.,-est,statement,今天 天气 最 好,
+最,zuì,HSK 2,4,哪个月最冷？,Nǎ ge yuè zuì lěng?,Which month is the coldest?,-est,question,哪 个 月 最 冷,
+最,zuì,HSK 2,5,谁跑得最快？,Shuí pǎo de zuì kuài?,Who runs the fastest?,-est,question,谁 跑 得 最 快,
+最,zuì,HSK 2,6,这里离学校最近。,Zhèlǐ lí xuéxiào zuì jìn.,This place is closest to the school.,-est,statement,这里 离 学校 最 近,
+最,zuì,HSK 2,7,我最高兴认识你。,Wǒ zuì gāoxìng rènshi nǐ.,I am most happy to meet you.,most,statement,我 最 高兴 认识 你,
+最,zuì,HSK 2,8,那家店的衣服最贵。,Nà jiā diàn de yīfu zuì guì.,The clothes in that shop are the most expensive.,-est,statement,那 家 店 的 衣服 最 贵,
+最,zuì,HSK 2,9,红色是我最喜欢的颜色。,Hóngsè shì wǒ zuì xǐhuan de yánsè.,Red is my favorite color.,most,statement,红色 是 我 最 喜欢 的 颜色,
+最,zuì,HSK 2,10,你们班谁的汉字写得最好看？,Nǐmen bān shuí de hànzì xiě de zuì hǎokàn?,Whose Chinese characters look the best in your class?,-est,question,你们 班 谁 的 汉字 写 得 最 好看,
+最,zuì,HSK 2,11,汉语课是我觉得最有意思的课。,Hànyǔ kè shì wǒ juéde zuì yǒuyìsi de kè.,Chinese class is the class I think is the most interesting.,most,statement,汉语 课 是 我 觉得 最 有意思 的 课,
+最,zuì,HSK 2,12,他们班谁跑得最快？,Tāmen bān shéi pǎo de zuì kuài?,Who runs the fastest in their class?,-est,question,他们 班 谁 跑 得 最 快,
+最,zuì,HSK 2,13,这家商店的东西最便宜。,Zhè jiā shāngdiàn de dōngxi zuì piányi.,This store's things are the cheapest.,-est,statement,这 家 商店 的 东西 最 便宜,
+最,zuì,HSK 2,14,这本书最有趣。,Zhè běn shū zuì yǒuqù.,This book is the most interesting.,most,statement,这 本 书 最 有趣,out-of-level tokens: 有趣
+最,zuì,HSK 2,15,她是中国人中最漂亮的。,Tā shì Zhōngguó rén zhōng zuì piàoliang de.,She is the most beautiful among the Chinese people.,most,statement,她 是 中国 人 中 最 漂亮 的,out-of-level tokens: 中

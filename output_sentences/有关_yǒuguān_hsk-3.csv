@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+有关,yǒuguān,HSK 3,1,这个问题跟工作有关吗？,Zhège wèntí gēn gōngzuò yǒuguān ma?,Is this question related to work?,related to,question,这个 问题 跟 工作 有关 吗,
+有关,yǒuguān,HSK 3,2,那个电影和音乐有关。,Nàge diànyǐng hé yīnyuè yǒuguān.,That movie is related to music.,related to,statement,那个 电影 和 音乐 有关,
+有关,yǒuguān,HSK 3,3,这些照片和旅游有关。,Zhèxiē zhàopiàn hé lǚyóu yǒuguān.,These photos are related to travel.,related to,statement,这些 照片 和 旅游 有关,
+有关,yǒuguān,HSK 3,4,他的工作和飞机有关。,Tā de gōngzuò hé fēijī yǒuguān.,His job is related to airplanes.,related to,statement,他 的 工作 和 飞机 有关,
+有关,yǒuguān,HSK 3,5,买机票和护照有关。,Mǎi jīpiào hé hùzhào yǒuguān.,Buying plane tickets is related to passports.,related to,statement,买 机票 和 护照 有关,
+有关,yǒuguān,HSK 3,6,这些书跟中国历史有关。,Zhèxiē shū gēn Zhōngguó lìshǐ yǒuguān.,These books are related to Chinese history.,related to,statement,这些 书 跟 中国 历史 有关,
+有关,yǒuguān,HSK 3,7,你的问题跟考试成绩有关吗？,Nǐ de wèntí gēn kǎoshì chéngjì yǒuguān ma?,Is your question related to exam grades?,related to,question,你 的 问题 跟 考试 成绩 有关 吗,
+有关,yǒuguān,HSK 3,8,新开的店跟卖衣服有关吗？,Xīn kāi de diàn gēn mài yīfu yǒuguān ma?,Is the newly opened shop related to selling clothes?,related to,question,新 开 的 店 跟 卖 衣服 有关 吗,
+有关,yǒuguān,HSK 3,9,那本书跟汉字的发展有关。,Nà běn shū gēn hànzì de fāzhǎn yǒuguān.,That book is related to the development of Chinese characters.,related to,statement,那 本 书 跟 汉字 的 发展 有关,
+有关,yǒuguān,HSK 3,10,请问这个问题和考试有关吗？,Qǐngwèn zhège wèntí hé kǎoshì yǒuguān ma?,May I ask if this question is related to the exam?,related to,question,请问 这 个 问题 和 考试 有关 吗,
+有关,yǒuguān,HSK 3,11,买飞机票和护照号码有关。,Mǎi fēijī piào hé hùzhào hàomǎ yǒuguān.,Buying plane tickets is related to passport numbers.,related to,statement,买 飞机 票 和 护照 号码 有关,
+有关,yǒuguān,HSK 3,12,经理说这个会议跟钱有关。,Jīnglǐ shuō zhège huìyì gēn qián yǒuguān.,The manager said this meeting is related to money.,related to,statement,经理 说 这 个 会议 跟 钱 有关,
+有关,yǒuguān,HSK 3,13,这本书与中国历史有关。,Zhè běn shū yǔ zhōngguó lìshǐ yǒuguān.,This book is related to Chinese history.,related to,statement,这 本 书 与 中国 历史 有关,out-of-level tokens: 与
+有关,yǒuguān,HSK 3,14,很多事情都与天气有关。,Hěn duō shìqing dōu yǔ tiānqì yǒuguān.,Many things are related to the weather.,related to,statement,很 多 事情 都 与 天气 有关,out-of-level tokens: 与
+有关,yǒuguān,HSK 3,15,考试的内容和汉字有关。,Kǎoshì de nèiróng hé hànzì yǒuguān.,The content of the exam is related to Chinese characters.,related to,statement,考试 的 内容 和 汉字 有关,out-of-level tokens: 内容

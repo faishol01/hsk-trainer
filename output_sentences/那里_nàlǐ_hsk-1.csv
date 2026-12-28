@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+那里,nàlǐ,HSK 1,1,你喜欢去那里吗？,Nǐ xǐhuan qù nàlǐ ma?,Do you like going there?,there,question,你 喜欢 去 那里 吗,
+那里,nàlǐ,HSK 1,2,我不在那里工作。,Wǒ bú zài nàlǐ gōngzuò.,I do not work there.,there,negation,我 不 在 那里 工作,
+那里,nàlǐ,HSK 1,3,那里的天气怎么样？,Nàlǐ de tiānqì zěnmeyàng?,How is the weather there?,there,question,那里 的 天气 怎么样,
+那里,nàlǐ,HSK 1,4,爸爸现在不在那里。,Bàba xiànzài bú zài nàlǐ.,Dad is not there right now.,there,negation,爸爸 现在 不 在 那里,
+那里,nàlǐ,HSK 1,5,请问，超市在那里吗？,"Qǐngwèn, chāoshì zài nàlǐ ma?","Excuse me, is the supermarket over there?",over there,question,请问 超市 在 那里 吗,
+那里,nàlǐ,HSK 1,6,猫在桌子那里睡觉。,Māo zài zhuōzi nàlǐ shuìjiào.,The cat is sleeping over there by the table.,over there,statement,猫 在 桌子 那里 睡觉,
+那里,nàlǐ,HSK 1,7,我们去那里喝茶吧。,Wǒmen qù nàlǐ hē chá ba.,Let's go over there to drink tea.,over there,suggestion,我们 去 那里 喝 茶 吧,
+那里,nàlǐ,HSK 1,8,那里的苹果很好吃。,Nàlǐ de píngguǒ hěn hǎochī.,The apples there are very delicious.,there,statement,那里 的 苹果 很 好吃,
+那里,nàlǐ,HSK 1,9,哥哥买了一件衣服在那里。,Gēge mǎi le yí jiàn yīfu zài nàlǐ.,Older brother bought a piece of clothing and left it over there.,over there,statement,哥哥 买 了 一 件 衣服 在 那里,
+那里,nàlǐ,HSK 1,10,你想去那里买什么？,Nǐ xiǎng qù nàlǐ mǎi shénme?,What do you want to buy there?,there,question,你 想 去 那里 买 什么,
+那里,nàlǐ,HSK 1,11,那里的饭店非常大。,Nàlǐ de fàndiàn fēicháng dà.,The restaurant there is extremely big.,there,statement,那里 的 饭店 非常 大,
+那里,nàlǐ,HSK 1,12,小王昨天在那里学习。,Xiǎo Wáng zuótiān zài nàlǐ xuéxí.,Little Wang studied there yesterday.,there,statement,小王 昨天 在 那里 学习,
+那里,nàlǐ,HSK 1,13,那里的电脑很便宜。,Nàlǐ de diànnǎo hěn piányi.,The computers there are very cheap.,there,statement,那里 的 电脑 很 便宜,
+那里,nàlǐ,HSK 1,14,我的书包在那里。,Wǒ de shūbāo zài nàlǐ.,My schoolbag is over there.,over there,statement,我 的 书包 在 那里,out-of-level tokens: 书包
+那里,nàlǐ,HSK 1,15,老师不在那里吃饭。,Lǎoshī bú zài nàlǐ chīfàn.,The teacher does not eat there.,there,negation,老师 不 在 那里 吃饭,out-of-level tokens: 吃饭

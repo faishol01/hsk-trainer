@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+课,kè,HSK 1,1,我们在学校上汉字课。,Wǒmen zài xuéxiào shàng hànzì kè.,We have a Chinese character class at school.,class; lesson,statement,我们 在 学校 上 汉字 课,
+课,kè,HSK 1,2,老师的课非常好看。,Lǎoshī de kè fēicháng hǎokàn.,The teacher's class is extremely interesting.,class; lesson,statement,老师 的 课 非常 好 看,
+课,kè,HSK 1,3,明天的课你喜欢吗？,Míngtiān de kè nǐ xǐhuān ma?,Do you like tomorrow's class?,class; lesson,question,明天 的 课 你 喜欢 吗,
+课,kè,HSK 1,4,学生们正在上什么课？,Xuéshēngmen zhèngzài shàng shénme kè?,What class are the students having right now?,class; lesson,question,学生 们 正在 上 什么 课,
+课,kè,HSK 1,5,下午三点有汉语课吗？,Xiàwǔ sān diǎn yǒu hànyǔ kè ma?,Is there a Chinese class at three in the afternoon?,class; lesson,question,下午 三 点 有 汉语 课 吗,
+课,kè,HSK 1,6,明天的课很多，我很忙。,"Míngtiān de kè hěn duō, wǒ hěn máng.","There are many classes tomorrow, I am very busy.",class; lesson,statement,明天 的 课 很 多 我 很 忙,
+课,kè,HSK 1,7,上课的时候不要说话。,Shàngkè de shíhòu bú yào shuōhuà.,Don't talk during class.,class; lesson,suggestion,上课 的 时候 不要 说话,
+课,kè,HSK 1,8,这本书是我们的上课书。,Zhè běn shū shì wǒmen de shàngkè shū.,This book is our class textbook.,class; lesson,statement,这 本 书 是 我们 的 上课 书,
+课,kè,HSK 1,9,你们明天有什么课？,Nǐmen míngtiān yǒu shénme kè?,What classes do you have tomorrow?,class; lesson,question,你们 明天 有 什么 课,
+课,kè,HSK 1,10,老师的课大家都喜欢。,Lǎoshī de kè dàjiā dōu xǐhuan.,Everyone likes the teacher's lesson.,class; lesson,statement,老师 的 课 大家 都 喜欢,
+课,kè,HSK 1,11,这是我们的第一课。,Zhè shì wǒmen de dì yī kè.,This is our first lesson.,class; lesson,statement,这 是 我们 的 第一 课,
+课,kè,HSK 1,12,上课的时候请听老师说。,Shàngkè de shíhou qǐng tīng lǎoshī shuō.,Please listen to the teacher speak during class.,class; lesson,suggestion,上课 的 时候 请 听 老师 说,
+课,kè,HSK 1,13,哥哥去学校上电脑课。,Gēge qù xuéxiào shàng diànnǎo kè.,Older brother goes to school to attend computer class.,class; lesson,statement,哥哥 去 学校 上 电脑 课,
+课,kè,HSK 1,14,今天下午没有汉语课。,Jīntiān xiàwǔ méiyǒu hànyǔ kè.,There is no Chinese class this afternoon.,class; lesson,statement,今天 下午 没有 汉语 课,
+课,kè,HSK 1,15,上午八点开始上课。,Shàngwǔ bā diǎn kāishǐ shàngkè.,Class starts at eight in the morning.,class; lesson,statement,上午 八 点 开始 上课,out-of-level tokens: 开始

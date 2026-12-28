@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+好看,hǎokàn,HSK 1,1,姐姐的衣服真好看。,Jiějie de yīfu zhēn hǎokàn.,Older sister's clothes are really good-looking.,good-looking,statement,姐姐 的 衣服 真 好看,
+好看,hǎokàn,HSK 1,2,你在看什么好看的书？,Nǐ zài kàn shénme hǎokàn de shū?,What good-looking book are you reading?,good-looking,question,你 在 看 什么 好看 的 书,
+好看,hǎokàn,HSK 1,3,昨天的电影非常好看。,Zuótiān de diànyǐng fēicháng hǎokàn.,Yesterday's movie was extremely good.,good-looking,statement,昨天 的 电影 非常 好看,
+好看,hǎokàn,HSK 1,4,桌子上的杯子很好看。,Zhuōzi shàng de bēizi hěn hǎokàn.,The cup on the table is very pretty.,beautiful,statement,桌子 上 的 杯子 很 好看,
+好看,hǎokàn,HSK 1,5,你觉得这电影好看吗？,Nǐ juéde zhè diànyǐng hǎokàn ma?,Do you think this movie is good?,good-looking,question,你 觉得 这 电影 好看 吗,
+好看,hǎokàn,HSK 1,6,商店里的衣服不好看。,Shāngdiàn lǐ de yīfu bù hǎokàn.,The clothes inside the store do not look good.,good-looking,negation,商店 里 的 衣服 不 好看,
+好看,hǎokàn,HSK 1,7,弟弟买了一本好看的书。,Dìdi mǎi le yì běn hǎokàn de shū.,Younger brother bought a good-looking book.,good-looking,statement,弟弟 买 了 一 本 好看 的 书,
+好看,hǎokàn,HSK 1,8,买个好看的新手机吧。,Mǎi gè hǎokàn de xīn shǒujī ba.,Buy a good-looking new cell phone.,good-looking,suggestion,买 个 好看 的 新 手机 吧,
+好看,hǎokàn,HSK 1,9,妈妈买的椅子很好看。,Māma mǎi de yǐzi hěn hǎokàn.,The chair Mom bought is very nice-looking.,beautiful,statement,妈妈 买 的 椅子 很 好看,
+好看,hǎokàn,HSK 1,10,这个电影一点儿也不好看。,Zhège diànyǐng yìdiǎnr yě bù hǎokàn.,This movie is not good-looking at all.,good-looking,negation,这个 电影 一点儿 也 不 好看,
+好看,hǎokàn,HSK 1,11,你的新手机真好看！,Nǐ de xīn shǒujī zhēn hǎokàn!,Your new mobile phone is really good-looking!,good-looking,statement,你 的 新 手机 真 好看,
+好看,hǎokàn,HSK 1,12,那本书你觉得好看吗？,Nà běn shū nǐ juéde hǎokàn ma?,Do you think that book is good to read?,good-looking,question,那 本 书 你 觉得 好看 吗,
+好看,hǎokàn,HSK 1,13,外边的椅子很好看。,Wàibian de yǐzi hěn hǎokàn.,The chair outside is very beautiful.,beautiful,statement,外边 的 椅子 很 好看,
+好看,hǎokàn,HSK 1,14,那个女孩子长得很好看。,Nàge nǚ háizi zhǎng de hěn hǎokàn.,That girl looks very pretty.,beautiful,statement,那个 女 孩子 长 得 很 好看,"out-of-level tokens: 长, 得"
+好看,hǎokàn,HSK 1,15,这件红衣服真好看！,Zhè jiàn hóng yīfu zhēn hǎokàn!,This red piece of clothing is truly beautiful!,beautiful,statement,这 件 红 衣服 真 好看,out-of-level tokens: 红

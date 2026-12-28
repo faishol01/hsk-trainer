@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+当然,dāngrán,HSK 3,1,明天当然有考试，你忘了吗？,"Míngtiān dāngrán yǒu kǎoshì, nǐ wàng le ma?","Of course there is an exam tomorrow, did you forget?",of course,question,明天 当然 有 考试 ， 你 忘 了 吗 ？,
+当然,dāngrán,HSK 3,2,你帮了我，我当然要谢谢你。,"Nǐ bāng le wǒ, wǒ dāngrán yào xièxie nǐ.","You helped me, so of course I want to thank you.",certainly,statement,你 帮 了 我 ， 我 当然 要 谢谢 你 。,
+当然,dāngrán,HSK 3,3,学汉语不容易，但当然很有用。,"Xué hànyǔ bù róngyì, dàn dāngrán hěn yǒuyòng.","Learning Chinese is not easy, but of course it's very useful.",of course,statement,学 汉语 不 容易 ， 但 当然 很 有用 。,
+当然,dāngrán,HSK 3,4,这件衣服很漂亮，我当然喜欢。,"Zhè jiàn yīfu hěn piàoliang, wǒ dāngrán xǐhuan.","This piece of clothing is very pretty, of course I like it.",of course,statement,这 件 衣服 很 漂亮 ， 我 当然 喜欢 。,
+当然,dāngrán,HSK 3,5,他生病了，今天当然不能来上班。,"Tā shēngbìng le, jīntiān dāngrán bù néng lái shàngbān.","He is sick, so of course he can't come to work today.",certainly,negation,他 生病 了 ， 今天 当然 不 能 来 上班 。,
+当然,dāngrán,HSK 3,6,这是你的生日礼物，当然是送给你的。,"Zhè shì nǐ de shēngrì lǐwù, dāngrán shì sòng gěi nǐ de.","This is your birthday gift, of course it's given to you.",of course,statement,这 是 你 的 生日 礼物 ， 当然 是 送 给 你 的 。,
+当然,dāngrán,HSK 3,7,外面下雨了，你当然得带伞。,"Wàimiàn xià yǔ le, nǐ dāngrán děi dài sǎn.","It's raining outside, you certainly have to bring an umbrella.",certainly,statement,外面 下 雨 了 ， 你 当然 得 带 伞 。,
+当然,dāngrán,HSK 3,8,你问他这个问题，他当然会回答。,"Nǐ wèn tā zhège wèntí, tā dāngrán huì huídá.","If you ask him this question, he will certainly answer.",certainly,statement,你 问 他 这个 问题 ， 他 当然 会 回答 。,
+当然,dāngrán,HSK 3,9,好吃的中国菜，我当然很喜欢吃。,"Hǎochī de zhōngguó cài, wǒ dāngrán hěn xǐhuan chī.","Delicious Chinese food, of course I really like eating it.",of course,statement,好吃 的 中国 菜 ， 我 当然 很 喜欢 吃 。,
+当然,dāngrán,HSK 3,10,这么重要的事情，他当然知道。,"Zhème zhòngyào de shìqing, tā dāngrán zhīdào.","Such an important matter, of course he knows about it.",of course,statement,这么 重要 的 事情 ， 他 当然 知道 。,
+当然,dāngrán,HSK 3,11,中国菜很好吃，我当然非常喜欢。,"Zhōngguó cài hěn hǎochī, wǒ dāngrán fēicháng xǐhuān.","Chinese food is delicious, of course I like it very much.",of course,statement,中国 菜 很 好吃 ， 我 当然 非常 喜欢 。,
+当然,dāngrán,HSK 3,12,明天有体育课，他当然要来学校。,"Míngtiān yǒu tǐyù kè, tā dāngrán yào lái xuéxiào.","There is a PE class tomorrow, certainly he must come to school.",certainly,statement,明天 有 体育 课 ， 他 当然 要 来 学校 。,
+当然,dāngrán,HSK 3,13,这么简单的问题，他当然能回答。,"Zhème jiǎndān de wèntí, tā dāngrán néng huídá.","Such a simple question, of course he can answer it.",of course,statement,这么 简单 的 问题 ， 他 当然 能 回答 。,
+当然,dāngrán,HSK 3,14,你帮了我的忙，我当然应该谢谢你。,"Nǐ bāng le wǒ de máng, wǒ dāngrán yīnggāi xièxie nǐ.","You helped me out, certainly I should thank you.",certainly,statement,你 帮 了 我 的 忙 ， 我 当然 应该 谢谢 你 。,
+当然,dāngrán,HSK 3,15,这个问题我当然知道答案。,Zhège wèntí wǒ dāngrán zhīdào dáàn.,Of course I know the answer to this question.,of course,statement,这个 问题 我 当然 知道 答案 。,out-of-level tokens: 答案

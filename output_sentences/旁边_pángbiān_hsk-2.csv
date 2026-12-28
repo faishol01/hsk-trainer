@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+旁边,pángbiān,HSK 2,1,商店在饭店旁边。,Shāngdiàn zài fàndiàn pángbiān.,The store is beside the restaurant.,beside,statement,商店 在 饭店 旁边,
+旁边,pángbiān,HSK 2,2,椅子在桌子旁边。,Yǐzi zài zhuōzi pángbiān.,The chair is beside the table.,beside,statement,椅子 在 桌子 旁边,
+旁边,pángbiān,HSK 2,3,请坐我旁边吧。,Qǐng zuò wǒ pángbiān ba.,Please sit beside me.,side,suggestion,请 坐 我 旁边 吧,
+旁边,pángbiān,HSK 2,4,医院在学校旁边。,Yīyuàn zài xuéxiào pángbiān.,The hospital is beside the school.,beside,statement,医院 在 学校 旁边,
+旁边,pángbiān,HSK 2,5,猫在床旁边睡觉。,Māo zài chuáng pángbiān shuìjiào.,The cat is sleeping beside the bed.,beside,statement,猫 在 床 旁边 睡觉,
+旁边,pángbiān,HSK 2,6,超市旁边是谁的车？,Chāoshì pángbiān shì shuí de chē?,Whose car is that beside the supermarket?,side,question,超市 旁边 是 谁 的 车,
+旁边,pángbiān,HSK 2,7,我站在妈妈旁边。,Wǒ zhàn zài māmā pángbiān.,I am standing beside Mom.,beside,statement,我 站 在 妈妈 旁边,
+旁边,pángbiān,HSK 2,8,车站旁边有很多车。,Chēzhàn pángbiān yǒu hěn duō chē.,There are many cars beside the station.,beside,statement,车站 旁边 有 很 多 车,
+旁边,pángbiān,HSK 2,9,你看那边的旁边。,Nǐ kàn nàbiān de pángbiān.,Look at the side over there.,side,suggestion,你 看 那边 的 旁边,
+旁边,pángbiān,HSK 2,10,房间旁边是洗手间。,Fángjiān pángbiān shì xǐshǒujiān.,The bathroom is beside the room.,beside,statement,房间 旁边 是 洗手间,
+旁边,pángbiān,HSK 2,11,狗在小明旁边跑步。,Gǒu zài Xiǎomíng pángbiān pǎobù.,The dog is running beside Xiaoming.,beside,statement,狗 在 小明 旁边 跑步,
+旁边,pángbiān,HSK 2,12,请坐在我的旁边。,Qǐng zuò zài wǒ de pángbiān.,Please sit beside me.,beside,suggestion,请 坐 在 我 的 旁边,
+旁边,pángbiān,HSK 2,13,那本书在桌子旁边。,Nà běn shū zài zhuōzi pángbiān.,That book is beside the desk.,beside,statement,那 本 书 在 桌子 旁边,
+旁边,pángbiān,HSK 2,14,公园旁边有一个商店。,Gōngyuán pángbiān yǒu yí gè shāngdiàn.,There is a store beside the park.,side,statement,公园 旁边 有 一个 商店,"out-of-level tokens: 公园, 一个"
+旁边,pángbiān,HSK 2,15,银行在书店旁边吗？,Yínháng zài shūdiàn pángbiān ma?,Is the bank beside the bookstore?,beside,question,银行 在 书店 旁边 吗,out-of-level tokens: 银行

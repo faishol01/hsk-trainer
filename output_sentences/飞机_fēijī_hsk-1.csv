@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+飞机,fēijī,HSK 1,1,飞机上有很多人。,Fēijī shàng yǒu hěn duō rén.,There are many people on the airplane.,airplane; aircraft,statement,飞机 上 有 很 多 人,
+飞机,fēijī,HSK 1,2,妈妈明天坐飞机来。,Māma míngtiān zuò fēijī lái.,Mom is coming by airplane tomorrow.,airplane; aircraft,statement,妈妈 明天 坐 飞机 来,
+飞机,fēijī,HSK 1,3,老师不坐飞机去。,Lǎoshī bù zuò fēijī qù.,The teacher is not going by airplane.,airplane; aircraft,negation,老师 不 坐 飞机 去,
+飞机,fēijī,HSK 1,4,爸爸坐飞机去中国。,Bàba zuò fēijī qù Zhōngguó.,Dad is taking an airplane to go to China.,airplane; aircraft,statement,爸爸 坐 飞机 去 中国,
+飞机,fēijī,HSK 1,5,朋友明天坐飞机来。,Péngyou míngtiān zuò fēijī lái.,My friend is coming by airplane tomorrow.,airplane; aircraft,statement,朋友 明天 坐 飞机 来,
+飞机,fēijī,HSK 1,6,我和妈妈去坐飞机。,Wǒ hé māmā qù zuò fēijī.,My mom and I are going to take an airplane.,airplane; aircraft,statement,我 和 妈妈 去 坐 飞机,
+飞机,fēijī,HSK 1,7,坐飞机去看大电影。,Zuò fēijī qù kàn dà diànyǐng.,Take an airplane to go see a big movie.,airplane; aircraft,statement,坐 飞机 去 看 大 电影,
+飞机,fēijī,HSK 1,8,哥哥明天坐飞机去中国。,Gēge míngtiān zuò fēijī qù Zhōngguó.,Older brother is taking a plane to China tomorrow.,airplane; aircraft,statement,哥哥 明天 坐 飞机 去 中国,
+飞机,fēijī,HSK 1,9,爸爸工作不坐飞机。,Bàba gōngzuò bù zuò fēijī.,Dad does not take a plane for work.,airplane; aircraft,negation,爸爸 工作 不 坐 飞机,
+飞机,fēijī,HSK 1,10,你看，那是什么飞机？,"Nǐ kàn, nà shì shénme fēijī?","Look, what kind of airplane is that?",airplane; aircraft,question,你 看 那 是 什么 飞机,
+飞机,fēijī,HSK 1,11,中国的大飞机很好。,Zhōngguó de dà fēijī hěn hǎo.,China's big airplanes are very good.,airplane; aircraft,statement,中国 的 大 飞机 很 好,
+飞机,fēijī,HSK 1,12,天上有一架飞机。,Tiānshang yǒu yī jià fēijī.,There is an airplane in the sky.,airplane; aircraft,statement,天上 有 一 架 飞机,"out-of-level tokens: 天上, 架"
+飞机,fēijī,HSK 1,13,爸爸坐飞机去北京。,Bàba zuò fēijī qù Běijīng.,Dad takes an airplane to go to Beijing.,airplane; aircraft,statement,爸爸 坐 飞机 去 北京,out-of-level tokens: 北京
+飞机,fēijī,HSK 1,14,你什么时候坐飞机？,Nǐ shénme shíhou zuò fēijī?,When will you take an airplane?,airplane; aircraft,question,你 什么时候 坐 飞机,out-of-level tokens: 什么时候
+飞机,fēijī,HSK 1,15,那架飞机非常大。,Nà jià fēijī fēicháng dà.,That airplane is extremely big.,airplane; aircraft,statement,那 架 飞机 非常 大,out-of-level tokens: 架

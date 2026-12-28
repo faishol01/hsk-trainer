@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+那儿,nàr,HSK 1,1,我的书在那儿。,Wǒ de shū zài nàr.,My book is there.,there,statement,我 的 书 在 那儿,
+那儿,nàr,HSK 1,2,他不在那儿工作。,Tā bú zài nàr gōngzuò.,He doesn't work there.,there,negation,他 不 在 那儿 工作,
+那儿,nàr,HSK 1,3,你想去那儿吗？,Nǐ xiǎng qù nàr ma?,Do you want to go there?,there,question,你 想 去 那儿 吗,
+那儿,nàr,HSK 1,4,请坐在那儿休息。,Qǐng zuò zài nàr xiūxi.,Please sit there and rest.,there,suggestion,请 坐 在 那儿 休息,
+那儿,nàr,HSK 1,5,妈妈在那儿做饭呢。,Māma zài nàr zuò fàn ne.,Mom is cooking over there.,there,statement,妈妈 在 那儿 做 饭 呢,
+那儿,nàr,HSK 1,6,那儿有很多苹果。,Nàr yǒu hěn duō píngguǒ.,There are many apples there.,there,statement,那儿 有 很 多 苹果,
+那儿,nàr,HSK 1,7,他们都在那儿看书。,Tāmen dōu zài nàr kàn shū.,They are all reading books there.,there,statement,他们 都 在 那儿 看 书,
+那儿,nàr,HSK 1,8,我下午去那儿找你。,Wǒ xiàwǔ qù nàr zhǎo nǐ.,I will go there to find you in the afternoon.,there,statement,我 下午 去 那儿 找 你,
+那儿,nàr,HSK 1,9,那儿的医生很好。,Nàr de yīshēng hěn hǎo.,The doctors there are very good.,there,statement,那儿 的 医生 很 好,
+那儿,nàr,HSK 1,10,你看那儿有一只狗。,Nǐ kàn nàr yǒu yì zhī gǒu.,"Look, there is a dog over there.",there,statement,你 看 那儿 有 一 只 狗,
+那儿,nàr,HSK 1,11,那儿的天气怎么样？,Nàr de tiānqì zěnmeyàng?,How is the weather there?,there,question,那儿 的 天气 怎么样,
+那儿,nàr,HSK 1,12,爸爸的手机在那儿。,Bàba de shǒujī zài nàr.,Dad's cell phone is there.,there,statement,爸爸 的 手机 在 那儿,
+那儿,nàr,HSK 1,13,老师现在不在那儿工作。,Lǎoshī xiànzài bú zài nàr gōngzuò.,The teacher is not working there now.,there,negation,老师 现在 不 在 那儿 工作,
+那儿,nàr,HSK 1,14,明天下午我想去那儿买书。,Míngtiān xiàwǔ wǒ xiǎng qù nàr mǎi shū.,I want to go there to buy books tomorrow afternoon.,there,statement,明天 下午 我 想 去 那儿 买 书,
+那儿,nàr,HSK 1,15,小猫在那儿喝水。,Xiǎomāo zài nàr hē shuǐ.,The kitten is drinking water there.,there,statement,小猫 在 那儿 喝 水,out-of-level tokens: 小猫

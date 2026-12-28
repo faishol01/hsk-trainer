@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+公交车,gōngjiāochē,HSK 2,1,他在车站等公交车呢。,Tā zài chēzhàn děng gōngjiāochē ne.,He is waiting for the bus at the station.,bus,statement,他 在 车站 等 公交车 呢,
+公交车,gōngjiāochē,HSK 2,2,我们一起去坐公交车吧。,Wǒmen yìqǐ qù zuò gōngjiāochē ba.,Let's go take the bus together.,bus,suggestion,我们 一起 去 坐 公交车 吧,
+公交车,gōngjiāochē,HSK 2,3,你每天怎么坐公交车上班？,Nǐ měitiān zěnme zuò gōngjiāochē shàngbān?,How do you take the bus to work every day?,bus,question,你 每 天 怎么 坐 公交车 上班,
+公交车,gōngjiāochē,HSK 2,4,今天下雨，公交车开得慢。,"Jīntiān xiàyǔ, gōngjiāochē kāi de màn.","It is raining today, and the bus is driving slowly.",bus,statement,今天 下雨 公交车 开 得 慢,
+公交车,gōngjiāochē,HSK 2,5,坐公交车比开车便宜多了。,Zuò gōngjiāochē bǐ kāichē piányi duō le.,Taking the bus is much cheaper than driving.,bus,statement,坐 公交车 比 开车 便宜 多 了,
+公交车,gōngjiāochē,HSK 2,6,他在找去机场的公交车。,Tā zài zhǎo qù jīchǎng de gōngjiāochē.,He is looking for the bus to the airport.,bus,statement,他 在 找 去 机场 的 公交车,
+公交车,gōngjiāochē,HSK 2,7,外面太冷，我们等公交车吧。,"Wàimiàn tài lěng, wǒmen děng gōngjiāochē ba.","It's too cold outside, let's wait for the bus.",bus,suggestion,外面 太 冷 我们 等 公交车 吧,
+公交车,gōngjiāochē,HSK 2,8,我们去车站坐公交车吧。,Wǒmen qù chēzhàn zuò gōngjiāochē ba.,Let's go to the station to take the bus.,bus,suggestion,我们 去 车站 坐 公交车 吧,
+公交车,gōngjiāochē,HSK 2,9,这条路上的公交车真多。,Zhè tiáo lù shàng de gōngjiāochē zhēn duō.,There are really a lot of buses on this road.,bus,statement,这 条 路 上 的 公交车 真 多,
+公交车,gōngjiāochē,HSK 2,10,你从哪儿坐公交车来的？,Nǐ cóng nǎr zuò gōngjiāochē lái de?,Where did you take the bus from?,bus,question,你 从 哪儿 坐 公交车 来 的,
+公交车,gōngjiāochē,HSK 2,11,前面那个车站有公交车吗？,Qiánmiàn nège chēzhàn yǒu gōngjiāochē ma?,Is there a bus at the station ahead?,bus,question,前面 那个 车站 有 公交车 吗,
+公交车,gōngjiāochē,HSK 2,12,我们要不要坐公交车回家？,Wǒmen yào bu yào zuò gōngjiāochē huí jiā?,Shall we take the bus home?,bus,suggestion,我们 要 不 要 坐 公交车 回 家,
+公交车,gōngjiāochē,HSK 2,13,坐公交车去学校很方便。,Zuò gōngjiāochē qù xuéxiào hěn fāngbiàn.,Taking the bus to school is very convenient.,bus,statement,坐 公交车 去 学校 很 方便,out-of-level tokens: 方便
+公交车,gōngjiāochē,HSK 2,14,这辆公交车人非常多。,Zhè liàng gōngjiāochē rén fēicháng duō.,This bus has a lot of people.,bus,statement,这 辆 公交车 人 非常 多,out-of-level tokens: 辆
+公交车,gōngjiāochē,HSK 2,15,前面的路口有公交车站。,Qiánmiàn de lùkǒu yǒu gōngjiāochēzhàn.,There is a bus stop at the intersection ahead.,bus,statement,前面 的 路口 有 公交车 站,out-of-level tokens: 路口

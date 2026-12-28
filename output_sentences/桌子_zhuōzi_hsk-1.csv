@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+桌子,zhuōzi,HSK 1,1,桌子上有一本书。,Zhuōzi shàng yǒu yì běn shū.,There is a book on the table.,table,statement,桌子 上 有 一 本 书,
+桌子,zhuōzi,HSK 1,2,那个桌子非常大。,Nà gè zhuōzi fēicháng dà.,That table is very big.,table,statement,那 个 桌子 非常 大,
+桌子,zhuōzi,HSK 1,3,杯子在桌子上吗？,Bēizi zài zhuōzi shàng ma?,Is the cup on the table?,table,question,杯子 在 桌子 上 吗,
+桌子,zhuōzi,HSK 1,4,房间里有一个新桌子。,Fángjiān lǐ yǒu yí gè xīn zhuōzi.,There is a new table in the room.,table,statement,房间 里 有 一 个 新 桌子,
+桌子,zhuōzi,HSK 1,5,这个桌子很便宜。,Zhè gè zhuōzi hěn piányi.,This table is very cheap.,table,statement,这 个 桌子 很 便宜,
+桌子,zhuōzi,HSK 1,6,你买了几个桌子？,Nǐ mǎi le jǐ gè zhuōzi?,How many tables did you buy?,table,question,你 买 了 几 个 桌子,
+桌子,zhuōzi,HSK 1,7,那个桌子太贵了。,Nà gè zhuōzi tài guì le.,That table is too expensive.,table,statement,那 个 桌子 太 贵 了,
+桌子,zhuōzi,HSK 1,8,桌子上有很多苹果。,Zhuōzi shàng yǒu hěn duō píngguǒ.,There are many apples on the table.,table,statement,桌子 上 有 很 多 苹果,
+桌子,zhuōzi,HSK 1,9,妈妈在桌子上写字。,Māma zài zhuōzi shàng xiě zì.,Mom is writing characters on the table.,table,statement,妈妈 在 桌子 上 写 字,
+桌子,zhuōzi,HSK 1,10,这不是我的桌子。,Zhè bú shì wǒ de zhuōzi.,This is not my table.,table,negation,这 不 是 我 的 桌子,
+桌子,zhuōzi,HSK 1,11,请把电脑放在桌子上。,Qǐng bǎ diànnǎo fàng zài zhuōzi shàng.,Please put the computer on the table.,table,suggestion,请 把 电脑 放 在 桌子 上,"out-of-level tokens: 把, 放"
+桌子,zhuōzi,HSK 1,12,桌子下面有一只猫。,Zhuōzi xiàmiàn yǒu yì zhī māo.,There is a cat under the table.,table,statement,桌子 下边 有 一 只 猫,out-of-level tokens: 下边
+桌子,zhuōzi,HSK 1,13,椅子在桌子旁边。,Yǐzi zài zhuōzi pángbiān.,The chair is next to the table.,table,statement,椅子 在 桌子 旁边,out-of-level tokens: 旁边
+桌子,zhuōzi,HSK 1,14,桌子上有两杯茶。,Zhuōzi shàng yǒu liǎng bēi chá.,There are two cups of tea on the table.,table,statement,桌子 上 有 两 杯 茶,out-of-level tokens: 杯
+桌子,zhuōzi,HSK 1,15,商店里没有这个桌子。,Shāngdiàn lǐ méiyǒu zhè gè zhuōzi.,There is no such table in the store.,table,negation,商店 里 没有 这 个 桌子,

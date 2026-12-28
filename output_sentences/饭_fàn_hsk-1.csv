@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+饭,fàn,HSK 1,1,中午我们吃什么饭？,Zhōngwǔ wǒmen chī shénme fàn?,What are we eating for lunch?,meal,question,中午 我们 吃 什么 饭,
+饭,fàn,HSK 1,2,爸爸在厨房做饭。,Bàba zài chúfáng zuò fàn.,Dad is cooking a meal in the kitchen.,meal,statement,爸爸 在 做饭,
+饭,fàn,HSK 1,3,妈妈做的饭很好吃。,Māma zuò de fàn hěn hǎochī.,The food mom cooks is delicious.,rice; meal,statement,妈妈 做 的 饭 很 好吃,
+饭,fàn,HSK 1,4,你吃过早饭了吗？,Nǐ chī guò zǎofàn le ma?,Have you eaten breakfast?,meal,question,你 吃 早饭 了 吗,
+饭,fàn,HSK 1,5,我不喜欢吃这个饭。,Wǒ bù xǐhuan chī zhè gè fàn.,I don't like eating this food.,meal,negation,我 不 喜欢 吃 这个 饭,
+饭,fàn,HSK 1,6,晚饭你想吃什么？,Wǎnfàn nǐ xiǎng chī shénme?,What do you want to eat for dinner?,meal,question,晚饭 你 想 吃 什么,
+饭,fàn,HSK 1,7,他们在饭店吃午饭。,Tāmen zài fàndiàn chī wǔfàn.,They are having lunch at the restaurant.,meal,statement,他们 在 饭店 吃 午饭,
+饭,fàn,HSK 1,8,这个饭店的饭很贵。,Zhè gè fàndiàn de fàn hěn guì.,The food at this restaurant is very expensive.,meal,statement,这个 饭店 的 饭 很 贵,
+饭,fàn,HSK 1,9,弟弟不吃冷饭。,Dìdi bù chī lěng fàn.,Younger brother doesn't eat cold rice/food.,rice; meal,negation,弟弟 不 吃 冷 饭,
+饭,fàn,HSK 1,10,桌子上有热米饭。,Zhuōzi shàng yǒu rè mǐfàn.,There is hot rice on the table.,rice,statement,桌子 上 有 热 米饭,
+饭,fàn,HSK 1,11,你今天晚饭吃了吗？,Nǐ jītiān wǎnfàn chī le ma?,Did you eat dinner today?,meal,question,你 今天 晚饭 吃 了 吗,
+饭,fàn,HSK 1,12,弟弟不想吃今天的午饭。,Dìdi bù xiǎng chī jīntiān de wǔfàn.,Younger brother doesn't want to eat today's lunch.,meal,negation,弟弟 不 想 吃 今天 的 午饭,
+饭,fàn,HSK 1,13,桌子上有热呼呼的米饭。,Zhuōzi shàng yǒu rèhūhū de mǐfàn.,There is hot cooked rice on the table.,rice,statement,桌子 上 有 热 的 米饭,
+饭,fàn,HSK 1,14,妈妈做的晚饭很好吃。,Māma zuò de wǎnfàn hěn hǎochī.,The dinner mom makes is very delicious.,meal,statement,妈妈 做 的 晚饭 很 好吃,
+饭,fàn,HSK 1,15,中国人都喜欢吃米饭。,Zhōngguó rén dōu xǐhuan chī mǐfàn.,Chinese people all like to eat rice.,rice,statement,中国人 都 喜欢 吃 米饭,out-of-level tokens: 中国人

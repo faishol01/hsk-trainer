@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+可能,kěnéng,HSK 2,1,明天下午可能要下雨。,Míngtiān xiàwǔ kěnéng yào xià yǔ.,It might rain tomorrow afternoon.,might; to be possible,statement,明天 下午 可能 要 下 雨,
+可能,kěnéng,HSK 2,2,你觉得他可能知道这件事吗？,Nǐ juéde tā kěnéng zhīdào zhè jiàn shì ma?,Do you think he might know about this matter?,might; to be possible,question,你 觉得 他 可能 知道 这 件 事 吗,
+可能,kěnéng,HSK 2,3,这本书我可能已经看过了。,Zhè běn shū wǒ kěnéng yǐjīng kàn guò le.,I might have already read this book.,might; to be possible,statement,这 本 书 我 可能 已经 看 过 了,
+可能,kěnéng,HSK 2,4,飞机可能已经到机场了。,Fēijī kěnéng yǐjīng dào jīchǎng le.,The airplane might have already arrived at the airport.,might; to be possible,statement,飞机 可能 已经 到 机场 了,
+可能,kěnéng,HSK 2,5,他们现在可能在商店买东西。,Tāmen xiànzài kěnéng zài shāngdiàn mǎi dōngxi.,They might be buying things at the store now.,might; to be possible,statement,他们 现在 可能 在 商店 买 东西,
+可能,kěnéng,HSK 2,6,这件衣服对你来说可能太大了。,Zhè jiàn yīfu duì nǐ lái shuō kěnéng tài dà le.,This piece of clothing might be too big for you.,might; to be possible,statement,这 件 衣服 对 你 来 说 可能 太 大 了,
+可能,kěnéng,HSK 2,7,你问他，他可能知道路。,"Nǐ wèn tā, tā kěnéng zhīdào lù.","Ask him, he might know the way.",might; to be possible,suggestion,你 问 他 他 可能 知道 路,
+可能,kěnéng,HSK 2,8,这块手表可能花了很多钱。,Zhè kuài shǒubiǎo kěnéng huā le hěn duō qián.,This watch might have cost a lot of money.,might; to be possible,statement,这 块 手表 可能 花 了 很 多 钱,
+可能,kěnéng,HSK 2,9,他们一家人明年可能去外国旅游。,Tāmen yī jiā rén míngnián kěnéng qù wàiguó lǚyóu.,Their family might go traveling abroad next year.,might; to be possible,statement,他们 一 家 人 明年 可能 去 外国 旅游,
+可能,kěnéng,HSK 2,10,医生现在可能在医院看病。,Yīshēng xiànzài kěnéng zài yīyuàn kànbìng.,The doctor might be seeing patients at the hospital now.,might; to be possible,statement,医生 现在 可能 在 医院 看病,
+可能,kěnéng,HSK 2,11,桌子上的汉字你可能不认识。,Zhuōzi shàng de hànzì nǐ kěnéng bù rènshi.,You might not recognize the Chinese characters on the table.,might; to be possible,statement,桌子 上 的 汉字 你 可能 不 认识,
+可能,kěnéng,HSK 2,12,他今天下午可能去商店买手机。,Tā jīntiān xiàwǔ kěnéng qù shāngdiàn mǎi shǒujī.,He might go to the store to buy a mobile phone this afternoon.,might; to be possible,statement,他 今天 下午 可能 去 商店 买 手机,
+可能,kěnéng,HSK 2,13,这本书里面有你可能想知道的事。,Zhè běn shū lǐmiàn yǒu nǐ kěnéng xiǎng zhīdào de shì.,This book contains things you might want to know.,might; to be possible,statement,这 本 书 里面 有 你 可能 想 知道 的 事,
+可能,kěnéng,HSK 2,14,姐姐现在可能在房间里写汉字。,Jiějie xiànzài kěnéng zài fángjiān lǐ xiě hànzì.,Elder sister might be writing Chinese characters in the room now.,might; to be possible,statement,姐姐 现在 可能 在 房间 里 写 汉字,
+可能,kěnéng,HSK 2,15,他今天晚上可能不来吃饭。,Tā jīntiān wǎnshang kěnéng bù lái chīfàn.,He might not come to eat dinner tonight.,might; to be possible,negation,他 今天 晚上 可能 不 来 吃饭,out-of-level tokens: 吃饭

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+一起,yìqǐ,HSK 2,1,我和姐姐一起看电影。,Wǒ hé jiějie yìqǐ kàn diànyǐng.,My older sister and I watch movies together.,together,statement,我 和 姐姐 一起 看 电影,
+一起,yìqǐ,HSK 2,2,大家一起唱歌好吗？,Djiā yìqǐ chàng gē hǎo ma?,Is it okay if everyone sings together?,together,question,大家 一起 唱 歌 好 吗,
+一起,yìqǐ,HSK 2,3,妈妈和爸爸一起买菜。,Māma hé bàba yìqǐ mǎi cài.,Mom and Dad buy groceries together.,together,statement,妈妈 和 爸爸 一起 买 菜,
+一起,yìqǐ,HSK 2,4,下雨了，我们一起走吧。,"Xiàyǔ le, wǒmen yìqǐ zǒu ba.","It's raining, let's walk together.",together,suggestion,下雨 了 我们 一起 走 吧,
+一起,yìqǐ,HSK 2,5,我和朋友一起去旅游。,Wǒ hé péngyou yìqǐ qù lǚyóu.,I go traveling together with friends.,together,statement,我 和 朋友 一起 去 旅游,
+一起,yìqǐ,HSK 2,6,老师让大家一起读汉字。,Lǎoshī ràng dàjiā yìqǐ dú hànzì.,The teacher asks everyone to read Chinese characters together.,together,statement,老师 让 大家 一起 读 汉字,
+一起,yìqǐ,HSK 2,7,你在哪里？我们一起去。,Nǐ zài nǎlǐ? Wǒmen yìqǐ qù.,Where are you? Let's go together.,together,question,你 在 哪里 我们 一起 去,
+一起,yìqǐ,HSK 2,8,这几个人一起在跑步。,Zhè jǐ gè rén yìqǐ zài pǎobù.,These few people are running together.,together,statement,这 几 个 人 一起 在 跑步,
+一起,yìqǐ,HSK 2,9,弟弟和妹妹一起画画。,Dìdi hé mèimei yìqǐ huà huà.,Younger brother and younger sister draw together.,together,statement,弟弟 和 妹妹 一起 画 画,
+一起,yìqǐ,HSK 2,10,大家坐下，我们一起学。,"Dàjiā zuò xià, wǒmen yìqǐ xué.","Everyone sit down, let's study together.",together,suggestion,大家 坐 下 我们 一起 学,
+一起,yìqǐ,HSK 2,11,哥哥和弟弟一起打篮球。,Gēge hé dìdi yìqǐ dǎ lánqiú.,Older brother and younger brother play basketball together.,together,statement,哥哥 和 弟弟 一起 打 篮球,
+一起,yìqǐ,HSK 2,12,明天你能跟我一起去医院吗？,Míngtiān nǐ néng gēn wǒ yìqǐ qù yīyuàn ma?,Can you go to the hospital with me tomorrow?,together,question,明天 你 能 跟 我 一起 去 医院 吗,
+一起,yìqǐ,HSK 2,13,我们明天一起去爬山吧。,Wǒmen míngtiān yìqǐ qù páshān ba.,Let's go hiking together tomorrow.,together,suggestion,我们 明天 一起 去 爬山 吧,out-of-level tokens: 爬山
+一起,yìqǐ,HSK 2,14,他们天天一起吃早饭。,Tāmen tiāntiān yìqǐ chī zǎofàn.,They eat breakfast together every day.,together,statement,他们 tiāntiān 一起 吃 早饭,out-of-level tokens: tiāntiān
+一起,yìqǐ,HSK 2,15,小猫和小狗一起在玩。,Xiǎomāo hé xiǎogǒu yìqǐ zài wán.,The kitten and puppy are playing together.,together,statement,小猫 和 小狗 一起 在 玩,"out-of-level tokens: 小猫, 小狗"

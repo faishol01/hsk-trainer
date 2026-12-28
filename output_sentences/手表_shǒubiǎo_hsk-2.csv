@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+手表,shǒubiǎo,HSK 2,1,爸爸的手表非常漂亮也很贵。,Bàba de shǒubiǎo fēicháng piàoliang yě hěn guì.,Dad's watch is very pretty and also expensive.,watch,statement,爸爸 的 手表 非常 漂亮 也 很 贵,
+手表,shǒubiǎo,HSK 2,2,哥哥送给我一块好看的手表。,Gēge sòng gěi wǒ yī kuài hǎokàn de shǒubiǎo.,Older brother gave me a nice-looking watch as a gift.,watch,statement,哥哥 送 给 我 一 块 好看 的 手表,
+手表,shǒubiǎo,HSK 2,3,那块手表在桌子上，是谁的？,"Nà kuài shǒubiǎo zài zhuōzi shàng, shì shéi de?",Whose watch is that on the table?,watch,question,那 块 手表 在 桌子 上 是 谁 的,
+手表,shǒubiǎo,HSK 2,4,妈妈在网上买了一块黑色手表。,Māma zài wǎngshàng mǎi le yī kuài hēisè shǒubiǎo.,Mom bought a black watch online.,watch,statement,妈妈 在 网上 买 了 一 块 黑色 手表,
+手表,shǒubiǎo,HSK 2,5,这块手表是我去年买的。,Zhè kuài shǒubiǎo shì wǒ qùnián mǎi de.,This watch was bought by me last year.,watch,statement,这 块 手表 是 我 去年 买 的,
+手表,shǒubiǎo,HSK 2,6,商店里的手表都非常贵。,Shāngdiàn lǐ de shǒubiǎo dōu fēicháng guì.,The watches in the store are all very expensive.,watch,statement,商店 里 的 手表 都 非常 贵,
+手表,shǒubiǎo,HSK 2,7,老师的手表真好看，我也想买。,"Lǎoshī de shǒubiǎo zhēn hǎokàn, wǒ yě xiǎng mǎi.","The teacher's watch is really nice, I want to buy one too.",watch,statement,老师 的 手表 真 好看 我 也 想 买,
+手表,shǒubiǎo,HSK 2,8,爸爸送给妈妈一块新手表。,Bàba sòng gěi māmā yí kuài xīn shǒubiǎo.,Dad gave mom a new watch as a gift.,watch,statement,爸爸 送 给 妈妈 一块 新 手表,
+手表,shǒubiǎo,HSK 2,9,这块手表太贵了，我不要。,"Zhè kuài shǒubiǎo tài guì le, wǒ bú yào.","This watch is too expensive, I don't want it.",watch,statement,这 块 手表 太 贵 了 我 不要,
+手表,shǒubiǎo,HSK 2,10,桌子上的手表是谁的？,Zhuōzi shàng de shǒubiǎo shì shuí de?,Whose watch is on the table?,watch,question,桌子 上 的 手表 是 谁 的,
+手表,shǒubiǎo,HSK 2,11,姐姐在网上买了一块手表。,Jiějie zài wǎngshàng mǎi le yí kuài shǒubiǎo.,Older sister bought a watch online.,watch,statement,姐姐 在 网上 买 了 一块 手表,
+手表,shǒubiǎo,HSK 2,12,这块手表是我去年买的礼物。,Zhè kuài shǒubiǎo shì wǒ qùnián mǎi de lǐwù.,This watch is a gift I bought last year.,watch,statement,这 块 手表 是 我 去年 买 的 礼物,out-of-level tokens: 礼物
+手表,shǒubiǎo,HSK 2,13,请问现在几点？你的手表准吗？,Qǐngwèn xiànzài jǐ diǎn? Nǐ de shǒubiǎo zhǔn ma?,"Excuse me, what time is it now? Is your watch accurate?",watch,question,请问 现在 几 点 你 的 手表 准 吗,out-of-level tokens: 准
+手表,shǒubiǎo,HSK 2,14,我每天早上出门前都戴手表。,Wǒ měitiān zǎoshang chūmén qián dōu dài shǒubiǎo.,I wear a watch every morning before going out.,watch,statement,我 每天 早上 出门 前 都 戴 手表,"out-of-level tokens: 每天, 戴"
+手表,shǒubiǎo,HSK 2,15,弟弟想要一块新学期用的手表。,Dìdi xiǎng yào yī kuài xīn xuéqī yòng de shǒubiǎo.,Younger brother wants a watch to use for the new semester.,watch,statement,弟弟 想 要 一 块 新 学期 用 的 手表,"out-of-level tokens: 学期, 用"

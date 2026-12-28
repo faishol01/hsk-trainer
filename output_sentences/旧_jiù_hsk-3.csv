@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+旧,jiù,HSK 3,1,这件衣服已经很旧了。,Zhè jiàn yīfu yǐjīng hěn jiù le.,This piece of clothing is already very old.,old,statement,这 件 衣服 已经 很 旧 了,
+旧,jiù,HSK 3,2,他打算买一本旧书看。,Tā dǎsuàn mǎi yì běn jiù shū kàn.,He plans to buy an old book to read.,old,statement,他 打算 买 一 本 旧 书 看,
+旧,jiù,HSK 3,3,这辆自行车虽然旧了，但是很好骑。,"Zhè liàng zìxíngchē suīrán jiù le, dànshì hěn hǎo qí.","Although this bicycle is old, it is very good to ride.",old,statement,这 辆 自行车 虽然 旧 了 但是 很 好 骑,
+旧,jiù,HSK 3,4,请问这里收旧书吗？,Qǐngwèn zhèlǐ shōu jiù shū ma?,"Excuse me, do you collect old books here?",old,question,请问 这里 收 旧 书 吗,
+旧,jiù,HSK 3,5,我和旧朋友经常在网上聊天儿。,Wǒ hé jiù péngyǒu jīngcháng zài wǎngshàng liáotiānr.,My old friends and I often chat online.,former,statement,我 和 旧 朋友 经常 在 网上 聊天儿,
+旧,jiù,HSK 3,6,他还是住在那个旧地方。,Tā háishì zhù zài nàge jiù dìfang.,He still lives in that former place.,former,statement,他 还是 住 在 那个 旧 地方,
+旧,jiù,HSK 3,7,我们去了旧学校看老师。,Wǒmen qù le jiù xuéxiào kàn lǎoshī.,We went to the former school to see the teacher.,former,statement,我们 去 了 旧 学校 看 老师,
+旧,jiù,HSK 3,8,爸爸把那辆旧汽车卖了。,Bàba bǎ nà liàng jiù qìchē mài le.,Dad sold that old car.,old,statement,爸爸 把 那 辆 旧 汽车 卖 了,
+旧,jiù,HSK 3,9,我习惯用这把旧伞出门。,Wǒ xíguàn yòng zhè bǎ jiù sǎn chūmén.,I am used to taking this old umbrella when going out.,old,statement,我 习惯 用 这 把 旧 伞 出门,
+旧,jiù,HSK 3,10,老师住在那条旧街上。,Lǎoshī zhù zài nà tiáo jiù jiē shàng.,The teacher lives on that former street.,former,statement,老师 住 在 那 条 旧 街 上,
+旧,jiù,HSK 3,11,我和旧同事经常见面。,Wǒ hé jiù tóngshì jīngcháng jiànmiàn.,My former colleagues and I often meet.,former,statement,我 和 旧 同事 经常 见面,
+旧,jiù,HSK 3,12,桌子上放着一台旧电脑。,Zhuōzi shàng fàng zhe yì tái jiù diànnǎo.,An old computer is placed on the desk.,old,statement,桌子 上 放 着 一 台 旧 电脑,out-of-level tokens: 台
+旧,jiù,HSK 3,13,我们搬进了新家，不要旧家具了。,"Wǒmen bān jìn le xīn jiā, bú yào jiù jiājù le.",We moved into a new home and don't want the old furniture.,old,statement,我们 搬 进 了 新 家 不 要 旧 家具 了,out-of-level tokens: 家具
+旧,jiù,HSK 3,14,这条街道有着很旧的历史。,Zhè tiáo jiēdào yǒu zhe hěn jiù de lìshǐ.,This street has a very old history.,old,statement,这 条 街道 有 着 很 旧 的 历史,out-of-level tokens: 街道
+旧,jiù,HSK 3,15,你在哪里买的这辆旧汽车？,Nǐ zài nǎlǐ mǎi de zhè liàng jiù qìchē?,Where did you buy this old car?,old,question,你 zài 哪里 买 的 这 辆 旧 汽车,out-of-level tokens: zài

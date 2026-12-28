@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+生日,shēngrì,HSK 2,1,明天是我的生日。,Míngtiān shì wǒ de shēngrì.,Tomorrow is my birthday.,birthday,statement,明天 是 我 的 生日,
+生日,shēngrì,HSK 2,2,今天是妈妈的生日。,Jīntiān shì māma de shēngrì.,Today is Mom's birthday.,birthday,statement,今天 是 妈妈 的 生日,
+生日,shēngrì,HSK 2,3,弟弟的生日是星期天。,Dìdi de shēngrì shì xīngqītiān.,Younger brother's birthday is Sunday.,birthday,statement,弟弟 的 生日 是 星期天,
+生日,shēngrì,HSK 2,4,哥哥的生日在明年。,Gēge de shēngrì zài míngnián.,Older brother's birthday is next year.,birthday,statement,哥哥 的 生日 在 明年,
+生日,shēngrì,HSK 2,5,我和朋友一起过生日。,Wǒ hé péngyou yìqǐ guò shēngrì.,I celebrate my birthday together with friends.,birthday,statement,我 和 朋友 一起 过 生日,
+生日,shēngrì,HSK 2,6,老师的生日是几月几号？,Lǎoshī de shēngrì shì jǐ yuè jǐ hào?,What date is the teacher's birthday?,birthday,question,老师 的 生日 是 几 月 几 号,
+生日,shēngrì,HSK 2,7,女儿很高兴过生日。,Nǚ'ér hěn gāoxìng guò shēngrì.,Daughter is very happy to celebrate her birthday.,birthday,statement,女儿 很 高兴 过 生日,
+生日,shēngrì,HSK 2,8,这是我最好的生日。,Zhè shì wǒ zuì hǎo de shēngrì.,This is my best birthday.,birthday,statement,这 是 我 最 好 的 生日,
+生日,shēngrì,HSK 2,9,下个星期是你的生日吗？,Xià ge xīngqī shì nǐ de shēngrì ma?,Is next week your birthday?,birthday,question,下 个 星期 是 你 的 生日 吗,
+生日,shēngrì,HSK 2,10,你在生日那天想吃什么？,Nǐ zài shēngrì nà tiān xiǎng chī shénme?,What do you want to eat on your birthday?,birthday,question,你 在 生日 那 天 想 吃 什么,
+生日,shēngrì,HSK 2,11,妹妹的生日在十月五号。,Mèimei de shēngrì zài shíyuè wǔ hào.,Younger sister's birthday is on October 5th.,birthday,statement,妹妹 的 生日 在 十月 五 号,
+生日,shēngrì,HSK 2,12,今天是爸爸的生日。,Jīntiān shì bàba de shēngrì.,Today is father's birthday.,birthday,statement,今天 是 爸爸 的 生日,
+生日,shēngrì,HSK 2,13,姐姐的生日在十月。,Jiějie de shēngrì zài shíyuè.,Older sister's birthday is in October.,birthday,statement,姐姐 的 生日 在 十 月,
+生日,shēngrì,HSK 2,14,我在生日那天吃了苹果。,Wǒ zài shēngrì nà tiān chī le píngguǒ.,I ate apples on that birthday.,birthday,statement,我 在 生日 那 天 吃 了 苹果,
+生日,shēngrì,HSK 2,15,你是什么时候生日？,Nǐ shì shénme shíhou shēngrì?,When is your birthday?,birthday,question,你 是 什么时候 生日,out-of-level tokens: 什么时候

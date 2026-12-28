@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+比,bǐ,HSK 2,1,哥哥比我高一点儿。,Gēge bǐ wǒ gāo yīdiǎnr.,Older brother is a little taller than me.,than,statement,哥哥 比 我 高 一点儿,
+比,bǐ,HSK 2,2,今天的天气比昨天好。,Jīntiān de tiānqì bǐ zuótiān hǎo.,Today's weather is better than yesterday's.,than,statement,今天 的 天气 比 昨天 好,
+比,bǐ,HSK 2,3,他跑得比我快。,Tā pǎo de bǐ wǒ kuài.,He runs faster than me.,than,statement,他 跑 得 比 我 快,
+比,bǐ,HSK 2,4,这件衣服比那件便宜。,Zhè jiàn yīfu bǐ nà jiàn piányi.,This piece of clothing is cheaper than that one.,than,statement,这 件 衣服 比 那 件 便宜,
+比,bǐ,HSK 2,5,弟弟比妹妹大两岁。,Dìdi bǐ mèimei dà liǎng suì.,Younger brother is two years older than younger sister.,than,statement,弟弟 比 妹妹 大 两 岁,
+比,bǐ,HSK 2,6,我们来比一比跑步吧。,Wǒmen lái bǐ yī bǐ pǎobù ba.,Let's have a running race.,to compare,suggestion,我们 来 比 一 比 跑步 吧,
+比,bǐ,HSK 2,7,老师让我们比一比谁高。,Lǎoshī ràng wǒmen bǐ yī bǐ shéi gāo.,The teacher had us compare who is taller.,to compare,statement,老师 让 我们 比 一 比 谁 高,
+比,bǐ,HSK 2,8,这两个字你比一比。,Zhè liǎng gè zì nǐ bǐ yī bǐ.,Compare these two Chinese characters.,to compare,suggestion,这 两 个 字 你 比 一 比,
+比,bǐ,HSK 2,9,大家一起来比一下。,Dàjiā yīqǐ lái bǐ yīxià.,Everyone come and compare together.,to compare,suggestion,大家 一起 来 比 一下,
+比,bǐ,HSK 2,10,你跟他比什么呢？,Nǐ gēn tā bǐ shénme ne?,What are you comparing with him?,to compare,question,你 跟 他 比 什么 呢,
+比,bǐ,HSK 2,11,姐姐的房间比我的大一些。,Jiějie de fángjiān bǐ wǒ de dà yìxiē.,Older sister's room is a bit bigger than mine.,than,statement,姐姐 的 房间 比 我 的 大 一些,
+比,bǐ,HSK 2,12,外面的苹果比超市的便宜。,Wàimiàn de píngguǒ bǐ chāoshì de piányi.,The apples outside are cheaper than the supermarket's.,than,statement,外面 的 苹果 比 超市 的 便宜,
+比,bǐ,HSK 2,13,老师叫大家来比一比写汉字。,Lǎoshī jiào dàjiā lái bǐ yi bǐ xiě hànzì.,The teacher asked everyone to compare writing Chinese characters.,to compare,statement,老师 叫 大家 来 比 一 比 写 汉字,
+比,bǐ,HSK 2,14,苹果比西瓜小得多。,Píngguǒ bǐ xīguā xiǎo de duō.,Apples are much smaller than watermelons.,than,statement,苹果 比 西瓜 小 得 多,out-of-level tokens: 西瓜
+比,bǐ,HSK 2,15,汉语比英语难吗？,Hànyǔ bǐ Yīngyǔ nán ma?,Is Chinese harder than English?,than,question,汉语 比 英语 难 吗,"out-of-level tokens: 英语, 难"

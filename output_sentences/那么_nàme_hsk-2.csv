@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+那么,nàme,HSK 2,1,外面的天气为什么那么冷？,Wàimiàn de tiānqì wèishénme nàme lěng?,Why is the weather outside so cold?,so,question,外面 的 天气 为什么 那么 冷,
+那么,nàme,HSK 2,2,这家商店的东西那么便宜。,Zhè jiā shāngdiàn de dōngxi nàme piányi.,The things in this store are so cheap.,so,statement,这 家 商店 的 东西 那么 便宜,
+那么,nàme,HSK 2,3,汉语字怎么写得那么好看？,Hànyǔ zì zěnme xiě de nàme hǎokàn?,How come Chinese characters are written so nicely?,so,question,汉语 字 怎么 写 得 那么 好看,
+那么,nàme,HSK 2,4,今天的工作为什么那么忙？,Jīntiān de gōngzuò wèishénme nàme máng?,Why is today's work so busy?,so,question,今天 的 工作 为什么 那么 忙,
+那么,nàme,HSK 2,5,妹妹今天为什么那么高兴？,Mèimei jīntiān wèishénme nàme gāoxìng?,Why is younger sister so happy today?,so,question,妹妹 今天 为什么 那么 高兴,
+那么,nàme,HSK 2,6,你怎么买书买得那么多？,Nǐ zěnme mǎi shū mǎi de nàme duō?,How come you bought so many books?,so,question,你 怎么 买 书 买 得 那么 多,
+那么,nàme,HSK 2,7,你的中文为什么说得那么快？,Nǐ de zhōngwén wèishénme shuō de nàme kuài?,Why do you speak Chinese so fast?,so,question,你 的 中文 为什么 说 得 那么 快,
+那么,nàme,HSK 2,8,你怎么穿得那么少？,Nǐ zěnme chuān de nàme shǎo?,How come you are wearing so little?,so,question,你 怎么 穿 得 那么 少,
+那么,nàme,HSK 2,9,今天的工作怎么那么累？,Jīntiān de gōngzuò zěnme nàme lèi?,Why is today's work so tiring?,so,question,今天 的 工作 怎么 那么 累,
+那么,nàme,HSK 2,10,姐姐买的水果那么好吃。,Jiějie mǎi de shuǐguǒ nàme hǎochī.,The fruit older sister bought is so delicious.,so,statement,姐姐 买 的 水果 那么 好吃,
+那么,nàme,HSK 2,11,他跑得怎么那么快？,Tā pǎo de zěnme nàme kuài?,Why does he run so fast?,so,question,他 跑 得 怎么 那么 快,
+那么,nàme,HSK 2,12,那家饭店的菜那么贵吗？,Nà jiā fàndiàn de cài nàme guì ma?,Are the dishes at that restaurant really so expensive?,so,question,那 家 饭店 的 菜 那么 贵 吗,
+那么,nàme,HSK 2,13,中文电影怎么那么有意思？,Zhōngwén diànyǐng zěnme nàme yǒu yìsi?,Why are Chinese movies so interesting?,so,question,中文 电影 怎么 那么 有意思,
+那么,nàme,HSK 2,14,那个电影真的那么有意思吗？,Nàge diànyǐng zhēn de nàme yǒu yìsi ma?,Is that movie really so interesting?,so,question,那个 电影 真的 那么 有意思 吗,out-of-level tokens: 真的
+那么,nàme,HSK 2,15,这条河的水怎么那么深？,Zhè tiáo hé de shuǐ zěnme nàme shēn?,How come the water in this river is so deep?,so,question,这 条 河 的 水 怎么 那么 深,"out-of-level tokens: 河, 深"

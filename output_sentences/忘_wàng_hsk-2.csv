@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+忘,wàng,HSK 2,1,你别忘了吃药。,Nǐ bié wàng le chī yào.,Don't forget to take your medicine.,to forget,suggestion,你 别 忘 了 吃 药,
+忘,wàng,HSK 2,2,你忘了吗？今天有考试。,Nǐ wàng le ma? Jīntiān yǒu kǎoshì.,Have you forgotten? There is an exam today.,to forget,question,你 忘 了 吗 今天 有 考试,
+忘,wàng,HSK 2,3,我去买水，别忘了我。,"Wǒ qù mǎi shuǐ, bié wàng le wǒ.","I'm going to buy water, don't forget me.",to forget,suggestion,我 去 买 水 别 忘 了 我,
+忘,wàng,HSK 2,4,妹妹忘穿新衣服了。,Mèimei wàng chuān xīn yīfu le.,Younger sister forgot to wear new clothes.,to forget,statement,妹妹 忘 穿 新 衣服 了,
+忘,wàng,HSK 2,5,你记得路吗？别忘走。,Nǐ jìde lù ma? Bié wàng zǒu.,Do you remember the way? Don't forget to walk.,to forget,question,你 记得 路 吗 别 忘 走,
+忘,wàng,HSK 2,6,对不起，我忘了这事。,"Duìbuqǐ, wǒ wàng le zhè shì.","Sorry, I forgot about this matter.",to forget,statement,对不起 我 忘 了 这 事,
+忘,wàng,HSK 2,7,别忘了给妈妈打电话。,Bié wàng le gěi māma dǎ diànhuà.,Don't forget to call mom.,to forget,suggestion,别 忘 了 给 妈妈 打 电话,
+忘,wàng,HSK 2,8,买完菜千万别忘找钱。,Mǎi wán cài qiānwàn bié wàng zhǎo qián.,"After buying groceries, make sure not to forget your change.",to forget,suggestion,买 完 菜 千万 别 忘 找 钱,
+忘,wàng,HSK 2,9,学过的汉字不要忘。,Xué guò de hànzì bú yào wàng.,Don't forget the Chinese characters you have learned.,to forget,suggestion,学 过 的 汉字 不 要 忘,
+忘,wàng,HSK 2,10,老师的名字我忘了。,Lǎoshī de míngzi wǒ wàng le.,I forgot the teacher's name.,to forget,statement,老师 的 名字 我 忘 了,
+忘,wàng,HSK 2,11,昨天买的水果我忘在房间了。,zuótiān mǎi de shuǐguǒ wǒ wàng zài fángjiān le.,"The fruit I bought yesterday, I forgot in the room.",to forget,statement,昨天 买 的 水果 我 忘 在 房间 了,
+忘,wàng,HSK 2,12,我忘了带手机出来。,Wǒ wàng le dài shǒujī chū lái.,I forgot to bring my mobile phone out.,to forget,statement,我 忘 了 带 手机 出 来,out-of-level tokens: 带
+忘,wàng,HSK 2,13,老师的名字我没忘。,Lǎoshī de míngzi wǒ méi wàng.,I haven't forgotten the teacher's name.,to forget,statement,老师 的 名字 我 没 忘,
+忘,wàng,HSK 2,14,他总是忘关电脑。,Tā zǒngshì wàng guān diànnǎo.,He always forgets to turn off the computer.,to forget,statement,他 总是 忘 关 电脑,"out-of-level tokens: 总是, 关"
+忘,wàng,HSK 2,15,哥哥忘带雨伞了。,Gēge wàng dài yǔsǎn le.,Older brother forgot to bring an umbrella.,to forget,statement,哥哥 忘 带 雨伞 了,"out-of-level tokens: 带, 雨伞"

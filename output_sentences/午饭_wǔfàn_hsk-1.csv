@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+午饭,wǔfàn,HSK 1,1,你在哪里吃午饭？,Nǐ zài nǎlǐ chī wǔfàn?,Where are you eating lunch?,lunch,question,你 在 哪里 吃 午饭,
+午饭,wǔfàn,HSK 1,2,中午十二点吃午饭。,Zhōngwǔ shí'èr diǎn chī wǔfàn.,Eat lunch at twelve o'clock at noon.,lunch,statement,中午 十二 点 吃 午饭,
+午饭,wǔfàn,HSK 1,3,今天的午饭真好吃。,Jīntiān de wǔfàn zhēn hǎochī.,Today's noon meal is really delicious.,noon meal,statement,今天 的 午饭 真 好吃,
+午饭,wǔfàn,HSK 1,4,我和朋友去饭店吃午饭。,Wǒ hé péngyou qù fàndiàn chī wǔfàn.,I go to a restaurant with a friend to eat lunch.,lunch,statement,我 和 朋友 去 饭店 吃 午饭,
+午饭,wǔfàn,HSK 1,5,妈妈做的午饭很好吃。,Māma zuò de wǔfàn hěn hǎochī.,The noon meal cooked by Mom is very tasty.,noon meal,statement,妈妈 做 的 午饭 很 好吃,
+午饭,wǔfàn,HSK 1,6,你中午吃什么午饭？,Nǐ zhōngwǔ chī shénme wǔfàn?,What are you eating for lunch at noon?,lunch,question,你 中午 吃 什么 午饭,
+午饭,wǔfàn,HSK 1,7,我们现在去吃午饭吧。,Wǒmen xiànzài qù chī wǔfàn ba.,Let's go eat lunch right now.,lunch,suggestion,我们 现在 去 吃 午饭 吧,
+午饭,wǔfàn,HSK 1,8,爸爸中午不回家吃午饭。,Bàba zhōngwǔ bù huí jiā chī wǔfàn.,Dad does not return home to eat lunch at noon.,lunch,negation,爸爸 中午 不 回 家 吃 午饭,
+午饭,wǔfàn,HSK 1,9,今天的午饭有米饭和菜。,Jīntiān de wǔfàn yǒu mǐfàn hé cài.,Today's noon meal has rice and dishes.,noon meal,statement,今天 的 午饭 有 米饭 和 菜,
+午饭,wǔfàn,HSK 1,10,弟弟在学校吃午饭。,Dìdi zài xuéxiào chī wǔfàn.,Younger brother eats lunch at school.,lunch,statement,弟弟 在 学校 吃 午饭,
+午饭,wǔfàn,HSK 1,11,中国朋友请我吃午饭。,Zhōngguó péngyou qǐng wǒ chī wǔfàn.,A Chinese friend invites me to eat lunch.,lunch,statement,中国 朋友 请 我 吃 午饭,
+午饭,wǔfàn,HSK 1,12,我们去饭店吃午饭吧。,Wǒmen qù fàndiàn chī wǔfàn ba.,Let's go to the restaurant to have lunch.,lunch,suggestion,我们 去 饭店 吃 午饭 吧,
+午饭,wǔfàn,HSK 1,13,姐姐在学校吃午饭。,Jiějie zài xuéxiào chī wǔfàn.,Older sister eats lunch at school.,lunch,statement,姐姐 在 学校 吃 午饭,
+午饭,wǔfàn,HSK 1,14,老师的午饭是一杯牛奶。,Lǎoshī de wǔfàn shì yì bēi niúnǎi.,The teacher's noon meal is a cup of milk.,noon meal,statement,老师 的 午饭 是 一 杯 牛奶,out-of-level tokens: 杯
+午饭,wǔfàn,HSK 1,15,你想吃点儿什么午饭？,Nǐ xiǎng chī diǎnr shénme wǔfàn?,What would you like to eat for lunch?,lunch,question,你 想 吃 点儿 什么 午饭,out-of-level tokens: 点儿

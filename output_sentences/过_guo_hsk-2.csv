@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+过,guo,HSK 2,1,你吃过中国饺子吗？,Nǐ chī guo Zhōngguó jiǎozi ma?,Have you ever eaten Chinese dumplings?,to have done,question,你 吃 过 中国 饺子 吗,
+过,guo,HSK 2,2,哥哥学过两年汉语。,Gēge xué guo liǎng nián hànyǔ.,Older brother has studied Chinese for two years.,to have done,statement,哥哥 学 过 两 年 汉语,
+过,guo,HSK 2,3,医生帮过很多人。,Yīshēng bāng guo hěn duō rén.,The doctor has helped many people.,to have done,statement,医生 帮 过 很 多 人,
+过,guo,HSK 2,4,我见过你的弟弟。,Wǒ jiàn guo nǐ de dìdi.,I have met your younger brother.,to have done,statement,我 见 过 你 的 弟弟,
+过,guo,HSK 2,5,你看过那本中文书吗？,Nǐ kàn guo nà běn zhōngwén shū ma?,Have you read that Chinese book?,to have done,question,你 看 过 那 本 中文 书 吗,
+过,guo,HSK 2,6,妈妈做过很好吃的面条儿。,Māma zuò guo hěn hào chī de miàntiáor.,Mom has made very delicious noodles.,to have done,statement,妈妈 做 过 很 好 吃 的 面条儿,
+过,guo,HSK 2,7,你买过那家商店的衣服吗？,Nǐ mǎi guo nà jiā shāngdiàn de yīfu ma?,Have you bought clothes from that store?,to have done,question,你 买 过 那 家 商店 的 衣服 吗,
+过,guo,HSK 2,8,妹妹住过那家大酒店。,Mèimei zhù guo nà jiā dà jiǔdiàn.,Younger sister has stayed at that big hotel.,to have done,statement,妹妹 住 过 那 家 大 酒店,
+过,guo,HSK 2,9,老师写过很多汉字吗？,Lǎoshī xiě guo hěn duō hànzì ma?,Has the teacher written many Chinese characters?,to have done,question,老师 写 过 很 多 汉字 吗,
+过,guo,HSK 2,10,朋友吃过红色的苹果。,péngyou chī guo hóngsè de píngguǒ.,The friend has eaten red apples.,to have done,statement,朋友 吃 过 红色 的 苹果,
+过,guo,HSK 2,11,姐姐买过那家商店的衣服。,Jiějie mǎi guo nà jiā shāngdiàn de yīfu.,Older sister has bought clothes from that store.,to have done,statement,姐姐 买 过 那 家 商店 的 衣服,
+过,guo,HSK 2,12,爸爸看过那本中文书吗？,Bàba kàn guo nà běn zhōngwén shū ma?,Has Dad read that Chinese book?,to have done,question,爸爸 看 过 那 本 中文 书 吗,
+过,guo,HSK 2,13,你会做中国菜吗？我吃过。,Nǐ huì zuò zhōngguó cài ma? Wǒ chī guo.,Can you make Chinese food? I have eaten it.,to have done,statement,你 会 做 中国 菜 吗 我 吃 过,
+过,guo,HSK 2,14,我以前去过中国北京。,Wǒ yǐqián qù guo Zhōngguó Běijīng.,"I have been to Beijing, China before.",to have done,statement,我 以前 去 过 中国 北京,"out-of-level tokens: 以前, 北京"
+过,guo,HSK 2,15,妹妹没有看过这部电影。,Mèimei méiyǒu kàn guo zhè bù diànyǐng.,Younger sister has not seen this movie.,to have done,negation,妹妹 没有 看 过 这 部 电影,out-of-level tokens: 部

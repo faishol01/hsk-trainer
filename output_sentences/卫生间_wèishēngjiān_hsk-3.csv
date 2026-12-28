@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+卫生间,wèishēngjiān,HSK 3,1,请问卫生间在哪个方向？,Qǐngwèn wèishēngjiān zài nǎge fāngxiàng?,"Excuse me, which direction is the restroom?",restroom,question,请问 卫生间 在 哪个 方向 ？,
+卫生间,wèishēngjiān,HSK 3,2,妈妈正在卫生间洗衣服。,Māma zhèngzài wèishēngjiān xǐ yīfu.,Mom is washing clothes in the bathroom.,bathroom,statement,妈妈 正在 卫生间 洗 衣服 。,
+卫生间,wèishēngjiān,HSK 3,3,这家饭店的卫生间很干净。,Zhè jiā fàndiàn de wèishēngjiān hěn gānjìng.,This restaurant's restroom is very clean.,restroom,statement,这 家 饭店 的 卫生间 很 干净 。,
+卫生间,wèishēngjiān,HSK 3,4,请问这附近有卫生间吗？,Qǐngwèn zhè fùjìn yǒu wèishēngjiān ma?,"Excuse me, is there a restroom near here?",restroom,question,请问 这 附近 有 卫生间 吗 ？,
+卫生间,wèishēngjiān,HSK 3,5,爸爸在卫生间里洗澡呢。,Bàba zài wèishēngjiān lǐ xǐzǎo ne.,Dad is taking a bath in the bathroom.,bathroom,statement,爸爸 在 卫生间 里 洗澡 呢 。,
+卫生间,wèishēngjiān,HSK 3,6,离开前记得去一下卫生间。,Líkāi qián jìde qù yíxià wèishēngjiān.,Remember to go to the restroom before leaving.,restroom,suggestion,离开 前 记得 去 一下 卫生间 。,
+卫生间,wèishēngjiān,HSK 3,7,请在卫生间外面等我一会儿。,Qǐng zài wèishēngjiān wàimiàn děng wǒ yíhuìr.,Please wait for me outside the restroom for a moment.,restroom,request,请 在 卫生间 外面 等 我 一会儿 。,
+卫生间,wèishēngjiān,HSK 3,8,小明走错了，那是女卫生间。,"Xiǎomíng zǒu cuò le, nà shì nǚ wèishēngjiān.","Xiao Ming went the wrong way, that is the women's restroom.",restroom,statement,小明 走 错 了 ， 那 是 女 卫生间 。,
+卫生间,wèishēngjiān,HSK 3,9,我刚才去卫生间洗了手。,Wǒ gāngcái qù wèishēngjiān xǐ le shǒu.,I just went to the restroom to wash my hands.,restroom,statement,我 刚才 去 卫生间 洗 了 手 。,
+卫生间,wèishēngjiān,HSK 3,10,请问学校的卫生间在哪里？,Qǐngwèn xuéxiào de wèishēngjiān zài nǎlǐ?,"Excuse me, where is the school restroom?",restroom,question,请问 学校 的 卫生间 在 哪里 ？,
+卫生间,wèishēngjiān,HSK 3,11,这家商场的卫生间非常干净。,Zhè jiā shāngchǎng de wèishēngjiān fēicháng gānjìng.,The restroom in this shopping mall is very clean.,restroom,statement,这 家 商场 的 卫生间 非常 干净 。,
+卫生间,wèishēngjiān,HSK 3,12,你出门前怎么不去一下卫生间？,Nǐ chūmén qián zěnme bú qù yíxià wèishēngjiān?,Why didn't you go to the restroom before going out?,restroom,question,你 出门 前 怎么 不 去 一下 卫生间 ？,
+卫生间,wèishēngjiān,HSK 3,13,请问图书馆的卫生间在哪儿？,Qǐngwèn túshùguǎn de wèishēngjiān zài nǎr?,"Excuse me, where is the library's restroom?",restroom,question,请问 图书馆 的 卫生间 在 哪儿,
+卫生间,wèishēngjiān,HSK 3,14,这家饭店的卫生间非常干净。,Zhè jiā fàndiàn de wèishēngjiān fēicháng gānjìng.,This restaurant's restroom is extremely clean.,restroom,statement,这 家 饭店 的 卫生间 非常 干净,
+卫生间,wèishēngjiān,HSK 3,15,我去一趟卫生间，马上回来。,"Wǒ qù yí tàng wèishēngjiān, mǎshàng huílái.","I'm going to the restroom for a moment, and will be right back.",restroom,statement,我 去 一 趟 卫生间 ， 马上 回来 。,out-of-level tokens: 趟

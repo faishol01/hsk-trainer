@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+和,hé,HSK 1,1,桌子上有一本汉语书和一本字典。,Zhuōzi shàng yǒu yì běn hànyǔ shū hé yì běn zìdiǎn.,There is a Chinese book and a dictionary on the table.,and,statement,桌子 上 有 一 本 汉语 书 和 一 本 字 店,
+和,hé,HSK 1,2,我和他都是中国学生。,Wǒ hé tā dōu shì zhōngguó xuéshēng.,He and I are both Chinese students.,and,statement,我 和 他 都 是 中国 学生,
+和,hé,HSK 1,3,爸爸和朋友在喝茶说话。,Bàba hé péngyǒu zài hē chá shuōhuà.,Dad and a friend are drinking tea and chatting.,and,statement,爸爸 和 朋友 在 喝 茶 说话,
+和,hé,HSK 1,4,我喜欢吃米饭和面条儿。,Wǒ xǐhuān chī mǐfàn hé miàntiáor.,I like to eat rice and noodles.,and,statement,我 喜欢 吃 米饭 和 面条儿,
+和,hé,HSK 1,5,今天天气很好和很热。,Jīntiān tiānqì hěn hǎo hé hěn rè.,Today the weather is very good and very hot.,and,statement,今天 天气 很 好 和 很 热,
+和,hé,HSK 1,6,椅子和桌子都是新的。,Yǐzi hé zhuōzi dōu shì xīn de.,Both the chair and the table are new.,and,statement,椅子 和 桌子 都 是 新 的,
+和,hé,HSK 1,7,下午我和你去买东西。,Xiàwǔ wǒ hé nǐ qù mǎi dōngxī.,In the afternoon I and you go buy things.,and,statement,下午 我 和 你 去 买 东西,
+和,hé,HSK 1,8,猫和小狗在外面玩。,Māo hé xiǎo gǒu zài wàimiàn wán.,The cat and the puppy are playing outside.,and,statement,猫 和 小 狗 在 外边 玩,
+和,hé,HSK 1,9,中国学生喜欢吃米饭和饺子。,Zhōngguó xuéshēng xǐhuān chī mǐfàn hé jiǎozi.,Chinese students like to eat rice and dumplings.,and,statement,中国 学生 喜欢 吃 米饭 和 饺子,
+和,hé,HSK 1,10,桌子上有一本汉语书和手机。,Zhuōzi shàng yǒu yì běn Hànyǔ shū hé shǒujī.,There is a Chinese book and a mobile phone on the table.,and,statement,桌子 上 有 一 本 汉语 书 和 手机,
+和,hé,HSK 1,11,妹妹喜欢小猫和小狗。,Mèimei xǐhuān xiǎo māo hé xiǎo gǒu.,Younger sister likes kittens and puppies.,and,statement,妹妹 喜欢 小 猫 和 小 狗,
+和,hé,HSK 1,12,今天是星期六和好天气。,Jīntiān shì xīngqīliù hé hǎo tiānqì.,Today is Saturday and good weather.,and,statement,今天 是 星期六 和 好 天气,
+和,hé,HSK 1,13,你认识他和小王吗？,Nǐ rènshí tā hé Xiǎo Wáng ma?,Do you know him and Little Wang?,and,question,你 认识 他 和 小王 吗,
+和,hé,HSK 1,14,妈妈买了很多苹果和香蕉。,Māmā mǎi le hěn duō píngguǒ hé xiāngjiāo.,Mom bought a lot of apples and bananas.,and,statement,妈妈 买 了 很 多 苹果 和 香蕉,out-of-level tokens: 香蕉
+和,hé,HSK 1,15,哥哥和弟弟喜欢踢足球。,Gēgē hé dìdi xǐhuān tī zúqiú.,Older brother and younger brother like playing football.,and,statement,哥哥 和 弟弟 喜欢 踢 足 球,"out-of-level tokens: 踢, 足, 球"

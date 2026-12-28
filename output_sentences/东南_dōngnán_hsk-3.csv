@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+东南,dōngnán,HSK 3,1,我家在学校的东南方向。,Wǒ jiā zài xuéxiào de dōngnán fāngxiàng.,My home is in the southeast direction of the school.,southeast,statement,我 家 在 学校 的 东南 方向,
+东南,dōngnán,HSK 3,2,商店在公园的东南边。,Shāngdiàn zài gōngyuán de dōngnán biān.,The store is on the southeast side of the park.,southeast,statement,商店 在 公园 的 东南 边,
+东南,dōngnán,HSK 3,3,我们学校在城市的东南。,Wǒmen xuéxiào zài chéngshì de dōngnán.,Our school is in the southeast of the city.,southeast,statement,我们 学校 在 城市 的 东南,
+东南,dōngnán,HSK 3,4,中国东南的天气非常热。,Zhōngguó dōngnán de tiānqì fēicháng rè.,The weather in southeast China is extremely hot.,southeast,statement,中国 东南 的 天气 非常 热,
+东南,dōngnán,HSK 3,5,医院在银行的东南边吗？,Yīyuàn zài yínháng de dōngnán biān ma?,Is the hospital on the southeast side of the bank?,southeast,question,医院 在 银行 的 东南 边 吗,
+东南,dōngnán,HSK 3,6,公园的东南有一条小河。,Gōngyuán de dōngnán yǒu yì tiáo xiǎo hé.,There is a small river in the southeast of the park.,southeast,statement,公园 的 东南 有 一 条 小 河,
+东南,dōngnán,HSK 3,7,我喜欢去中国东南旅游。,Wǒ xǐhuan qù Zhōngguó dōngnán lǚyóu.,I like to travel to southeast China.,southeast,statement,我 喜欢 去 中国 东南 旅游,
+东南,dōngnán,HSK 3,8,书店在图书馆的东南面。,Shūdiàn zài túshūguǎn de dōngnán miàn.,The bookstore is on the southeast side of the library.,southeast,statement,书店 在 图书馆 的 东南 面,
+东南,dōngnán,HSK 3,9,老师的办公室在东南边。,Lǎoshī de bàngōngshì zài dōngnán biān.,The teacher's office is on the southeast side.,southeast,statement,老师 的 办公室 在 东南 边,
+东南,dōngnán,HSK 3,10,我们住在城市的东南方向。,Wǒmen zhù zài chéngshì de dōngnán fāngxiàng.,We live in the southeast direction of the city.,southeast,statement,我们 住 在 城市 的 东南 方向,
+东南,dōngnán,HSK 3,11,从这里去东南需要坐汽车。,Cóng zhèli qù dōngnán xūyào zuò qìchē.,Going to the southeast from here requires taking a bus.,southeast,statement,从 这里 去 东南 需要 坐 汽车,
+东南,dōngnán,HSK 3,12,哥哥明年去东南上大学。,Gēge míngnián qù dōngnán shàng dàxué.,Older brother is going to the southeast to attend university next year.,southeast,statement,哥哥 明年 去 东南 上 大学,
+东南,dōngnán,HSK 3,13,新开的饭馆在超市东南。,Xīng kāi de fànguǎn zài chāoshì dōngnán.,The newly opened restaurant is to the southeast of the supermarket.,southeast,statement,新 开 的 饭馆 在 超市 东南,
+东南,dōngnán,HSK 3,14,我们搬家去了城市的东南。,Wǒmen bānjiā qù le chéngshì de dōngnán.,We moved to the southeast of the city.,southeast,statement,我们 搬家 去 了 城市 的 东南,
+东南,dōngnán,HSK 3,15,那座山在小区的东南方。,Nà zuò shān zài xiǎoqū de dōngnán fāng.,That mountain is in the southeast of the residential area.,southeast,statement,那 座 山 在 小区 的 东南 方,"out-of-level tokens: 座, 方"

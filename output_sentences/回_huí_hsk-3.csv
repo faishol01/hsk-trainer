@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+回,huí,HSK 3,1,这件事我已经听他说过两回了。,Zhè jiàn shì wǒ yǐjīng tīng tā shuō guò liǎng huí le.,I have already heard him talk about this matter twice.,classifier for times; occasion,statement,这 件 事 我 已经 听 他 说 过 两 回 了,
+回,huí,HSK 3,2,你去了几次超市？我只去了一回。,Nǐ qù le jǐ cì chāoshì? Wǒ zhǐ qù le yī huí.,How many times did you go to the supermarket? I only went once.,classifier for times; occasion,question,你 去 了 几 次 超市 我 只 去 了 一 回,
+回,huí,HSK 3,3,他每一回考试都能得第一名。,Tā měi yī huí kǎoshì dōu néng dé dì yī míng.,"Every time he takes an exam, he can get first place.",classifier for times; occasion,statement,他 每 一 回 考试 都 能 得 第一 名,
+回,huí,HSK 3,4,这是我头一回吃这么好吃的菜。,Zhè shì wǒ tóu yī huí chī zhème hǎochī de cài.,This is the first time I have eaten such delicious food.,classifier for times; occasion,statement,这 是 我 头 一 回 吃 这么 好吃 的 菜,
+回,huí,HSK 3,5,你问了他多少回？他怎么说的？,Nǐ wèn le tā duōshǎo huí? Tā zěnme shuō de?,How many times did you ask him? What did he say?,classifier for times; occasion,question,你 问 了 他 多少 回 他 怎么 说 的,
+回,huí,HSK 3,6,他每回上课都认真记笔记。,Tā měi huí shàngkè dōu rènzhēn jì bǐjì.,"Every time he attends class, he takes notes carefully.",classifier for times; occasion,statement,他 每 回 上课 都 认真 记 笔记,
+回,huí,HSK 3,7,这件事我已经听过两回了。,Zhè jiàn shì wǒ yǐjīng tīng guò liǎng huí le.,I have already heard about this matter twice.,classifier for times; occasion,statement,这 件 事 我 已经 听 过 两 回 了,
+回,huí,HSK 3,8,昨天下午我去了两次超市，你呢？,"Zuótiān xiàwǔ wǒ qù le liǎng cì chāoshì, nǐ ne?","I went to the supermarket twice yesterday afternoon, and you?",classifier for times; occasion,question,昨天 下午 我 去 了 两 次 超市 你 呢,
+回,huí,HSK 3,9,上回考试你的成绩真不错。,Shàng huí kǎoshì nǐ de chéngjì zhēn búcuò.,Your test score last time was really not bad.,classifier for times; occasion,statement,上 回 考试 你 的 成绩 真 不错,
+回,huí,HSK 3,10,这本汉语书我看了三回。,Zhè běn Hànyǔ shū wǒ kàn le sān huí.,I have read this Chinese book three times.,classifier for times; occasion,statement,这 本 汉语 书 我 看 了 三 回,
+回,huí,HSK 3,11,你能不能再说一回？,Nǐ néng bu néng zài shuō yī huí?,Can you say it one more time?,classifier for times; occasion,question,你 能 不 能 再 说 一 回,
+回,huí,HSK 3,12,每回运动我都觉得很开心。,Měi huí yùndòng wǒ dōu juéde hěn kāixīn.,"Every time I exercise, I feel very happy.",classifier for times; occasion,statement,每 回 运动 我 都 觉得 很 开心,
+回,huí,HSK 3,13,这是我头一回吃米饭。,Zhè shì wǒ tóu yī huí chī mǐfàn.,This is my very first time eating rice.,classifier for times; occasion,statement,这 是 我 头 一 回 吃 米饭,
+回,huí,HSK 3,14,上次运动会我跑了两回。,Shàng cì yùndònghuì wǒ pǎo le liǎng huí.,I ran twice at the previous sports meeting.,classifier for times; occasion,statement,上 次 运动会 我 跑 了 两 回,
+回,huí,HSK 3,15,上次去北京是一回很有趣的旅行。,Shàng cì qù Běijīng shì yī huí hěn yǒuqù de lǚxíng.,Going to Beijing last time was a very interesting trip.,classifier for times; occasion,statement,上次 去 北京 是 一 回 很 有趣 的 旅行,"out-of-level tokens: 上次, 北京, 有趣, 旅行"

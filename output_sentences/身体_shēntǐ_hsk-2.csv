@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+身体,shēntǐ,HSK 2,1,爷爷的身体非常好。,Yéye de shēntǐ fēicháng hǎo.,Grandpa's physical health is extremely good.,physical health,statement,爷爷 的 身体 非常 好,
+身体,shēntǐ,HSK 2,2,多吃水果对身体好。,Duō chī shuǐguǒ duì shēntǐ hǎo.,Eating more fruit is good for the body.,body,statement,多 吃 水果 对 身体 好,
+身体,shēntǐ,HSK 2,3,妈妈的身体不太舒服。,Māma de shēntǐ bú tài shūfu.,Mom's body is not very comfortable.,physical health,statement,妈妈 的 身体 不 太 舒服,
+身体,shēntǐ,HSK 2,4,爸爸工作很忙，身体累了。,"Bàba gōngzuò hěn máng, shēntǐ lèi le.","Dad is busy with work, and his body is tired.",body,statement,爸爸 工作 很 忙 身体 累 了,
+身体,shēntǐ,HSK 2,5,他生病了，身体很不舒服。,"Tā shēngbìng le, shēntǐ hěn bù shūfu.","He fell ill, and his body is very uncomfortable.",physical health,statement,他 生病 了 身体 很 不 舒服,
+身体,shēntǐ,HSK 2,6,你觉得身体好点了吗？,Nǐ juéde shēntǐ hǎo diǎn le ma?,Do you feel a bit better in health?,physical health,question,你 觉得 身体 好 点 了 吗,
+身体,shēntǐ,HSK 2,7,奶奶的身体一年比一年好。,Nǎinai de shēntǐ yì nián bǐ yì nián hǎo.,Grandmother's physical health gets better year by year.,physical health,statement,奶奶 的 身体 一 年 比 一 年 好,
+身体,shēntǐ,HSK 2,8,他今天不来上课，因为身体不舒服。,"Tā jīntiān bù lái shàngkè, yīnwèi shēntǐ bù shūfu.",He is not coming to class today because his body feels uncomfortable.,physical health,statement,他 今天 不 来 上课 因为 身体 不 舒服,
+身体,shēntǐ,HSK 2,9,多喝水对身体很好。,Duō hē shuǐ duì shēntǐ hěn hǎo.,Drinking a lot of water is good for the body.,body,statement,多 喝 水 对 身体 很 好,
+身体,shēntǐ,HSK 2,10,你今天身体觉得怎么样？,Nǐ jīntiān shēntǐ juéde zěnmeyàng?,How do you feel your physical health is today?,physical health,question,你 今天 身体 觉得 怎么样,
+身体,shēntǐ,HSK 2,11,弟弟跑步跑得身体很累。,Dìdi pǎobù pǎo de shēntǐ hěn lèi.,Younger brother ran until his body felt very tired.,body,statement,弟弟 跑步 跑 得 身体 很 累,
+身体,shēntǐ,HSK 2,12,医生说我的身体没事了。,Yīshēng shuō wǒ de shēntǐ méishì le.,The doctor said my physical health is fine now.,physical health,statement,医生 说 我 的 身体 没事 了,
+身体,shēntǐ,HSK 2,13,你最近身体怎么样？,Nǐ zuìjìn shēntǐ zěnmeyàng?,How is your health recently?,physical health,question,你 最近 身体 怎么样,out-of-level tokens: 最近
+身体,shēntǐ,HSK 2,14,运动让身体更健康。,Yùndòng ràng shēntǐ gèng jiànkāng.,Exercise makes the body healthier.,body,statement,运动 让 身体 更 健康,"out-of-level tokens: 更, 健康"
+身体,shēntǐ,HSK 2,15,医生说他身体有点累。,Yīsheng shuō tā shēntǐ yǒu diǎn lèi.,The doctor says his body is a bit tired.,body,statement,医生 说 他 身体 有点 累,out-of-level tokens: 有点

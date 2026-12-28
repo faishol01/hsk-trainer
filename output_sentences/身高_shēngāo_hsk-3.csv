@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+身高,shēngāo,HSK 3,1,你的身高是多少？,Nǐ de shēngāo shì duōshǎo?,What is your height?,height,question,你 的 身高 是 多少,
+身高,shēngāo,HSK 3,2,这个学生的身高很高。,Zhè gè xuésheng de shēngāo hěn gāo.,This student's height is quite tall.,height,statement,这个 学生 的 身高 很 高,
+身高,shēngāo,HSK 3,3,哥哥的身高比我高。,Gēge de shēngāo bǐ wǒ gāo.,Older brother's height is taller than mine.,height,statement,哥哥 的 身高 比 我 高,
+身高,shēngāo,HSK 3,4,医生检查了我的身高。,Yīshēng jiǎnchá le wǒ de shēngāo.,The doctor checked my height.,height,statement,医生 检查 了 我 的 身高,
+身高,shēngāo,HSK 3,5,运动对身高有帮助。,Yùndòng duì shēngāo yǒu bāngzhù.,Sports are helpful for height.,height,statement,运动 对 身高 有 帮助,
+身高,shēngāo,HSK 3,6,弟弟的身高是多少？,Dìdi de shēngāo shì duōshǎo?,What is younger brother's height?,height,question,弟弟 的 身高 是 多少,
+身高,shēngāo,HSK 3,7,篮球运动员身高都很高。,Lánqiú yùndòngyuán shēngāo dōu hěn gāo.,Basketball players are all very tall in height.,height,statement,篮球 运动员 身高 都 很 高,
+身高,shēngāo,HSK 3,8,请写下你的身高。,Qǐng xiě xià nǐ de shēngāo.,Please write down your height.,height,suggestion,请 写 下 你 的 身高,
+身高,shēngāo,HSK 3,9,孩子长高了身高。,Háizi zhǎng gāo le shēngāo.,The child has grown in height.,height,statement,孩子 长 高 了 身高,
+身高,shēngāo,HSK 3,10,我和他的身高差不多一样。,Wǒ hé tā de shēngāo chàbuduō yíyàng.,My height is about the same as his.,height,statement,我 和 他 的 身高 差不多 一样,
+身高,shēngāo,HSK 3,11,你还记得去年自己的身高吗？,Nǐ hái jìde qùnián zìjǐ de shēngāo ma?,Do you still remember your height last year?,height,question,你 还 记得 去年 自己 的 身高 吗,
+身高,shēngāo,HSK 3,12,运动可以帮助孩子长高身高。,Yùndòng kěyǐ bāngzhù háizi zhǎng gāo shēngāo.,Exercise can help children grow in height.,height,statement,运动 可以 帮助 孩子 长 高 身高,
+身高,shēngāo,HSK 3,13,哥哥的身高比我高一些。,Gēge de shēngāo bǐ wǒ gāo yìxiē.,Older brother's height is a bit taller than mine.,height,statement,哥哥 的 身高 比 我 高 一些,
+身高,shēngāo,HSK 3,14,你还记得去年的身高吗？,Nǐ hái jìde qùnián de shēngāo ma?,Do you still remember your height last year?,height,question,你 还 记得 去年 的 身高 吗,
+身高,shēngāo,HSK 3,15,每年都要测身高。,Měinián dōu yào cè shēngāo.,Height needs to be measured every year.,height,statement,每年 都 要 测 身高,"out-of-level tokens: 每年, 测"

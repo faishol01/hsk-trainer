@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+哪,nǎ,HSK 1,1,你是哪国人？,Nǐ shì nǎ guó rén?,Which country are you from?,which,question,你 是 哪 国 人,
+哪,nǎ,HSK 1,2,哪本书是你的？,Nǎ běn shū shì nǐ de?,Which book is yours?,which,question,哪 本 书 是 你 的,
+哪,nǎ,HSK 1,3,你在哪个学校？,Nǐ zài nǎ ge xuéxiào?,Which school are you at?,which,question,你 在 哪 个 学校,
+哪,nǎ,HSK 1,4,哪个人是老师？,Nǎ gè rén shì lǎoshī?,Which person is the teacher?,which,question,哪 个 人 是 老师,
+哪,nǎ,HSK 1,5,你喜欢哪个猫？,Nǐ xǐhuan nǎ ge māo?,Which cat do you like?,which,question,你 喜欢 哪 个 猫,
+哪,nǎ,HSK 1,6,哪件衣服好看？,Nǎ jiàn yīfu hǎokàn?,Which piece of clothing looks good?,which,question,哪 件 衣服 好看,
+哪,nǎ,HSK 1,7,你买的是哪个？,Nǐ mǎi de shì nǎ ge?,Which one did you buy?,which,question,你 买 的 是 哪 个,
+哪,nǎ,HSK 1,8,那是哪年的事？,Nà shì nǎ nián de shì?,Which year's matter is that?,which,question,那 是 哪 年 的 事,
+哪,nǎ,HSK 1,9,你今天下午去哪儿？,Nǐ jīntiān xiàwǔ qù nǎr?,Where are you going this afternoon?,which,question,你 今天 下午 去 哪儿,
+哪,nǎ,HSK 1,10,这是哪家商店的衣服？,Zhè shì nǎ jiā shāngdiàn de yīfu?,Whose shop is this clothing from?,which,question,这 是 哪 家 商店 的 衣服,
+哪,nǎ,HSK 1,11,你在哪个公司工作？,Nǐ zài nǎ ge gōngsī gōngzuò?,Which company do you work at?,which,question,你 在 哪个 公司 工作,
+哪,nǎ,HSK 1,12,你喜欢哪一件衣服？,Nǐ xǐhuan nǎ yí jiàn yīfu?,Which piece of clothing do you like?,which,question,你 喜欢 哪 一 件 衣服,
+哪,nǎ,HSK 1,13,这几只猫你爱哪只？,Zhè jǐ zhī māo nǐ ài nǎ zhī?,"Out of these cats, which one do you love?",which,question,这 几 只 猫 你 爱 哪 只,
+哪,nǎ,HSK 1,14,你想去哪儿买苹果？,Nǐ xiǎng qù nǎr mǎi píngguǒ?,Where do you want to go buy apples?,which,question,你 想 去 哪儿 买 苹果,
+哪,nǎ,HSK 1,15,你想喝哪杯水？,Nǐ xiǎng hē nǎ bēi shuǐ?,Which cup of water do you want to drink?,which,question,你 想 喝 哪 杯 水,out-of-level tokens: 杯

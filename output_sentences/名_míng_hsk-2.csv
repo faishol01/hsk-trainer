@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+名,míng,HSK 2,1,他是我们学校的学生。,Tā shì wǒmen xuéxiào de xuésheng.,He is a student of our school.,name,statement,他 是 我们 学校 的 学生,
+名,míng,HSK 2,2,请写下你的名字。,Qǐng xiě xià nǐ de míngzi.,Please write down your name.,name,suggestion,请 写 下 你 的 名字,
+名,míng,HSK 2,3,这个汉字的名字怎么读？,Zhège hànzì de míngzi zěnme dú?,How do you read this Chinese character's name?,name,question,这个 汉字 的 名字 怎么 读,
+名,míng,HSK 2,4,我忘了他叫什么名。,Wǒ wàng le tā jiào shénme míng.,I forgot what his name is.,name,statement,我 忘 了 他 叫 什么 名,
+名,míng,HSK 2,5,请告诉我你的姓名。,Qǐng gàosù wǒ nǐ de xìngmíng.,Please tell me your full name.,name,suggestion,请 告诉 我 你 的 姓名,
+名,míng,HSK 2,6,你知道他的全名吗？,Nǐ zhīdào tā de quánmíng ma?,Do you know his full name?,name,question,你 知道 他 的 名字 吗,
+名,míng,HSK 2,7,老师叫我的名字了。,Lǎoshī jiào wǒ de míngzi le.,The teacher called my name.,name,statement,老师 叫 我 的 名字 了,
+名,míng,HSK 2,8,他的名字很好听。,Tā de míngzi hěn hǎotīng.,His name sounds very nice.,name,statement,他 的 名字 很 好听,
+名,míng,HSK 2,9,我不记得他的名字了。,Wǒ bú jìde tā de míngzi le.,I don't remember his name.,name,negation,我 不 记得 他 的 名字 了,
+名,míng,HSK 2,10,那个新同学叫什么名？,Nàge xīn tóngxué jiào shénme míng?,What is that new classmate's name?,name,question,那个 新 同学 叫 什么 名,
+名,míng,HSK 2,11,请在书上写好自己的名字。,Qǐng zài shū shàng xiě hǎo zìjǐ de míngzi.,Please write your own name well on the book.,name,suggestion,请 在 书 上 写 好 自己 的 名字,
+名,míng,HSK 2,12,她的中文名字非常好听。,Tā de zhōngwén míngzi fēicháng hǎotīng.,Her Chinese name sounds very nice.,name,statement,她 的 中文 名字 非常 好听,
+名,míng,HSK 2,13,请在书上写好你的名。,Qǐng zài shū shàng xiě hǎo nǐ de míng.,Please write your name well on the book.,name,suggestion,请 在 书 上 写 好 你 的 名,
+名,míng,HSK 2,14,你的名字是什么？,Nǐ de míngzi shì shénme?,What is your name?,name,question,你 的 名字  shì 什么,out-of-level tokens: shì
+名,míng,HSK 2,15,那个老师非常有名字吗？,Nàge lǎoshī fēicháng yǒu míngzi ma?,Is that teacher very famous?,name,question,那个 老师 非常 有名 吗,out-of-level tokens: 有名

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+帮,bāng,HSK 2,1,你能帮我买个面包吗？,Nǐ néng bāng wǒ mǎi gè miànbāo ma?,Can you help me buy a bread?,to help,question,你 能 帮 我 买 个 面包 吗,
+帮,bāng,HSK 2,2,谁能帮我找一下手机？,Shéi néng bāng wǒ zhǎo yí xià shǒujī?,Who can help me look for my phone?,to help,question,谁 能 帮 我 找 一下 手机,
+帮,bāng,HSK 2,3,朋友帮了我很大的忙。,Péngyou bāng le wǒ hěn dà de máng.,A friend helped me a lot.,to help,statement,朋友 帮 了 我 很 大 的 忙,
+帮,bāng,HSK 2,4,我来帮你好不好？,Wǒ lái bāng nǐ hǎo bu hǎo?,Shall I come help you?,to help,question,我 来 帮 你 好 不 好,
+帮,bāng,HSK 2,5,谢谢你帮我学中文。,Xièxie nǐ bāng wǒ xué zhōngwén.,Thank you for helping me learn Chinese.,to help,statement,谢谢 你 帮 我 学 中文,
+帮,bāng,HSK 2,6,别忘了帮我买咖啡。,Bié wàng le bāng wǒ mǎi kāfēi.,Don't forget to help me buy coffee.,to help,suggestion,别 忘 了 帮 我 买 咖啡,
+帮,bāng,HSK 2,7,你可以帮我开门吗？,Nǐ kěyǐ bāng wǒ kāi mén ma?,Can you help me open the door?,to help,question,你 可以 帮 我 开 门 吗,
+帮,bāng,HSK 2,8,姐姐帮我穿新衣服。,Jiějie bāng wǒ chuān xīn yīfu.,Older sister helps me put on new clothes.,to help,statement,姐姐 帮 我 穿 新 衣服,
+帮,bāng,HSK 2,9,哥哥去超市帮大家买水果。,Gēge qù chāoshì bāng dàjiā mǎi shuǐguǒ.,Older brother went to the supermarket to buy fruit for everyone.,to help,statement,哥哥 去 超市 帮 大家 买 水果,
+帮,bāng,HSK 2,10,弟弟高兴地帮爸爸洗车。,Dìdi gāoxìng de bāng bàba xǐ chē.,Younger brother happily helped dad wash the car.,to help,statement,弟弟 高兴 地 帮 爸爸 洗 车,
+帮,bāng,HSK 2,11,请你帮我看一下书。,Qǐng nǐ bāng wǒ kàn yíxià shū.,Please help me look at the book for a moment.,to help,suggestion,请 你 帮 我 看 一下 书,
+帮,bāng,HSK 2,12,谁能帮我写这个字？,Shéi néng bāng wǒ xiě zhège zì?,Who can help me write this character?,to help,question,谁 能 帮 我 写 这个 字,
+帮,bāng,HSK 2,13,我来帮朋友买午饭。,Wǒ lái bāng péngyou mǎi wǔfàn.,I will come help my friend buy lunch.,to help,statement,我 来 帮 朋友 买 午饭,
+帮,bāng,HSK 2,14,老师常常帮我们学习。,Lǎoshī chángcháng bāng wǒmen xuéxí.,The teacher often helps us study.,to help,statement,老师 常常 帮 我们 学习,out-of-level tokens: 常常
+帮,bāng,HSK 2,15,请帮我看一下行李。,Qǐng bāng wǒ kàn yí xià xíngli.,Please help me watch my luggage.,to help,suggestion,请 帮 我 看 一下 行李,out-of-level tokens: 行李

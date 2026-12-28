@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+病,bìng,HSK 1,1,妈妈病了在家休息。,Mā ma bìng le zài jiā xiū xi.,Mom is ill and resting at home.,to be ill; to fall ill,statement,妈妈 病 了 在 家 休息,
+病,bìng,HSK 1,2,你哪里病了吗？,Nǐ nǎ lǐ bìng le ma?,Are you ill anywhere?,to be ill; to fall ill,question,你 哪里 病 了 吗,
+病,bìng,HSK 1,3,朋友病了，我去医院看他。,"Péng you bìng le, wǒ qù yī yuàn kàn tā.","My friend is ill, I am going to the hospital to see him.",to be ill; to fall ill,statement,朋友 病 了 我 去 医院 看 他,
+病,bìng,HSK 1,4,狗病了要去看医生。,Gǒu bìng le yào qù kàn yī shēng.,"When a dog is ill, it needs to see a doctor.",to be ill; to fall ill,statement,狗 病 了 要 去 看 医生,
+病,bìng,HSK 1,5,妹妹昨天病了，今天好多了。,"Mèi mei zuó tiān bìng le, jīn tiān hǎo duō le.","Younger sister was ill yesterday, much better today.",to be ill; to fall ill,statement,妹妹 昨天 病 了 今天 好 多 了,
+病,bìng,HSK 1,6,你今天怎么病了呢？,Nǐ jīntiān zěnme bìng le ne?,How come you fell ill today?,to be ill; to fall ill,question,你 今天 怎么 病 了 呢,
+病,bìng,HSK 1,7,她生病在家，不能去上班。,"Tā shēngbìng zài jiā, bù néng qù shàngbān.",She is ill at home and cannot go to work.,to be ill; to fall ill,statement,她 生病 在 家 不 能 去 上班,
+病,bìng,HSK 1,8,弟弟昨天生病了。,Dìdi zuótiān shēngbìng le.,Younger brother fell ill yesterday.,to be ill; to fall ill,statement,弟弟 昨天 生病 了,
+病,bìng,HSK 1,9,你今天哪里病了吗？,Nǐ jīntiān nǎlǐ bìng le ma?,Are you feeling ill anywhere today?,to be ill; to fall ill,question,你 今天 哪里 病 了 吗,
+病,bìng,HSK 1,10,猫病了要去看医生。,Māo bìng le yào qù kàn yīshēng.,The cat is ill and needs to see a doctor.,to be ill; to fall ill,statement,猫 病 了 要 去 看 医生,
+病,bìng,HSK 1,11,朋友病了不能来学校。,Péngyou bìng le bù néng lái xuéxiào.,The friend is ill and cannot come to school.,to be ill; to fall ill,statement,朋友 病 了 不 能 来 学校,
+病,bìng,HSK 1,12,她生病在家喝热水。,Tā shēngbìng zài jiā hē rè shuǐ.,She is ill at home drinking hot water.,to be ill; to fall ill,statement,她 生病 在 家 喝 热 水,
+病,bìng,HSK 1,13,他昨天生病没去上学。,Tā zuó tiān shēng bìng méi qù shàng xué.,He fell ill yesterday and didn't go to school.,to be ill; to fall ill,statement,他 昨天 生病 没 去 上学,
+病,bìng,HSK 1,14,小猫病了，不吃东西。,"Xiǎo māo bìng le, bù chī dōng xi.",The kitten is ill and won't eat anything.,to be ill; to fall ill,statement,小猫 病 了 不 吃 东西,out-of-level tokens: 小猫
+病,bìng,HSK 1,15,哥哥今天病了，不能去工作。,"Gē ge jīn tiān bìng le, bù néng qù gōng zuò.",Older brother is ill today and cannot go to work.,to be ill; to fall ill,statement,哥哥 今天 病 了 不能 去 工作,out-of-level tokens: 不能

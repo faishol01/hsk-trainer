@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+机票,jīpiào,HSK 2,1,请问在哪儿可以买去中国的机票？,Qǐngwèn zài nǎr kěyǐ mǎi qù Zhōngguó de jīpiào?,"Excuse me, where can I buy an airplane ticket to China?",airplane ticket,question,请问 在 哪儿 可以 买 去 中国 的 机票 ？,
+机票,jīpiào,HSK 2,2,明年的机票现在买会不会太贵？,Míngnián de jīpiào xiànzài mǎi huì bú huì tài guì?,Will buying airplane tickets for next year right now be too expensive?,airplane ticket,question,明年 的 机票 现在 买 会 不 会 太 贵 ？,
+机票,jīpiào,HSK 2,3,买机票的时候要写对名字。,Mǎi jīpiào de shíhou yào xiě duì míngzi.,"When buying airplane tickets, you must spell the name correctly.",airplane ticket,statement,买 机票 的 时候 要 写 对 名字 。,
+机票,jīpiào,HSK 2,4,这家公司的机票便宜两百块。,Zhè jiā gōngsī de jīpiào piányi liǎng bǎi kuài.,This company's airplane tickets are two hundred yuan cheaper.,airplane ticket,statement,这 家 公司 的 机票 便宜 两 百 块 。,
+机票,jīpiào,HSK 2,5,妈妈帮我买好了回国的机票。,Māmā bāng wǒ mǎi hǎo le huí guó de jīpiào.,Mom helped me buy the airplane ticket back to my home country.,airplane ticket,statement,妈妈 帮 我 买 好 了 回 国 的 机票 。,
+机票,jīpiào,HSK 2,6,明天的机票你买好了吗？,Míngtiān de jīpiào nǐ mǎi hǎo le ma?,Have you bought tomorrow's plane ticket yet?,airplane ticket,question,明天 的 机票 你 买 好 了 吗,
+机票,jīpiào,HSK 2,7,网上买机票便宜很多。,Wǎngshàng mǎi jīpiào piányi hěn duō.,Buying plane tickets online is much cheaper.,airplane ticket,statement,网上 买 机票 便宜 很 多,
+机票,jīpiào,HSK 2,8,你是什么时候买的机票？,Nǐ shì shénme shíhou mǎi de jīpiào?,When did you buy the plane ticket?,airplane ticket,question,你 是 什么 时候 买 的 机票,
+机票,jīpiào,HSK 2,9,网上买机票比在商店买便宜。,Wǎngshàng mǎi jīpiào bǐ zài shāngdiàn mǎi piányi.,Buying airplane tickets online is cheaper than buying them in stores.,airplane ticket,statement,网上 买 机票 比 在 商店 买 便宜,
+机票,jīpiào,HSK 2,10,明天的机票贵不贵？,Míngtiān de jīpiào guì bu guì?,Are tomorrow's airplane tickets expensive?,airplane ticket,question,明天 的 机票 贵 不 贵,
+机票,jīpiào,HSK 2,11,看机票的时候，要写对名字。,"Kàn jīpiào de shíhou, yào xiě duì míngzi.","When looking at airplane tickets, you must write the name correctly.",airplane ticket,statement,看 机票 的 时候 要 写 对 名字,
+机票,jīpiào,HSK 2,12,我已经买好了明天去北京的机票。,Wǒ yǐjīng mǎi hǎo le míngtiān qù Běijīng de jīpiào.,I have already bought tomorrow's airplane ticket to Beijing.,airplane ticket,statement,我 已经 买 好 了 明天 去 北京 的 机票 。,out-of-level tokens: 北京
+机票,jīpiào,HSK 2,13,他正在网上看去上海的机票。,Tā zhèngzài wǎngshàng kàn qù Shànghǎi de jīpiào.,He is currently looking at airplane tickets to Shanghai online.,airplane ticket,statement,他 正在 网上 看 去 上海 的 机票 。,out-of-level tokens: 上海
+机票,jīpiào,HSK 2,14,这张机票的钱是我爸爸付的。,Zhè zhāng jīpiào de qián shì wǒ bàba fù de.,The money for this airplane ticket was paid by my dad.,airplane ticket,statement,这 张 机票 的 钱 是 我 爸爸 付 的 。,"out-of-level tokens: 张, 付"
+机票,jīpiào,HSK 2,15,去机场以前，别忘了拿机票。,"Qù jīchǎng yǐqián, bié wàng le ná jīpiào.","Before going to the airport, don't forget to take your airplane ticket.",airplane ticket,suggestion,去 机场 以前 ， 别 忘 了 拿 机票 。,out-of-level tokens: 以前

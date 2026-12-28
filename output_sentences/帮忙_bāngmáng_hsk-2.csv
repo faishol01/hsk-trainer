@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+帮忙,bāngmáng,HSK 2,1,请问你可以帮个忙吗？,Qǐngwèn nǐ kěyǐ bāng gè máng ma?,"Excuse me, can you help out?",to help,question,请问 你 可以 帮 个 忙 吗,
+帮忙,bāngmáng,HSK 2,2,谢谢你来给我帮忙。,Xièxie nǐ lái gěi wǒ bāngmáng.,Thank you for coming to help me.,to help,statement,谢谢 你 来 给 我 帮忙,
+帮忙,bāngmáng,HSK 2,3,太谢谢你的帮忙了。,Tài xièxie nǐ de bāngmáng le.,Thank you so much for your help.,to help,statement,太 谢谢 你 的 帮忙 了,
+帮忙,bāngmáng,HSK 2,4,大家都来帮忙做饭。,Dàjiā dōu lái bāngmáng zuòfàn.,Everyone came to help cook.,to help,statement,大家 都 来 帮忙 做饭,
+帮忙,bāngmáng,HSK 2,5,你能来帮忙真是太好了。,Nǐ néng lái bāngmáng zhēn shì tài hǎo le.,It's so great that you can come help.,to help,statement,你 能 来 帮忙 真 是 太 好 了,
+帮忙,bāngmáng,HSK 2,6,老师经常给学生帮忙。,Lǎoshī jīngcháng gěi xuésheng bāngmáng.,The teacher often helps students.,to help,statement,老师 经常 给 学生 帮忙,
+帮忙,bāngmáng,HSK 2,7,请问谁能帮个忙？,Qǐngwèn shéi néng bāng gè máng?,"Excuse me, who can help out?",to help,question,请问 谁 能 帮 个 忙,
+帮忙,bāngmáng,HSK 2,8,明天我去找你帮忙。,Míngtiān wǒ qǔ zhǎo nǐ bāngmáng.,Tomorrow I will come find you for help.,to help,statement,明天 我 去 找 你 帮忙,
+帮忙,bāngmáng,HSK 2,9,妈妈做菜时我来帮忙。,Māma zuò cài shí wǒ lái bāngmáng.,"When mom cooks dishes, I come to help.",to help,statement,妈妈 做 菜 时 我 来 帮忙,
+帮忙,bāngmáng,HSK 2,10,请你来给我帮忙。,Qǐng nǐ lái gěi wǒ bāngmáng.,Please come and give me a hand.,to help,suggestion,请 你 来 给 我 帮忙,
+帮忙,bāngmáng,HSK 2,11,大家都去帮忙做菜。,Djiā dōu qù bāngmáng zuò cài.,Everyone goes to help cook dishes.,to help,statement,大家 都 去 帮忙 做 菜,
+帮忙,bāngmáng,HSK 2,12,谢谢你今天来帮忙。,Xièxie nǐ jīntiān lái bāngmáng.,Thank you for coming to help today.,to help,statement,谢谢 你 今天 来 帮忙,
+帮忙,bāngmáng,HSK 2,13,我有事请你帮忙。,Wǒ yǒu shì qǐng nǐ bāngmáng.,I have something I'd like to ask your help with.,to help,statement,我 有 事 请 你 帮忙,
+帮忙,bāngmáng,HSK 2,14,我需要你帮个忙。,Wǒ xūyào nǐ bāng gè máng.,I need you to do me a favor.,to help,statement,我 需要 你 帮 个 忙,out-of-level tokens: 需要
+帮忙,bāngmáng,HSK 2,15,朋友搬家我去帮忙了。,Péngyou bānjiā wǒ qù bāngmáng le.,A friend moved house and I went to help.,to help,statement,朋友 搬家 我 去 帮忙 了,out-of-level tokens: 搬家

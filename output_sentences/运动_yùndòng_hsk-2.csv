@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+运动,yùndòng,HSK 2,1,你喜欢运动吗？,Nǐ xǐhuan yùndòng ma?,Do you like to exercise?,to exercise; to do physical activity,question,你 喜欢 运动 吗,
+运动,yùndòng,HSK 2,2,爸爸下午去外面运动了。,Bàba xiàwǔ qù wàimiàn yùndòng le.,Dad went outside to exercise in the afternoon.,to exercise; to do physical activity,statement,爸爸 下午 去 外面 运动 了,
+运动,yùndòng,HSK 2,3,多运动对身体很好。,Duō yùndòng duì shēntǐ hěn hǎo.,Exercising more is very good for your health.,to exercise; to do physical activity,statement,多 运动 对 身体 很 好,
+运动,yùndòng,HSK 2,4,哥哥吃完饭就去运动了。,Gēge chī wán fàn jiù qù yùndòng le.,Older brother went to exercise right after eating.,to exercise; to do physical activity,statement,哥哥 吃 完 饭 就 去 运动 了,
+运动,yùndòng,HSK 2,5,下雨了，今天不能在外面运动。,"Xià yǔ le, jīntiān bù néng zài wàimiàn yùndòng.",It's raining; we can't exercise outside today.,to exercise; to do physical activity,complex,下雨 了 今天 不 能 在 外面 运动,
+运动,yùndòng,HSK 2,6,学习累了就起来运动一下。,Xuéxí lèi le jiù qǐlái yùndòng yíxià.,"When you are tired from studying, get up and exercise a bit.",to exercise; to do physical activity,suggestion,学习 累 了 就 起来 运动 一下,
+运动,yùndòng,HSK 2,7,你在家怎么运动呢？,Nǐ zài jiā zěnme yùndòng ne?,How do you exercise at home?,to exercise; to do physical activity,question,你 在 家 怎么 运动 呢,
+运动,yùndòng,HSK 2,8,他生病了，所以不能运动。,"Tā shēngbìng le, suǒyǐ bù néng yùndòng.","He is sick, so he cannot exercise.",to exercise; to do physical activity,complex,他 生病 了 所以 不 能 运动,
+运动,yùndòng,HSK 2,9,小王喜欢在下午运动。,Xiǎo Wáng xǐhuan zài xiàwǔ yùndòng.,Little Wang likes to exercise in the afternoon.,to exercise; to do physical activity,statement,小王 喜欢 在 下午 运动,
+运动,yùndòng,HSK 2,10,多运动对身体真的很好。,Duō yùndòng duì shēntǐ zhēn de hěn hǎo.,Doing more exercise is really good for the body.,to exercise; to do physical activity,statement,多 运动 对 身体 真 的 很 好,
+运动,yùndòng,HSK 2,11,哥哥吃完晚饭就去运动。,Gēge chī wán wǎnfàn jiù qù yùndòng.,Older brother goes to exercise right after finishing dinner.,to exercise; to do physical activity,statement,哥哥 吃 完 晚饭 就 去 运动,
+运动,yùndòng,HSK 2,12,你明天想去外面运动吗？,Nǐ míngtiān xiǎng qù wàimiàn yùndòng ma?,Do you want to go outside to exercise tomorrow?,to exercise; to do physical activity,question,你 明天 想 去 外面 运动 吗,
+运动,yùndòng,HSK 2,13,弟弟喜欢跟朋友一起运动。,Dìdi xǐhuān gēn péngyou yìqǐ yùndòng.,Younger brother likes to exercise together with friends.,to exercise; to do physical activity,statement,弟弟 喜欢 跟 朋友 一起 运动,
+运动,yùndòng,HSK 2,14,我每天早上都运动。,Wǒ měitiān zǎoshang dōu yùndòng.,I exercise every morning.,to exercise; to do physical activity,statement,我 每天 早上 都 运动,out-of-level tokens: 每天
+运动,yùndòng,HSK 2,15,周末你想跟我们一起运动吗？,Zhōumò nǐ xiǎng gēn wǒmen yìqǐ yùndòng ma?,Would you like to exercise with us on the weekend?,to exercise; to do physical activity,question,周末 你 想 跟 我们 一起 运动 吗,out-of-level tokens: 周末

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+家,jiā,HSK 1,1,我爱我的家。,Wǒ ài wǒ de jiā.,I love my family.,family,statement,我 爱 我 的 家 。,
+家,jiā,HSK 1,2,爸爸现在不在家。,Bàba xiànzài bú zài jiā.,Dad is not at home now.,home,negation,爸爸 现在 不 在 家 。,
+家,jiā,HSK 1,3,你家在哪里？,Nǐ jiā zài nǎlǐ?,Where is your home?,home,question,你 家 在 哪里 ？,
+家,jiā,HSK 1,4,我下午五点回家。,Wǒ xiàwǔ wǔ diǎn huí jiā.,I go home at five in the afternoon.,home,statement,我 下午 五 点 回 家 。,
+家,jiā,HSK 1,5,这家商店很便宜。,Zhè jiā shāngdiàn hěn piányi.,This shop is very cheap.,house/measure word,statement,这 家 商店 很 便宜 。,
+家,jiā,HSK 1,6,我的家很大也很漂亮。,Wǒ de jiā hěn dà yě hěn piàoliang.,My home is very big and also very beautiful.,home,statement,我 的 家 很 大 也 很 漂亮 。,
+家,jiā,HSK 1,7,那家饭店的菜很好吃。,Nà jiā fàndiàn de cài hěn hǎochī.,The dishes at that restaurant are delicious.,house/measure word,statement,那 家 饭店 的 菜 很 好吃 。,
+家,jiā,HSK 1,8,哥哥去那家医院看病。,Gēge qù nà jiā yīyuàn kànbìng.,Older brother goes to that hospital to see a doctor.,house/measure word,statement,哥哥 去 那 家 医院 看病 。,
+家,jiā,HSK 1,9,这是我的一家人。,Zhè shì wǒ de yì jiārén.,This is my whole family.,family,statement,这 是 我 的 一 家人 。,
+家,jiā,HSK 1,10,那家公司非常大。,Nà jiā gōngsī fēicháng dà.,That company is very big.,house/measure word,statement,那 家 公司 非常 大 。,
+家,jiā,HSK 1,11,那家小饭店的菜很好吃。,Nà jiā xiǎo fàndiàn de cài hěn hǎochī.,The dishes at that small restaurant are delicious.,house/measure word,statement,那 家 小 饭店 的 菜 很 好吃,
+家,jiā,HSK 1,12,那家医院非常大。,Nà jiā yīyuàn fēicháng dà.,That hospital is very big.,house/measure word,statement,那 家 医院 非常 大,
+家,jiā,HSK 1,13,我家里有四口人。,Wǒ jiālǐ yǒu sì kǒu rén.,There are four people in my family.,home,statement,我 家里 有 四 口 人 。,out-of-level tokens: 家里
+家,jiā,HSK 1,14,妈妈在家里做饭。,Māma zài jiālǐ zuò fàn.,Mom is cooking at home.,home,statement,妈妈 在 家里 做 饭 。,out-of-level tokens: 家里
+家,jiā,HSK 1,15,弟弟今天不愿去学校，想在家。,"Dìdi jīntiān bú yuàn qù xuéxiào, xiǎng zài jiā.","Younger brother doesn't want to go to school today, he wants to stay at home.",home,statement,弟弟 今天 不 愿 去 学校 ， 想 在 家 。,out-of-level tokens: 愿

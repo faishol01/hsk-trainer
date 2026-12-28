@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+下,xià,HSK 1,1,妈妈去商店买东西下了。,Māma qù shāngdiàn mǎi dōngxi xià le.,Mom has gone down to the shop to buy things.,to go down,statement,妈妈 去 商店 买 东西 下 了,
+下,xià,HSK 1,2,他在学校下车了。,Tā zài xuéxiào xià chē le.,He got off the car at the school.,to get off,statement,他 在 学校 下 车 了,
+下,xià,HSK 1,3,老师现在下车吗？,Lǎoshī xiànzài xià chē ma?,Is the teacher getting off now?,to get off,question,老师 现在 下 车 吗,
+下,xià,HSK 1,4,爸爸不在出租车下。,Bàba bú zài chūzūchē xià.,Dad is not getting off the taxi.,to get off,negation,爸爸 不 在 出租车 下,
+下,xià,HSK 1,5,他在火车上下吗？,Tā zài huǒchē shàng xià ma?,Is he getting off the train?,to get off,question,他 在 火车 上 下 吗,
+下,xià,HSK 1,6,哥哥不在飞机下。,Gēge bú zài fēijī xià.,Older brother is not getting off the plane.,to get off,negation,哥哥 不 在 飞机 下,
+下,xià,HSK 1,7,弟弟坐车下课了。,Dìdi zuò chē xiàkè le.,Younger brother took a vehicle after class.,to go down,statement,弟弟 坐 车 下课 了,
+下,xià,HSK 1,8,朋友们下车吧。,Péngyoumen xià chē ba.,"Friends, let's get off the vehicle.",to get off,suggestion,朋友 们 下 车 吧,
+下,xià,HSK 1,9,你在哪儿下车？,Nǐ zài nǎr xià chē?,Where are you getting off?,to get off,question,你 在 哪儿 下 车,
+下,xià,HSK 1,10,大家现在下车。,Dàjiā xiànzài xià chē.,Everyone gets off now.,to get off,statement,大家 现在 下 车,
+下,xià,HSK 1,11,他不在那儿下车。,Tā bú zài nàr xià chē.,He is not getting off there.,to get off,negation,他 不 在 那儿 下 车,
+下,xià,HSK 1,12,老师在学校下车。,Lǎoshī zài xuéxiào xià chē.,The teacher gets off at the school.,to get off,statement,老师 在 学校 下 车,
+下,xià,HSK 1,13,我们去超市下车。,Wǒmen qù chāoshì xià chē.,We go to the supermarket and get off.,to get off,statement,我们 去 超市 下 车,
+下,xià,HSK 1,14,我们坐飞机下雨天去。,Wǒmen zuò fēijī xiàyǔtiān qù.,We go by plane on rainy days.,to go down,statement,我们 坐 飞机 下 雨天 去,out-of-level tokens: 雨天
+下,xià,HSK 1,15,同学下车了没有？,Tóngxué xià chē le méiyǒu?,Did the classmate get off or not?,to get off,question,同学 下 车 了 没有,

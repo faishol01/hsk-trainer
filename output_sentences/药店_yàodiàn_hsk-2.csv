@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+药店,yàodiàn,HSK 2,1,这家药店离我家很近。,Zhè jiā yàodiàn lí wǒ jiā hěn jìn.,This pharmacy is very close to my home.,pharmacy; drugstore,statement,这 家 药店 离 我 家 很 近,
+药店,yàodiàn,HSK 2,2,医院旁边有一家大药店。,Yīyuàn pángbiān yǒu yì jiā dà yàodiàn.,There is a large pharmacy next to the hospital.,pharmacy; drugstore,statement,医院 旁边 有 一 家 大 药店,
+药店,yàodiàn,HSK 2,3,我和朋友一起去药店。,Wǒ hé péngyou yìqǐ qù yàodiàn.,My friend and I go to the pharmacy together.,pharmacy; drugstore,statement,我 和 朋友 一起 去 药店,
+药店,yàodiàn,HSK 2,4,这家药店的药很便宜。,Zhè jiā yàodiàn de yào hěn piányi.,The medicine in this pharmacy is very cheap.,pharmacy; drugstore,statement,这 家 药店 的 药 很 便宜,
+药店,yàodiàn,HSK 2,5,学校后面有一家新药店。,Xuéxiào hòumiàn yǒu yì jiā xīn yàodiàn.,There is a new pharmacy behind the school.,pharmacy; drugstore,statement,学校 后面 有 一 家 新 药店,
+药店,yàodiàn,HSK 2,6,超市旁边就有一家药店。,Chāoshì pángbiān jiù yǒu yì jiā yàodiàn.,There is a pharmacy right next to the supermarket.,pharmacy; drugstore,statement,超市 旁边 就 有 一 家 药店,
+药店,yàodiàn,HSK 2,7,请问离这最近的药店在哪里？,Qǐngwèn lí zhè zuì jìn de yàodiàn zài nǎlǐ?,May I ask where the closest pharmacy to here is?,pharmacy; drugstore,question,请问 离 这 最 近 的 药店 在 哪里,
+药店,yàodiàn,HSK 2,8,爸爸去药店买了一些水果茶吗？,Bàba qù yàodiàn mǎi le yìxiē shuǐguǒ chá ma?,"Did Dad go to the pharmacy to buy some fruit tea? (Odd context, let's fix)",pharmacy; drugstore,question,爸爸 去 药店 买 了 一些 药,
+药店,yàodiàn,HSK 2,9,爸爸去药店买了一些药。,Bàba qù yàodiàn mǎi le yìxiē yào.,Dad went to the pharmacy and bought some medicine.,pharmacy; drugstore,statement,爸爸 去 药店 买 了 一些 药,
+药店,yàodiàn,HSK 2,10,我和妈妈一起走进药店。,Wǒ hé māma yìqǐ zǒu jìn yàodiàn.,Mom and I walked into the pharmacy together.,pharmacy; drugstore,statement,我 和 妈妈 一起 走 进 药店,
+药店,yàodiàn,HSK 2,11,那家新开的药店很大。,Nà jiā xīn kāi de yàodiàn hěn dà.,That newly opened pharmacy is very big.,pharmacy; drugstore,statement,那 家 新 开 的 药店 很 大,
+药店,yàodiàn,HSK 2,12,前面有一家二十四小时药店。,Qiánmiàn yǒu yì jiā èrshísì xiǎoshí yàodiàn.,There is a twenty-four-hour pharmacy ahead.,pharmacy; drugstore,statement,前面 有 一 家 二十四 小时 药店,
+药店,yàodiàn,HSK 2,13,妈妈去药店买了一点儿东西。,Māma qù yàodiàn mǎi le yìdiǎnr dōngxi.,Mom went to the pharmacy to buy a few things.,pharmacy; drugstore,statement,妈妈 去 药店 买 了 一点儿 东西,
+药店,yàodiàn,HSK 2,14,这家药店里的人非常多。,Zhè jiā yàodiàn lǐ de rén fēicháng duō.,There are a lot of people inside this pharmacy.,pharmacy; drugstore,statement,这 家 药店 里 的 人 非常 多,
+药店,yàodiàn,HSK 2,15,前面的路口有一家药店。,Qiánmiàn de lùkǒu yǒu yì jiā yàodiàn.,There is a pharmacy at the intersection ahead.,pharmacy; drugstore,statement,前面 的 路口 有 一 家 药店,out-of-level tokens: 路口

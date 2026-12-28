@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+日,rì,HSK 1,1,今天是十月一日。,Jīntiān shì shí yuè yí rì.,Today is October 1st.,date,statement,今天 是 十 月 一 日,
+日,rì,HSK 1,2,明天是几月几日？,Míngtiān shì jǐ yuè jǐ rì?,What is the date tomorrow?,date,question,明天 是 几 月 几 日,
+日,rì,HSK 1,3,这几日天气很冷。,Zhè jǐ rì tiānqì hěn lěng.,The weather has been very cold these few days.,day,statement,这 几 日 天气 很 冷,
+日,rì,HSK 1,4,星期日我去学校看书。,Xīngqīrì wǒ qù xuéxiào kàn shū.,I am going to school to read books on Sunday.,day,statement,星期日 我 去 学校 看 书,
+日,rì,HSK 1,5,今天是一月一日。,Jīntiān shì yī yuè yí rì.,Today is January 1st.,date,statement,今天 是 一 月 一 日,
+日,rì,HSK 1,6,那一日天气非常好。,Nà yí rì tiānqì fēicháng hǎo.,The weather was extremely good that day.,day,statement,那 一 日 天气 非常 好,
+日,rì,HSK 1,7,星期日你做什么？,Xīngqīrì nǐ zuò shénme?,What are you doing on Sunday?,day,question,星期日 你 做 什么,
+日,rì,HSK 1,8,前几日天气非常冷。,Qián jǐ rì tiānqì fēicháng lěng.,The weather was extremely cold the past few days.,day,statement,前 几 日 天气 非常 冷,
+日,rì,HSK 1,9,这一日大家都很高兴。,Zhè yī rì dàjiā dōu hěn gāoxìng.,"On this day, everyone is very happy.",day,statement,这 一 日 大家 都 很 高兴,
+日,rì,HSK 1,10,今天是五月一日。,Jīntiān shì wǔ yuè yí rì.,Today is May 1st.,date,statement,今天 是 五 月 一 日,
+日,rì,HSK 1,11,星期日我不去上班。,Xīngqīrì wǒ bú qù shàngbān.,I do not go to work on Sunday.,day,statement,星期日 我 不 去 上班,
+日,rì,HSK 1,12,这几日他在学习汉语。,Zhè jǐ rì tā zài xuéxí hànyǔ.,He has been studying Chinese these few days.,day,statement,这 几 日 他 正在 学习 汉语,
+日,rì,HSK 1,13,那一日天气很好。,Nà yí rì tiānqì hěn hǎo.,The weather was very good that day.,day,statement,那 一 日 天气 很 好,
+日,rì,HSK 1,14,你的生日是几月几日？,Nǐ de shēngrì shì jǐ yuè jǐ rì?,What is the date of your birthday?,date,question,你 的 生日 是 几 月 几 日,out-of-level tokens: 生日
+日,rì,HSK 1,15,中国的中秋节是八月十五日。,Zhōngguó de Zhōngqiūjié shì bā yuè shíwǔ rì.,The Chinese Mid-Autumn Festival is August 15th.,date,statement,中国 的 中秋节 是 八 月 十五 日,out-of-level tokens: 中秋节

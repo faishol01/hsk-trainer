@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+新,xīn,HSK 1,1,这是我买的新手机。,Zhè shì wǒ mǎi de xīn shǒujī.,This is the new cell phone I bought.,new,statement,这 是 我 买 的 新 手机,
+新,xīn,HSK 1,2,老师穿了一件新衣服。,Lǎoshī chuān le yí jiàn xīn yīfu.,The teacher is wearing a new piece of clothing.,new,statement,老师 穿 了 一 件 新 衣服,
+新,xīn,HSK 1,3,那个公司的电脑很新。,Nàge gōngsī de diànnǎo hěn xīn.,That company's computers are very new.,new,statement,那个 公司 的 电脑 很 新,
+新,xīn,HSK 1,4,我们学校有一个新老师。,Wǒmen xuéxiào yǒu yí gè xīn lǎoshī.,Our school has a new teacher.,new,statement,我们 学校 有 一 个 新 老师,
+新,xīn,HSK 1,5,你的杯子是新的吗？,Nǐ de bēizi shì xīn de ma?,Is your cup new?,new,question,你 的 杯子 是 新 的 吗,
+新,xīn,HSK 1,6,妈妈在商店买新桌子。,Māma zài shāngdiàn mǎi xīn zhuōzi.,Mom is buying a new desk at the store.,new,statement,妈妈 在 商店 买 新 桌子,
+新,xīn,HSK 1,7,哥哥的新书很好看。,Gēge de xīn shū hěn hǎokàn.,Older brother's new book is very interesting.,new,statement,哥哥 的 新 书 很 好看,
+新,xīn,HSK 1,8,那家饭店是新开的。,Nà jiā fàndiàn shì xīn kāi de.,That restaurant is newly opened.,new,statement,那 家 饭店 是 新 开 的,
+新,xīn,HSK 1,9,这是我的新家。,Zhè shì wǒ de xīn jiā.,This is my new home.,new,statement,这 是 我 的 新 家,
+新,xīn,HSK 1,10,你在哪个新超市买东西？,Nǐ zài nǎge xīn chāoshì mǎi dōngxi?,Which new supermarket are you shopping at?,new,question,你 在 哪个 新 超市 买 东西,
+新,xīn,HSK 1,11,那是医生买的新电脑。,Nà shì yīshēng mǎi de xīn diànnǎo.,That is the new computer the doctor bought.,new,statement,那 是 医生 买 的 新 电脑,
+新,xīn,HSK 1,12,这本汉语书是新的吗？,Zhè běn Hànyǔ shū shì xīn de ma?,Is this Chinese book a new one?,new,question,这 本 汉语 书 是 新 的 吗,
+新,xīn,HSK 1,13,那家大商店卖新椅子。,Nà jiā dà shāngdiàn mài xīn yǐzi.,That big store sells new chairs.,new,statement,那 家 大 商店 卖 新 椅子,
+新,xīn,HSK 1,14,妹妹有一辆新车。,Mèimei yǒu yí liàng xīn chē.,Younger sister has a new car.,new,statement,妹妹 有 一 辆 新 车,out-of-level tokens: 辆
+新,xīn,HSK 1,15,这把椅子不是新的。,Zhè bǎ yǐzi bú shì xīn de.,This chair is not new.,new,negation,这 把 椅子 不 是 新 的,out-of-level tokens: 把

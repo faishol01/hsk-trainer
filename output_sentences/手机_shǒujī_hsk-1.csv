@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+手机,shǒujī,HSK 1,1,我的手机在桌子上。,Wǒ de shǒujī zài zhuōzi shàng.,My mobile phone is on the table.,mobile phone,statement,我 的 手机 在 桌子 上,
+手机,shǒujī,HSK 1,2,请给我看一下手机。,Qǐng gěi wǒ kàn yí xià shǒujī.,Please show me the mobile phone.,mobile phone,suggestion,请 给 我 看 一下 手机,
+手机,shǒujī,HSK 1,3,爸爸的手机很贵。,Bàba de shǒujī hěn guì.,Dad's cell phone is very expensive.,cell phone,statement,爸爸 的 手机 很 贵,
+手机,shǒujī,HSK 1,4,你在找什么手机？,Nǐ zài zhǎo shénme shǒujī?,What cell phone are you looking for?,cell phone,question,你 在 找 什么 手机,
+手机,shǒujī,HSK 1,5,那个手机太贵了。,Nà gè shǒujī tài guì le.,That mobile phone is too expensive.,mobile phone,statement,那 个 手机 太 贵 了,
+手机,shǒujī,HSK 1,6,妈妈的手机在哪儿？,Māma de shǒujī zài nǎr?,Where is Mom's mobile phone?,mobile phone,question,妈妈 的 手机 在 哪儿,
+手机,shǒujī,HSK 1,7,我喜欢这个手机。,Wǒ xǐhuan zhè gè shǒujī.,I like this mobile phone.,mobile phone,statement,我 喜欢 这 个 手机,
+手机,shǒujī,HSK 1,8,你的手机多少钱？,Nǐ de shǒujī duōshǎo qián?,How much is your cell phone?,cell phone,question,你 的 手机 多少 钱,
+手机,shǒujī,HSK 1,9,我不看手机。,Wǒ bú kàn shǒujī.,I am not looking at my cell phone.,cell phone,negation,我 不 看 手机,
+手机,shǒujī,HSK 1,10,哥哥的手机很漂亮。,Gēge de shǒujī hěn piàoliang.,Older brother's mobile phone is very pretty.,mobile phone,statement,哥哥 的 手机 很 漂亮,
+手机,shǒujī,HSK 1,11,弟弟正在看手机吗？,Dìdi zhèngzài kàn shǒujī ma?,Is younger brother looking at his mobile phone right now?,mobile phone,question,弟弟 正在 看 手机 吗,
+手机,shǒujī,HSK 1,12,老师的手机很新。,Lǎoshī de shǒujī hěn xīn.,The teacher's cell phone is very new.,cell phone,statement,老师 的 手机 很 新,
+手机,shǒujī,HSK 1,13,你什么时候买手机？,Nǐ shénme shíhou mǎi shǒujī?,When are you going to buy a mobile phone?,mobile phone,question,你 什么 时候 买 手机,
+手机,shǒujī,HSK 1,14,这是一个新手机。,Zhè shì yí gè xīn shǒujī.,This is a new cell phone.,cell phone,statement,这 是 一个 新 手机,out-of-level tokens: 一个
+手机,shǒujī,HSK 1,15,弟弟没有手机。,Dìdi méiyǒu shǒujī.,Younger brother does not have a cell phone.,cell phone,negation,弟弟 没有 手机,

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+爸爸,bàba,HSK 1,1,我爸爸是医生。,Wǒ bàba shì yīshēng.,My dad is a doctor.,dad,statement,我 爸爸 是 医生,
+爸爸,bàba,HSK 1,2,爸爸在上班。,Bàba zài shàngbān.,Dad is at work.,dad,statement,爸爸 在 上班,
+爸爸,bàba,HSK 1,3,爸爸买了很多菜。,Bàba mǎi le hěn duō cài.,Dad bought a lot of groceries.,dad,statement,爸爸 买 了 很 多 菜,
+爸爸,bàba,HSK 1,4,这是我爸爸的名字。,Zhè shì wǒ bàba de míngzi.,This is my dad's name.,dad,statement,这 是 我 爸爸 的 名字,
+爸爸,bàba,HSK 1,5,爸爸不在家。,Bàba bú zài jiā.,Dad is not at home.,dad,negation,爸爸 不 在 家,
+爸爸,bàba,HSK 1,6,爸爸喜欢喝茶。,Bàba xǐhuan hē chá.,Dad likes to drink tea.,dad,statement,爸爸 喜欢 喝 茶,
+爸爸,bàba,HSK 1,7,爸爸在开车。,Bàba zài kāichē.,Dad is driving.,dad,statement,爸爸 在 开车,
+爸爸,bàba,HSK 1,8,爸爸今天很高兴。,Bàba jīntiān hěn gāoxìng.,Dad is very happy today.,dad,statement,爸爸 今天 很 高兴,
+爸爸,bàba,HSK 1,9,爸爸去看电影了。,Bàba qù kàn diànyǐng le.,Dad went to see a movie.,dad,statement,爸爸 去 看 电影 了,
+爸爸,bàba,HSK 1,10,那是爸爸的手机。,Nà shì bàba de shǒujī.,That is dad's cell phone.,dad,statement,那 是 爸爸 的 手机,
+爸爸,bàba,HSK 1,11,爸爸在做饭。,Bàba zài zuòfàn.,Dad is cooking.,dad,statement,爸爸 在 做饭,
+爸爸,bàba,HSK 1,12,爸爸在哪儿工作？,Bàba zài nǎr gōngzuò?,Where does dad work?,dad,question,爸爸 在 哪儿 工作,
+爸爸,bàba,HSK 1,13,爸爸很爱我。,Bàba hěn ài wǒ.,Dad loves me very much.,dad,statement,爸爸 很 爱 我,
+爸爸,bàba,HSK 1,14,那个喝茶的人是我爸爸。,Nà gè hē chá de rén shì wǒ bàba.,That person drinking tea is my dad.,dad,statement,那 个 喝 茶 的 人 是 我 爸爸,
+爸爸,bàba,HSK 1,15,爸爸买了一台电脑。,Bàba mǎi le yì tái diànnǎo.,Dad bought a computer.,dad,statement,爸爸 买 了 一 台 电脑,out-of-level tokens: 台

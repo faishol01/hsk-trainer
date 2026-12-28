@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+查,chá,HSK 3,1,我用电脑查一下地图。,Wǒ yòng diànnǎo chá yíxià dìtú.,I will use the computer to check the map.,to check,statement,我 用 电脑 查 一下 地图,
+查,chá,HSK 3,2,请帮我查一下火车票。,Qǐng bāng wǒ chá yíxià huǒchē piào.,Please help me check the train tickets.,to check,suggestion,请 帮 我 查 一下 火车 票,
+查,chá,HSK 3,3,老师在办公室查作业。,Lǎoshī zài bàngōngshì chá zuòyè.,The teacher is checking homework in the office.,to check,statement,老师 在 办公室 查 作业,
+查,chá,HSK 3,4,医生帮他查了身体。,Yīshēng bāng tā chá le shēntǐ.,The doctor gave him a physical checkup.,to examine,statement,医生 帮 他 查 了 身体,
+查,chá,HSK 3,5,你查过明天的天气了吗？,Nǐ chá guò míngtiān de tiānqì le ma?,Have you checked tomorrow's weather?,to check,question,你 查 过 明天 的 天气 了 吗,
+查,chá,HSK 3,6,这个字我不认识，查一下吧。,"Zhè ge zì wǒ bú rènshi, chá yíxià ba.","I don't know this character, let's look it up.",to look up,suggestion,这 个 字 我 不 认识 查 一下 吧,
+查,chá,HSK 3,7,你为什么要查我的手机？,Nǐ wèishénme yào chá wǒ de shǒujī?,Why do you want to check my phone?,to check,question,你 为什么 要 查 我 的 手机,
+查,chá,HSK 3,8,老师要帮我们查汉语作业。,Lǎoshī yào bāng wǒmen chá hànyǔ zuòyè.,The teacher is going to help us check the Chinese homework.,to check,statement,老师 要 帮 我们 查 汉语 作业,
+查,chá,HSK 3,9,你出门前查过天气了吗？,Nǐ chūmén qián chá guò tiānqì le ma?,Did you check the weather before going out?,to check,question,你 出门 前 查 过 天气 了 吗,
+查,chá,HSK 3,10,我们要去银行查一下卡里的钱。,Wǒmen yào qù yínháng chá yíxià kǎ lǐ de qián.,We need to go to the bank to check the money in the card.,to check,statement,我们 要 去 银行 查 一下 卡 里 的 钱,
+查,chá,HSK 3,11,我不懂这个词，去查字典。,"Wǒ bù dǒng zhège cí, qù chá zìdiǎn.","I don't understand this word, go look it up in the dictionary.",to look up,statement,我 不 懂 这个 词 去 查 字典,
+查,chá,HSK 3,12,生词要在字典里查。,Shēngcí yào zài zìdiǎn lǐ chá.,New words need to be looked up in the dictionary.,to check (look up),statement,生词 要 在 字典 里 查,out-of-level tokens: 生词
+查,chá,HSK 3,13,警察在路上查车。,Jǐngchá zài lùshang chá chē.,The police are checking cars on the road.,to inspect,statement,警察 在 路上 查 车,out-of-level tokens: 警察
+查,chá,HSK 3,14,他在手机上查航班信息。,Tā zài shǒujī shàng chá hángbān xìnxī.,He is checking flight information on his mobile phone.,to check,statement,他 在 手机 上 查 航班 信息,"out-of-level tokens: 航班, 信息"
+查,chá,HSK 3,15,爸爸在网上查银行卡余额。,Bàba zài wǎng shàng chá yínháng kǎ yú'é.,Dad is checking his bank card balance online.,to check,statement,爸爸 在 网 上 查 银行 卡 余额,"out-of-level tokens: 网, 余额"

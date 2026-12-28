@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+沙发,shāfā,HSK 3,1,他累了，坐在沙发上休息。,"Tā lèi le, zuò zài shāfā shàng xiūxí.",He was tired and sat on the sofa to rest.,sofa,statement,他 累 了 坐 在 沙发 上 休息,
+沙发,shāfā,HSK 3,2,小猫正在沙发上睡觉呢。,Xiǎo māo zhèngzài shāfā shàng shuìjiào ne.,The kitten is sleeping on the sofa.,sofa,statement,小 猫 正在 沙发 上 睡觉 呢,
+沙发,shāfā,HSK 3,3,妈妈把衣服放在沙发上了。,Māma bǎ yīfu fàng zài shāfā shàng le.,Mom put the clothes on the sofa.,sofa,statement,妈妈 把 衣服 放 在 沙发 上 了,
+沙发,shāfā,HSK 3,4,新买的沙发颜色非常漂亮。,Xīn mǎi de shāfā yánsè fēicháng piàoliang.,The color of the newly bought sofa is very pretty.,sofa,statement,新 买 的 沙发 颜色 非常 漂亮,
+沙发,shāfā,HSK 3,5,家里来了客人，快坐沙发。,"Jiāli lái le kèrén, kuài zuò shāfā.","Guests have come to the house, quickly sit on the sofa.",sofa,suggestion,家 里 来 了 客人 快 坐 沙发,
+沙发,shāfā,HSK 3,6,这张沙发前面有一张小桌子。,Zhè zhāng shāfā qiánmian yǒu yì zhāng xiǎo zhuōzi.,There is a small table in front of this sofa.,sofa,statement,这 张 沙发 前面 有 一 张 小 桌子,
+沙发,shāfā,HSK 3,7,爸爸下班后喜欢在沙发上看报纸。,Bàba xiàbān hòu xǐhuan zài shāfā shàng kàn bàozhǐ.,"After getting off work, dad likes to read the newspaper on the sofa.",sofa,statement,爸爸 下班 后 喜欢 在 沙发 上 看 报纸,
+沙发,shāfā,HSK 3,8,妈妈把洗干净的衣服放在沙发上。,Māma bǎ xǐ gānjìng de yīfu fàng zài shāfā shàng.,Mom put the washed and clean clothes on the sofa.,sofa,statement,妈妈 把 洗 干净 的 衣服 放 在 沙发 上,
+沙发,shāfā,HSK 3,9,请把那件衣服从沙发上拿走。,Qǐng bǎ nà jiàn yīfu cóng shāfā shàng ná zǒu.,Please take that piece of clothing away from the sofa.,sofa,suggestion,请 把 那 件 衣服 从 沙发 上 拿 走,
+沙发,shāfā,HSK 3,10,我们一起把沙发搬到房间里。,Wǒmen yìqǐ bǎ shāfā bān dào fángjiān lǐ.,Let's move the sofa into the room together.,sofa,suggestion,我们 一起 把 沙发 搬 到 房间 里,
+沙发,shāfā,HSK 3,11,客厅里放着一张新沙发。,Kètīng lǐ fàngzhe yì zhāng xīn shāfā.,A new sofa is placed in the living room.,sofa,statement,客厅 里 放 着 一 张 新 沙发,out-of-level tokens: 客厅
+沙发,shāfā,HSK 3,12,这件沙发摸起来很舒服。,Zhè jiàn shāfā mō qǐlái hěn shūfu.,This sofa feels very comfortable to touch.,sofa,statement,这 件 沙发 摸 起来 很 舒服,out-of-level tokens: 摸
+沙发,shāfā,HSK 3,13,爸爸买的红沙发很好看。,Bàba mǎi de hóng shāfā hěn hǎokàn.,The red sofa Dad bought looks very nice.,sofa,statement,爸爸 买 的 红 沙发 很 好看,out-of-level tokens: 红
+沙发,shāfā,HSK 3,14,请坐在沙发上喝杯茶吧。,Qǐng zuò zài shāfā shàng hē bēi chá ba.,Please sit on the sofa and drink a cup of tea.,sofa,suggestion,请 坐 在 沙发 上 喝 杯 茶 吧,out-of-level tokens: 杯
+沙发,shāfā,HSK 3,15,房间里的沙发有点儿旧了。,Fángjiān lǐ de shāfā yǒudiǎnr jiù le.,The sofa in the room is a bit old.,sofa,statement,房间 里 的 沙发 有点儿 旧 了,

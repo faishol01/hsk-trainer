@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+教室,jiàoshì,HSK 2,1,我们的教室在二楼。,Wǒmen de jiàoshì zài èr lóu.,Our classroom is on the second floor.,classroom,statement,我们 的 教室 在 二 楼,
+教室,jiàoshì,HSK 2,2,同学们都已经在教室里了。,Tóngxuémen dōu yǐjīng zài jiàoshì lǐ le.,All the students are already in the classroom.,classroom,statement,同学 们 都 已经 在 教室 里 了,
+教室,jiàoshì,HSK 2,3,老师现在不在教室里面。,Lǎoshī xiànzài bú zài jiàoshì lǐmiàn.,The teacher is not inside the classroom right now.,classroom,statement,老师 现在 不 在 教室 里面,
+教室,jiàoshì,HSK 2,4,哪个教室是汉语课的？,Nǎ gè jiàoshì shì hànyǔ kè de?,Which classroom is for the Chinese class?,classroom,question,哪 个 教室 是 汉语 课 的,
+教室,jiàoshì,HSK 2,5,下午我们去教室上课。,Xiàwǔ wǒmen qù jiàoshì shàngkè.,We are going to the classroom for class in the afternoon.,classroom,statement,下午 我们 去 教室 上课,
+教室,jiàoshì,HSK 2,6,前面那个新教室是我们的。,Qiánmian nà gè xīn jiàoshì shì wǒmen de.,That new classroom in front is ours.,classroom,statement,前面 那 个 新 教室 是 我们 的,
+教室,jiàoshì,HSK 2,7,明天早上八点在教室见。,Míngtiān zǎoshang bā diǎn zài jiàoshì jiàn.,See you in the classroom at eight tomorrow morning.,classroom,statement,明天 早上 八 点 在 教室 见,
+教室,jiàoshì,HSK 2,8,谁在教室门口说话呢？,Shéi zài jiàoshì ménkǒu shuōhuà ne?,Who is talking at the classroom door?,classroom,question,谁 在 教室 门口 说话 呢,
+教室,jiàoshì,HSK 2,9,今天汉语课在哪个教室？,Jīntiān hànyǔ kè zài nǎ gè jiàoshì?,Which classroom is today's Chinese class in?,classroom,question,今天 汉语 课 在 哪 个 教室,
+教室,jiàoshì,HSK 2,10,老师正在教室里给学生上课。,Lǎoshī zhèngzài jiàoshì lǐ gěi xuésheng shàngkè.,The teacher is giving a lesson to students in the classroom.,classroom,statement,老师 正在 教室 里 给 学生 上课,
+教室,jiàoshì,HSK 2,11,老师的桌子上有一本书在教室里。,Lǎoshī de zhuōzi shàng yǒu yì běn shū zài jiàoshì lǐ.,There is a book on the teacher's desk inside the classroom.,classroom,statement,老师 的 桌子 上 有 一 本 书 在 教室 里,
+教室,jiàoshì,HSK 2,12,请把书本送到教室去。,Qǐng bǎ shūběn sòng dào jiàoshì qù.,Please send the books to the classroom.,classroom,suggestion,请 把 书本 送 到 教室 去,"out-of-level tokens: 把, 书本"
+教室,jiàoshì,HSK 2,13,这个教室非常大也很干净。,Zhè gè jiàoshì fēicháng dà yě hěn gānjìng.,This classroom is very big and also clean.,classroom,statement,这 个 教室 非常 大 也 很 干净,out-of-level tokens: 干净
+教室,jiàoshì,HSK 2,14,下课了，教室里没有学生。,"Xiàkè le, jiàoshì lǐ méiyǒu xuésheng.","Class is over, there are no students in the classroom.",classroom,statement,下课 了 教室 里 没有 学生,
+教室,jiàoshì,HSK 2,15,李老师正在教室里等我们。,Lǐ lǎoshī zhèngzài jiàoshì lǐ děng wǒmen.,Teacher Li is waiting for us in the classroom.,classroom,statement,李 老师 正在 教室 里 等 我们,out-of-level tokens: 李

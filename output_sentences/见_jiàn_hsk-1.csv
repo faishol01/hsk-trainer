@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+见,jiàn,HSK 1,1,明天早上见！,Míngtiān zǎoshang jiàn!,See you tomorrow morning!,to meet,statement,明天 早上 见,
+见,jiàn,HSK 1,2,下午我们去见老师。,Xiàwǔ wǒmen qù jiàn lǎoshī.,We are going to meet the teacher this afternoon.,to meet,statement,下午 我们 去 见 老师,
+见,jiàn,HSK 1,3,你在哪里见朋友？,Nǐ zài nǎlǐ jiàn péngyǒu?,Where are you meeting your friend?,to meet,question,你 在 哪里 见 朋友,
+见,jiàn,HSK 1,4,我今天下午要见医生。,Wǒ jīntiān xiàwǔ yào jiàn yīshēng.,I need to see a doctor this afternoon.,to see,statement,我 今天 下午 要 见 医生,
+见,jiàn,HSK 1,5,星期天我很高兴见你。,Xīngqītiān wǒ hěn gāoxìng jiàn nǐ.,I am very happy to see you on Sunday.,to see,statement,星期天 我 很 高兴 见 你,
+见,jiàn,HSK 1,6,妈妈去医院见医生了。,Māma qù yīyuàn jiàn yīshēng le.,Mom went to the hospital to see the doctor.,to see,statement,妈妈 去 医院 见 医生 了,
+见,jiàn,HSK 1,7,很高兴在这里见你。,Hěn gāoxìng zài zhèlǐ jiàn nǐ.,Very glad to see you here.,to see,statement,很 高兴 在 这里 见 你,
+见,jiàn,HSK 1,8,明天早上八点见。,Míngtiān zǎoshang bā diǎn jiàn.,See you at 8:00 tomorrow morning.,to meet,statement,明天 早上 八 点 见,
+见,jiàn,HSK 1,9,你在学校见到了谁？,Nǐ zài xuéxiào jiàn dào le shéi?,Who did you see at school?,to see,question,你 在 学校 见 到 了 谁,
+见,jiàn,HSK 1,10,谢谢你来见我。,Xièxie nǐ lái jiàn wǒ.,Thank you for coming to see me.,to see,statement,谢谢 你 来 见 我,
+见,jiàn,HSK 1,11,你今天想见什么人？,Nǐ jīntiān xiǎng jiàn shénme rén?,Who do you want to see today?,to see,question,你 今天 想 见 什么 人,
+见,jiàn,HSK 1,12,大家在这里见个面吧。,Dàjiā zài zhèlǐ jiàn gè miàn ba.,Let's all meet here.,to meet,suggestion,大家 在 这里 见 个 面 吧,out-of-level tokens: 面
+见,jiàn,HSK 1,13,明天下午我有空去见他。,Míngtiān xiàwǔ wǒ yǒu kòng qù jiàn tā.,I am free to go see him tomorrow afternoon.,to see,statement,明天 下午 我 有 空 去 见 他,out-of-level tokens: 空
+见,jiàn,HSK 1,14,你什么时候见王先生？,Nǐ shénme shíhou jiàn Wáng xiānshēng?,When are you meeting Mr. Wang?,to meet,question,你 什么时候 见 王 先生,"out-of-level tokens: 什么时候, 王"
+见,jiàn,HSK 1,15,下课以后我们去见同学。,Xiàkè yǐhòu wǒmen qù jiàn tóngxué.,Let's go meet our classmates after class.,to meet,statement,下课 以后 wǒmen 去 见 同学,"out-of-level tokens: 以后, wǒmen"

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+弟弟,dìdi,HSK 1,1,我有一个弟弟和两个妹妹。,Wǒ yǒu yí gè dìdi hé liǎng gè mèimei.,I have one younger brother and two younger sisters.,younger brother,statement,我 有 一 个 弟弟 和 两 个 妹妹,
+弟弟,dìdi,HSK 1,2,弟弟今年八岁了。,Dìdi jīnnián bā suì le.,Younger brother is eight years old this year.,younger brother,statement,弟弟 今年 八 岁 了,
+弟弟,dìdi,HSK 1,3,这是我的弟弟小明。,Zhè shì wǒ de dìdi Xiǎomíng.,"This is my younger brother, Xiaoming.",younger brother,statement,这 是 我 的 弟弟 小明,
+弟弟,dìdi,HSK 1,4,弟弟正在房间里写字。,Dìdi zhèngzài fángjiān lǐ xiě zì.,Younger brother is writing characters inside the room.,younger brother,statement,弟弟 正在 房间 里 写 字,
+弟弟,dìdi,HSK 1,5,你的弟弟在哪儿上学？,Nǐ de dìdi zài nǎr shàngxué?,Where does your younger brother go to school?,younger brother,question,你 的 弟弟 在 哪儿 上学,
+弟弟,dìdi,HSK 1,6,你弟弟会说汉语吗？,Nǐ dìdi huì shuō Hànyǔ ma?,Can your younger brother speak Chinese?,younger brother,question,你 弟弟 会 说 汉语 吗,
+弟弟,dìdi,HSK 1,7,弟弟买了一本新书。,Dìdi mǎi le yì běn xīn shū.,Younger brother bought a new book.,younger brother,statement,弟弟 买 了 一 本 新 书,
+弟弟,dìdi,HSK 1,8,弟弟不在家，他去学校了。,"Dìdi bú zài jiā, tā qù xuéxiào le.","Younger brother is not at home, he went to school.",younger brother,statement,弟弟 不 在 家 他 去 学校 了,
+弟弟,dìdi,HSK 1,9,弟弟吃了一个大面包。,Dìdi chī le yí gè dà miànbāo.,Younger brother ate a big bread.,younger brother,statement,弟弟 吃 了 一 个 大 面包,
+弟弟,dìdi,HSK 1,10,我的弟弟今年七岁了。,Wǒ de dìdi jīnnián qī suì le.,My younger brother is seven years old this year.,younger brother,statement,我 的 弟弟 今年 七 岁 了,
+弟弟,dìdi,HSK 1,11,弟弟正在房间里吃苹果。,Dìdi zhèngzài fángjiān lǐ chī píngguǒ.,Younger brother is eating an apple in the room.,younger brother,statement,弟弟 正在 房间 里 吃 苹果,
+弟弟,dìdi,HSK 1,12,你的弟弟会不会说汉语？,Nǐ de dìdi huì bú huì shuō Hànyǔ?,Can your younger brother speak Chinese or not?,younger brother,question,你 的 弟弟 会 不 会 说 汉语,
+弟弟,dìdi,HSK 1,13,弟弟今天不高兴喝牛奶。,Dìdi jīntiān bù gāoxìng hē niúnǎi.,Younger brother is not happy to drink milk today.,younger brother,statement,弟弟 今天 不 高兴 喝 牛奶,
+弟弟,dìdi,HSK 1,14,那个小学生是我的弟弟。,Nège xiǎoxuéshēng shì wǒ de dìdi.,That primary school student is my younger brother.,younger brother,statement,那个 小学生 是 我 的 弟弟,
+弟弟,dìdi,HSK 1,15,弟弟喜欢喝苹果汁。,Dìdi xǐhuan hē píngguǒ zhī.,Younger brother likes drinking apple juice.,younger brother,statement,弟弟 喜欢 喝 苹果 汁,out-of-level tokens: 汁

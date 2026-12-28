@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+上去,shàngqù,HSK 2,1,楼太高了，我们怎么上去？,"Lóu tài gāo le, wǒmen zěnme shàngqù?","The building is too high, how do we go up?",to go up; to climb up,question,楼 太 高 了 ， 我们 怎么 上去 ？,
+上去,shàngqù,HSK 2,2,外面在下雨，快进房间上去吧。,"Wàimiàn zài xià yǔ, kuài jìn fángjiān shàngqù ba.","It's raining outside, quickly go inside the room upstairs.",to go up; to climb up,suggestion,外面 在 下雨 ， 快 进 房间 上去 吧 。,
+上去,shàngqù,HSK 2,3,他几分钟前就上去了。,Tā jǐ fēnzhōng qián jiù shàngqù le.,He went upstairs a few minutes ago.,to go up; to climb up,statement,他 几 分钟 前 就 上去 了 。,
+上去,shàngqù,HSK 2,4,你认识路吗？怎么走上去？,Nǐ rènshi lù ma? Zěnme zǒu shàngqù?,Do you know the way? How to walk up?,to go up; to climb up,question,你 认识 路 吗 ？ 怎么 走 上去 ？,
+上去,shàngqù,HSK 2,5,爸爸工作很累，已经上去了。,"Bàba gōngzuò hěn lèi, yǐjīng shàngqù le.",Dad is tired from work and has already gone upstairs.,to go up; to climb up,statement,爸爸 工作 很 累 ， 已经 上去 了 。,
+上去,shàngqù,HSK 2,6,小明买完票就上去了。,Xiǎomíng mǎi wán piào jiù shàngqù le.,Xiaoming went up right after buying the ticket.,to go up; to climb up,statement,小明 买 完 票 就 上去 了 。,
+上去,shàngqù,HSK 2,7,时间不早了，大家快点上楼上去吧。,"Shíjiān bù zǎo le, dàjiā kuài diǎn shàng lóu shàngqù ba.",It is getting late; everyone please hurry up and go upstairs.,to go up; to climb up,suggestion,时间 不 早 了 大家 快 点 上 楼 上去 吧,
+上去,shàngqù,HSK 2,8,哥哥已经上去了，你在下面等一下。,"Gēge yǐjīng shàngqù le, nǐ zài xiàmiàn děng yíxià.",Older brother has already gone up; you wait downstairs for a moment.,to go up; to climb up,statement,哥哥 已经 上去 了 你 在 下面 等 一下,
+上去,shàngqù,HSK 2,9,那个书包在桌子上，请帮我拿上去。,"Nà gè shūbāo zài zhuōzi shàng, qǐng bāng wǒ ná shàngqù.",That schoolbag is on the table; please help me take it up.,to go up; to climb up,suggestion,那个 书包 在 桌子 上 请 帮 我 拿 上去,
+上去,shàngqù,HSK 2,10,那个红色的书包在桌子上，请拿上去。,"Nàge hóngsè de shūbāo zài zhuōzi shàng, qǐng ná shàngqù.","That red schoolbag is on the table, please take it up.",to go up; to climb up,suggestion,那个 红色 的 书包 在 桌子 上 请 拿 上去,
+上去,shàngqù,HSK 2,11,外面的天气太热了，快进房间上去吧。,"Wàimiàn de tiānqì tài rè le, kuài jìn fángjiān shàngqù ba.","The weather outside is too hot, quickly go inside and up.",to go up; to climb up,suggestion,外面 的 天气 太 热 了 快 进 房间 上去 吧,
+上去,shàngqù,HSK 2,12,老师在楼上，你快上去吧。,"Lǎoshī zài lóushàng, nǐ kuài shàngqù ba.","The teacher is upstairs, go up quickly.",to go up; to climb up,suggestion,老师 在 楼上 ， 你 快 上去 吧 。,out-of-level tokens: 楼上
+上去,shàngqù,HSK 2,13,山很高，弟弟一个人走不上去。,"Shān hěn gāo, dìdi yí gè rén zǒu bú shàngqù.","The mountain is very high, younger brother cannot walk up alone.",to go up; to climb up,statement,山 很 高 ， 弟弟 一 个 人 走 不 上去 。,out-of-level tokens: 山
+上去,shàngqù,HSK 2,14,请你把这本书拿上去给老师。,Qǐng nǐ bǎ zhè běn shū ná shàngqù gěi lǎoshī.,Please take this book upstairs to the teacher.,to go up; to climb up,suggestion,请 你 把 这 本 书 拿 上去 给 老师 。,out-of-level tokens: 把
+上去,shàngqù,HSK 2,15,猫看见狗，一下子就跑上去了。,"Māo kànjiàn gǒu, yíxiàzi jiù pǎo shàngqù le.",The cat saw the dog and ran up in an instant.,to go up; to climb up,statement,猫 看见 狗 ， 一下子 就 跑 上去 了 。,out-of-level tokens: 一下子

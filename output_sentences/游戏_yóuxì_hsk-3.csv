@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+游戏,yóuxì,HSK 3,1,你喜欢玩什么电脑游戏？,Nǐ xǐhuān wán shénme diànnǎo yóuxì?,What computer games do you like to play?,game; play,question,你 喜欢 玩 什么 电脑 游戏,
+游戏,yóuxì,HSK 3,2,这个游戏真的很有意思。,Zhè gè yóuxì zhēn de hěn yǒuyìsi.,This game is really interesting.,game; play,statement,这 个 游戏 真 的 很 有意思,
+游戏,yóuxì,HSK 3,3,不要总是玩手机游戏。,Bú yào zǒng shì wán shǒujī yóuxì.,Don't always play mobile games.,game; play,suggestion,不 要 总是 玩 手机 游戏,
+游戏,yóuxì,HSK 3,4,哥哥正在房间里打游戏。,Gēgē zhèngzài fángjiān lǐ dǎ yóuxì.,Older brother is playing a video game in the room.,game; play,statement,哥哥 正在 房间 里 打 游戏,
+游戏,yóuxì,HSK 3,5,完成作业才能玩游戏。,Wánchéng zuòyè cái néng wán yóuxì.,Only after finishing homework can you play games.,game; play,statement,完成 作业 才 能 玩 游戏,
+游戏,yóuxì,HSK 3,6,老师带我们做体育游戏。,Lǎoshī dài wǒmen zuò tǐyù yóuxì.,The teacher leads us to play sports games.,game; play,statement,老师 带 我们 做 体育 游戏,
+游戏,yóuxì,HSK 3,7,玩游戏要注意休息眼睛。,Wán yóuxì zhùyì xiūxí yǎnjīng.,Pay attention to resting your eyes when playing games.,game; play,suggestion,玩 游戏 注意 休息 眼睛,
+游戏,yóuxì,HSK 3,8,同学们都爱玩这个游戏。,Tóngxuémen dōu ài wán zhè gè yóuxì.,All classmates love playing this game.,game; play,statement,同学 们 都 爱 玩 这 个 游戏,
+游戏,yóuxì,HSK 3,9,爸爸小时候玩什么游戏？,Bàba xiǎoshíhòu wán shénme yóuxì?,What games did Dad play when he was a child?,game; play,question,爸爸 小时候 玩 什么 游戏,
+游戏,yóuxì,HSK 3,10,你懂这个游戏怎么玩吗？,Nǐ dǒng zhè gè yóuxì zěnme wán ma?,Do you know how to play this game?,game; play,question,你 懂 这 个 游戏 怎么 玩 吗,
+游戏,yóuxì,HSK 3,11,少玩一点游戏比较好。,Shǎo wán yìdiǎn yóuxì bǐjiào hǎo.,It's better to play fewer games.,game; play,suggestion,少 玩 一点 游戏 比较 好,
+游戏,yóuxì,HSK 3,12,大家都很喜欢这个游戏。,Dàjiā dōu hěn xǐhuan zhè gè yóuxì.,Everyone likes this game very much.,game; play,statement,大家 都 很 喜欢 这 个 游戏,
+游戏,yóuxì,HSK 3,13,这个电脑游戏难不难学？,Zhège diànnǎo yóuxì nán bu nán xué?,Is this computer game hard to learn?,game; play,question,这个 电脑 游戏 难 不 难 学,
+游戏,yóuxì,HSK 3,14,孩子们在院子里玩游戏。,Háizimen zài yuànzi lǐ wán yóuxì.,The children are playing games in the courtyard.,game; play,statement,孩子 们 在 院子 里 玩 游戏,out-of-level tokens: 院子
+游戏,yóuxì,HSK 3,15,大家一起做一个小游戏。,Dàjiā yìqǐ zuò yí gè xiǎo yóuxì.,Everyone plays a small game together.,game; play,suggestion,大家 一起 做 一个 小 游戏,out-of-level tokens: 一个

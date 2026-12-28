@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+好,hǎo,HSK 2,1,这本书真的很好看。,Zhè běn shū zhēn de hěn hǎokàn.,This book is really good-looking / interesting.,good,statement,这 本 书 真 的 很 好看,
+好,hǎo,HSK 2,2,今天的天气非常好。,Jīntiān de tiānqì fēicháng hǎo.,Today's weather is exceptionally good.,good,statement,今天 的 天气 非常 好,
+好,hǎo,HSK 2,3,妈妈做的菜真好吃。,Māma zuò de cài zhēn hǎochī.,The dishes mom cooks taste very good.,good,statement,妈妈 做 的 菜 真 好吃,
+好,hǎo,HSK 2,4,身体好了就可以去旅游了。,Shēntǐ hǎo le jiù kěyǐ qù lǚyóu le.,"Once your health is good, you can go traveling.",good,statement,身体 好 了 就 可以 去 旅游 了,
+好,hǎo,HSK 2,5,汉语老师教得很好。,Hànyǔ lǎoshī jiào de hěn hǎo.,The Chinese teacher teaches very well.,well,statement,汉语 老师 教 得 很 好,
+好,hǎo,HSK 2,6,这件事我已经做好了。,Zhè jiàn shì wǒ yǐjīng zuò hǎo le.,I have already done this matter well.,well,statement,这 件 事 我 已经 做 好 了,
+好,hǎo,HSK 2,7,你好，请问你是哪位？,"Nǐ hǎo, qǐngwèn nǐ shì nǎ wèi?","Hello, may I ask who you are?",hello,question,你好 请问 你 是 哪 位,
+好,hǎo,HSK 2,8,电影票我已经买好了。,Diànyǐng piào wǒ yǐjīng mǎi hǎo le.,I have already bought the movie tickets well.,well,statement,电影 票 我 已经 买 好 了,
+好,hǎo,HSK 2,9,他学汉语学得很好。,Tā xué hànyǔ xué de hěn hǎo.,He learns Chinese very well.,well,statement,他 学 汉语 学 得 很 好,
+好,hǎo,HSK 2,10,这家饭店的菜做得很好。,Zhè jiā fàndiàn de cài zuò de hěn hǎo.,The dishes at this restaurant are cooked very well.,well,statement,这 家 饭店 的 菜 做 得 很 好,
+好,hǎo,HSK 2,11,今天的考试我考得很好。,Jīntiān de kǎoshì wǒ kǎo de hěn hǎo.,I did very well on today's exam.,well,statement,今天 的 考试 我 考 得 很 好,
+好,hǎo,HSK 2,12,天气这么好，我们去跑步吧。,"Tiānqì zhème hǎo, wǒmen qù pàobù ba.","The weather is so good, let's go running.",good,suggestion,天气 这么 好 我们 去 跑步 吧,
+好,hǎo,HSK 2,13,我们一起去公园，好吗？,"Wǒmen yìqǐ qù gōngyuán, hǎo ma?","Let's go to the park together, okay?",well,question,我们 一起 去 公园 好 吗,out-of-level tokens: 公园
+好,hǎo,HSK 2,14,这首歌听起来很好听。,Zhè shǒu gē tīng qǐlái hěn hǎotīng.,This song sounds very good.,good,statement,这 首 歌 听 起来 很 好听,out-of-level tokens: 首
+好,hǎo,HSK 2,15,明天下午见面，好吧？,"Míngtiān xiàwǔ jiànmiàn, hǎo ba?","Let's meet tomorrow afternoon, okay?",good,suggestion,明天 下午 见面 好 吧,out-of-level tokens: 见面

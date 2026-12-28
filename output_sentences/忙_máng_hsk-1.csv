@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+忙,máng,HSK 1,1,爸爸今天工作很忙。,Bàba jīntiān gōngzuò hěn máng.,Dad is very busy with work today.,busy,statement,爸爸 今天 工作 很 忙,
+忙,máng,HSK 1,2,老师上午上课，非常忙。,"Lǎoshī shàngwǔ shàngkè, fēicháng máng.",The teacher has classes in the morning and is extremely busy.,busy,statement,老师 上午 上课 非常 忙,
+忙,máng,HSK 1,3,医生在医院里非常忙。,Yīshēng zài yīyuàn lǐ fēicháng máng.,The doctors are extremely busy in the hospital.,busy,statement,医生 在 医院 里 非常 忙,
+忙,máng,HSK 1,4,我今天下午不忙。,Wǒ jīntiān xiàwǔ bù máng.,I am not busy this afternoon.,busy,negation,我 今天 下午 不 忙,
+忙,máng,HSK 1,5,你忙什么呢？,Nǐ máng shénme ne?,What are you busy with?,busy,question,你 忙 什么 呢,
+忙,máng,HSK 1,6,哥哥在公司上班很忙。,Gēgē zài gōngsī shàngbān hěn máng.,Older brother is very busy working at the company.,busy,statement,哥哥 在 公司 上班 很 忙,
+忙,máng,HSK 1,7,你明天忙不忙？去买东西吧。,Nǐ míngtiān máng bù máng? Qù mǎi dōngxī ba.,Are you busy tomorrow? Let's go buy things.,busy,suggestion,你 明天 忙 不 忙 去 买 东西 吧,
+忙,máng,HSK 1,8,你今天晚上忙不忙？,Nǐ jīntiān wǎnshang máng bù máng?,Are you busy tonight or not?,busy,question,你 今天 晚上 忙 不 忙,
+忙,máng,HSK 1,9,我下午不忙，去看你。,"Wǒ xiàwǔ bù máng, qù kàn nǐ.",I am not busy this afternoon and will go see you.,busy,statement,我 下午 不 忙 去 看 你,
+忙,máng,HSK 1,10,医生在医院里工作很忙。,Yīshēng zài yīyuàn lǐ gōngzuò hěn máng.,Doctors are very busy working in the hospital.,busy,statement,医生 在 医院 里 工作 很 忙,
+忙,máng,HSK 1,11,学生们学习很忙。,Xuéshengmen xuéxí hěn máng.,Students are very busy with their studies.,busy,statement,学生 们 学习 很 忙,
+忙,máng,HSK 1,12,哥哥在外面工作很忙。,Gēge zài wàimiàn gōngzuò hěn máng.,Older brother is very busy working outside.,busy,statement,哥哥 在 外边 工作 很 忙,
+忙,máng,HSK 1,13,老师今天太忙，不喝茶。,"Lǎoshī jīntiān tài máng, bù hē chá.",The teacher is too busy today and won't drink tea.,busy,statement,老师 今天 太 忙 不 喝 茶,
+忙,máng,HSK 1,14,你最近工作忙不忙？,Nǐ zuìjìn gōngzuò máng bù máng?,Are you busy with work recently?,busy,question,你 最近 工作 忙 不 忙,out-of-level tokens: 最近
+忙,máng,HSK 1,15,妈妈每天在家做饭很忙。,Māma měitiān zài jiā zuòfàn hěn máng.,Mom is very busy cooking at home every day.,busy,statement,妈妈 每天 在 家 做饭 很 忙,out-of-level tokens: 每天

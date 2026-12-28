@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+节,jié,HSK 3,1,明天的课只要上两节就行。,Míngtiān de kè zhǐyào shàng liǎng jié jiù xíng.,Tomorrow's classes only need two sessions to be fine.,measure word for classes,statement,明天 的 课 只要 上 两 节 就 行,
+节,jié,HSK 3,2,你最喜欢哪个中国节日？,Nǐ zuì xǐhuan nǎge Zhōngguó jiérì?,Which Chinese festival do you like best?,festival,question,你 最 喜欢 哪个 中国 节日,
+节,jié,HSK 3,3,老师今天给我们上了三节课。,Lǎoshī jīntiān gěi wǒmen shàng le sān jié kè.,The teacher gave us three classes today.,measure word for classes,statement,老师 今天 给 我们 上 了 三 节 课,
+节,jié,HSK 3,4,这个周末你打算怎么过节？,Zhè ge zhōumò nǐ dǎsuàn zěnme guòjié?,How do you plan to celebrate the holiday this weekend?,holiday,question,这 个 周末 你 打算 怎么 过节,
+节,jié,HSK 3,5,新年是孩子们最快乐的节。,Xīnnián shì háizimen zuì kuàilè de jié.,New Year is the happiest festival for children.,festival,statement,新年 是 孩子 们 最 快乐 的 节,
+节,jié,HSK 3,6,今天下午只有一节体育课。,Jīntiān xiàwǔ zhǐ yǒu yì jié tǐyù kè.,There is only one PE class this afternoon.,measure word for classes,statement,今天 下午 只有 一 节 体育 课,
+节,jié,HSK 3,7,春天是一年里最好的季节。,Chūntiān shì yì nián lǐ zuì hǎo de jijié.,Spring is the best season of the year.,season/node,statement,春天 是 一 年 里 最 好 的 季节,
+节,jié,HSK 3,8,我们一共上了四节电脑课。,Wǒmen yígòng shàng le sì jié diànnǎo kè.,We had four computer classes in total.,measure word for classes,statement,我们 一共 上 了 四 节 电脑 课,
+节,jié,HSK 3,9,今天的第一节课是什么？,Jīntiān de dì yī jié kè shì shénme?,What is today's first class?,measure word for classes,question,今天 的 第 一 节 课 是 什么,
+节,jié,HSK 3,10,你打算送什么礼物过节？,Nǐ dǎsuàn sòng shénme lǐwù guòjié?,What gift do you plan to give for the holiday?,holiday,question,你 打算 送 什么 礼物 过节,
+节,jié,HSK 3,11,下个星期一有两节音乐课。,Xià gè xīngqīyī yǒu liǎng jié yīnyuèle.,There are two music classes next Monday.,measure word for classes,statement,下 个 星期一 有 两 节 音乐 课,
+节,jié,HSK 3,12,我们中国人过节吃饺子。,Wǒmen Zhōngguó rén guòjié chī jiǎozi.,We Chinese people eat dumplings during festivals.,festival,statement,我们 中国 人 过节 吃 饺子,
+节,jié,HSK 3,13,今天上午只有一节数学课。,Jīntiān shàngwǔ zhǐ yǒu yī jié shùxué kè.,There is only one math class this morning.,measure word for classes,statement,今天 上午 只 有 一 节 数学 课,
+节,jié,HSK 3,14,春节是中国最重要的传统节日。,Chūnjié shì Zhōngguó zuì zhòngyào de chuántǒng jiérì.,The Spring Festival is China's most important traditional festival.,festival,statement,春节 是 中国 最 重要 的 传统 节日,"out-of-level tokens: 春节, 传统"
+节,jié,HSK 3,15,我们在学校一起过中秋节。,Wǒmen zài xuéxiào yìqǐ guò Zhōngqiūjié.,We spend the Mid-Autumn Festival together at school.,holiday,statement,我们 在 学校 一起 过 中秋节,out-of-level tokens: 中秋节

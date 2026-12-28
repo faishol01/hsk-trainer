@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+担心,dānxīn,HSK 3,1,妈妈总是担心我的身体健康。,Māma zǒngshì dānxīn wǒ de shēntǐ jiànkāng.,Mom always worries about my physical health.,to worry,statement,妈妈 总是 担心 我 的 身体 健康 。,
+担心,dānxīn,HSK 3,2,考试快到了，大家都很担心。,"Kǎoshì kuài dào le, dàjiā dōu hěn dānxīn.","The exam is coming soon, everyone is very concerned.",to be concerned,statement,考试 快 到 了 ， 大家 都 很 担心 。,
+担心,dānxīn,HSK 3,3,别担心，你的汉语已经很好了。,"Bié dānxīn, nǐ de hànyǔ yǐjīng hěn hǎo le.","Don't worry, your Chinese is already very good.",to worry,suggestion,别 担心 ， 你 的 汉语 已经 很 好 了 。,
+担心,dānxīn,HSK 3,4,老师，请您不要为我担心。,"Lǎoshī, qǐng nín bú yào wèi wǒ dānxīn.","Teacher, please don't worry about me.",to worry,request,老师 ， 请 您 不 要 为 我 担心 。,
+担心,dānxīn,HSK 3,5,请放心，大家不用为安全担心。,"Qǐng fàngxīn, dàjiā búyòng wèi ānquán dānxīn.","Rest assured, everyone doesn't need to worry about safety.",to be concerned,statement,请 放心 ， 大家 不用 为 安全 担心 。,
+担心,dānxīn,HSK 3,6,你为什么看起来这么担心？,Nǐ wèishénme kàn qǐlái zhème dānxīn?,Why do you look so worried?,to worry,question,你 为什么 看 起来 这么 担心 ？,
+担心,dānxīn,HSK 3,7,不用担心，我会帮你一起做。,"Bú yòng dānxīn, wǒ huì bāng nǐ yìqǐ zuò.","No need to worry, I will help you do it together.",to worry,statement,不 用 担心 ， 我 会 帮 你 一起 做 。,
+担心,dānxīn,HSK 3,8,这件事很简单，你不用太担心。,"Zhè jiàn shì hěn jiǎndān, nǐ búyòng tài dānxīn.","This matter is very simple, you don't need to worry too much.",to be concerned,statement,这 件 事 很 简单 ， 你 不用 太 担心 。,
+担心,dānxīn,HSK 3,9,每次出门旅游，妈妈都担心我。,"Měi cì chūmén lǚyóu, māma dōu dānxīn wǒ.","Every time I go traveling, mom worries about me.",to worry,statement,每 次 出门 旅游 ， 妈妈 都 担心 我 。,
+担心,dānxīn,HSK 3,10,只要你认真学，就不用担心考试。,"Zhǐyào nǐ rènzhēn xué, jiù búyòng dānxīn kǎoshì.","As long as you study seriously, you don't need to worry about the exam.",to worry,statement,只要 你 认真 学 ， 就 不用 担心 考试 。,
+担心,dānxīn,HSK 3,11,老师叫我们不要为考试担心。,Lǎoshī jiào wǒmen bú yào wèi kǎoshì dānxīn.,The teacher told us not to worry about the exam.,to worry,statement,老师 叫 我们 不 要 为 考试 担心 。,
+担心,dānxīn,HSK 3,12,路上车多，妈妈担心小明迟到。,"Lùshang chē duō, māma dānxīn Xiǎomíng chídào.","There are many cars on the road, Mom worries Xiaoming will be late.",to worry,statement,路上 车 多 ， 妈妈 担心 小明 迟到 。,
+担心,dānxīn,HSK 3,13,大家不用为这次考试担心。,Dàjiā búyòng wèi zhè cì kǎoshì dānxīn.,Everyone doesn't need to worry about this exam.,to be concerned,suggestion,大家 不用 为 这 次 考试 担心,
+担心,dānxīn,HSK 3,14,看到他生病了，我心里很担心。,"Kàndào tā shēngbìng le, wǒ xīnlǐ hěn dānxīn.","Seeing that he fell ill, I feel very worried inside.",to worry,statement,看到 他 生病 了 ， 我 心里 很 担心 。,out-of-level tokens: 看到
+担心,dānxīn,HSK 3,15,明天的比赛，你用不着担心。,"Míngtiān de bǐsài, nǐ yòngbùzháo dānxīn.",You don't need to worry about tomorrow's competition.,to worry,statement,明天 的 比赛 ， 你 yòngbùzháo 担心 。,out-of-level tokens: yòngbùzháo

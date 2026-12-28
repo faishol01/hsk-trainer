@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+班,bān,HSK 2,1,我们班有二十个学生。,Wǒmen bān yǒu èrshí gè xuésheng.,Our class has twenty students.,class,statement,我们 班 有 二十 个 学生,
+班,bān,HSK 2,2,你是哪个班的学生？,Nǐ shì nǎ ge bān de xuésheng?,Which class are you a student of?,class,question,你 是 哪个 班 的 学生,
+班,bān,HSK 2,3,明天我们班要去旅游。,Míngtiān wǒmen bān yào qù lǚyóu.,Tomorrow our class is going on a trip.,class,statement,明天 我们 班 要 去 旅游,
+班,bān,HSK 2,4,中文班有很多外国学生。,Zhōngwén bān yǒu hěn duō wàiguó xuésheng.,The Chinese class has many foreign students.,class,statement,中文 班 有 很 多 外国 学生,
+班,bān,HSK 2,5,这是我们班的教室。,Zhè shì wǒmen bān de jiàoshì.,This is our class's classroom.,class,statement,这 是 我们 班 的 教室,
+班,bān,HSK 2,6,你喜欢你们班吗？,Nǐ xǐhuan nǐmen bān ma?,Do you like your class?,class,question,你 喜欢 你们 班 吗,
+班,bān,HSK 2,7,哪个班的中文最好？,Nǎ ge bān de zhōngwén zuì hǎo?,Which class's Chinese is the best?,class,question,哪个 班 的 中文 最 好,
+班,bān,HSK 2,8,他们班今天有汉字考试。,Tāmen bān jīntiān yǒu hànzì kǎoshì.,Their class has a Chinese character test today.,class,statement,他们 班 今天 有 汉字 考试,
+班,bān,HSK 2,9,弟弟不在我的班上。,Dìdi bú zài wǒ de bān shàng.,Younger brother is not in my class.,class,statement,弟弟 不 在 我 的 班 上,
+班,bān,HSK 2,10,我们班明天不上课。,Wǒmen bān míngtiān bú shàngkè.,Our class does not have class tomorrow.,class,statement,我们 班 明天 不 上课,
+班,bān,HSK 2,11,今年我们班来了几个新学生。,Jīnnián wǒmen bān lái le jǐ gè xīn xuésheng.,Several new students came to our class this year.,class,statement,今年 我们 班 来 了 几 个 新 学生,
+班,bān,HSK 2,12,那个班的老师教得非常好。,Nà gè bān de lǎoshī jiào de fēicháng hǎo.,The teacher of that class teaches extremely well.,class,statement,那个 班 的 老师 教 得 非常 好,
+班,bān,HSK 2,13,我们班有三十个学生。,Wǒmen bān yǒu sānshí gè xuésheng.,Our class has thirty students.,class,statement,我们 班 有 三十 个 学生,
+班,bān,HSK 2,14,你哥哥在哪个班学习？,Nǐ gēge zài nǎge bān xuéxí?,Which class does your older brother study in?,class,question,你 哥哥 在 哪个 班 学习,
+班,bān,HSK 2,15,李老师是我们班的老师。,Lǐ lǎoshī shì wǒmen bān de lǎoshī.,Teacher Li is our class teacher.,class,statement,李 老师 是 我们 班 的 老师,out-of-level tokens: 李

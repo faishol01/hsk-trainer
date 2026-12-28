@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+边,biān,HSK 1,1,请坐在桌子边喝茶。,Qǐng zuò zài zhuō zi biān hē chá.,Please sit by the table and drink tea.,edge; side,suggestion,请 坐 在 桌子 边 喝 茶,
+边,biān,HSK 1,2,那本书在椅子边吗？,Nà běn shū zài yǐ zi biān ma?,Is that book by the chair?,edge; side,question,那 本 书 在 椅子 边 吗,
+边,biān,HSK 1,3,中国边有很多大国。,Zhōng guó biān yǒu hěn duō dà guó.,There are many big countries around China.,edge; side,statement,中国 边 有 很 多 大 国,
+边,biān,HSK 1,4,我的手机在包子边吗？,Wǒ de shǒu jī zài bāo zi biān ma?,Is my mobile phone by the steamed buns?,edge; side,question,我 的 手机 在 包子 边 吗,
+边,biān,HSK 1,5,妈妈在电脑边工作。,Mā ma zài diàn nǎo biān gōng zuò.,Mom is working by the computer.,edge; side,statement,妈妈 在 电脑 边 工作,
+边,biān,HSK 1,6,杯子在桌子边吗？,Bēizi zài zhuōzi biān ma?,Is the cup by the desk?,edge; side,question,杯子 在 桌子 边 吗,
+边,biān,HSK 1,7,我的手机在椅子边。,Wǒ de shǒujī zài yǐzi biān.,My mobile phone is beside the chair.,edge; side,statement,我 的 手机 在 椅子 边,
+边,biān,HSK 1,8,请坐在我这边。,Qǐng zuò zài wǒ zhè biān.,Please sit on my side.,edge; side,suggestion,请 坐 在 我 这 边,
+边,biān,HSK 1,9,那本书在电视边。,Nà běn shū zài diànshì biān.,That book is beside the television.,edge; side,statement,那 本 书 在 电视 边,
+边,biān,HSK 1,10,爸爸坐在电脑边看书。,Bàba zuò zài diànnǎo biān kàn shū.,Dad sits by the computer reading books.,edge; side,statement,爸爸 坐 在 电脑 边 看 书,
+边,biān,HSK 1,11,猫在椅子边睡觉。,Māo zài yǐzi biān shuìjiào.,The cat is sleeping by the chair.,edge; side,statement,猫 在 椅子 边 睡觉,
+边,biān,HSK 1,12,我在路边买了一个苹果。,Wǒ zài lù biān mǎi le yí gè píng guǒ.,I bought an apple by the side of the road.,edge; side,statement,我 在 路 边 买 了 一个 苹果,"out-of-level tokens: 路, 一个"
+边,biān,HSK 1,13,河边有很多漂亮的猫。,Hé biān yǒu hěn duō piào liang de māo.,There are many pretty cats by the river.,edge; side,statement,河 边 有 很 多 漂亮 的 猫,out-of-level tokens: 河
+边,biān,HSK 1,14,你的杯子在床边。,Nǐ de bēi zi zài chuáng biān.,Your cup is by the bed.,edge; side,statement,你 的 杯子 在 床 边,out-of-level tokens: 床
+边,biān,HSK 1,15,商店边有一个超市。,Shāng diàn biān yǒu yí gè chāo shì.,There is a supermarket beside the shop.,edge; side,statement,商店 边 有 一个 超市,out-of-level tokens: 一个

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+网上,wǎngshang,HSK 2,1,我喜欢在网上买衣服。,Wǒ xǐhuan zài wǎngshang mǎi yīfu.,I like to buy clothes online.,online,statement,我 喜欢 在 网上 买 衣服,
+网上,wǎngshang,HSK 2,2,你可以在网上找工作。,Nǐ kěyǐ zài wǎngshang zhǎo gōngzuò.,You can look for jobs on the internet.,on the internet,suggestion,你 可以 在 网上 找 工作,
+网上,wǎngshang,HSK 2,3,这本书我在网上看过。,Zhè běn shū wǒ zài wǎngshang kàn guo.,I have seen this book online before.,online,statement,这 本 书 我 在 网上 看 过,
+网上,wǎngshang,HSK 2,4,弟弟正在网上看电影。,Dìdi zhèngzài wǎngshang kàn diànyǐng.,Younger brother is watching a movie on the internet.,on the internet,statement,弟弟 正在 网上 看 电影,
+网上,wǎngshang,HSK 2,5,老师说网上有很多书。,Lǎoshī shuō wǎngshang yǒu hěn duō shū.,The teacher said there are many books online.,online,statement,老师 说 网上 有 很 多 书,
+网上,wǎngshang,HSK 2,6,这家店在网上卖得很好。,Zhè jiā diàn zài wǎngshang mài de hěn hǎo.,This shop sells very well online.,online,statement,这 家 店 在 网上 卖 得 很 好,
+网上,wǎngshang,HSK 2,7,我不喜欢在网上买水果。,Wǒ bù xǐhuan zài wǎngshang mǎi shuǐguǒ.,I don't like buying fruit online.,online,negation,我 不 喜欢 在 网上 买 水果,
+网上,wǎngshang,HSK 2,8,我们在网上认识了很多朋友。,Wǒmen zài wǎngshang rènshi le hěn duō péngyou.,We got to know many friends on the internet.,on the internet,statement,我们 在 网上 认识 了 很 多 朋友,
+网上,wǎngshang,HSK 2,9,这个手机可以在网上买到吗？,Zhè gè shǒujī kěyǐ zài wǎngshang mǎi dào ma?,Can this cell phone be bought online?,online,question,这个 手机 可以 在 网上 买 到 吗,
+网上,wǎngshang,HSK 2,10,你明天能帮我在网上看一下吗？,Nǐ míngtiān néng bāng wǒ zài wǎngshang kàn yí xià ma?,Can you help me check it online tomorrow?,online,question,你 明天 能 帮 我 在 网上 看 一下 吗,
+网上,wǎngshang,HSK 2,11,姐姐在网上学习汉语。,Jiějie zài wǎngshang xuéxí hànyǔ.,Older sister studies Chinese online.,online,statement,姐姐 在 网上 学习 汉语,
+网上,wǎngshang,HSK 2,12,这家商店的东西在网上很贵。,Zhè jiā shāngdiàn de dōngxi zài wǎngshang hěn guì.,The things from this store are expensive online.,online,statement,这 家 商店 的 东西 在 网上 很 贵,
+网上,wǎngshang,HSK 2,13,大家经常在网上找东西吃。,Dàjiā jīngcháng zài wǎngshang zhǎo dōngxi chī.,Everyone often looks for things to eat on the internet.,on the internet,statement,大家 经常 在 网上 找 东西 吃,
+网上,wǎngshang,HSK 2,14,妈妈在网上买了一个杯子。,Māma zài wǎngshang mǎi le yí gè bēizi.,Mom bought a cup online.,online,statement,妈妈 在 网上 买 了 一个 杯子,out-of-level tokens: 一个
+网上,wǎngshang,HSK 2,15,你在网上看过这个新闻吗？,Nǐ zài wǎngshang kàn guo zhè gè xīnwén ma?,Have you seen this news on the internet?,on the internet,question,你 在 网上 看 过 这个 新闻 吗,out-of-level tokens: 新闻

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+词,cí,HSK 2,1,这个词是什么意思？,Zhè gè cí shì shénme yìsi?,What does this word mean?,word,question,这个 词 是 什么 意思,
+词,cí,HSK 2,2,老师教了我们很多新词。,Lǎoshī jiāo le wǒmen hěn duō xīn cí.,The teacher taught us many new words.,word,statement,老师 教 了 我们 很 多 新 词,
+词,cí,HSK 2,3,我不懂这个词怎么读。,Wǒ bù dǒng zhè gè cí zěnme dú.,I don't understand how to read this word.,word,statement,我 不 懂 这个 词 怎么 读,
+词,cí,HSK 2,4,这个词我经常听见。,Zhè gè cí wǒ jīngcháng tīngjiàn.,I often hear this word.,word,statement,这个 词 我 经常 听见,
+词,cí,HSK 2,5,哪个词是“谢谢”？,Nǎ gè cí shì “xièxie”?,"Which word is ""thank you""?",word,question,哪个 词 是 谢谢,
+词,cí,HSK 2,6,请在书上找一下那个词。,Qǐng zài shū shàng zhǎo yíxià nàge cí.,Please find that word in the book.,word,suggestion,请 在 书 上 找 一下 那个 词,
+词,cí,HSK 2,7,哪个词是“谢谢”的意思？,Nǎge cí shì “xièxie” de yìsi?,"Which word means ""thank you""?",word,question,哪个 词 是 谢谢 的 意思,
+词,cí,HSK 2,8,请问这个词是什么意思？,Qǐngwèn zhège cí shì shénme yìsi?,"Excuse me, what does this word mean?",word,question,请问 这个 词 是 什么 意思,
+词,cí,HSK 2,9,老师今天教了我们三个新词。,Lǎoshī jīntiān jiāo le wǒmen sān gè xīn cí.,The teacher taught us three new words today.,word,statement,老师 今天 教 了 我们 三 个 新 词,
+词,cí,HSK 2,10,我不知道那个词怎么读。,Wǒ bù zhīdào nàge cí zěnme dú.,I don't know how to pronounce that word.,word,negation,我 不 知道 那个 词 怎么 读,
+词,cí,HSK 2,11,你可以帮我找一下那个词吗？,Nǐ kěyǐ bāng wǒ zhǎo yíxià nàge cí ma?,Can you help me find that word?,word,question,你 可以 帮 我 找 一下 那个 词 吗,
+词,cí,HSK 2,12,请把生词写在书上。,Qǐng bǎ shēngcí xiě zài shū shàng.,Please write the new words in the book.,word,suggestion,请 把 生词 写 在 书 上,"out-of-level tokens: 把, 生词"
+词,cí,HSK 2,13,汉语里有很多有趣的词。,Hànyǔ lǐ yǒu hěn duō yǒuqù de cí.,There are many interesting words in Chinese.,word,statement,汉语 里 有 很 多 有趣 的 词,out-of-level tokens: 有趣
+词,cí,HSK 2,14,你认识那个生词吗？,Nǐ rènshi nà gè shēngcí ma?,Do you know that new word?,word,question,你 认识 那个 生词 吗,out-of-level tokens: 生词
+词,cí,HSK 2,15,请用这个词说一句话。,Qǐng yòng zhè gè cí shuō yí jù huà.,Please use this word to make a sentence.,word,suggestion,请 用 这个 词 说 一 句话,"out-of-level tokens: 用, 句话"

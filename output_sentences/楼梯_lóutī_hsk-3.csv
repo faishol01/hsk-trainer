@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+楼梯,lóutī,HSK 3,1,电梯坏了，我们走楼梯吧。,"Diàntī huài le, wǒmen zǒu lóutī ba.","The elevator is broken, let's take the stairs.",staircase; stairs,suggestion,电梯 坏 了 我们 走 楼梯 吧,
+楼梯,lóutī,HSK 3,2,他在楼梯上面等我。,Tā zài lóutī shàngmiàn děng wǒ.,He is waiting for me at the top of the stairs.,staircase; stairs,statement,他 在 楼梯 上面 等 我,
+楼梯,lóutī,HSK 3,3,走楼梯可以锻炼身体。,Zǒu lóutī kěyǐ duànliàn shēntǐ.,Walking up the stairs can exercise the body.,staircase; stairs,statement,走 楼梯 可以 锻炼 身体,
+楼梯,lóutī,HSK 3,4,别在楼梯旁边跑步。,Bié zài lóutī pángbiān pǎobù.,Don't run next to the stairs.,staircase; stairs,suggestion,别 在 楼梯 旁边 跑步,
+楼梯,lóutī,HSK 3,5,我们一起爬楼梯上去。,Wǒmen yìqǐ pá lóutī shàngqù.,Let's climb the stairs up together.,staircase; stairs,suggestion,我们 一起 爬 楼梯 上去,
+楼梯,lóutī,HSK 3,6,老人走楼梯有一点儿慢。,Lǎorén zǒu lóutī yǒu yìdiǎnr màn.,The elderly person is a bit slow walking up the stairs.,staircase; stairs,statement,老人 走 楼梯 有 一点儿 慢,
+楼梯,lóutī,HSK 3,7,你在哪个楼梯口等我？,Nǐ zài nǎge lóutī kǒu děng wǒ?,Which stairway entrance are you waiting for me at?,staircase; stairs,question,你 在 哪个 楼梯 口 等 我,
+楼梯,lóutī,HSK 3,8,请不要在楼梯上玩游戏。,Qǐng bú yào zài lóutī shàng wán yóuxì.,Please do not play games on the stairs.,staircase; stairs,suggestion,请 不要 在 楼梯 上 玩 游戏,
+楼梯,lóutī,HSK 3,9,这层楼的楼梯很干净。,Zhè céng lóu de lóutī hěn gānjìng.,The stairs on this floor are very clean.,staircase; stairs,statement,这 层 楼 的 楼梯 很 干净,
+楼梯,lóutī,HSK 3,10,他正从楼梯走下来。,Tā zhèng cóng lóutī zǒu xiàlái.,He is walking down the stairs.,staircase; stairs,statement,他 正 从 楼梯 走 下来,
+楼梯,lóutī,HSK 3,11,前面有很长的楼梯。,Qiánmiàn yǒu hěn cháng de lóutī.,There are very long stairs ahead.,staircase; stairs,statement,前面 有 很 长 的 楼梯,
+楼梯,lóutī,HSK 3,12,你怎么坐在楼梯上？,Nǐ zěnme zuò zài lóutī shàng?,Why are you sitting on the stairs?,staircase; stairs,question,你 怎么 坐 在 楼梯 上,
+楼梯,lóutī,HSK 3,13,请不要在楼梯上说话。,Qǐng búyào zài lóutī shàng shuōhuà.,Please do not talk on the stairs.,staircase; stairs,suggestion,请 不要 在 楼梯 上 说话,
+楼梯,lóutī,HSK 3,14,小明从楼梯上摔了下来。,Xiǎomíng cóng lóutī shàng shuāi le xiàlái.,Xiaoming fell down from the stairs.,staircase; stairs,statement,小明 从 楼梯 上 摔 了 下来,out-of-level tokens: 摔
+楼梯,lóutī,HSK 3,15,这栋楼没有电梯，只有楼梯。,"Zhè dòng lóu méiyǒu diàntī, zhǐyǒu lóutī.","This building does not have an elevator, only stairs.",staircase; stairs,statement,这 栋 楼 没有 电梯 只有 楼梯,out-of-level tokens: 栋

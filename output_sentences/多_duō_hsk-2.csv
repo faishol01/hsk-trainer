@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+多,duō,HSK 2,1,多吃水果对身体好。,Duō chī shuǐguǒ duì shēntǐ hǎo.,Eating more fruit is good for your health.,how much; how very,statement,多 吃 水果 对 身体 好,
+多,duō,HSK 2,2,这件衣服多漂亮啊！,Zhè jiàn yīfu duō piàoliang a!,How pretty this piece of clothing is!,how much; how very,exclamation,这 件 衣服 多 漂亮 啊,
+多,duō,HSK 2,3,这里的天气多好啊！,Zhèlǐ de tiānqì duō hǎo a!,How nice the weather is here!,how much; how very,exclamation,这里 的 天气 多 好 啊,
+多,duō,HSK 2,4,多喝水对身体很好。,Duō hē shuǐ duì shēntǐ hěn hǎo.,Drinking more water is very good for health.,how much; how very,statement,多 喝 水 对 身体 很 好,
+多,duō,HSK 2,5,汉语多有意思啊！,Hànyǔ duō yǒu yìsi a!,How interesting the Chinese language is!,how much; how very,exclamation,汉语 多 有意思 啊,
+多,duō,HSK 2,6,今天多冷啊，快穿衣服！,"Jīntiān duō lěng a, kuài chuān yīfu!","How cold it is today, quickly put on clothes!",how much; how very,exclamation,今天 多 冷 啊 快 穿 衣服,
+多,duō,HSK 2,7,多跑跑步对身体好。,Duō pǎo pǎobù duì shēntǐ hǎo.,Running more is good for your health.,how much; how very,statement,多 跑 跑步 对 身体 好,
+多,duō,HSK 2,8,外面多热啊，别出去了。,"Wàimiàn duō rè a, bié chūqù le.","How hot it is outside, don't go out.",how much; how very,exclamation,外面 多 热 啊 别 出去 了,
+多,duō,HSK 2,9,外面下雨了，多冷啊！,"Wàimiàn xià yǔ le, duō lěng a!","It's raining outside, how cold it is!",how much; how very,statement,外面 下雨 了 多 冷 啊,
+多,duō,HSK 2,10,学汉语多有意思啊！,Xué hànyǔ duō yǒu yìsi a!,How interesting it is to learn Chinese!,how much; how very,statement,学 汉语 多 有意思 啊,
+多,duō,HSK 2,11,今天的天气多好啊！,Jīntiān de tiānqì duō hǎo a!,How wonderful the weather is today!,how much; how very,statement,今天 的 天气 多 好 啊,
+多,duō,HSK 2,12,多写汉字就能记住。,Duō xiě hànzì jiù néng jì zhù.,Writing Chinese characters more will help you remember them.,how much; how very,statement,多 写 汉字 就 能 记 住,out-of-level tokens: 记
+多,duō,HSK 2,13,多听音乐能让人高兴。,Duō tīng yīnyuè néng ràng rén gāoxìng.,Listening to more music can make people happy.,how much; how very,statement,多 听 音乐 能 让 人 高兴,out-of-level tokens: 音乐
+多,duō,HSK 2,14,多问问题能学到更多。,Duō wèn wèntí néng xué dào gèng duō.,Asking more questions can help you learn more.,how much; how very,statement,多 问 问题 能 学 到 更多,out-of-level tokens: 更多
+多,duō,HSK 2,15,这只小猫多可爱啊！,Zhè zhǐ xiǎo māo duō kěài a!,How cute this little cat is!,how much; how very,exclamation,这 只 小 猫 多 可爱 啊,out-of-level tokens: 可爱

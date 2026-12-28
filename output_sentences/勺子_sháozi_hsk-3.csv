@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+勺子,sháozi,HSK 3,1,这个勺子是红色的。,Zhè gè sháozi shì hóngsè de.,This spoon is red.,spoon,statement,这个 勺子 是 红色 的,
+勺子,sháozi,HSK 3,2,他用勺子吃西瓜。,Tā yòng sháozi chī xīguā.,He eats watermelon with a spoon.,spoon,statement,他 用 勺子 吃 西瓜,
+勺子,sháozi,HSK 3,3,买碗的时候送了勺子。,Mǎi wǎn de shíhou sòng le sháozi.,They gave a spoon when I bought the bowl.,spoon,statement,买 碗 的 时候 送 了 勺子,
+勺子,sháozi,HSK 3,4,那个小勺子真可爱。,Nà gè xiǎo sháozi zhēn kěài.,That small spoon is really cute.,spoon,statement,那个 小 勺子 真 可爱,
+勺子,sháozi,HSK 3,5,你看见我的勺子了吗？,Nǐ kànjiàn wǒ de sháozi le ma?,Did you see my spoon?,spoon,question,你 看见 我 的 勺子 了 吗,
+勺子,sháozi,HSK 3,6,这个勺子太小了。,Zhè gè sháozi tài xiǎo le.,This spoon is too small.,spoon,statement,这个 勺子 太 小 了,
+勺子,sháozi,HSK 3,7,我和妈妈一起洗勺子。,Wǒ hé māma yìqǐ xǐ sháozi.,Mom and I wash the spoons together.,spoon,statement,我 和 妈妈 一起 洗 勺子,
+勺子,sháozi,HSK 3,8,这把勺子放在桌子上。,Zhè bǎ sháozi fàng zài zhuōzi shàng.,This spoon is placed on the table.,spoon,statement,这 把 勺子 放 在 桌子 上,
+勺子,sháozi,HSK 3,9,女儿自己用勺子吃饭了。,Nǚ'ér zìjǐ yòng sháozi chī fàn le.,The daughter ate meals with a spoon by herself.,spoon,statement,女儿 自己 用 勺子 吃 饭 了,
+勺子,sháozi,HSK 3,10,你手里拿的是什么勺子？,Nǐ shǒu lǐ ná de shì shénme sháozi?,What kind of spoon are you holding in your hand?,spoon,question,你 手 里 拿 的 是 什么 勺子,
+勺子,sháozi,HSK 3,11,这块蛋糕需要用勺子吃。,Zhè kuài dàngāo xūyào yòng sháozi chī.,This piece of cake needs to be eaten with a spoon.,spoon,statement,这 块 蛋糕 需要 用 勺子 吃,
+勺子,sháozi,HSK 3,12,那个大勺子找不到了。,Nà gè dà sháozi zhǎo bú dào le.,That big spoon cannot be found.,spoon,statement,那个 大 勺子 找 不 到 了,
+勺子,sháozi,HSK 3,13,桌子上的勺子是谁的？,Zhuōzi shàng de sháozi shì shuí de?,Whose spoon is on the table?,spoon,question,桌子 上 的 勺子 是 谁 的,
+勺子,sháozi,HSK 3,14,请帮我拿一个勺子。,Qǐng bāng wǒ ná yí gè sháozi.,Please help me get a spoon.,spoon,suggestion,请 帮 我 拿 一个 勺子,out-of-level tokens: 一个
+勺子,sháozi,HSK 3,15,汤太热了，用勺子喝。,"Tāng tài rè le, yòng sháozi hē.","The soup is too hot, drink it with a spoon.",spoon,suggestion,汤 太 热 了 用 勺子 喝,out-of-level tokens: 汤

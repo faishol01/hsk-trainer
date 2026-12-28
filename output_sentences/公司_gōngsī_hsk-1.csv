@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+公司,gōngsī,HSK 1,1,我爸爸的公司的名字很好听。,Wǒ bàba de gōngsī de míngzi hěn hǎotīng.,My father's company name sounds very nice.,company,statement,我 爸爸 的 公司 的 名字 很 好听,
+公司,gōngsī,HSK 1,2,那个公司的电脑非常多。,Nàge gōngsī de diànnǎo fēicháng duō.,That company has a lot of computers.,company,statement,那个 公司 的 电脑 非常 多,
+公司,gōngsī,HSK 1,3,这是我妈妈工作的小公司。,Zhè shì wǒ māmā gōngzuò de xiǎo gōngsī.,This is the small company where my mother works.,company,statement,这 是 我 妈妈 工作 的 小 公司,
+公司,gōngsī,HSK 1,4,那家公司的衣服很好看。,Nà jiā gōngsī de yīfu hěn hǎokàn.,That company's clothes look very nice.,company,statement,那 家 公司 的 衣服 很 好看,
+公司,gōngsī,HSK 1,5,中国有很多大的公司。,Zhōngguó yǒu hěn duō dà de gōngsī.,There are many big companies in China.,company,statement,中国 有 很 多 大 的 公司,
+公司,gōngsī,HSK 1,6,那个新公司里有很多桌子。,Nàge xīn gōngsī lǐ yǒu hěn duō zhuōzi.,There are many tables inside that new company.,company,statement,那个 新 公司 里 有 很 多 桌子,
+公司,gōngsī,HSK 1,7,朋友的手机在公司里。,Péngyou de shǒujī zài gōngsī lǐ.,My friend's mobile phone is inside the company.,company,statement,朋友 的 手机 在 公司 里,
+公司,gōngsī,HSK 1,8,这是一家非常大的公司。,Zhè shì yì jiā fēicháng dà de gōngsī.,This is an extremely large company.,company,statement,这 是 一 家 非常 大 的 公司,
+公司,gōngsī,HSK 1,9,爸爸下午要去那个公司。,Bàba xiàwǔ yào qù nàge gōngsī.,Father is going to that company this afternoon.,company,statement,爸爸 下午 要 去 那个 公司,
+公司,gōngsī,HSK 1,10,我们的公司有两百个人。,Wǒmen de gōngsī yǒu liǎng bǎi gè rén.,Our company has two hundred people.,company,statement,我们 的 公司 有 两 百 个 人,
+公司,gōngsī,HSK 1,11,我哥哥在那家公司上班。,Wǒ gēge zài nà jiā gōngsī shàngbān.,My older brother works at that company.,company,statement,我 哥哥 在 那 家 公司 上班,
+公司,gōngsī,HSK 1,12,那个公司的中国人非常多。,Nàge gōngsī de Zhōngguó rén fēicháng duō.,There are many Chinese people in that company.,company,statement,那个 公司 的 中国 人 非常 多,
+公司,gōngsī,HSK 1,13,爸爸下午要在公司喝茶。,Bàba xiàwǔ yào zài gōngsī hē chá.,Dad is going to drink tea at the company in the afternoon.,company,statement,爸爸 下午 要 在 公司 喝 茶,
+公司,gōngsī,HSK 1,14,哥哥今天不在公司上班。,Gēge jīntiān bú zài gōngsī shàngbān.,Older brother is not working at the company today.,company,negation,哥哥 今天 不在 公司 上班,out-of-level tokens: 不在
+公司,gōngsī,HSK 1,15,你爸爸在哪一个公司工作？,Nǐ bàba zài nǎ yí gè gōngsī gōngzuò?,Which company does your father work at?,company,question,你 爸爸 在 哪 一个 公司 工作,out-of-level tokens: 一个

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+收到,shōudào,HSK 3,1,我昨天收到了你的信。,Wǒ zuótiān shōudào le nǐ de xìn.,I received your letter yesterday.,to receive,statement,我 昨天 收到 了 你 的 信,
+收到,shōudào,HSK 3,2,你收到我的邮件了吗？,Nǐ shōudào wǒ de yóujiàn le ma?,Did you receive my email?,to receive,question,你 收到 我 的 邮件 了 吗,
+收到,shōudào,HSK 3,3,妈妈今天收到了礼物。,Māma jīntiān shōudào le lǐwù.,Mom received a gift today.,to receive,statement,妈妈 今天 收到 了 礼物,
+收到,shōudào,HSK 3,4,老师收到大家的作业了。,Lǎoshī shōudào dàjiā de zuòyè le.,The teacher received everyone's homework.,to receive,statement,老师 收到 大家 的 作业 了,
+收到,shōudào,HSK 3,5,我刚收到一张照片。,Wǒ gāng shōudào yì zhāng zhàopiàn.,I just received a photo.,to receive,statement,我 刚 收到 一 张 照片,
+收到,shōudào,HSK 3,6,姐姐收到朋友的电话。,Jiějie shōudào péngyǒu de diànhuà.,Older sister received a call from a friend.,to receive,statement,姐姐 收到 朋友 的 电话,
+收到,shōudào,HSK 3,7,大家收到考试成绩了吗？,Dàjiā shōudào kǎoshì chéngjì le ma?,Did everyone receive the test scores?,to receive,question,大家 收到 考试 成绩 了 吗,
+收到,shōudào,HSK 3,8,妹妹很高兴收到新裙子。,Mèimei hěn gāoxìng shōudào xīn qúnzi.,Younger sister is very happy to receive a new skirt.,to receive,statement,妹妹 很 高兴 收到 新 裙子,
+收到,shōudào,HSK 3,9,你什么时候收到钱的？,Nǐ shénme shíhou shōudào qián de?,When did you receive the money?,to receive,question,你 什么 时候 收到 钱 的,
+收到,shōudào,HSK 3,10,我今天终于收到了你的信。,Wǒ jīntiān zhōngyú shōudào le nǐ de xìn.,I finally received your letter today.,to receive,statement,我 今天 终于 收到 了 你 的 信,
+收到,shōudào,HSK 3,11,爸爸今天下午收到了新手机。,Bàba jīntiān xiàwǔ shōudào le xīn shǒujī.,Dad received a new mobile phone this afternoon.,to receive,statement,爸爸 今天 下午 收到 了 新 手机,
+收到,shōudào,HSK 3,12,你在网上的买的东西收到了吗？,Nǐ zài wǎngshàng de mǎi de dōngxi shōudào le ma?,Have you received the things you bought online?,to receive,question,你 在 网上 的 买 的 东西 收到 了 吗,
+收到,shōudào,HSK 3,13,同学们都收到了学校的礼物。,Tóngxuémen dōu shōudào le xuéxiào de lǐwù.,All the students received gifts from the school.,to receive,statement,同学 们 都 收到 了 学校 的 礼物,
+收到,shōudào,HSK 3,14,弟弟没有收到那本书。,Dìdi méiyǒu shōudào nà běn shū.,Younger brother did not receive that book.,to receive,negation,弟弟 没有 收到 那 本 书,
+收到,shōudào,HSK 3,15,你们收到公司通知没有？,Nǐmen shōudào gōngsī tōngzhī méiyǒu?,Did you guys receive the company notice or not?,to receive,question,你们 收到 公司 通知 没有,out-of-level tokens: 通知

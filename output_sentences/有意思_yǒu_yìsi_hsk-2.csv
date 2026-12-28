@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+有意思,yǒu yìsi,HSK 2,1,看电影是一件有意思的事。,Kàn diànyǐng shì yí jiàn yǒu yìsi de shì.,Watching movies is an interesting thing.,interesting,statement,看 电影 是 一 件 有意思 的 事,
+有意思,yǒu yìsi,HSK 2,2,汉语课非常有意思。,Hànyǔ kè fēicháng yǒu yìsi.,Chinese class is extremely interesting.,interesting,statement,汉语 课 非常 有意思,
+有意思,yǒu yìsi,HSK 2,3,今天的天气真有意思。,Jīntiān de tiānqì zhēn yǒu yìsi.,Today's weather is really interesting (peculiar/fun).,interesting,statement,今天 的 天气 真 有意思,
+有意思,yǒu yìsi,HSK 2,4,我不觉得这件衣服有意思。,Wǒ bù juéde zhè jiàn yīfu yǒu yìsi.,I don't think this piece of clothing is interesting.,interesting,negation,我 不 觉得 这 件 衣服 有意思,
+有意思,yǒu yìsi,HSK 2,5,你认识那个有意思的人吗？,Nǐ rènshi nà gè yǒu yìsi de rén ma?,Do you know that interesting person?,interesting,question,你 认识 那 个 有意思 的 人 吗,
+有意思,yǒu yìsi,HSK 2,6,跟朋友一起说话很有意思。,Gēn péngyou yìqǐ shuōhuà hěn yǒu yìsi.,Talking together with friends is very interesting.,interesting,statement,跟 朋友 一起 说话 很 有意思,
+有意思,yǒu yìsi,HSK 2,7,这本书真的非常有意思。,Zhè běn shū zhēn de fēicháng yǒu yìsi.,This book is really very interesting.,interesting,statement,这 本 书 真 的 非常 有意思,
+有意思,yǒu yìsi,HSK 2,8,昨天看的电影很有意思。,Zuótiān kàn de diànyǐng hěn yǒu yìsi.,The movie watched yesterday was very interesting.,interesting,statement,昨天 看 的 电影 很 有意思,
+有意思,yǒu yìsi,HSK 2,9,你觉得学汉语有意思吗？,Nǐ juéde xué hànyǔ yǒu yìsi ma?,Do you think learning Chinese is interesting?,interesting,question,你 觉得 学 汉语 有意思 吗,
+有意思,yǒu yìsi,HSK 2,10,今天的天气真有意思，一会儿下雨。,"Jīntiān de tiānqì zhēn yǒu yìsi, yíhuìr xià yǔ.","Today's weather is really interesting, raining in a moment.",interesting,statement,今天 的 天气 真 有意思 一会儿 下 雨,
+有意思,yǒu yìsi,HSK 2,11,我觉得这家饭馆很有意思。,Wǒ juéde zhè jiā fànguǎn hěn yǒu yìsi.,I think this restaurant is very interesting.,interesting,statement,我 觉得 这 家 饭馆 很 有意思,
+有意思,yǒu yìsi,HSK 2,12,你在看什么有趣的书吗？这本很有意思。,Nǐ zài kàn shénme yǒuqù de shū ma? Zhè běn hěn yǒu yìsi.,What interesting book are you reading? This one is very interesting.,interesting,statement,你 在 看 什么 书 吗 这 本 很 有意思,
+有意思,yǒu yìsi,HSK 2,13,今天的汉语课一点儿也不有意思。,Jīntiān de hànyǔ kè yìdiǎnr yě bù yǒu yìsi.,Today's Chinese class is not interesting at all.,interesting,negation,今天 的 汉语 课 一点儿 也 不 有意思,
+有意思,yǒu yìsi,HSK 2,14,这本书真的很有意思。,Zhè běn shū zhēn de hěn yǒu yìsi.,This book is really interesting.,interesting,statement,这 本 书 真的 很 有意思,out-of-level tokens: 真的
+有意思,yǒu yìsi,HSK 2,15,你觉得这个游戏有意思吗？,Nǐ juéde zhè gè yóuxì yǒu yìsi ma?,Do you think this game is interesting?,interesting,question,你 觉得 这 个 游戏 有意思 吗,out-of-level tokens: 游戏

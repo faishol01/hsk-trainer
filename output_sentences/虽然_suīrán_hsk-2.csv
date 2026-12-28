@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+虽然,suīrán,HSK 2,1,虽然天气很冷，但是他还要去跑步。,"Suīrán tiānqì hěn lěng, dànshì tā hái yào qù pǎobù.","Although the weather is very cold, he still wants to go running.",although,complex,虽然 天气 很 冷 但是 他 还 要 去 跑步,
+虽然,suīrán,HSK 2,2,虽然他很累，但是还在学习汉语。,"Suīrán tā hěn lèi, dànshì hái zài xuéxí hànyǔ.","Although he is very tired, he is still studying Chinese.",although,complex,虽然 他 很 累 但是 还 在 学习 汉语,
+虽然,suīrán,HSK 2,3,虽然这家衣服很贵，但是很好看。,"Suīrán zhè jiā yīfu hěn guì, dànshì hěn hǎokàn.","Although the clothes in this shop are expensive, they look very nice.",although,complex,虽然 这 家 衣服 很 贵 但是 很 好看,
+虽然,suīrán,HSK 2,4,虽然外面下雨了，但是我们要出门。,"Suīrán wàimian xià yǔ le, dànshì wǒmen yào chūmén.","Although it is raining outside, we want to go out.",although,complex,虽然 外面 下 雨 了 但是 我们 要 出门,
+虽然,suīrán,HSK 2,5,虽然菜不多，但是非常好吃。,"Suīrán cài bù duō, dànshì fēicháng hǎochī.","Although there are not many dishes, they are extremely delicious.",although,complex,虽然 菜 不 多 但是 非常 好吃,
+虽然,suīrán,HSK 2,6,虽然今天很忙，但是他还是来了。,"Suīrán jīntiān hěn máng, dànshì tā hái shì lái le.","Although he is very busy today, he still came.",although,complex,虽然 今天 很 忙 但是 他 还是 来 了,
+虽然,suīrán,HSK 2,7,虽然苹果很便宜，但是不好吃。,"Suīrán píngguǒ hěn piányi, dànshì bù hǎochī.","Although the apples are cheap, they don't taste good.",although,complex,虽然 苹果 很 便宜 但是 不 好吃,
+虽然,suīrán,HSK 2,8,虽然路上有雪，但是车很多。,"Suīrán lùshang yǒu xuě, dànshì chē hěn duō.","Although there is snow on the road, there are many cars.",although,complex,虽然 路上 有 雪 但是 车 很 多,
+虽然,suīrán,HSK 2,9,虽然他生病了，但是还在工作。,"Suīrán tā shēngbìng le, dànshì hái zài gōngzuò.","Although he is sick, he is still working.",although,complex,虽然 他 生病 了 但是 还 在 工作,
+虽然,suīrán,HSK 2,10,虽然店很小，但是东西很好。,"Suīrán diàn hěn xiǎo, dànshì dōngxi hěn hǎo.","Although the shop is very small, the things are very good.",although,complex,虽然 店 很 小 但是 东西 很 好,
+虽然,suīrán,HSK 2,11,虽然离得很远，但是我们可以坐地铁。,"Suīrán lí de hěn yuǎn, dànshì wǒmen kěyǐ zuò dìtiě.","Although it's very far away, we can take the subway.",although,complex,虽然 离 得 很 远 但是 我们 可以 坐 地铁,
+虽然,suīrán,HSK 2,12,虽然汉语有点难，但是我非常喜欢。,"Suīrán hànyǔ yǒu diǎn nán, dànshì wǒ fēicháng xǐhuan.","Although Chinese is a bit difficult, I like it very much.",although,complex,虽然 汉语 有 点 难 但是 我 非常 喜欢,out-of-level tokens: 难
+虽然,suīrán,HSK 2,13,虽然离得很远，但是我们常打电话。,"Suīrán lí de hěn yuǎn, dànshì wǒmen cháng dǎ diànhuà.","Although it is far away, we often make phone calls.",although,complex,虽然 离 得 很 远 但是 我们 常 打 电话,out-of-level tokens: 常
+虽然,suīrán,HSK 2,14,虽然是个小狗，但是很聪明。,"Suīrán shì gè xiǎo gǒu, dànshì hěn cōngmíng.","Although it is a small dog, it is very smart.",although,complex,虽然 是 个 小 狗 但是 很 聪明,out-of-level tokens: 聪明
+虽然,suīrán,HSK 2,15,虽然他年纪大，但是身体很好。,"Suīrán tā niánjì dà, dànshì shēntǐ hěn hǎo.","Although he is old in age, his health is very good.",although,complex,虽然 他 年纪 大 但是 身体 很 好,out-of-level tokens: 年纪

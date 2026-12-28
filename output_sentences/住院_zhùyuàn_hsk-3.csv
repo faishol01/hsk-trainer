@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+住院,zhùyuàn,HSK 3,1,他生病了，现在在医院住院。,"Tā shēngbìng le, xiànzài zài yīyuàn zhùyuàn.",He is sick and is currently hospitalized.,to be hospitalized,statement,他 生病 了 现在 在 医院 住院,
+住院,zhùyuàn,HSK 3,2,爷爷上个月生病住院了。,Yéye shàng gè yuè shēngbìng zhùyuàn le.,Grandpa got sick and was hospitalized last month.,to be hospitalized,statement,爷爷 上 个 月 生病 住院 了,
+住院,zhùyuàn,HSK 3,3,妈妈在照顾生病住院的爸爸。,Māma zài zhàogù shēngbìng zhùyuàn de bàba.,Mom is taking care of Dad who is hospitalized due to illness.,to be hospitalized,statement,妈妈 在 照顾 生病 住院 的 爸爸,
+住院,zhùyuàn,HSK 3,4,你朋友是什么时候住院的？,Nǐ péngyǒu shì shénme shíhòu zhùyuàn de?,When was your friend hospitalized?,to be hospitalized,question,你 朋友 是 什么 时候 住院 的,
+住院,zhùyuàn,HSK 3,5,医生说他明天就可以出院了。,Yīshēng shuō tā míngtiān jiù kěyǐ chūyuàn le.,The doctor said he can be discharged from the hospital tomorrow.,to be hospitalized,statement,医生 说 他 明天 就 可以 出院 了,
+住院,zhùyuàn,HSK 3,6,你去看生病住院的同事了吗？,Nǐ qù kàn shēngbìng zhùyuàn de tóngshì le ma?,Did you go to see the hospitalized colleague?,to be hospitalized,question,你 去 看 生病 住院 的 同事 了 吗,
+住院,zhùyuàn,HSK 3,7,他上个星期生病住院了。,Tā shàng gè xīngqí shēngbìng zhùyuàn le.,He got sick and was hospitalized last week.,to be hospitalized,statement,他 上 个 星期 生病 住院 了,
+住院,zhùyuàn,HSK 3,8,朋友生病住院，我得去看看他。,"Péngyou shēngbìng zhùyuàn, wǒ děi qù kàn kàn tā.","My friend is hospitalized for illness, I must go see him.",to be hospitalized,statement,朋友 生病 住院 我 得 去 看 看 他,
+住院,zhùyuàn,HSK 3,9,医生说他明天就可以不用住院了。,Yīshēng shuō tā míngtiān jiù kěyǐ bú yòng zhùyuàn le.,The doctor said he won't need to stay in the hospital starting tomorrow.,to stay in hospital,statement,医生 说 他 明天 就 可以 不 用 住院 了,
+住院,zhùyuàn,HSK 3,10,奶奶因为身体不舒服住院了。,Nǎinai yīnwèi shēntǐ bù shūfu zhùyuàn le.,Grandma was hospitalized because she felt unwell.,to be hospitalized,statement,奶奶 因为 身体 不 舒服 住院 了,
+住院,zhùyuàn,HSK 3,11,同事生病了，今天刚住院。,"Tóngshì shēngbìng le, jīntiān gāng zhùyuàn.",My colleague fell ill and was hospitalized just today.,to be hospitalized,statement,同事 生病 了 今天 刚 住院,
+住院,zhùyuàn,HSK 3,12,他为什么又去住院了？,Tā wèishénme yòu qù zhùyuàn le?,Why did he go to the hospital again?,to be hospitalized,question,他 为什么 又 去 住院 了,
+住院,zhùyuàn,HSK 3,13,听说邻居上周住院了。,Tīngshuō línjū shàng zhōu zhùyuàn le.,I heard the neighbor was hospitalized last week.,to be hospitalized,statement,听说 邻居 上 周 住院 了,
+住院,zhùyuàn,HSK 3,14,你在哪个医院住院呢？,Nǐ zài nǎge yīyuàn zhùyuàn ne?,Which hospital are you staying in for treatment?,to stay in hospital,question,你 在 哪个 医院 住院 呢,
+住院,zhùyuàn,HSK 3,15,听说张老师住院了，我们去看看他。,"Tīngshuō zhāng lǎoshī zhùyuàn le, wǒmen qù kànkan tā.","I heard Teacher Zhang is hospitalized, let's go visit him.",to stay in hospital,suggestion,听说 张 老师 住院 了 我们 去 看看 他,out-of-level tokens: 看看

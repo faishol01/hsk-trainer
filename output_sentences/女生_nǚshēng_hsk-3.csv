@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+女生,nǚshēng,HSK 3,1,我们班一共有十五个女生。,Wǒmen bān yígòng yǒu shíwǔ gè nǚshēng.,There are fifteen female students in our class in total.,female student,statement,我们 班 一共 有 十五 个 女生,
+女生,nǚshēng,HSK 3,2,那个女生是谁的朋友？,Nà gè nǚshēng shì shuí de péngyǒu?,Whose friend is that female student?,female student,question,那 个 女生 是 谁 的 朋友,
+女生,nǚshēng,HSK 3,3,办公室里有几个女生在聊天儿。,Bàngōngshì lǐ yǒu jǐ gè nǚshēng zài liáotiānr.,There are a few female students chatting in the office.,female student,statement,办公室 里 有 几 个 女生 在 聊天儿,
+女生,nǚshēng,HSK 3,4,这些女生都喜欢学汉语。,Zhèxiē nǚshēng dōu xǐhuan xué hànyǔ.,All of these female students like learning Chinese.,female student,statement,这些 女生 都 喜欢 学 汉语,
+女生,nǚshēng,HSK 3,5,老师正在跟一个女生说话。,Lǎoshī zhèngzài gēn yí gè nǚshēng shuōhuà.,The teacher is talking with a female student right now.,female student,statement,老师 正在 跟 一 个 女生 说话,
+女生,nǚshēng,HSK 3,6,请问你是哪个学校的女生？,Qǐngwèn nǐ shì nǎ gè xuéxiào de nǚshēng?,May I ask which school you are a female student of?,female student,question,请问 你 是 哪 个 学校 的 女生,
+女生,nǚshēng,HSK 3,7,这个班的女生比男生多。,Zhè gè bān de nǚshēng bǐ nánshēng duō.,There are more female students than male students in this class.,female student,statement,这 个 班 的 女生 比 男生 多,
+女生,nǚshēng,HSK 3,8,几个女生一起去买咖啡了。,Jǐ gè nǚshēng yìqǐ qù mǎi kāfēi le.,Several female students went to buy coffee together.,female student,statement,几 个 女生 一起 去 买 咖啡 了,
+女生,nǚshēng,HSK 3,9,那个新来的女生叫什么名字？,Nà gè xīn lái de nǚshēng jiào shénme míngzi?,What is the name of that newly arrived female student?,female student,question,那 个 新 来 的 女生 叫 什么 名字,
+女生,nǚshēng,HSK 3,10,我们学校的女生很喜欢运动。,Wǒmen xuéxiào de nǚshēng hěn xǐhuan yùndòng.,The female students in our school like sports very much.,female student,statement,我们 学校 的 女生 很 喜欢 运动,
+女生,nǚshēng,HSK 3,11,这间教室里只有五个女生。,Zhè jiān jiàoshì lǐ zhǐ yǒu wǔ gè nǚshēng.,There are only five female students in this classroom.,female student,statement,这 间 教室 里 只 有 五 个 女生,
+女生,nǚshēng,HSK 3,12,你认识外边那个高个子女生吗？,Nǐ rènshi wàibiān nàgè gāo gèzi nǚshēng ma?,Do you know that tall female student outside?,female student,question,你 认识 外边 那个 高 个子 女生 吗,
+女生,nǚshēng,HSK 3,13,几个女生正在树下看中文书。,Jǐ gè nǚshēng zhèngzài shù xià kàn zhōngwén shū.,Several female students are reading Chinese books under the tree.,female student,statement,几 个 女生 正在 树 下 看 中文 书,
+女生,nǚshēng,HSK 3,14,我们学校的女生都喜欢打羽毛球。,Wǒmen xuéxiào de nǚshēng dōu xǐhuan dǎ yǔmáoqiú.,The female students at our school all like playing badminton.,female student,statement,我们 学校 的 女生 都 喜欢 打 羽毛球,
+女生,nǚshēng,HSK 3,15,图书馆里有很多女生在看书。,Túshūguǎn lǐ yǒu hěn duō nǚshēng zài kànshū.,There are many female students reading books in the library.,female student,statement,图书馆 里 有 很 多 女生 在 看书,out-of-level tokens: 看书

@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+有用,yǒuyòng,HSK 3,1,这本字典非常有用。,Zhè běn zìdiǎn fēicháng yǒuyòng.,This dictionary is very useful.,useful; helpful,statement,这 本 字典 非常 有用,
+有用,yǒuyòng,HSK 3,2,多听音乐对学习有用。,Duō tīng yīnyuè duì xuéxí yǒuyòng.,Listening to more music is helpful for study.,useful; helpful,statement,多 听 音乐 对 学习 有用,
+有用,yǒuyòng,HSK 3,3,你觉得这个办法有用吗？,Nǐ juédé zhè gè bànfǎ yǒuyòng ma?,Do you think this method is useful?,useful; helpful,question,你 觉得 这 个 办法 有用 吗,
+有用,yǒuyòng,HSK 3,4,学汉语对旅游很有用。,Xué hànyǔ duì lǚyóu hěn yǒuyòng.,Learning Chinese is very useful for traveling.,useful; helpful,statement,学 汉语 对 旅游 很 有用,
+有用,yǒuyòng,HSK 3,5,桌子上的东西都有用。,Zhuōzi shàng de dōngxī dōu yǒuyòng.,The things on the table are all useful.,useful; helpful,statement,桌子 上 的 东西 都 有用,
+有用,yǒuyòng,HSK 3,6,看地图找路非常有用。,Kàn dìtú zhǎo lù fēicháng yǒuyòng.,Looking at the map to find the way is very useful.,useful; helpful,statement,看 地图 找 路 非常 有用,
+有用,yǒuyòng,HSK 3,7,这封信对我们很重要。,Zhè fēng xìn duì wǒmen hěn zhòngyào.,This letter is very important to us.,useful; helpful,statement,这 封 信 对 我们 很 重要,
+有用,yǒuyòng,HSK 3,8,多看历史书对考试有用。,Duō kàn lìshǐ shū duì kǎoshì yǒuyòng.,Reading more history books is helpful for exams.,useful; helpful,statement,多 看 历史 书 对 考试 有用,
+有用,yǒuyòng,HSK 3,9,这些旧东西其实都很有用。,Zhèxiē jiù dōngxi qíshí dōu hěn yǒuyòng.,These old things are actually all very useful.,useful; helpful,statement,这些 旧 东西 其实 都 很 有用,
+有用,yǒuyòng,HSK 3,10,练习汉语对旅游很有用。,Liànxí hànyǔ duì lǚyóu hěn yǒuyòng.,Practicing Chinese is very useful for traveling.,useful; helpful,statement,练习 汉语 对 旅游 很 有用,
+有用,yǒuyòng,HSK 3,11,桌子上的那张地图很有用。,Zhuōzi shàng de nà zhāng dìtú hěn yǒuyòng.,That map on the table is very useful.,useful; helpful,statement,桌子 上 的 那 张 地图 很 有用,
+有用,yǒuyòng,HSK 3,12,学好汉语对旅游非常有用。,Xué hǎo hànyǔ duì lǚyóu fēicháng yǒuyòng.,Learning Chinese well is extremely useful for traveling.,useful; helpful,statement,学 好 汉语 对 旅游 非常 有用,
+有用,yǒuyòng,HSK 3,13,这些旧书对大家有用。,Zhèxiē jiù shū duì dàjiā yǒuyòng.,These old books are useful to everyone.,useful; helpful,statement,这些 旧书 对 大家 有用,out-of-level tokens: 旧书
+有用,yǒuyòng,HSK 3,14,多吃蔬菜对身体有用。,Duō chī shūcài duì shēntǐ yǒuyòng.,Eating more vegetables is helpful for the body.,useful; helpful,statement,多 吃 蔬菜 对 身体 有用,out-of-level tokens: 蔬菜
+有用,yǒuyòng,HSK 3,15,老师的话对我很有用。,Lǎoshī de huà duì wǒ hěn yǒuyòng.,The teacher's words are very helpful to me.,useful; helpful,statement,老师 的 话 对 我 很 有用,out-of-level tokens: 话

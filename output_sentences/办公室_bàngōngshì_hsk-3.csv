@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+办公室,bàngōngshì,HSK 3,1,请问经理的办公室在哪儿？,Qǐngwèn jīnglǐ de bàngōngshì zài nǎr?,"Excuse me, where is the manager's office?",office,question,请问 经理 的 办公室 在 哪儿,
+办公室,bàngōngshì,HSK 3,2,我把书忘在办公室里了。,Wǒ bǎ shū wàng zài bàngōngshì lǐ le.,I left my book in the office.,office,statement,我 把 书 忘 在 办公室 里 了,
+办公室,bàngōngshì,HSK 3,3,你在办公室等我一会儿吧。,Nǐ zài bàngōngshì děng wǒ yíhuìr ba.,Wait for me in the office for a while.,office,suggestion,你 在 办公室 等 我 一会儿 吧,
+办公室,bàngōngshì,HSK 3,4,这家公司的办公室很干净。,Zhè jiā gōngsī de bàngōngshì hěn gānjìng.,This company's office is very clean.,office,statement,这 家 公司 的 办公室 很 干净,
+办公室,bàngōngshì,HSK 3,5,医生在办公室里看病吗？,Yīshēng zài bàngōngshì lǐ kànbìng ma?,Is the doctor seeing patients in the office?,office,question,医生 在 办公室 里 看病 吗,
+办公室,bàngōngshì,HSK 3,6,下午三点我在办公室开会。,Xiàwǔ sān diǎn wǒ zài bàngōngshì kāihuì.,I am having a meeting in the office at three in the afternoon.,office,statement,下午 三 点 我 在 办公室 开会,
+办公室,bàngōngshì,HSK 3,7,新来的同事正在办公室呢。,Xīn lái de tóngshì zhèngzài bàngōngshì ne.,The newly arrived colleague is in the office right now.,office,statement,新 来 的 同事 正在 办公室 呢,
+办公室,bàngōngshì,HSK 3,8,请你离开我的办公室！,Qǐng nǐ líkāi wǒ de bàngōngshì!,Please leave my office!,office,statement,请 你 离开 我 的 办公室,
+办公室,bàngōngshì,HSK 3,9,妈妈的办公室离家很近。,Māma de bàngōngshì lí jiā hěn jìn.,Mom's office is very close to home.,office,statement,妈妈 的 办公室 离 家 很 近,
+办公室,bàngōngshì,HSK 3,10,经理现在不在他的办公室里。,Jīnglǐ xiànzài bú zài tā de bàngōngshì lǐ.,The manager is not in his office right now.,office,statement,经理 现在 不 在 他 的 办公室 里,
+办公室,bàngōngshì,HSK 3,11,请把这些本子送到办公室去。,Qǐng bǎ zhèxiē běnzi sòng dào bàngōngshì qù.,Please send these notebooks to the office.,office,suggestion,请 把 这些 本子 送 到 办公室 去,
+办公室,bàngōngshì,HSK 3,12,我们公司的办公室非常安静。,Wǒmen gōngsī de bàngōngshì fēicháng ānjìng.,Our company's office is very quiet.,office,statement,我们 公司 的 办公室 非常 安静,
+办公室,bàngōngshì,HSK 3,13,请把这个本子送到办公室去。,Qǐng bǎ zhège běnzi sòng dào bàngōngshì qù.,Please send this notebook to the office.,office,suggestion,请 把 这个 本子 送 到 办公室 去,
+办公室,bàngōngshì,HSK 3,14,王老师现在不在办公室。,Wáng lǎoshī xiànzài bú zài bàngōngshì.,Teacher Wang is not in the office right now.,office,statement,王 老师 现在 不 在 办公室,out-of-level tokens: 王
+办公室,bàngōngshì,HSK 3,15,我和同事一起回办公室了。,Wǒ hé tóngshì yìqǐ huí bàngōngshì le.,My colleague and I went back to the office together.,office,statement,我和 同事 一起 回 办公室 了,out-of-level tokens: 我和

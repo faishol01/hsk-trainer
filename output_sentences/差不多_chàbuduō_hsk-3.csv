@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+差不多,chàbuduō,HSK 3,1,这两件衣服差不多。,Zhè liǎng jiàn yīfú chàbuduō.,These two pieces of clothing are almost identical.,nearly identical,statement,这 两 件 衣服 差不多,
+差不多,chàbuduō,HSK 3,2,这本字典和那本差不多。,Zhè běn zìdiǎn hé nà běn chàbuduō.,This dictionary and that one are nearly identical.,nearly identical,statement,这 本 字典 和 那 本 差不多,
+差不多,chàbuduō,HSK 3,3,两张桌子的大小差不多。,Liǎng zhāng zhuōzi de dàxiǎo chàbuduō.,The sizes of the two tables are almost the same.,almost the same,statement,两 张 桌子 的 大小 差不多,
+差不多,chàbuduō,HSK 3,4,这两条裤子差不多吗？,Zhè liǎng tiáo kùzi chàbuduō ma?,Are these two pairs of trousers almost the same?,almost the same,question,这 两 条 裤子 差不多 吗,
+差不多,chàbuduō,HSK 3,5,他的汉语水平跟我差不多。,Tā de hànyǔ shuǐpíng gēn wǒ chàbuduō.,His Chinese level is almost the same as mine.,almost the same,statement,他 的 汉语 水平 跟 我 差不多,
+差不多,chàbuduō,HSK 3,6,这两家商店的东西差不多。,Zhè liǎng jiā shāngdiàn de dōngxī chàbuduō.,The things in these two shops are nearly identical.,nearly identical,statement,这 两 家 商店 的 东西 差不多,
+差不多,chàbuduō,HSK 3,7,两辆汽车的颜色差不多。,Liǎng liàng qìchē de yánsè chàbuduō.,The colors of the two cars are nearly identical.,nearly identical,statement,两 辆 汽车 的 颜色 差不多,
+差不多,chàbuduō,HSK 3,8,这两个地方的天气差不多。,Zhè liǎng gè dìfāng de tiānqì chàbuduō.,The weather in these two places is almost the same.,almost the same,statement,这 两 个 地方 的 天气 差不多,
+差不多,chàbuduō,HSK 3,9,他们的名字听起来差不多。,Tāmen de míngzì tīng qǐlái chàbuduō.,Their names sound almost the same.,almost the same,statement,他 们 的 名字 听 起来 差不多,
+差不多,chàbuduō,HSK 3,10,这两个房间的大小差不多。,Zhè liǎng gè fángjiān de dàxiǎo chàbuduō.,The sizes of these two rooms are almost the same.,almost the same,statement,这 两 个 房间 的 大小 差不多,
+差不多,chàbuduō,HSK 3,11,他们的成绩真的差不多吗？,Tāmen de chéngjì zhēn de chàbuduō ma?,Are their grades really almost the same?,almost the same,question,他 们 的 成绩 真 的 差不多 吗,
+差不多,chàbuduō,HSK 3,12,这两只猫的大小差不多。,Zhè liǎng zhī māo de dàxiǎo chàbuduō.,The size of these two cats is almost the same.,almost the same,statement,这 两 只 猫 的 大小 差不多,
+差不多,chàbuduō,HSK 3,13,这两条裙子颜色差不多。,Zhè liǎng tiáo qúnzi yánsè chàbuduō.,The color of these two skirts is nearly identical.,nearly identical,statement,这 两 条 裙子 颜色 差不多,
+差不多,chàbuduō,HSK 3,14,我们俩的高度差不多。,Wǒmen liǎ de gāodù chàbuduō.,The heights of the two of us are almost the same.,almost the same,statement,我 们 俩 的 高度 差不多,"out-of-level tokens: 俩, 高度"
+差不多,chàbuduō,HSK 3,15,他们的年纪差不多大。,Tāmen de niánjí chàbuduō dà.,Their ages are almost the same.,almost the same,statement,他 们 的 年纪 差不多 大,out-of-level tokens: 年纪

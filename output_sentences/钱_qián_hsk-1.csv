@@ -1,0 +1,16 @@
+﻿target_word,target_pinyin,hsk_level,sentence_index,hanzi,pinyin,english,target_sense,sentence_type,segmented_words,validation_issues
+钱,qián,HSK 1,1,这个手机要多少钱？,Zhège shǒujī yào duōshǎo qián?,How much does this cell phone cost?,money,question,这 个 手机 要 多少 钱,
+钱,qián,HSK 1,2,买衣服要多少钱？,Mǎi yīfu yào duōshao qián?,How much money does buying clothes cost?,money,question,买 衣服 要 多少 钱,
+钱,qián,HSK 1,3,妈妈给了我一些钱。,Māma gěi le wǒ yìxiē qián.,Mom gave me some money.,money,statement,妈妈 给 了 我 一些 钱,
+钱,qián,HSK 1,4,坐飞机要很多钱吗？,Zuò fēijī yào hěn duō qián ma?,Does taking a plane cost a lot of money?,money,question,坐 飞机 要 很 多 钱 吗,
+钱,qián,HSK 1,5,买苹果的钱在桌子上。,Mǎi píngguǒ de qián zài zhuōzi shàng.,The money for buying apples is on the table.,money,statement,买 苹果 的 钱 在 桌子 上,
+钱,qián,HSK 1,6,坐出租车要很多钱吗？,Zuò chūzūchē yào hěn duō qián ma?,Does taking a taxi cost a lot of money?,money,question,坐 出租车 要 很 多 钱 吗,
+钱,qián,HSK 1,7,老师，买书的钱给您。,"Lǎoshī, mǎi shū de qián gěi nín.","Teacher, here is the money for buying the book.",money,statement,老师 买 书 的 钱 给 您,
+钱,qián,HSK 1,8,你买书要多少钱？,Nǐ mǎi shū yào duōshǎo qián?,How much money do you need to buy books?,money,question,你 买 书 要 多少 钱,
+钱,qián,HSK 1,9,买水果的钱在哪里？,Mǎi shuǐguǒ de qián zài nǎlǐ?,Where is the money for buying fruit?,money,question,买 水果 的 钱 在 哪里,
+钱,qián,HSK 1,10,医生看病要很多钱吗？,Yīshēng kànbìng yào hěn duō qián ma?,Does seeing a doctor cost a lot of money?,money,question,医生 看病 要 很 多 钱 吗,
+钱,qián,HSK 1,11,坐火车的钱很便宜。,Zuò huǒchē de qián hěn piányí.,The money for taking the train is very cheap.,money,statement,坐 火车 的 钱 很 便宜,
+钱,qián,HSK 1,12,妈妈给我的钱在包子里？,Māma gěi wǒ de qián zài bāozi lǐ?,Is the money mom gave me inside the bag?,money,question,妈妈 给 我 的 钱 在 包子 里,
+钱,qián,HSK 1,13,买这本书需要多少钱？,Mǎi zhè běn shū xūyào duōshǎo qián?,How much money is needed to buy this book?,money,question,买 这 本 书 需要 多少 钱,out-of-level tokens: 需要
+钱,qián,HSK 1,14,我没有很多钱。,Wǒ méiyǒu hěn duō qián.,I don't have a lot of money.,money,negation,我 没有 很 多 钱,
+钱,qián,HSK 1,15,爸爸给妈妈买东西花了很多钱。,Bàba gěi māmā mǎi dōngxī huā le hěn duō qián.,Dad spent a lot of money buying things for Mom.,money,statement,爸爸 给 妈妈 买 东西 花 了 很 多 钱,out-of-level tokens: 花
