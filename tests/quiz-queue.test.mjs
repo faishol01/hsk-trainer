@@ -16,7 +16,16 @@ import {
   scheduleWordInQueue,
   selectSessionCandidates,
 } from "../assets/js/quiz-queue.mjs";
-import { makeQuizEngine, makeSentenceQuiz } from "../assets/js/quiz.mjs";
+import {
+  TYPED_T_FAST,
+  TYPED_T_SLOW,
+  applyQuizOutcomeToSession,
+  getQuizTimingThresholds,
+  makeQuizEngine,
+  makeSentenceQuiz,
+  scoreQuizEntries,
+} from "../assets/js/quiz.mjs";
+import { flashcardKey } from "../assets/js/flashcard-model.mjs";
 
 test("wrong-answer gap cycles 3 -> 4 -> 5 -> 3 -> 4 -> 5 ...", () => {
   assert.deepEqual(WRONG_REQUEUE_GAPS, [3, 4, 5]);
@@ -293,4 +302,102 @@ test("70/30 probabilistic selector splits unshown (97% learned / 3% new) and sho
   });
   assert.equal(correctPicked[0], 3);
   assert.ok(!correctPicked.includes(4), "future-blocked word 4 must never appear at Q10");
+});
+
+test("writing mode uses increased timing thresholds (tFast=8, tSlow=25, scaling for extra blanks)", () => {
+  assert.equal(TYPED_T_FAST, 8);
+  assert.equal(TYPED_T_SLOW, 25);
+  assert.deepEqual(getQuizTimingThresholds("typed", 1), { tFast: 8, tSlow: 25 });
+  assert.deepEqual(getQuizTimingThresholds("typed", 2), { tFast: 13, tSlow: 35 });
+  assert.deepEqual(getQuizTimingThresholds("multipleChoice", 1), { tFast: 2, tSlow: 10 });
+
+  const word = ["学习", "xuéxí", "verb", "to study", "hsk-1"];
+  const [fastTyped] = scoreQuizEntries({
+    entries: [word],
+    isCorrect: true,
+    responseTime: 8,
+    answerType: "typed",
+  });
+  assert.equal(fastTyped.qScore, 5, "8s typed answer still earns full 5/5");
+
+  const [midTyped] = scoreQuizEntries({
+    entries: [word],
+    isCorrect: true,
+    responseTime: 16.5,
+    answerType: "typed",
+  });
+  assert.equal(midTyped.qScore, 4, "16.5s typed answer earns 4/5");
+
+  const [slowTyped] = scoreQuizEntries({
+    entries: [word],
+    isCorrect: true,
+    responseTime: 25,
+    answerType: "typed",
+  });
+  assert.equal(slowTyped.qScore, 3, "25s typed answer earns 3/5");
+});
+
+test("new word answered wrong stays out of wrongIds, wrong-requeue, and is removed from seenIds", () => {
+  const newWord = ["苹果", "píngguǒ", "noun", "apple", "hsk-1"];
+  const learnedWord = ["朋友", "péngyou", "noun", "friend", "hsk-1"];
+  const wordProgressMap = new Map([
+    [
+      flashcardKey(learnedWord),
+      { key: flashcardKey(learnedWord), correct: 1, incorrect: 0, lastResult: "correct" },
+    ],
+  ]);
+
+  const cycleState = createCycleState();
+  const spacing = new Map();
+
+  // Simulate both words having been shown
+  recordWordShownInCycle(cycleState, 0);
+  recordWordShownInCycle(cycleState, 1);
+
+  // Brand-new word answered wrong
+  const resNewWrong = applyQuizOutcomeToSession({
+    cycleState,
+    wordSpacing: spacing,
+    entry: newWord,
+    entryId: 0,
+    entryCorrect: false,
+    questionIndex: 0,
+    wordProgressMap,
+  });
+  assert.equal(resNewWrong.shouldSave, false);
+  assert.equal(resNewWrong.spacing, null);
+  assert.equal(cycleState.wrongIds.has(0), false, "new wrong word must not enter wrongIds");
+  assert.equal(cycleState.seenIds.has(0), false, "new wrong word must be removed from seenIds");
+  assert.equal(spacing.has(0), false, "new wrong word must not enter wrong-requeue spacing");
+
+  // Already-learned word answered wrong DOES enter wrongIds & wrong-requeue (gap 3)
+  const resLearnedWrong = applyQuizOutcomeToSession({
+    cycleState,
+    wordSpacing: spacing,
+    entry: learnedWord,
+    entryId: 1,
+    entryCorrect: false,
+    questionIndex: 1,
+    wordProgressMap,
+  });
+  assert.equal(resLearnedWrong.shouldSave, true);
+  assert.equal(resLearnedWrong.spacing.gap, 3);
+  assert.equal(cycleState.wrongIds.has(1), true);
+  assert.equal(cycleState.seenIds.has(1), true);
+
+  // Brand-new word answered RIGHT IS saved, enters correctIds, and gets gap 5
+  recordWordShownInCycle(cycleState, 0);
+  const resNewRight = applyQuizOutcomeToSession({
+    cycleState,
+    wordSpacing: spacing,
+    entry: newWord,
+    entryId: 0,
+    entryCorrect: true,
+    questionIndex: 2,
+    wordProgressMap,
+  });
+  assert.equal(resNewRight.shouldSave, true);
+  assert.equal(resNewRight.spacing.gap, 5);
+  assert.equal(cycleState.correctIds.has(0), true);
+  assert.equal(cycleState.wrongIds.has(0), false);
 });

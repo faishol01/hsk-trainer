@@ -216,6 +216,61 @@ export function matchesCharacterTextAnswer(
   );
 }
 
+export const TYPED_T_FAST = 8;
+export const TYPED_T_SLOW = 25;
+export const EXTRA_BLANK_T_FAST = 5;
+export const EXTRA_BLANK_T_SLOW = 10;
+
+export function getQuizTimingThresholds(
+  answerType = "multipleChoice",
+  blankCount = 1,
+) {
+  if (answerType === "typed") {
+    const extra = Math.max(0, Math.floor(Number(blankCount) || 1) - 1);
+    return {
+      tFast: TYPED_T_FAST + extra * EXTRA_BLANK_T_FAST,
+      tSlow: TYPED_T_SLOW + extra * EXTRA_BLANK_T_SLOW,
+    };
+  }
+  return { tFast: 2, tSlow: 10 };
+}
+
+export function applyQuizOutcomeToSession({
+  cycleState = null,
+  wordSpacing = null,
+  entry = null,
+  entryId = -1,
+  entryCorrect = false,
+  questionIndex = 0,
+  flashcardMap = null,
+  wordProgressMap = null,
+  baseGap = BASE_CORRECT_GAP,
+} = {}) {
+  const shouldSave = shouldRecordQuizEntry(entry, entryCorrect, {
+    flashcardMap,
+    wordProgressMap,
+  });
+  if (!shouldSave) {
+    // Brand-new word answered incorrectly: never add to wrongIds or wrong-requeue,
+    // and remove from seenIds so it stays eligible in the 3% new-word pool.
+    if (cycleState && typeof entryId === "number" && entryId >= 0) {
+      cycleState.wrongIds?.delete?.(entryId);
+      cycleState.seenIds?.delete?.(entryId);
+    }
+    return { shouldSave: false, spacing: null };
+  }
+  recordWordOutcomeInCycle(cycleState, entryId, entryCorrect);
+  const spacing = updateWordSpacing(
+    wordSpacing,
+    entryId,
+    entryCorrect,
+    questionIndex,
+    baseGap,
+    { cycleState },
+  );
+  return { shouldSave: true, spacing };
+}
+
 export function scoreQuizEntries({
   entries = [],
   blankResults = null,
@@ -224,17 +279,25 @@ export function scoreQuizEntries({
   hintUsed = false,
   answerType = "multipleChoice",
 } = {}) {
+  const { tFast, tSlow } = getQuizTimingThresholds(
+    answerType,
+    Array.isArray(entries) && entries.length ? entries.length : 1,
+  );
   return (entries || []).map((entry, idx) => {
     const entryCorrect =
       Array.isArray(blankResults) && idx < blankResults.length
         ? Boolean(blankResults[idx])
         : Boolean(isCorrect);
-    const qScore = quizToQ({
-      correct: entryCorrect,
-      time: responseTime,
-      usedHint: hintUsed,
-      type: answerType,
-    });
+    const qScore = quizToQ(
+      {
+        correct: entryCorrect,
+        time: responseTime,
+        usedHint: hintUsed,
+        type: answerType,
+      },
+      tFast,
+      tSlow,
+    );
     return { entry, correct: entryCorrect, qScore };
   });
 }
@@ -1141,18 +1204,16 @@ export function initQuiz({
         entry,
         perEntry.length === 1 ? question.id : -1,
       );
-      recordWordOutcomeInCycle(quizCycleState, entryId, entryCorrect);
-      const spacing = updateWordSpacing(
-        quizSpacing,
+      const { shouldSave, spacing } = applyQuizOutcomeToSession({
+        cycleState: quizCycleState,
+        wordSpacing: quizSpacing,
+        entry,
         entryId,
         entryCorrect,
-        qIdx,
-        BASE_CORRECT_GAP,
-        { cycleState: quizCycleState },
-      );
-      const shouldSave = shouldRecordQuizEntry(entry, entryCorrect, {
+        questionIndex: qIdx,
         flashcardMap,
         wordProgressMap,
+        baseGap: BASE_CORRECT_GAP,
       });
       return { entry, correct: entryCorrect, qScore, spacing, shouldSave };
     });
@@ -3678,12 +3739,20 @@ export function initQuiz({
     if (isCorrect) quizCorrect++;
     quizScore.textContent = `Score: ${quizCorrect} / ${quizTotal}`;
     const responseTime = Math.max(0, (Date.now() - questionStartTime) / 1000);
-    const qQuiz = quizToQ({
-      correct: isCorrect,
-      time: responseTime,
-      usedHint: hintUsed,
-      type: "typed",
-    });
+    const { tFast, tSlow } = getQuizTimingThresholds(
+      "typed",
+      question.mode === "sentence" ? question.blanks?.length || 1 : 1,
+    );
+    const qQuiz = quizToQ(
+      {
+        correct: isCorrect,
+        time: responseTime,
+        usedHint: hintUsed,
+        type: "typed",
+      },
+      tFast,
+      tSlow,
+    );
     const d = question.entry;
     const timeFormatted = `${responseTime.toFixed(1)}s`;
     const correctBlanks = blankResults
