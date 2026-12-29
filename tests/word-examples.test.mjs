@@ -62,6 +62,17 @@ test("highlightWordInSentence marks standard, repeated, and parenthetical option
   );
   assert.deepEqual(expandWordMatchVariants("有（一）点儿"), ["有一点儿", "有点儿"]);
   assert.deepEqual(expandWordMatchVariants("没（有）"), ["没有", "没"]);
+
+  // Uses segmented_words boundaries to avoid highlighting inside compound words
+  assert.equal(
+    highlightWordInSentence("他昨天晚上回家很晚。", "晚", "他 昨天 晚上 回 家 很 晚"),
+    '他昨天晚上回家很<mark class="example-target-highlight">晚</mark>。',
+  );
+  // Supports multi-token exact match when segmenter splits a target word
+  assert.equal(
+    highlightWordInSentence("谢谢！不客气。", "不客气", "谢谢 不 客气"),
+    '谢谢！<mark class="example-target-highlight">不客气</mark>。',
+  );
 });
 
 test("renderWordExamplesReview renders highlighted sentences and hides when word has no examples", () => {

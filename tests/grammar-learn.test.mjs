@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { orderGrammarCandidates, NEW_WORD_CHANCE } from "../assets/js/quiz-priority.mjs";
 import { grammarKey } from "../assets/js/grammar-quiz.mjs";
 import {
+  GRAMMAR_ACCEPTABLE_SCORE,
   GRAMMAR_LEARN_SENTENCE_COUNT,
   pickGrammarForLearning,
   sampleAllowedWords,
@@ -12,6 +13,11 @@ import {
   generateGrammarLearnSession,
   gradeGrammarLearnAnswers,
 } from "../assets/js/grammar-learn.mjs";
+import {
+  createCycleState,
+  recordWordOutcomeInCycle,
+  recordWordShownInCycle,
+} from "../assets/js/quiz-queue.mjs";
 
 const NOW = 1_700_000_000_000;
 const DAY = 86_400_000;
@@ -33,8 +39,8 @@ const sampleWords = [
   ["经济发展", "jīngjì fāzhǎn", "noun", "economic development", "hsk-5"],
 ];
 
-test("orderGrammarCandidates mirrors vocab priority: due -> learned weakest-first -> 5% new chance", () => {
-  assert.equal(NEW_WORD_CHANCE, 0.05);
+test("orderGrammarCandidates mirrors vocab priority: due -> learned weakest-first -> 3% new chance", () => {
+  assert.equal(NEW_WORD_CHANCE, 0.03);
   const gDue = sampleGrammar[0];
   const gWeak = sampleGrammar[1];
   const gStrong = sampleGrammar[2];
@@ -157,4 +163,79 @@ test("index.html wires Learn Grammar (AI) tab inside Quiz feature cleanly withou
   assert.match(html, /id="grammar-learn-body"/);
   assert.doesNotMatch(html, /id="grammar-learn-panel"/);
   assert.doesNotMatch(html, /<style\b|\sstyle=|\sonclick=/i);
+});
+
+test("grammar learn uses acceptable score 70 and 70/30 probabilistic queue (97% learned / 3% new, 80% wrong / 20% correct)", () => {
+  assert.equal(GRAMMAR_ACCEPTABLE_SCORE, 70);
+  const prompt = buildGrammarLearnGradingPrompt({
+    grammar: sampleGrammar[0],
+    level: 2,
+    items: [{ english: "Because it rained, I stayed home.", hanzi: "因为下雨，所以我在家。" }],
+    answers: ["因为下雨，我在家。"],
+  });
+  assert.match(prompt, />= 70/);
+
+  const progress = new Map([
+    [grammarKey(sampleGrammar[0]), { key: grammarKey(sampleGrammar[0]), correct: 2, incorrect: 0 }],
+    [grammarKey(sampleGrammar[1]), { key: grammarKey(sampleGrammar[1]), correct: 1, incorrect: 1 }],
+    [grammarKey(sampleGrammar[2]), { key: grammarKey(sampleGrammar[2]), correct: 1, incorrect: 0 }],
+  ]);
+  const cycleState = createCycleState();
+  recordWordShownInCycle(cycleState, sampleGrammar[1].id);
+  recordWordOutcomeInCycle(cycleState, sampleGrammar[1].id, false);
+  recordWordShownInCycle(cycleState, sampleGrammar[2].id);
+  recordWordOutcomeInCycle(cycleState, sampleGrammar[2].id, true);
+  const spacing = new Map([
+    [sampleGrammar[1].id, { streak: 0, missStreak: 1, gap: 3, nextAllowedAt: 5 }],
+    [sampleGrammar[2].id, { streak: 1, missStreak: 0, gap: 5, nextAllowedAt: 6 }],
+  ]);
+  const makeSeqRng = (...vals) => {
+    let i = 0;
+    return () => vals[i++ % vals.length];
+  };
+
+  // Unshown learned (97% inside 70%)
+  assert.equal(
+    pickGrammarForLearning(sampleGrammar, 2, {
+      grammarProgressMap: progress,
+      wordSpacing: spacing,
+      questionIndex: 10,
+      cycleState,
+      rng: makeSeqRng(0.2, 0.2, 0.5),
+    }).id,
+    sampleGrammar[0].id,
+  );
+  // Unshown new (3% inside 70%)
+  assert.equal(
+    pickGrammarForLearning(sampleGrammar, 2, {
+      grammarProgressMap: progress,
+      wordSpacing: spacing,
+      questionIndex: 10,
+      cycleState,
+      rng: makeSeqRng(0.2, 0.99, 0.5),
+    }).id,
+    sampleGrammar[3].id,
+  );
+  // Shown wrong (80% inside 30%)
+  assert.equal(
+    pickGrammarForLearning(sampleGrammar, 2, {
+      grammarProgressMap: progress,
+      wordSpacing: spacing,
+      questionIndex: 10,
+      cycleState,
+      rng: makeSeqRng(0.85, 0.2, 0.5),
+    }).id,
+    sampleGrammar[1].id,
+  );
+  // Shown correct gap-matched (20% inside 30%)
+  assert.equal(
+    pickGrammarForLearning(sampleGrammar, 2, {
+      grammarProgressMap: progress,
+      wordSpacing: spacing,
+      questionIndex: 10,
+      cycleState,
+      rng: makeSeqRng(0.85, 0.95, 0.5),
+    }).id,
+    sampleGrammar[2].id,
+  );
 });

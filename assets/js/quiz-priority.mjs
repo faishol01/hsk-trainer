@@ -119,15 +119,45 @@ function shuffleWith(arr, rng = Math.random) {
 }
 
 /**
+ * Returns per-mode stats (`correct`, `incorrect`, `total`, `accuracy`, `lastResult`)
+ * for a specific quiz mode (`"character"`, `"translation"`, `"pinyin"`, `"sentence"`).
+ * Never falls back to other modes' scores when `mode` is specified.
+ */
+export function getWordModeStats(wordProgress = null, mode = null) {
+  if (!mode || !wordProgress?.byMode) {
+    return {
+      hasModeData: false,
+      correct: 0,
+      incorrect: 0,
+      total: 0,
+      accuracy: null,
+      lastResult: null,
+    };
+  }
+  const raw = wordProgress.byMode[mode];
+  const correct = safeCount(raw?.correct);
+  const incorrect = safeCount(raw?.incorrect);
+  const total = correct + incorrect;
+  return {
+    hasModeData: total > 0,
+    correct,
+    incorrect,
+    total,
+    accuracy: total > 0 ? correct / total : null,
+    lastResult: raw?.lastResult || null,
+  };
+}
+
+/**
  * Classifies a vocabulary word entry `[hanzi, pinyin, pos, meaning, level]` into:
  * - `PRIORITY_TIER.DUE_HARD` (0): due for SM-2 review, or missed on the most recent attempt
- *   (historical low easeFactor / cumulative accuracy only keep a word in `DUE_HARD` when due or unscheduled)
+ *   (when `mode` is given, evaluates quiz score and lastResult strictly for that mode)
  * - `PRIORITY_TIER.NEW` (1): never reviewed or quizzed yet
  * - `PRIORITY_TIER.EASY` (2): remembered/easy and not yet due
  */
 export function classifyWordPriority(
   entry,
-  { flashcardMap = null, wordProgressMap = null, now = Date.now() } = {},
+  { flashcardMap = null, wordProgressMap = null, now = Date.now(), mode = null } = {},
 ) {
   if (!entry) return PRIORITY_TIER.NEW;
   const key = flashcardKey(entry);
@@ -145,23 +175,38 @@ export function classifyWordPriority(
     return PRIORITY_TIER.NEW;
   }
 
+  const modeStats = mode ? getWordModeStats(wp, mode) : null;
+
   if (hasFc) {
     if (isDue) {
       return PRIORITY_TIER.DUE_HARD;
     }
-    if (
+    const fcLapsed =
       fc.lastResult === "again" ||
-      (typeof fc.lastQQuiz === "number" && fc.lastQQuiz < 3)
-    ) {
+      (typeof fc.lastQQuiz === "number" && fc.lastQQuiz < 3);
+    if (fcLapsed && (!modeStats?.hasModeData || modeStats.lastResult !== "correct")) {
       return PRIORITY_TIER.DUE_HARD;
     }
     if (
       !hasDueSchedule &&
+      !modeStats?.hasModeData &&
       typeof fc.easeFactor === "number" &&
       fc.easeFactor < 2.1
     ) {
       return PRIORITY_TIER.DUE_HARD;
     }
+  }
+
+  if (mode) {
+    if (modeStats.hasModeData) {
+      if (modeStats.lastResult === "incorrect") {
+        return PRIORITY_TIER.DUE_HARD;
+      }
+      if ((!hasDueSchedule || isDue) && modeStats.accuracy < 0.7) {
+        return PRIORITY_TIER.DUE_HARD;
+      }
+    }
+    return PRIORITY_TIER.EASY;
   }
 
   if (hasWp) {
@@ -198,7 +243,7 @@ export function classifyGrammarPriority(
   if (!total) return PRIORITY_TIER.NEW;
 
   const acc = (rec.correct || 0) / total;
-  if (rec.lastResult === "incorrect" || acc < 0.75) {
+  if (rec.lastResult === "incorrect" || acc < 0.7) {
     return PRIORITY_TIER.DUE_HARD;
   }
   if (typeof rec.dueAt === "number" && rec.dueAt <= now) {
@@ -214,13 +259,24 @@ export function classifyGrammarPriority(
 }
 
 /**
- * Default probability (5%) of promoting a new (unseen) word ahead of due/learned
+ * Default probability (3%) of promoting a new (unseen) word ahead of due/learned
  * words during vocabulary quiz generation.
  */
-export const NEW_WORD_CHANCE = 0.05;
+export const NEW_WORD_CHANCE = 0.03;
 
-function resultWeaknessRank(fc, wp) {
+function resultWeaknessRank(fc, wp, mode = null) {
   // Lower rank = weaker result = shown earlier among learned words.
+  if (mode) {
+    const modeStats = getWordModeStats(wp, mode);
+    if (modeStats.hasModeData) {
+      if (modeStats.lastResult === "incorrect") return 0;
+      if (modeStats.lastResult === "correct") return 2;
+    }
+    // Never practiced in this specific mode yet -> show before mastered words
+    if (fc?.lastResult === "again") return 0;
+    if (fc?.lastResult === "hard") return 1;
+    return modeStats.hasModeData ? 2 : 1;
+  }
   if (wp?.lastResult === "incorrect" || fc?.lastResult === "again") return 0;
   if (typeof fc?.lastQQuiz === "number" && fc.lastQQuiz < 3) return 0;
   if (fc?.lastResult === "hard") return 1;
@@ -235,10 +291,20 @@ function resultWeaknessRank(fc, wp) {
   return 2;
 }
 
-function combinedWeaknessScore(entry, { flashcardMap, wordProgressMap }) {
+function combinedWeaknessScore(entry, { flashcardMap, wordProgressMap, mode = null }) {
   const key = flashcardKey(entry);
   const fc = flashcardMap?.get(key) || null;
   const wp = wordProgressMap?.get(key) || null;
+  const easeFactor = typeof fc?.easeFactor === "number" ? fc.easeFactor : 2.5;
+  const dueAt = typeof fc?.dueAt === "number" ? fc.dueAt : Number.POSITIVE_INFINITY;
+  const resultRank = resultWeaknessRank(fc, wp, mode);
+
+  if (mode) {
+    const modeStats = getWordModeStats(wp, mode);
+    const score = modeStats.hasModeData ? modeStats.accuracy : 0;
+    return { resultRank, score, easeFactor, dueAt };
+  }
+
   const wpTotal = wp ? (wp.correct || 0) + (wp.incorrect || 0) : 0;
   const modeScores = wp ? computeWordModeScores(wp) : null;
   const accuracy =
@@ -247,9 +313,6 @@ function combinedWeaknessScore(entry, { flashcardMap, wordProgressMap }) {
       : wpTotal > 0
         ? (wp.correct || 0) / wpTotal
         : null;
-  const easeFactor = typeof fc?.easeFactor === "number" ? fc.easeFactor : 2.5;
-  const dueAt = typeof fc?.dueAt === "number" ? fc.dueAt : Number.POSITIVE_INFINITY;
-  const resultRank = resultWeaknessRank(fc, wp);
   const score =
     accuracy !== null ? accuracy : Math.max(0, Math.min(1, (easeFactor - 1.3) / 1.5));
   return { resultRank, score, easeFactor, dueAt };
@@ -257,8 +320,8 @@ function combinedWeaknessScore(entry, { flashcardMap, wordProgressMap }) {
 
 /**
  * Orders vocabulary quiz candidates by:
- * 1. Due/hard words
- * 2. Learned words (sorted weakest-first by quiz/flashcard result)
+ * 1. Due/hard words (evaluated for `mode` when supplied)
+ * 2. Learned words (sorted weakest-first by quiz score in `mode` / flashcard result)
  * 3. New words — promoted to the front with probability `newWordChance` (default 5%)
  */
 export function orderVocabCandidates(
@@ -267,6 +330,7 @@ export function orderVocabCandidates(
   {
     flashcardMap = null,
     wordProgressMap = null,
+    mode = null,
     now = Date.now(),
     rng = Math.random,
     newWordChance = NEW_WORD_CHANCE,
@@ -277,7 +341,12 @@ export function orderVocabCandidates(
   const learned = [];
   for (const item of items || []) {
     const entry = getEntry(item);
-    const tier = classifyWordPriority(entry, { flashcardMap, wordProgressMap, now });
+    const tier = classifyWordPriority(entry, {
+      flashcardMap,
+      wordProgressMap,
+      now,
+      mode,
+    });
     if (tier === PRIORITY_TIER.DUE_HARD) due.push(item);
     else if (tier === PRIORITY_TIER.NEW) fresh.push(item);
     else learned.push(item);
@@ -288,7 +357,11 @@ export function orderVocabCandidates(
   const learnedSorted = shuffleWith(learned, rng)
     .map((item) => ({
       item,
-      meta: combinedWeaknessScore(getEntry(item), { flashcardMap, wordProgressMap }),
+      meta: combinedWeaknessScore(getEntry(item), {
+        flashcardMap,
+        wordProgressMap,
+        mode,
+      }),
     }))
     .sort((a, b) => {
       if (a.meta.resultRank !== b.meta.resultRank) {

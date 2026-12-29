@@ -12,7 +12,7 @@ Output:
         "seed": 42,
         "by_key": {
           "[\"word\",\"norm_pinyin\"]": [
-            ["hanzi", "pinyin", "english", "sentence_type"],
+            ["hanzi", "pinyin", "english", "sentence_type", "segmented_words"],
             ...
           ]
         }
@@ -138,7 +138,7 @@ def select_diverse_sentences(
         selected.append(best_row)
 
     return [
-        [r["hanzi"], r["pinyin"], r["english"], r["sentence_type"]]
+        [r["hanzi"], r["pinyin"], r["english"], r["sentence_type"], r["segmented_words"]]
         for r in selected
     ]
 
@@ -170,6 +170,7 @@ def build_word_examples(
                     "pinyin": (row.get("pinyin") or "").strip(),
                     "english": (row.get("english") or "").strip(),
                     "sentence_type": (row.get("sentence_type") or "").strip(),
+                    "segmented_words": (row.get("segmented_words") or "").strip(),
                     "validation_issues": (row.get("validation_issues") or "").strip(),
                 }
                 if key not in grouped:

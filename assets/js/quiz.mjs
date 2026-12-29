@@ -32,25 +32,55 @@ import {
 } from "./relationships.mjs";
 import { renderWordConnectionsReview } from "./word-connections-ui.mjs";
 import { renderWordExamplesReview } from "./word-examples-ui.mjs";
+import {
+  BASE_CORRECT_GAP,
+  LEARNED_IN_UNSHOWN_CHANCE,
+  RECENT_COOLDOWN_WINDOW,
+  UNSHOWN_CHANCE,
+  WRONG_IN_SHOWN_CHANCE,
+  WRONG_REQUEUE_GAP,
+  WRONG_REQUEUE_GAPS,
+  avoidRepeatedOrder,
+  computeCorrectGap,
+  computeWrongGap,
+  createCycleState,
+  findNextFreeSlot,
+  isWordDueInQueue,
+  isWordQueuedForFuture,
+  pairKey,
+  recordWordOutcomeInCycle,
+  recordWordShownInCycle,
+  scheduleWordInQueue,
+  selectSessionCandidates,
+} from "./quiz-queue.mjs";
 
-export const RECENT_COOLDOWN_WINDOW = 6;
-export const BASE_CORRECT_GAP = 5;
+export {
+  BASE_CORRECT_GAP,
+  LEARNED_IN_UNSHOWN_CHANCE,
+  RECENT_COOLDOWN_WINDOW,
+  UNSHOWN_CHANCE,
+  WRONG_IN_SHOWN_CHANCE,
+  WRONG_REQUEUE_GAP,
+  WRONG_REQUEUE_GAPS,
+  avoidRepeatedOrder,
+  computeCorrectGap,
+  computeWrongGap,
+  createCycleState,
+  findNextFreeSlot,
+  isWordDueInQueue,
+  isWordQueuedForFuture,
+  pairKey,
+  recordWordOutcomeInCycle,
+  recordWordShownInCycle,
+  scheduleWordInQueue,
+  selectSessionCandidates,
+};
 
 /**
- * Computes how many intervening questions must pass before a word appears
- * again after being answered correctly `correctStreak` times in a row:
- * 1 -> 5, 2 -> 10, 3 -> 15, 4 -> 20, ...
- */
-export function computeCorrectGap(correctStreak, baseGap = BASE_CORRECT_GAP) {
-  const s = Math.max(0, Math.floor(Number(correctStreak) || 0));
-  if (s === 0) return 0;
-  return s * baseGap;
-}
-
-/**
- * Updates per-word session spacing after a quiz answer.
- * On a correct answer, increases the gap (`5, 10, 15, ...`) before the word
- * can appear again. On an incorrect answer, resets the streak to 0.
+ * Updates per-word session spacing/queue after a quiz answer.
+ * - Correct: increases the gap (`5, 10, 15, ...`) before the word can appear again.
+ * - Incorrect: resets streak to 0 and cycles wrong requeue gap (`3, 4, 5, 3, 4, 5, ...`).
+ * Resolves slot collisions and avoids repeating consecutive word pairs after requeue.
  */
 export function updateWordSpacing(
   wordSpacing,
@@ -58,20 +88,13 @@ export function updateWordSpacing(
   isCorrect,
   questionIndex = 0,
   baseGap = BASE_CORRECT_GAP,
+  { cycleState = null, wrongGaps = WRONG_REQUEUE_GAPS } = {},
 ) {
-  if (!(wordSpacing instanceof Map) || typeof wordId !== "number" || wordId < 0) {
-    return { streak: 0, gap: 0, nextAllowedAt: questionIndex + 1 };
-  }
-  const prev = wordSpacing.get(wordId);
-  const next = isCorrect
-    ? (() => {
-        const streak = (prev?.streak || 0) + 1;
-        const gap = computeCorrectGap(streak, baseGap);
-        return { streak, gap, nextAllowedAt: questionIndex + gap + 1 };
-      })()
-    : { streak: 0, gap: 0, nextAllowedAt: questionIndex + 1 };
-  wordSpacing.set(wordId, next);
-  return next;
+  return scheduleWordInQueue(wordSpacing, wordId, isCorrect, questionIndex, {
+    baseGap,
+    wrongGaps,
+    cycleState,
+  });
 }
 
 /**
@@ -358,6 +381,7 @@ export function makeQuizEngine(
       recentIds = null,
       wordSpacing = null,
       questionIndex = 0,
+      cycleState = null,
       now = Date.now(),
       rng = Math.random,
     } = {},
@@ -379,22 +403,29 @@ export function makeQuizEngine(
         (mode === "character" || readings.get(data[i][0]).size === 1),
     );
     if (pool.length < 4) return null;
-    const baseCandidates = filterWithCooldown(
-      pool,
+    const hasPriorityMaps = Boolean(flashcardMap || wordProgressMap);
+    const candidates = selectSessionCandidates(pool, {
       previous,
       recentIds,
-      RECENT_COOLDOWN_WINDOW,
-      { wordSpacing, questionIndex },
-    );
-    const candidates =
-      flashcardMap || wordProgressMap
-        ? orderVocabCandidates(baseCandidates, (i) => data[i], {
-            flashcardMap,
-            wordProgressMap,
-            now,
-            rng,
-          })
-        : shuffleWith(baseCandidates.slice(), rng);
+      maxWindow: RECENT_COOLDOWN_WINDOW,
+      wordSpacing,
+      questionIndex,
+      cycleState,
+      isLearnedFn: hasPriorityMaps
+        ? (id) => isLearnedWord(data[id], { flashcardMap, wordProgressMap })
+        : null,
+      rng,
+      orderFn: (arr) =>
+        hasPriorityMaps
+          ? orderVocabCandidates(arr, (i) => data[i], {
+              flashcardMap,
+              wordProgressMap,
+              mode,
+              now,
+              rng,
+            })
+          : shuffleWith(arr.slice(), rng),
+    });
     for (const id of candidates) {
       let correct = answer(data[id], mode),
         seen = new Set([correct.toLocaleLowerCase()]);
@@ -561,6 +592,7 @@ export function makeSentenceQuiz(
       recentIds = null,
       wordSpacing = null,
       questionIndex = 0,
+      cycleState = null,
       now = Date.now(),
       rng = Math.random,
     } = {},
@@ -583,21 +615,28 @@ export function makeSentenceQuiz(
       if (term && !poolByTerm.has(term)) poolByTerm.set(term, idx);
     }
     const hasPriorityMaps = Boolean(flashcardMap || wordProgressMap);
-    const base = filterWithCooldown(
-      pool,
+    const all = selectSessionCandidates(pool, {
       previous,
       recentIds,
-      RECENT_COOLDOWN_WINDOW,
-      { wordSpacing, questionIndex },
-    );
-    const all = hasPriorityMaps
-      ? orderVocabCandidates(base, (i) => data[i], {
-          flashcardMap,
-          wordProgressMap,
-          now,
-          rng,
-        })
-      : shuffleWith(base.slice(), rng);
+      maxWindow: RECENT_COOLDOWN_WINDOW,
+      wordSpacing,
+      questionIndex,
+      cycleState,
+      isLearnedFn: hasPriorityMaps
+        ? (id) => isLearnedWord(data[id], { flashcardMap, wordProgressMap })
+        : null,
+      rng,
+      orderFn: (arr) =>
+        hasPriorityMaps
+          ? orderVocabCandidates(arr, (i) => data[i], {
+              flashcardMap,
+              wordProgressMap,
+              mode: "sentence",
+              now,
+              rng,
+            })
+          : shuffleWith(arr.slice(), rng),
+    });
     for (const id of all) {
       let target = data[id],
         targetTerm = cleanWords[id],
@@ -624,6 +663,7 @@ export function makeSentenceQuiz(
                 sp.term !== targetTerm &&
                 counts.get(sp.term) === 1 &&
                 poolByTerm.has(sp.term) &&
+                !isWordQueuedForFuture(wordSpacing, poolByTerm.get(sp.term), questionIndex) &&
                 (sp.end <= primarySpan.at || sp.at >= primarySpan.end),
             )
             .map((sp) => {
@@ -632,6 +672,7 @@ export function makeSentenceQuiz(
                 ? classifyWordPriority(data[j], {
                     flashcardMap,
                     wordProgressMap,
+                    mode: "sentence",
                     now,
                   })
                 : PRIORITY_TIER.NEW;
@@ -1012,6 +1053,7 @@ export function initQuiz({
     quizLast = -1,
     quizRecentIds = [],
     quizSpacing = new Map(),
+    quizCycleState = createCycleState(),
     quizQuestionIndex = 0,
     quizCorrect = 0,
     quizTotal = 0,
@@ -1028,16 +1070,61 @@ export function initQuiz({
 
   function dequeueAISentenceQuestion() {
     if (!sentenceAIQueue.length) return null;
+    const recentSet = new Set(quizRecentIds);
+    const seenPairs = quizCycleState?.seenPairs;
+    let bestIdx = -1;
+    let bestRank = Infinity;
+
     for (let i = 0; i < sentenceAIQueue.length; i++) {
       const cand = sentenceAIQueue[i];
-      const targetEntry = cand?.entries?.[0] || cand?.entry;
-      const targetId = resolveEntryId(targetEntry, cand?.id);
-      const state = targetId >= 0 ? quizSpacing.get(targetId) : null;
-      if (!state || !(state.nextAllowedAt > quizQuestionIndex)) {
-        return sentenceAIQueue.splice(i, 1)[0];
+      const entries =
+        Array.isArray(cand?.entries) && cand.entries.length
+          ? cand.entries
+          : cand?.entry
+            ? [cand.entry]
+            : [];
+      const ids = entries
+        .map((e, idx) => resolveEntryId(e, idx === 0 ? cand?.id : -1))
+        .filter((id) => id >= 0);
+
+      // Strictly block if ANY blank word is queued for a future turn.
+      if (ids.some((id) => isWordQueuedForFuture(quizSpacing, id, quizQuestionIndex))) {
+        continue;
+      }
+
+      const primaryId = ids[0] ?? -1;
+      const primaryState = primaryId >= 0 ? quizSpacing.get(primaryId) : null;
+      const isExactDue =
+        primaryState && primaryState.nextAllowedAt === quizQuestionIndex;
+      const isOverdue =
+        primaryState && primaryState.nextAllowedAt < quizQuestionIndex;
+      const isPrev = primaryId >= 0 && primaryId === quizLast;
+      const isRecent = ids.some((id) => recentSet.has(id));
+      const repeatsPair =
+        seenPairs instanceof Set &&
+        quizLast >= 0 &&
+        primaryId >= 0 &&
+        seenPairs.has(pairKey(quizLast, primaryId));
+
+      // Lower rank = better choice.
+      let rank = 100;
+      if (isExactDue) rank = 0;
+      else if (isOverdue) rank = 10;
+      else rank = 30;
+      if (repeatsPair) rank += 25;
+      if (isRecent) rank += 40;
+      if (isPrev) rank += 200;
+
+      if (rank < bestRank) {
+        bestRank = rank;
+        bestIdx = i;
       }
     }
-    return sentenceAIQueue.shift() || null;
+
+    if (bestIdx < 0) return null;
+    // Do not leak an immediate back-to-back repeat from the AI queue if we can fall back.
+    if (bestRank >= 200) return null;
+    return sentenceAIQueue.splice(bestIdx, 1)[0];
   }
 
   function recordAndFormatQuizProgress(
@@ -1054,11 +1141,14 @@ export function initQuiz({
         entry,
         perEntry.length === 1 ? question.id : -1,
       );
+      recordWordOutcomeInCycle(quizCycleState, entryId, entryCorrect);
       const spacing = updateWordSpacing(
         quizSpacing,
         entryId,
         entryCorrect,
         qIdx,
+        BASE_CORRECT_GAP,
+        { cycleState: quizCycleState },
       );
       const shouldSave = shouldRecordQuizEntry(entry, entryCorrect, {
         flashcardMap,
@@ -1213,6 +1303,7 @@ export function initQuiz({
           recentIds: quizRecentIds,
           wordSpacing: quizSpacing,
           questionIndex: quizQuestionIndex,
+          cycleState: quizCycleState,
         });
       }
       if (sentenceAILevels.length) maybePrefetchSentences();
@@ -1224,6 +1315,7 @@ export function initQuiz({
         recentIds: quizRecentIds,
         wordSpacing: quizSpacing,
         questionIndex: quizQuestionIndex,
+        cycleState: quizCycleState,
       });
     }
     quizNext.hidden = true;
@@ -1237,10 +1329,17 @@ export function initQuiz({
     quizCurrent = question;
     quizLast = resolveEntryId(question.entry, question.id);
     if (quizLast >= 0) {
+      recordWordShownInCycle(quizCycleState, quizLast);
       quizRecentIds = [
         quizLast,
         ...quizRecentIds.filter((x) => x !== quizLast),
       ].slice(0, RECENT_COOLDOWN_WINDOW);
+    }
+    if (Array.isArray(question.entries) && question.entries.length > 1) {
+      for (const extraEntry of question.entries.slice(1)) {
+        const extraId = resolveEntryId(extraEntry, -1);
+        if (extraId >= 0) quizCycleState.seenIds.add(extraId);
+      }
     }
     quizWordProgress.textContent = "";
     questionStartTime = Date.now();
@@ -1351,7 +1450,11 @@ export function initQuiz({
     quizLast = -1;
     quizRecentIds = [];
     quizSpacing = new Map();
+    quizCycleState = createCycleState();
     quizQuestionIndex = 0;
+    grammarLearnSpacing = new Map();
+    grammarLearnCycleState = createCycleState();
+    grammarLearnQuestionIndex = 0;
     quizCorrect = quizTotal = 0;
     quizScore.textContent = "Score: 0 / 0";
     grammarCurrent = null;
@@ -1656,9 +1759,15 @@ export function initQuiz({
       },
     );
     if (!reused) return;
-    // Insert spaced a few questions ahead so the same sentence isn't immediately repeated
-    const minIdx = Math.min(2, sentenceAIQueue.length);
-    const maxIdx = Math.min(5, sentenceAIQueue.length);
+    // Insert spaced at least 2 ahead and never ahead of the target word's queue slot.
+    const reusedEntry = reused.entries?.[0] || reused.entry;
+    const reusedId = resolveEntryId(reusedEntry, reused.id);
+    const queuedState = reusedId >= 0 ? quizSpacing.get(reusedId) : null;
+    const minQueueOffset = queuedState
+      ? Math.max(0, queuedState.nextAllowedAt - quizQuestionIndex)
+      : 0;
+    const minIdx = Math.min(Math.max(2, minQueueOffset), sentenceAIQueue.length);
+    const maxIdx = Math.min(Math.max(5, minQueueOffset + 2), sentenceAIQueue.length);
     const insertAt =
       minIdx + Math.floor(Math.random() * (maxIdx - minIdx + 1));
     sentenceAIQueue.splice(insertAt, 0, reused);
@@ -2930,7 +3039,10 @@ export function initQuiz({
     grammarLearnGrades = null,
     grammarLearnBusy = false,
     grammarLearnLastKey = null,
-    grammarLearnLevel = 1;
+    grammarLearnLevel = 1,
+    grammarLearnSpacing = new Map(),
+    grammarLearnCycleState = createCycleState(),
+    grammarLearnQuestionIndex = 0;
 
   function setGrammarLearnStatus(text, { isError = false } = {}) {
     if (!grammarLearnStatus) return;
@@ -3091,10 +3203,17 @@ export function initQuiz({
         words: data,
         grammarProgressMap,
         excludeKey: grammarLearnLastKey,
+        wordSpacing: grammarLearnSpacing,
+        questionIndex: grammarLearnQuestionIndex,
+        cycleState: grammarLearnCycleState,
       });
       if (run !== grammarLearnRun) return;
       grammarLearnSession = session;
+      grammarLearnSession.questionIndex = grammarLearnQuestionIndex++;
       grammarLearnLastKey = quizMod.grammarKey(session.grammar);
+      if (typeof session.grammar?.id === "number") {
+        recordWordShownInCycle(grammarLearnCycleState, session.grammar.id);
+      }
       setGrammarLearnStatus(
         `Translate all 5 sentences into Chinese using “${session.grammar.structure || session.grammar.meaning}”, then click “Mark with AI”.`,
       );
@@ -3139,15 +3258,29 @@ export function initQuiz({
       if (run !== grammarLearnRun) return;
       grammarLearnGrades = grades;
       const correctCount = grades.filter((g) => g.verdict === "correct").length;
+      const acceptableScore =
+        grammarLearnModule.GRAMMAR_ACCEPTABLE_SCORE ?? 70;
       const avg = Math.round(
         grades.reduce((sum, g) => sum + g.score, 0) / Math.max(1, grades.length),
       );
+      const passed = avg >= acceptableScore;
+      const gId = grammarLearnSession.grammar?.id;
+      const gQIdx =
+        typeof grammarLearnSession.questionIndex === "number"
+          ? grammarLearnSession.questionIndex
+          : Math.max(0, grammarLearnQuestionIndex - 1);
+      if (typeof gId === "number") {
+        recordWordOutcomeInCycle(grammarLearnCycleState, gId, passed);
+        scheduleWordInQueue(grammarLearnSpacing, gId, passed, gQIdx, {
+          cycleState: grammarLearnCycleState,
+        });
+      }
       if (grammarStore) {
         try {
           const updated = await grammarStore.record(
             grammarLearnSession.grammar,
             "ai-learn",
-            correctCount >= 4 || avg >= 80,
+            passed,
           );
           if (updated?.key) grammarProgressMap.set(updated.key, updated);
         } catch {
@@ -3155,7 +3288,7 @@ export function initQuiz({
         }
       }
       setGrammarLearnStatus(
-        `Marked ${grades.length} sentences: ${correctCount}/${grades.length} correct (avg ${avg}/100). Grammar progress updated.`,
+        `Marked ${grades.length} sentences: ${correctCount}/${grades.length} correct (avg ${avg}/100, pass ≥ ${acceptableScore}). Grammar progress updated.`,
       );
     } catch (err) {
       if (run !== grammarLearnRun) return;

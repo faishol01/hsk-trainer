@@ -176,8 +176,8 @@ test("filterWithCooldown excludes up to RECENT_COOLDOWN_WINDOW recent IDs and de
   assert.deepEqual(filteredTiny, [0, 1, 3]);
 });
 
-test("orderVocabCandidates prioritizes due -> learned (sorted by quiz/flashcard result) with 5% new-word chance", () => {
-  assert.equal(NEW_WORD_CHANCE, 0.05);
+test("orderVocabCandidates prioritizes due -> learned (sorted by quiz/flashcard result) with 3% new-word chance", () => {
+  assert.equal(NEW_WORD_CHANCE, 0.03);
   const wDue = ["学习", "xuéxí", "v", "to study", "hsk-1"];
   const wWeak = ["工作", "gōngzuò", "v", "to work", "hsk-1"];
   const wMid = ["历史", "lìshǐ", "n", "history", "hsk-2"];
@@ -372,10 +372,12 @@ test("correct answers increase the reappearance gap (5 -> 10 -> 15) and wrong an
     "word 0 becomes eligible again at Q17 after 10 intervening questions",
   );
 
-  // Wrong answer resets streak & gap
+  // Wrong answer resets streak and cycles requeue gap: 3 -> 4 -> 5 -> 3 -> 4 -> 5 ...
   const sReset = updateWordSpacing(spacing, 0, false, 17);
   assert.equal(sReset.streak, 0);
-  assert.equal(sReset.gap, 0);
+  assert.equal(sReset.missStreak, 1);
+  assert.equal(sReset.gap, 3);
+  assert.equal(sReset.nextAllowedAt, 21);
 
   // Small pool fallback when every word is on spacing cooldown picks earliest-expiring word
   const tinyPool = [0, 1, 2, 3];
@@ -390,4 +392,75 @@ test("correct answers increase the reappearance gap (5 -> 10 -> 15) and wrong an
     questionIndex: 3,
   });
   assert.deepEqual(fallback, [3], "picks earliest-expiring word while avoiding immediate repeat of previous");
+});
+
+test("classifyWordPriority and orderVocabCandidates use the specific test mode score instead of overall", () => {
+  const wTrStrongCharWeak = ["学习", "xuéxí", "v", "to study", "hsk-1"];
+  const wTrWeakCharStrong = ["工作", "gōngzuò", "v", "to work", "hsk-1"];
+  const wordProgressMap = new Map([
+    [
+      flashcardKey(wTrStrongCharWeak),
+      {
+        key: flashcardKey(wTrStrongCharWeak),
+        correct: 6,
+        incorrect: 4,
+        lastResult: "incorrect",
+        byMode: {
+          translation: { correct: 6, incorrect: 0, lastResult: "correct" }, // 100%
+          character: { correct: 0, incorrect: 4, lastResult: "incorrect" }, // 0%
+        },
+      },
+    ],
+    [
+      flashcardKey(wTrWeakCharStrong),
+      {
+        key: flashcardKey(wTrWeakCharStrong),
+        correct: 6,
+        incorrect: 4,
+        lastResult: "correct",
+        byMode: {
+          translation: { correct: 0, incorrect: 4, lastResult: "incorrect" }, // 0%
+          character: { correct: 6, incorrect: 0, lastResult: "correct" }, // 100%
+        },
+      },
+    ],
+  ]);
+
+  // Translation mode: 工作 (0%) is DUE_HARD, 学习 (100%) is EASY
+  assert.equal(
+    classifyWordPriority(wTrStrongCharWeak, { wordProgressMap, mode: "translation", now: NOW }),
+    PRIORITY_TIER.EASY,
+  );
+  assert.equal(
+    classifyWordPriority(wTrWeakCharStrong, { wordProgressMap, mode: "translation", now: NOW }),
+    PRIORITY_TIER.DUE_HARD,
+  );
+  assert.deepEqual(
+    orderVocabCandidates([wTrStrongCharWeak, wTrWeakCharStrong], (w) => w, {
+      wordProgressMap,
+      mode: "translation",
+      now: NOW,
+      rng: () => 0.5,
+    }).map((w) => w[0]),
+    ["工作", "学习"],
+  );
+
+  // Character mode: 学习 (0%) is DUE_HARD, 工作 (100%) is EASY
+  assert.equal(
+    classifyWordPriority(wTrStrongCharWeak, { wordProgressMap, mode: "character", now: NOW }),
+    PRIORITY_TIER.DUE_HARD,
+  );
+  assert.equal(
+    classifyWordPriority(wTrWeakCharStrong, { wordProgressMap, mode: "character", now: NOW }),
+    PRIORITY_TIER.EASY,
+  );
+  assert.deepEqual(
+    orderVocabCandidates([wTrStrongCharWeak, wTrWeakCharStrong], (w) => w, {
+      wordProgressMap,
+      mode: "character",
+      now: NOW,
+      rng: () => 0.5,
+    }).map((w) => w[0]),
+    ["学习", "工作"],
+  );
 });

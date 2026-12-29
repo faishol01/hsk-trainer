@@ -9,9 +9,20 @@
 import { requestAIJson } from "./story-ai.mjs";
 import { describeAIError } from "./translation-quiz.mjs";
 import { grammarKey } from "./grammar-quiz.mjs";
-import { orderGrammarCandidates, NEW_WORD_CHANCE } from "./quiz-priority.mjs";
+import {
+  NEW_WORD_CHANCE,
+  orderGrammarCandidates,
+} from "./quiz-priority.mjs";
+import { selectSessionCandidates } from "./quiz-queue.mjs";
 
 export const GRAMMAR_LEARN_SENTENCE_COUNT = 5;
+export const GRAMMAR_ACCEPTABLE_SCORE = 70;
+
+export function isLearnedGrammar(entry, grammarProgressMap = null) {
+  if (!entry || !grammarProgressMap) return false;
+  const rec = grammarProgressMap.get(grammarKey(entry));
+  return Boolean(rec && (rec.correct || 0) > 0);
+}
 
 function shuffled(arr, rng = Math.random) {
   const out = arr.slice();
@@ -37,6 +48,9 @@ export function pickGrammarForLearning(
   {
     grammarProgressMap = null,
     excludeKey = null,
+    wordSpacing = null,
+    questionIndex = 0,
+    cycleState = null,
     now = Date.now(),
     rng = Math.random,
     newWordChance = NEW_WORD_CHANCE,
@@ -53,6 +67,26 @@ export function pickGrammarForLearning(
     excludeKey && matching.length > 1
       ? matching.filter((g) => grammarKey(g) !== excludeKey)
       : matching;
+
+  if (cycleState) {
+    const idList = pool.map((g) => g.id);
+    const byId = new Map(pool.map((g) => [g.id, g]));
+    const previousId =
+      excludeKey != null
+        ? matching.find((g) => grammarKey(g) === excludeKey)?.id ?? -1
+        : -1;
+    const pickedIds = selectSessionCandidates(idList, {
+      previous: previousId,
+      wordSpacing,
+      questionIndex,
+      cycleState,
+      isLearnedFn: (id) => isLearnedGrammar(byId.get(id), grammarProgressMap),
+      rng,
+      learnedInUnshownChance: 1 - newWordChance,
+    });
+    return byId.get(pickedIds[0]) || pool[0];
+  }
+
   const ordered = orderGrammarCandidates(pool, {
     grammarProgressMap,
     now,
@@ -219,9 +253,9 @@ Target grammar pattern: "${grammar.structure || grammar.meaning}"${grammar.meani
 Grading Rules:
 - Judge whether each learner answer is grammatical, natural, and faithful to the English prompt.
 - Check specifically whether the learner correctly USED the target grammar pattern "${grammar.structure || grammar.meaning}" and report that as boolean "usedTargetGrammar".
-- If the meaning is right but the target grammar pattern was avoided or misused, cap the score at 75 ("partial") and explain how to use the target pattern in "feedback".
+- If the meaning is right but the target grammar pattern was avoided or misused, cap the score at 65 ("partial") and explain how to use the target pattern in "feedback".
 - Accept any natural alternative phrasing/synonyms as long as meaning is faithful and the target grammar is used correctly.
-- Score 0 to 100. verdict: "correct" (>= 85), "partial" (50–84), "incorrect" (< 50). Blank answers score 0 with usedTargetGrammar: false.
+- Score 0 to 100. verdict: "correct" (>= ${GRAMMAR_ACCEPTABLE_SCORE}), "partial" (50–${GRAMMAR_ACCEPTABLE_SCORE - 1}), "incorrect" (< 50). Blank answers score 0 with usedTargetGrammar: false.
 - "correction": the learner's sentence with minimal edits to make it correct using the target grammar (or the best natural translation if blank/unusable). Include tone-marked pinyin in "correctionPinyin".
 
 Items:
@@ -255,7 +289,7 @@ export function normalizeGrammarLearnGrades(json, expectedCount) {
     const verdict =
       g.verdict === "correct" || g.verdict === "partial" || g.verdict === "incorrect"
         ? g.verdict
-        : score >= 85
+        : score >= GRAMMAR_ACCEPTABLE_SCORE
           ? "correct"
           : score >= 50
             ? "partial"
@@ -278,6 +312,9 @@ export async function generateGrammarLearnSession({
   words = [],
   grammarProgressMap = null,
   excludeKey = null,
+  wordSpacing = null,
+  questionIndex = 0,
+  cycleState = null,
   count = GRAMMAR_LEARN_SENTENCE_COUNT,
   now = Date.now(),
   rng = Math.random,
@@ -289,6 +326,9 @@ export async function generateGrammarLearnSession({
   const grammar = pickGrammarForLearning(grammarEntries, lvl, {
     grammarProgressMap,
     excludeKey,
+    wordSpacing,
+    questionIndex,
+    cycleState,
     now,
     rng,
   });

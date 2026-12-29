@@ -31,14 +31,80 @@ export function expandWordMatchVariants(word) {
 }
 
 /**
- * Escapes `sentence` and wraps all non-overlapping occurrences of `targetWord`
- * (including parenthetical optional forms) in `<mark class="example-target-highlight">`.
+ * Maps whitespace-separated `segmentedWords` tokens onto exact `[start, end)`
+ * character spans within `sentence`. Returns `[]` if any token fails to align.
  */
-export function highlightWordInSentence(sentence, targetWord) {
+function alignSegmentedTokenSpans(sentence, segmentedWords) {
+  const tokens = String(segmentedWords || "")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  if (!tokens.length) return [];
+
+  const spans = [];
+  let cursor = 0;
+  for (const token of tokens) {
+    const idx = sentence.indexOf(token, cursor);
+    if (idx < 0) return [];
+    spans.push({ token, start: idx, end: idx + token.length });
+    cursor = idx + token.length;
+  }
+  return spans;
+}
+
+/**
+ * Escapes `sentence` and wraps exact matching occurrences of `targetWord`
+ * in `<mark class="example-target-highlight">`.
+ * When `segmentedWords` is provided, matches against aligned word-boundary
+ * tokens (avoiding partial hits like `晚` inside `晚上`, while still allowing
+ * multi-token target words such as `不客气` segmented as `不 客气`).
+ */
+export function highlightWordInSentence(sentence, targetWord, segmentedWords = "") {
   const text = String(sentence || "");
   if (!text) return "";
   const variants = expandWordMatchVariants(targetWord);
   if (!variants.length) return esc(text);
+  const variantSet = new Set(variants);
+
+  if (segmentedWords) {
+    const spans = alignSegmentedTokenSpans(text, segmentedWords);
+    if (spans.length) {
+      const highlights = [];
+      let ti = 0;
+      while (ti < spans.length) {
+        let matchedEnd = -1;
+        // Prefer longest exact match across 1 or more contiguous tokens.
+        let joined = "";
+        for (let tj = ti; tj < spans.length && tj < ti + 6; tj++) {
+          if (tj > ti && spans[tj].start !== spans[tj - 1].end) break;
+          joined += spans[tj].token;
+          if (variantSet.has(joined)) {
+            matchedEnd = tj;
+          }
+        }
+        if (matchedEnd >= ti) {
+          highlights.push({
+            start: spans[ti].start,
+            end: spans[matchedEnd].end,
+          });
+          ti = matchedEnd + 1;
+        } else {
+          ti += 1;
+        }
+      }
+      if (highlights.length) {
+        let html = "";
+        let cursor = 0;
+        for (const h of highlights) {
+          html += esc(text.slice(cursor, h.start));
+          html += `<mark class="example-target-highlight">${esc(text.slice(h.start, h.end))}</mark>`;
+          cursor = h.end;
+        }
+        html += esc(text.slice(cursor));
+        return html;
+      }
+    }
+  }
 
   let html = "";
   let i = 0;
@@ -109,7 +175,13 @@ export function renderWordExamplesReview(
       const itemsHtml = sentences
         .map((row) => {
           const idx = flatSentences.length;
-          const [hanzi, pinyin = "", english = "", sentenceType = ""] = row;
+          const [
+            hanzi,
+            pinyin = "",
+            english = "",
+            sentenceType = "",
+            segmentedWords = "",
+          ] = row;
           flatSentences.push(hanzi);
           const playBtn =
             typeof onPlayAudio === "function"
@@ -118,7 +190,7 @@ export function renderWordExamplesReview(
           return (
             `<article class="review-example-item">` +
             `<div class="review-example-zh-row">` +
-            `<p class="review-example-zh" lang="zh-Hans">${highlightWordInSentence(hanzi, entry[0])}</p>` +
+            `<p class="review-example-zh" lang="zh-Hans">${highlightWordInSentence(hanzi, entry[0], segmentedWords)}</p>` +
             playBtn +
             `</div>` +
             (pinyin
