@@ -32,6 +32,7 @@ import {
 } from "./relationships.mjs";
 import { renderWordConnectionsReview } from "./word-connections-ui.mjs";
 import { renderWordExamplesReview } from "./word-examples-ui.mjs";
+import { attachPinyinPicker } from "./pinyin-picker.mjs";
 import {
   BASE_CORRECT_GAP,
   LEARNED_IN_UNSHOWN_CHANCE,
@@ -1109,6 +1110,10 @@ export function initQuiz({
     compNotice = document.querySelector("#comprehension-notice");
   const progressStore = createWordProgressStore(window.indexedDB, cloudReady);
   const flashcardStore = createFlashcardStore(window.indexedDB, cloudReady);
+  const pinyinPicker =
+    quizOverlay && typeof document?.createElement === "function"
+      ? attachPinyinPicker(quizOverlay)
+      : { hide: () => {}, destroy: () => {} };
   const entryIndexByKey = new Map(
     data.map((entry, idx) => [flashcardKey(entry), idx]),
   );
@@ -1445,7 +1450,7 @@ export function initQuiz({
             ${question.blanks
               .map(
                 (_, bi) =>
-                  `<div class="quiz-text-field"><label for="quiz-blank-${bi}">${question.blanks.length > 1 ? `Blank ${bi + 1}` : "Missing word"}</label><input id="quiz-blank-${bi}" class="quiz-text-input" data-vocab-blank="${bi}" type="text" lang="zh-Hans" autocomplete="off" placeholder="输入中文…" /></div>`,
+                  `<div class="quiz-text-field"><label for="quiz-blank-${bi}">${question.blanks.length > 1 ? `Blank ${bi + 1}` : "Missing word"}</label><input id="quiz-blank-${bi}" class="quiz-text-input" data-vocab-blank="${bi}" data-pinyin-picker="1" type="text" lang="zh-Hans" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="输入中文 or toneless pinyin…" /></div>`,
               )
               .join("")}
             <button type="submit" class="quiz-text-submit">Check answer</button>
@@ -1453,7 +1458,7 @@ export function initQuiz({
         : `<form class="quiz-text-form" data-vocab-text-form>
             <div class="quiz-text-field">
               <label for="quiz-text-answer">${question.mode === "character" ? "Chinese characters" : "Pinyin with tones"}</label>
-              <input id="quiz-text-answer" class="quiz-text-input" type="text" autocomplete="off" ${question.mode === "character" ? 'lang="zh-Hans" placeholder="输入中文…"' : 'placeholder="e.g. xue2xi2 or xuéxí"'} />
+              <input id="quiz-text-answer" class="quiz-text-input" type="text" autocomplete="off" ${question.mode === "character" ? 'lang="zh-Hans" data-pinyin-picker="1" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="输入中文 or toneless pinyin…"' : 'placeholder="e.g. xue2xi2 or xuéxí"'} />
             </div>
             <button type="submit" class="quiz-text-submit">Check answer</button>
           </form>`
@@ -1490,6 +1495,7 @@ export function initQuiz({
   });
   function showQuizSetup() {
     cleanupTranslateAudio();
+    pinyinPicker.hide();
     grammarSpeech.stopSpeech();
     sentenceAISpeech.stopSpeech();
     compSpeech.stopSpeech();
@@ -2193,6 +2199,7 @@ export function initQuiz({
 
   async function runTranslationSession(settings) {
     cleanupTranslateAudio();
+    pinyinPicker.hide();
     const run = ++translateRun;
     quizSetup.hidden = true;
     quizTest.hidden = true;
@@ -2312,7 +2319,7 @@ export function initQuiz({
       ${promptBlock}
       ${hintsHtml}
       <label class="translate-answer-label" for="translate-answer">${isSpeakHanzi ? "Your Chinese (Hanzi)" : "Your translation"}</label>
-      <textarea id="translate-answer" class="translate-answer" rows="3" ${isHanziAnswer ? 'lang="zh-Hans"' : ""} placeholder="${isSpeakHanzi ? "听一听，用中文写…" : isHanziAnswer ? "用中文写…" : "Type your translation in any language…"}">${esc(translateAnswers[translateIndex])}</textarea>
+      <textarea id="translate-answer" class="translate-answer" rows="3" ${isHanziAnswer ? 'lang="zh-Hans" data-pinyin-picker="1" autocapitalize="none" autocorrect="off" spellcheck="false"' : ""} placeholder="${isSpeakHanzi ? "听一听，用中文写 (or toneless pinyin)…" : isHanziAnswer ? "用中文写 (or toneless pinyin)…" : "Type your translation in any language…"}">${esc(translateAnswers[translateIndex])}</textarea>
       <div class="translate-dots" role="navigation" aria-label="Questions">${dots}</div>
       <div class="translate-nav">
         <button type="button" data-translate="prev" ${translateIndex === 0 ? "disabled" : ""}>← Previous</button>
@@ -3153,7 +3160,7 @@ export function initQuiz({
           : "";
         return `<article class="grammar-learn-item${itemClass}">
           <p class="grammar-learn-prompt">${idx + 1}. ${esc(item.english)}</p>
-          <textarea class="grammar-learn-input" data-learn-input="${idx}" lang="zh-Hans" placeholder="Write your Chinese translation using ${esc(grammar.structure || grammar.meaning)}…" ${grammarLearnBusy ? "disabled" : ""}>${val}</textarea>
+          <textarea class="grammar-learn-input" data-learn-input="${idx}" data-pinyin-picker="1" lang="zh-Hans" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Write your Chinese translation (or toneless pinyin) using ${esc(grammar.structure || grammar.meaning)}…" ${grammarLearnBusy ? "disabled" : ""}>${val}</textarea>
           ${feedbackHtml}
         </article>`;
       })
@@ -3577,6 +3584,7 @@ export function initQuiz({
   }
   function closeQuiz({ notify = true } = {}) {
     cleanupTranslateAudio();
+    pinyinPicker.hide();
     grammarSpeech.stopSpeech();
     sentenceAISpeech.stopSpeech();
     compSpeech.stopSpeech();

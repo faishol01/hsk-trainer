@@ -240,6 +240,66 @@
   border-radius: 4px;
   font-weight: 650;
 }
+
+/* Non-predictive toneless-pinyin exact character picker */
+.pinyin-picker-bar {
+  margin-top: 6px;
+  padding: 8px 10px;
+  border: 1.5px solid #c7decb;
+  border-radius: 10px;
+  background: #f6fbf7;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.pinyin-picker-bar[hidden] {
+  display: none !important;
+}
+.pinyin-picker-meta {
+  font-size: 11px;
+  font-weight: 700;
+  color: #466953;
+  letter-spacing: 0.02em;
+}
+.pinyin-picker-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+.pinyin-picker-candidate {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 4px 10px;
+  border: 1px solid #cce0d0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1a3a27;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+.pinyin-picker-candidate:hover,
+.pinyin-picker-candidate.active {
+  background: #dff3e4;
+  border-color: #287f50;
+  color: #103820;
+}
+.pinyin-picker-key {
+  font-size: 10px;
+  font-weight: 700;
+  color: #63826e;
+  line-height: 1;
+}
+.pinyin-picker-char {
+  font-size: 20px;
+  line-height: 1;
+}
 .grammar-speak-btn {
   margin-top: 8px;
   padding: 6px 12px;
