@@ -14,6 +14,11 @@ import {
   orderGrammarCandidates,
 } from "./quiz-priority.mjs";
 import { selectSessionCandidates } from "./quiz-queue.mjs";
+import {
+  buildAllowedVocabularyList,
+  formatSilentLexiconAudit,
+  formatStrictVocabularyLockSection,
+} from "./hsk-lexicon.mjs";
 
 export const GRAMMAR_LEARN_SENTENCE_COUNT = 5;
 export const GRAMMAR_ACCEPTABLE_SCORE = 70;
@@ -97,35 +102,25 @@ export function pickGrammarForLearning(
 }
 
 /**
- * Samples vocabulary words strictly at `hsk-1` through `hsk-<level>` to ground
- * the AI sentence generation prompt.
+ * Returns the full cumulative allowed vocabulary list strictly at `hsk-1`
+ * through `hsk-<level>` (expanding optional parenthetical forms) to enforce
+ * the closed whitelist during AI sentence generation.
  */
 export function sampleAllowedWords(
   words = [],
   level = 1,
-  { maxSample = 90, rng = Math.random } = {},
+  { maxSample = Infinity, rng = Math.random } = {},
 ) {
   const targetLevel = normalizeGrammarLevel(level);
-  const allowed = new Set(
-    Array.from({ length: targetLevel }, (_, i) => `hsk-${i + 1}`),
-  );
-  const pool = (words || []).filter((w) => w?.[0] && allowed.has(w[4]));
-  if (!pool.length) return [];
-  const exact = pool.filter((w) => w[4] === `hsk-${targetLevel}`);
-  const lower = pool.filter((w) => w[4] !== `hsk-${targetLevel}`);
-  const picked = [
-    ...shuffled(exact, rng).slice(0, Math.ceil(maxSample * 0.55)),
-    ...shuffled(lower, rng).slice(0, Math.floor(maxSample * 0.45)),
-  ];
-  return [...new Set(picked.map((w) => String(w[0]).trim()).filter(Boolean))].slice(
-    0,
-    maxSample,
-  );
+  const full = buildAllowedVocabularyList(words, targetLevel);
+  if (!Number.isFinite(maxSample) || full.length <= maxSample) return full;
+  return shuffled(full, rng).slice(0, maxSample);
 }
 
 /**
  * Builds the AI prompt to generate 5 English→Chinese translation sentences
- * strictly using `grammar` and strictly limited to HSK `level` or lower words.
+ * strictly using `grammar` and strictly limited to the closed HSK `level` or
+ * lower vocabulary whitelist (matching `generate_hsk_sentences.py`).
  */
 export function buildGrammarLearnGenerationPrompt({
   grammar,
@@ -134,9 +129,13 @@ export function buildGrammarLearnGenerationPrompt({
   count = GRAMMAR_LEARN_SENTENCE_COUNT,
 }) {
   const lvl = normalizeGrammarLevel(level);
-  const lexiconLine = allowedWords.length
-    ? allowedWords.join("、")
-    : `(any official New HSK 1–${lvl} words)`;
+  const levelLabel = `HSK ${lvl}`;
+  const vocabLockSection = formatStrictVocabularyLockSection({
+    levelLabel,
+    allowedWords,
+    targetAllowance: `plus the target grammar pattern "${grammar.structure || grammar.meaning}"`,
+  });
+  const lexiconAudit = formatSilentLexiconAudit(levelLabel);
   const exampleLine = grammar?.example
     ? `\n- Reference pattern example(s) (do NOT copy verbatim):\n${grammar.example}`
     : "";
@@ -144,14 +143,16 @@ export function buildGrammarLearnGenerationPrompt({
     ? `\n- Category / note: ${grammar.meaning}`
     : "";
 
-  return `You are a native Mandarin Chinese speaker and experienced New HSK (3.0) teacher.
+  return `You are a native Mandarin Chinese speaker and experienced New HSK (新汉语水平考试, 3.0 standard) teacher.
 
 Generate exactly ${count} original, natural everyday sentences for a learner practicing ONE target grammar pattern via English → Chinese translation.
 
 ## Target Grammar Pattern
-- Level: HSK ${lvl}
+- Level: ${levelLabel}
 - Structure: ${grammar.structure || grammar.meaning}
 - Type: ${grammar.lesson || "Grammar"}${meaningLine}${exampleLine}
+
+${vocabLockSection}
 
 ## STRICT Rules
 1. STRICT GRAMMAR REQUIREMENT: EVERY single one of the ${count} Chinese sentences MUST explicitly and naturally use the target grammar pattern "${grammar.structure || grammar.meaning}". Do NOT omit it or swap it for an unrelated structure.
@@ -161,15 +162,16 @@ Generate exactly ${count} original, natural everyday sentences for a learner pra
      * Real-life scenarios & topics (e.g., home, work/school, travel/transit, shopping/dining, health/weather, hobbies/social plans)
      * Subjects & perspectives (first person, second person, third person, plural/named people)
      * Sentence functions where the grammar naturally allows (statements, questions, negations, polite suggestions, comparisons, past/present/future contexts)
-     * Lexical choices & sentence structures around the target grammar pattern
+     * Lexical choices & sentence structures around the target grammar pattern (all strictly from the allowed whitelist above)
 3. STRICT VOCABULARY LEVEL LOCK (HSK ${lvl} OR LOWER):
-   - EVERY word in EVERY Chinese sentence MUST belong to HSK ${lvl} or lower (plus the target grammar pattern itself, Chinese numerals, and simple everyday names like 小明, 小红, 小李, 王老师).
    - Do NOT use any HSK ${lvl + 1}+ vocabulary, idioms, or literary words.
-   - Sample allowed words you may draw from: ${lexiconLine}
+   - Every single word outside the target grammar pattern and narrow numeral/name/punctuation exceptions MUST come strictly from the allowed vocabulary whitelist above.
 4. Naturalness & Clarity:
    - Write crisp, idiomatic Mainland China Mandarin (6–24 characters per sentence).
    - Make each English prompt unambiguous and natural so the learner can accurately translate it back into Chinese using the target grammar pattern.
    - Provide tone-marked pinyin for each Chinese sentence and a one-sentence English note explaining how the grammar pattern works in that sentence.
+5. Mandatory Silent Verification:
+${lexiconAudit}
 
 Return ONLY valid JSON (no markdown fences, no commentary) in this exact shape:
 {
@@ -179,11 +181,12 @@ Return ONLY valid JSON (no markdown fences, no commentary) in this exact shape:
       "hanzi": "Original Chinese sentence strictly using the target grammar",
       "pinyin": "Tone-marked pinyin",
       "grammarNote": "Short English explanation of how the target grammar is used here",
-      "wordsUsed": ["词1", "词2"]
+      "wordsUsed": ["词1", "词2"],
+      "segmentedWords": ["词1", "词2"]
     }
   ]
 }
-The "items" array must contain exactly ${count} entries.`;
+The "items" array must contain exactly ${count} entries. "segmentedWords" must list every lexical word used in "hanzi" (excluding punctuation) in order so each sentence can be verified against the strict New ${levelLabel} whitelist.`;
 }
 
 export function normalizeGrammarLearnItems(

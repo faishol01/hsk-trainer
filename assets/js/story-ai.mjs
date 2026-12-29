@@ -1,5 +1,10 @@
 // Firebase AI Logic and App Check (reCAPTCHA Enterprise) story generation service
 import { loadGrammarEntries } from "./grammar-model.mjs";
+import {
+  buildAllowedVocabularyList,
+  formatSilentLexiconAudit,
+  formatStrictVocabularyLockSection,
+} from "./hsk-lexicon.mjs";
 
 export const SDK_VERSION = "13.2.0";
 
@@ -215,8 +220,16 @@ export function buildStoryPrompt({
   targetLength = "300 characters",
   theme = "",
   grammarEntries = [],
+  words = [],
 }) {
   const norm = normalizeLevel(level);
+  const maxStoryLevel = Math.min(Math.max(...norm.levels, 1), 6);
+  const allowedWords = buildAllowedVocabularyList(words, maxStoryLevel);
+  const vocabLockSection = formatStrictVocabularyLockSection({
+    levelLabel: norm.name,
+    allowedWords,
+  });
+  const lexiconAudit = formatSilentLexiconAudit(norm.name);
 
   // Extract representative grammar patterns from the dataset for this level
   const levelPatterns = grammarEntries.filter((g) => norm.levels.includes(g.level));
@@ -238,13 +251,17 @@ Your task is to write a natural, level-locked Chinese short story that reinforce
 - Story Theme: ${theme.trim() ? theme.trim() : "Relatable everyday Chinese scenario (e.g. food, friends, campus, travel)"}
 
 ### Strict Rules:
-1. Strict Level Lock:
-   - 100% of words and grammar in the story must strictly belong to ${norm.name} or lower.
+${vocabLockSection}
+
+1. Strict Level Lock (HIGHEST PRIORITY):
+   - 100% of words and grammar in the story, questions, and answer options MUST come strictly from the allowed New ${norm.name} whitelist above (plus the narrow numeral/name/punctuation exceptions).
    - Do NOT use higher-level idioms, advanced vocabulary, or complex conjunctions.
+   - Always write numbers in Chinese characters (never Arabic digits).
 2. Native Mandarin Naturalness & Real-World Sense:
    - Every sentence MUST make complete real-world logical sense and sound like authentic, idiomatic Mandarin that native speakers in Mainland China actually say or write.
    - Use natural Chinese collocations, accurate measure words, and organic dialogue/narration; avoid stiff "textbookese", English-style translationese (翻译腔), or forced/nonsensical combinations just to fit a grammar pattern.
    - Before outputting JSON, verify that every sentence flows naturally and would sound completely normal to a native Mandarin speaker.
+${lexiconAudit}
 3. Grammar Selection:
    - Select 3 to 5 core grammar structures characteristic of ${norm.name} that fit the story naturally.
    - Bold (**pattern**) each grammar structure in the Chinese paragraphs.
@@ -704,6 +721,7 @@ export async function generateStoryWithAI({
   level = "HSK 1",
   targetLength = "300 characters",
   theme = "",
+  words = null,
   config = null,
   authToken = null,
   appCheckToken = null,
@@ -715,11 +733,26 @@ export async function generateStoryWithAI({
     config = await loadFirebaseConfig(fetcher);
   }
 
-  // Load grammar references from TSV
+  // Load grammar references from TSV and cumulative vocabulary whitelist
   const grammarEntries = await loadGrammarData(fetcher);
+  let vocabWords = Array.isArray(words) ? words : null;
+  if (!vocabWords) {
+    try {
+      const mod = await import("../../data/vocabulary.mjs");
+      vocabWords = Array.isArray(mod?.data) ? mod.data : [];
+    } catch {
+      vocabWords = [];
+    }
+  }
 
   // Build the prompt
-  const prompt = buildStoryPrompt({ level, targetLength, theme, grammarEntries });
+  const prompt = buildStoryPrompt({
+    level,
+    targetLength,
+    theme,
+    grammarEntries,
+    words: vocabWords,
+  });
 
   // If Firebase is not enabled, return curated fallback
   if (!config?.enabled || !config?.firebaseConfig?.apiKey) {

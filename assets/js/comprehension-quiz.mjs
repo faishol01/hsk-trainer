@@ -7,6 +7,11 @@
 import { requestAIJson } from "./story-ai.mjs";
 import { classifyWordPriority, orderByPriority } from "./quiz-priority.mjs";
 import {
+  buildAllowedVocabularyList,
+  formatSilentLexiconAudit,
+  formatStrictVocabularyLockSection,
+} from "./hsk-lexicon.mjs";
+import {
   describeAIError,
   extractPracticedWords,
 } from "./translation-quiz.mjs";
@@ -262,19 +267,11 @@ export function pickRandomComprehensionConfig({
   }
   const targetWords = targetEntries.map((w) => cleanHanzi(w[0]));
 
-  const allowedSample = shuffled(eligibleWords, rng)
-    .map((w) => cleanHanzi(w[0]))
-    .filter(Boolean);
-  const uniqueAllowed = [...new Set([...targetWords, ...allowedSample])].slice(
-    0,
-    48,
-  );
-  const allowedWordsText =
-    levelInfo.levelNum <= 6 && uniqueAllowed.length
-      ? uniqueAllowed.join(", ")
-      : uniqueAllowed.length
-        ? `(full New ${levelInfo.label} vocabulary; review words include: ${uniqueAllowed.slice(0, 24).join(", ")})`
-        : `(full New ${levelInfo.label} vocabulary)`;
+  // Full cumulative closed whitelist for New HSK 3.0 `1..cappedVocabLevel`
+  const allowedWords = buildAllowedVocabularyList(words, cappedVocabLevel);
+  const allowedWordsText = allowedWords.length
+    ? allowedWords.join(", ")
+    : `(every official New ${levelInfo.label} (3.0) word or lower)`;
 
   return {
     section: resolvedSection,
@@ -289,6 +286,7 @@ export function pickRandomComprehensionConfig({
     targetEntries,
     targetWords,
     targetWordsText: targetWords.length ? targetWords.join(", ") : "(any core level words)",
+    allowedWords,
     allowedWordsText,
   };
 }
@@ -306,8 +304,21 @@ export function buildComprehensionPrompt(config) {
     passageCount,
     questionsPerPassage,
     targetWordsText,
+    allowedWords = [],
     allowedWordsText,
   } = config;
+  const resolvedAllowedWords =
+    Array.isArray(allowedWords) && allowedWords.length
+      ? allowedWords
+      : allowedWordsText && !String(allowedWordsText).startsWith("(")
+        ? String(allowedWordsText).split(/\s*,\s*/).filter(Boolean)
+        : [];
+  const vocabLockSection = formatStrictVocabularyLockSection({
+    levelLabel: hskLevel,
+    allowedWords: resolvedAllowedWords,
+    targetAllowance: `plus Targeted words (${targetWordsText})`,
+  });
+  const lexiconAudit = formatSilentLexiconAudit(hskLevel);
 
   const isNarrativeOnly = passageFormat === "narrative";
   const isDialogueOnly = passageFormat === "dialogue";
@@ -422,11 +433,12 @@ ${theme}
 - Passages to generate: ${passageCount}
 - Questions per passage: ${questionsPerPassage}
 - Targeted words (must include): ${targetWordsText}
-- Preferred level lexicon (optional): ${allowedWordsText}
 
-## 1. Strict Level & Lexicon Lock
-- Every word in every passage, question, and all 4 answer options MUST belong to New ${hskLevel} or lower. When Preferred level lexicon is provided, prefer words from that list.
-- You may use the Chinese numbering system (一, 二, 十二, 七点半, 三百), clock times, dates, prices, and common Chinese names/titles (小明, 小红, 小李, 王老师, 张先生). Always write numbers in Chinese characters (十二路, 七点半, 四十分钟, 三百块), NEVER Arabic digits, so pinyin aligns character-by-character and TTS audio reads naturally.
+${vocabLockSection}
+
+## 1. Strict Level & Target Word Lock
+- Every word in every passage, question, and all 4 answer options MUST come strictly from the allowed New ${hskLevel} whitelist above (or the narrow numeral/name/punctuation exceptions).
+- Always write numbers in Chinese characters (十二路, 七点半, 四十分钟, 三百块), NEVER Arabic digits, so pinyin aligns character-by-character and TTS audio reads naturally.
 - Every word in Targeted words (${targetWordsText}) must appear naturally at least once across the passages AND be needed to understand at least one question (never dropped in as decorative filler).
 - Grammar structures must stay strictly within New ${hskLevel} or lower (no out-of-level idioms or literary conjunctions).
 
@@ -482,6 +494,7 @@ Before outputting JSON, verify silently for every question:
 1. Passes the blind test (unanswerable if passage is hidden).
 2. Re-solved from scratch using ONLY the passage; unambiguous under Chinese phrasing (给 / 买…送给, 还/又/再, 现在 vs. 本来, 前/后, 便宜 X 块).
 3. Strict New ${hskLevel} level lock, Chinese character numerals only (no Arabic digits), all targeted words naturally used.
+${lexiconAudit}
 ${checklistFormatItem}
 
 ## 7. Required Output Format

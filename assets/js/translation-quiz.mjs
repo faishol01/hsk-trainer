@@ -15,6 +15,12 @@ import {
   orderByPriority,
 } from "./quiz-priority.mjs";
 import {
+  buildAllowedVocabularyList,
+  formatSilentLexiconAudit,
+  formatStrictVocabularyLockSection,
+  parseMaxHskLevel,
+} from "./hsk-lexicon.mjs";
+import {
   ensureWordNeighborSets,
   inspectDistractorDatasetSignals,
   isDirectWordConnectionNeighbor,
@@ -126,8 +132,17 @@ export function pickSessionSpecs({
   });
 }
 
-export function buildGenerationPrompt({ specs, wordLevels = [], grammarLevels = [] }) {
+export function buildGenerationPrompt({ specs, wordLevels = [], grammarLevels = [], words = [] }) {
   const wordLevelName = describeLevels(wordLevels);
+  const maxWordLevel = Math.min(parseMaxHskLevel(wordLevels, 1), 6);
+  const allowedLevelLabel = `HSK ${maxWordLevel}`;
+  const allowedWords = buildAllowedVocabularyList(words, maxWordLevel);
+  const vocabLockSection = formatStrictVocabularyLockSection({
+    levelLabel: allowedLevelLabel,
+    allowedWords,
+    targetAllowance: "plus each item's own grammar pattern",
+  });
+  const lexiconAudit = formatSilentLexiconAudit(allowedLevelLabel);
   const items = specs
     .map((spec, i) => {
       const g = spec.grammar;
@@ -136,23 +151,28 @@ export function buildGenerationPrompt({ specs, wordLevels = [], grammarLevels = 
     })
     .join("\n");
 
-  return `You are a native Mandarin Chinese speaker and experienced HSK teacher writing realistic translation exercises.
+  return `You are a native Mandarin Chinese speaker and experienced New HSK (新汉语水平考试, 3.0 standard) teacher writing realistic translation exercises.
 
 Write exactly ${specs.length} independent Chinese sentences, one per item below.
+
+${vocabLockSection}
+
 Rules (in priority order):
-1. Native Naturalness & Real-World Sense (HIGHEST PRIORITY):
+1. Strict Vocabulary Lock (HIGHEST PRIORITY):
+   - Use ONLY ${wordLevelName} words from the allowed New ${allowedLevelLabel} whitelist above (plus the item's grammar pattern and the narrow numeral/name/punctuation exceptions).
+   - Suggested words are OPTIONAL: pick 1 (or 2 ONLY if they genuinely belong to the same real-life situation). If none of the suggested words fit naturally with the grammar pattern, skip them and use other words strictly from the allowed whitelist.
+2. Native Naturalness & Real-World Sense:
    - Every sentence MUST make complete real-world logical sense and sound like something a native Chinese speaker in Mainland China would genuinely say or text in everyday life (e.g. talking with friends, family, coworkers, or at a shop/restaurant).
-   - Use idiomatic Mandarin collocations, accurate measure words, and natural aspect/modal particles (了, 过, 着, 吧, 呢).
+   - Use idiomatic Mandarin collocations, accurate measure words, and natural aspect/modal particles (了, 过, 着, 吧, 呢) within ${allowedLevelLabel}.
    - Avoid stiff "textbookese" or English-style translationese (翻译腔), and NEVER combine unrelated objects or actions into absurd/forced sentences.
    - Match the register to the grammar level (natural spoken Mandarin for HSK 1–3; natural spoken or written register where native speakers actually use the pattern for HSK 4–6).
-2. Grammar & Vocabulary:
+3. Grammar & Quality:
    - Each sentence MUST clearly and naturally use its item's grammar pattern (grammar levels: ${describeLevels(grammarLevels)}). Write an original sentence — do NOT copy the "Pattern example" verbatim.
-   - Vocabulary MUST stay within ${wordLevelName} words (plus the grammar pattern itself, numbers and simple names).
-   - Suggested words are OPTIONAL: pick 1 (or 2 ONLY if they genuinely belong to the same real-life situation). If none of the suggested words fit naturally with the grammar pattern, skip them and use other everyday ${wordLevelName} words instead.
-3. Quality & Format:
    - Keep each sentence self-contained, 6–25 characters, across varied everyday situations.
-   - Before outputting JSON, silently check every sentence: "Would a native Mandarin speaker actually say this in real life? Does it make complete sense?" If anything feels awkward or forced, rewrite it.
    - Provide accurate pinyin with tone marks and a natural English translation.
+4. Mandatory Silent Verification:
+${lexiconAudit}
+   - "Would a native Mandarin speaker actually say this in real life? Does it make complete sense?" If anything feels awkward, forced, or uses an out-of-level word, rewrite it.
 
 Items:
 ${items}
@@ -165,11 +185,12 @@ Return ONLY valid JSON (no markdown) in this exact shape:
       "pinyin": "Pinyin with tone marks",
       "english": "Natural English translation",
       "grammarNote": "One short English sentence explaining how the pattern is used here",
-      "wordsUsed": ["词语"]
+      "wordsUsed": ["词语"],
+      "segmentedWords": ["词一", "词二"]
     }
   ]
 }
-The "items" array must have exactly ${specs.length} entries in the same order as the items above.`;
+The "items" array must have exactly ${specs.length} entries in the same order as the items above. "segmentedWords" must list every lexical word used in "hanzi" (excluding punctuation) in order so each sentence can be verified against the strict New ${allowedLevelLabel} whitelist.`;
 }
 
 /** Fallback item built from the grammar point's curriculum example sentence. */
@@ -365,7 +386,7 @@ export async function generateTranslationSession({
     notice = "";
   try {
     const json = await requestJson({
-      prompt: buildGenerationPrompt({ specs, wordLevels, grammarLevels }),
+      prompt: buildGenerationPrompt({ specs, wordLevels, grammarLevels, words }),
       fetcher,
       action: "GENERATE_TRANSLATION",
       ...aiOptions,
