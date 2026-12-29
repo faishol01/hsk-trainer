@@ -142,9 +142,37 @@ export function attachPinyinPicker(
   }
 
   function positionBar(inputEl) {
-    if (!inputEl?.parentNode) return;
-    if (bar.parentNode !== inputEl.parentNode || bar.previousSibling !== inputEl) {
-      inputEl.insertAdjacentElement("afterend", bar);
+    if (!inputEl) return;
+    if (bar.parentNode !== document.body && document.body?.appendChild) {
+      document.body.appendChild(bar);
+    }
+    if (typeof inputEl.getBoundingClientRect !== "function") return;
+    const rect = inputEl.getBoundingClientRect();
+    const vv = typeof window !== "undefined" ? window.visualViewport : null;
+    const vw = vv?.width || window?.innerWidth || 1024;
+    const vh = vv?.height || window?.innerHeight || 768;
+    const offsetLeft = vv?.offsetLeft || 0;
+    const offsetTop = vv?.offsetTop || 0;
+    const margin = 8;
+    const gap = 6;
+    const maxWidth = Math.max(220, vw - margin * 2);
+    const width = Math.min(Math.max(rect.width, 280), maxWidth);
+    const left = Math.max(
+      offsetLeft + margin,
+      Math.min(rect.left, offsetLeft + vw - width - margin),
+    );
+
+    bar.style.width = `${Math.round(width)}px`;
+    bar.style.left = `${Math.round(left)}px`;
+
+    // Measure height while visible to flip above input if space below is tight.
+    const estHeight = bar.offsetHeight || 160;
+    const spaceBelow = offsetTop + vh - rect.bottom - gap - margin;
+    const spaceAbove = rect.top - offsetTop - gap - margin;
+    if (spaceBelow < estHeight && spaceAbove > spaceBelow) {
+      bar.style.top = `${Math.max(offsetTop + margin, Math.round(rect.top - estHeight - gap))}px`;
+    } else {
+      bar.style.top = `${Math.round(rect.bottom + gap)}px`;
     }
   }
 
@@ -188,6 +216,7 @@ export function attachPinyinPicker(
     bar.appendChild(meta);
     bar.appendChild(list);
     bar.hidden = false;
+    positionBar(activeInput);
   }
 
   function applyCandidate(idx) {
@@ -310,12 +339,20 @@ export function attachPinyinPicker(
     applyCandidate(Number(btn.dataset.pinyinIdx));
   };
 
+  const onReposition = () => {
+    if (!bar.hidden && activeInput) positionBar(activeInput);
+  };
+
   rootEl.addEventListener("focusin", onFocusIn);
   rootEl.addEventListener("input", onInput);
   rootEl.addEventListener("click", onClick);
   rootEl.addEventListener("keydown", onKeyDown, true); // capture so Enter inserts before form submit
   rootEl.addEventListener("focusout", onFocusOut);
   bar.addEventListener("mousedown", onBarMouseDown);
+  window.addEventListener?.("resize", onReposition);
+  window.addEventListener?.("scroll", onReposition, true);
+  window.visualViewport?.addEventListener?.("resize", onReposition);
+  window.visualViewport?.addEventListener?.("scroll", onReposition);
 
   return {
     hide,
@@ -327,6 +364,10 @@ export function attachPinyinPicker(
       rootEl.removeEventListener("keydown", onKeyDown, true);
       rootEl.removeEventListener("focusout", onFocusOut);
       bar.removeEventListener("mousedown", onBarMouseDown);
+      window.removeEventListener?.("resize", onReposition);
+      window.removeEventListener?.("scroll", onReposition, true);
+      window.visualViewport?.removeEventListener?.("resize", onReposition);
+      window.visualViewport?.removeEventListener?.("scroll", onReposition);
       bar.remove();
     },
   };
