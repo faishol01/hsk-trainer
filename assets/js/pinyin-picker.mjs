@@ -92,11 +92,21 @@ export function loadPinyinCharsMap(fetcher = fetch) {
  * Attaches a delegated, non-predictive toneless-pinyin character picker to all
  * `<input>` / `<textarea>` elements matching `selector` inside `rootEl`.
  */
+function shuffleArray(arr, rng = Math.random) {
+  const out = arr.slice();
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
 export function attachPinyinPicker(
   rootEl,
   {
     selector = "[data-pinyin-picker]",
     loadMap = loadPinyinCharsMap,
+    rng = Math.random,
   } = {},
 ) {
   if (!rootEl || typeof document === "undefined") {
@@ -266,9 +276,13 @@ export function attachPinyinPicker(
       hide();
       return;
     }
+    const prevKey = activeToken ? normalizeTonelessPinyin(activeToken.token) : "";
+    const nextKey = normalizeTonelessPinyin(tokenInfo.token);
     activeToken = tokenInfo;
-    candidates = matches;
-    activeIndex = 0;
+    if (prevKey !== nextKey || candidates.length !== matches.length) {
+      candidates = shuffleArray(matches, rng);
+      activeIndex = 0;
+    }
     render();
   }
 

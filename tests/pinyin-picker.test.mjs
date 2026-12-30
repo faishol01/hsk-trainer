@@ -96,3 +96,9 @@ test("quiz.mjs tags only Hanzi quiz text inputs with data-pinyin-picker", () => 
   assert.match(src, /isHanziAnswer \? 'lang="zh-Hans" data-pinyin-picker="1"/);
   assert.match(src, /data-learn-input="\$\{idx\}" data-pinyin-picker="1"/);
 });
+
+test("attachPinyinPicker shuffles exact character suggestions randomly", () => {
+  const src = readFileSync(new URL("../assets/js/pinyin-picker.mjs", import.meta.url), "utf8");
+  assert.match(src, /function shuffleArray\(/);
+  assert.match(src, /candidates = shuffleArray\(matches, rng\)/);
+});

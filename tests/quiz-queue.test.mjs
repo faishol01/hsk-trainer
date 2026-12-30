@@ -401,3 +401,74 @@ test("new word answered wrong stays out of wrongIds, wrong-requeue, and is remov
   assert.equal(cycleState.correctIds.has(0), true);
   assert.equal(cycleState.wrongIds.has(0), false);
 });
+
+test("answering a previously wrong word correctly removes it from the wrongIds queue immediately", () => {
+  const word = ["朋友", "péngyou", "noun", "friend", "hsk-1"];
+  const other = ["学校", "xuéxiào", "noun", "school", "hsk-1"];
+  const wordProgressMap = new Map([
+    [
+      flashcardKey(word),
+      { key: flashcardKey(word), correct: 1, incorrect: 1, lastResult: "incorrect" },
+    ],
+    [
+      flashcardKey(other),
+      { key: flashcardKey(other), correct: 1, incorrect: 1, lastResult: "incorrect" },
+    ],
+  ]);
+
+  const cycleState = createCycleState();
+  const spacing = new Map();
+  recordWordShownInCycle(cycleState, 0);
+  recordWordShownInCycle(cycleState, 1);
+
+  // First both are answered wrong -> both enter wrongIds
+  applyQuizOutcomeToSession({
+    cycleState,
+    wordSpacing: spacing,
+    entry: word,
+    entryId: 0,
+    entryCorrect: false,
+    questionIndex: 0,
+    wordProgressMap,
+  });
+  applyQuizOutcomeToSession({
+    cycleState,
+    wordSpacing: spacing,
+    entry: other,
+    entryId: 1,
+    entryCorrect: false,
+    questionIndex: 1,
+    wordProgressMap,
+  });
+  assert.equal(cycleState.wrongIds.has(0), true);
+  assert.equal(cycleState.wrongIds.has(1), true);
+
+  // Now word 0 is answered correctly -> removed from wrongIds, moved to correctIds, missStreak reset
+  const fixed = applyQuizOutcomeToSession({
+    cycleState,
+    wordSpacing: spacing,
+    entry: word,
+    entryId: 0,
+    entryCorrect: true,
+    questionIndex: 6,
+    wordProgressMap,
+  });
+  assert.equal(fixed.shouldSave, true);
+  assert.equal(fixed.spacing.missStreak, 0);
+  assert.equal(fixed.spacing.gap, 5);
+  assert.equal(cycleState.wrongIds.has(0), false, "word 0 must be removed from wrongIds");
+  assert.equal(cycleState.correctIds.has(0), true, "word 0 must move to correctIds");
+  assert.equal(cycleState.wrongIds.has(1), true, "other wrong word 1 remains in wrongIds");
+
+  // Selector's 30% shown -> 80% wrong branch now picks word 1, never word 0
+  let ri = 0;
+  const seq = [0.85, 0.2, 0.5];
+  const picked = selectSessionCandidates([0, 1], {
+    wordSpacing: spacing,
+    questionIndex: 20,
+    cycleState,
+    isLearnedFn: () => true,
+    rng: () => seq[ri++ % seq.length],
+  });
+  assert.equal(picked[0], 1);
+});

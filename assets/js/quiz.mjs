@@ -196,6 +196,31 @@ export function filterWithCooldown(
   return filtered.length ? filtered : activePool;
 }
 
+function expandOptionalHanziVariants(word) {
+  const cleaned = String(word || "")
+    .normalize("NFKC")
+    .replace(/\d+$/, "")
+    .trim();
+  if (!cleaned) return [];
+  const matches = [...cleaned.matchAll(/[（(]([^（）()]+)[）)]/g)];
+  if (!matches.length) return [normalizeHanziAnswer(cleaned)].filter(Boolean);
+  let forms = [""];
+  let last = 0;
+  for (const m of matches) {
+    const prefix = cleaned.slice(last, m.index);
+    const opt = m[1];
+    const next = [];
+    for (const base of forms) {
+      next.push(base + prefix);
+      next.push(base + prefix + opt);
+    }
+    forms = next;
+    last = m.index + m[0].length;
+  }
+  const suffix = cleaned.slice(last);
+  return [...new Set(forms.map((b) => normalizeHanziAnswer(b + suffix)).filter(Boolean))];
+}
+
 export function matchesCharacterTextAnswer(
   userInput,
   promptMeaning,
@@ -204,7 +229,10 @@ export function matchesCharacterTextAnswer(
 ) {
   const normInput = normalizeHanziAnswer(userInput);
   if (!normInput) return false;
-  if (targetEntry?.[0] && normInput === normalizeHanziAnswer(targetEntry[0])) {
+  if (
+    targetEntry?.[0] &&
+    expandOptionalHanziVariants(targetEntry[0]).includes(normInput)
+  ) {
     return true;
   }
   const targetMeaning = normalizeMeaningPrompt(promptMeaning);
@@ -213,7 +241,7 @@ export function matchesCharacterTextAnswer(
     (entry) =>
       entry?.[0] &&
       normalizeMeaningPrompt(entry[3]) === targetMeaning &&
-      normalizeHanziAnswer(entry[0]) === normInput,
+      expandOptionalHanziVariants(entry[0]).includes(normInput),
   );
 }
 

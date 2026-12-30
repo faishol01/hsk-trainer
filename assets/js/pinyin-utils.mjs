@@ -140,7 +140,7 @@ export function normalizePinyinInput(input) {
     .toLowerCase()
     .replace(/u:/g, "ü")
     .replace(/v/g, "ü")
-    .replace(/[’',.!?;:。，！？；：\s\-]+/g, " ")
+    .replace(/[\s\p{P}\p{S}]+/gu, " ")
     .trim();
   if (!raw) return "";
 
