@@ -53,23 +53,23 @@ function alignSegmentedTokenSpans(sentence, segmentedWords) {
 }
 
 /**
- * Escapes `sentence` and wraps exact matching occurrences of `targetWord`
- * in `<mark class="example-target-highlight">`.
- * When `segmentedWords` is provided, matches against aligned word-boundary
- * tokens (avoiding partial hits like `晚` inside `晚上`, while still allowing
- * multi-token target words such as `不客气` segmented as `不 客气`).
+ * Finds non-overlapping `[start, end)` character spans matching `targetWord`
+ * inside `sentence`. When `segmentedWords` is provided, matches against
+ * aligned word-boundary tokens (avoiding partial hits like `晚` inside `晚上`,
+ * while still allowing multi-token target words such as `不客气` segmented as
+ * `不 客气`). Falls back to longest-first variant matching otherwise.
  */
-export function highlightWordInSentence(sentence, targetWord, segmentedWords = "") {
+function findWordMatchSpans(sentence, targetWord, segmentedWords = "") {
   const text = String(sentence || "");
-  if (!text) return "";
+  if (!text) return [];
   const variants = expandWordMatchVariants(targetWord);
-  if (!variants.length) return esc(text);
+  if (!variants.length) return [];
   const variantSet = new Set(variants);
 
   if (segmentedWords) {
     const spans = alignSegmentedTokenSpans(text, segmentedWords);
     if (spans.length) {
-      const highlights = [];
+      const matches = [];
       let ti = 0;
       while (ti < spans.length) {
         let matchedEnd = -1;
@@ -83,7 +83,7 @@ export function highlightWordInSentence(sentence, targetWord, segmentedWords = "
           }
         }
         if (matchedEnd >= ti) {
-          highlights.push({
+          matches.push({
             start: spans[ti].start,
             end: spans[matchedEnd].end,
           });
@@ -92,21 +92,11 @@ export function highlightWordInSentence(sentence, targetWord, segmentedWords = "
           ti += 1;
         }
       }
-      if (highlights.length) {
-        let html = "";
-        let cursor = 0;
-        for (const h of highlights) {
-          html += esc(text.slice(cursor, h.start));
-          html += `<mark class="example-target-highlight">${esc(text.slice(h.start, h.end))}</mark>`;
-          cursor = h.end;
-        }
-        html += esc(text.slice(cursor));
-        return html;
-      }
+      if (matches.length) return matches;
     }
   }
 
-  let html = "";
+  const matches = [];
   let i = 0;
   while (i < text.length) {
     let matched = "";
@@ -117,14 +107,61 @@ export function highlightWordInSentence(sentence, targetWord, segmentedWords = "
       }
     }
     if (matched) {
-      html += `<mark class="example-target-highlight">${esc(matched)}</mark>`;
+      matches.push({ start: i, end: i + matched.length });
       i += matched.length;
     } else {
-      html += esc(text[i]);
       i += 1;
     }
   }
+  return matches;
+}
+
+/**
+ * Escapes `sentence` and wraps exact matching occurrences of `targetWord`
+ * in `<mark class="example-target-highlight">`.
+ */
+export function highlightWordInSentence(sentence, targetWord, segmentedWords = "") {
+  const text = String(sentence || "");
+  if (!text) return "";
+  const matches = findWordMatchSpans(text, targetWord, segmentedWords);
+  if (!matches.length) return esc(text);
+
+  let html = "";
+  let cursor = 0;
+  for (const m of matches) {
+    html += esc(text.slice(cursor, m.start));
+    html += `<mark class="example-target-highlight">${esc(text.slice(m.start, m.end))}</mark>`;
+    cursor = m.end;
+  }
+  html += esc(text.slice(cursor));
   return html;
+}
+
+/**
+ * Returns `sentence` with matching occurrences of `targetWord` replaced by
+ * `placeholder` (default `" ____ "`), or `""` if the word is not found.
+ * Uses word-boundary `segmentedWords` alignment when available so compound
+ * words are not partially masked.
+ */
+export function maskWordInSentence(
+  sentence,
+  targetWord,
+  segmentedWords = "",
+  placeholder = "____",
+) {
+  const text = String(sentence || "");
+  if (!text) return "";
+  const matches = findWordMatchSpans(text, targetWord, segmentedWords);
+  if (!matches.length) return "";
+
+  let out = "";
+  let cursor = 0;
+  for (const m of matches) {
+    out += text.slice(cursor, m.start) + placeholder;
+    cursor = m.end;
+  }
+  out += text.slice(cursor);
+  return out;
 }
 
 /**

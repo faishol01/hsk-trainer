@@ -215,6 +215,12 @@ test('quizToQ and combineQ implement the scoring and SM-2 integration rules from
   assert.equal(quizToQ({ correct: true, time: 6, usedHint: false, type: 'typed' }), 4);
   assert.equal(quizToQ({ correct: true, time: 10, usedHint: false, type: 'typed' }), 3);
   assert.equal(quizToQ({ correct: true, time: 10, usedHint: true, type: 'typed' }), 2);
+  // Hint penalty is applied after the mode cap so fast MC/TF answers still lose 1 point
+  assert.equal(quizToQ({ correct: true, time: 1, usedHint: false, type: 'multipleChoice' }), 4);
+  assert.equal(quizToQ({ correct: true, time: 1, usedHint: true, type: 'multipleChoice' }), 3);
+  assert.equal(quizToQ({ correct: true, time: 10, usedHint: true, type: 'multipleChoice' }), 2);
+  assert.equal(quizToQ({ correct: true, time: 1, usedHint: true, type: 'trueFalse' }), 2);
+  assert.equal(quizToQ({ correct: true, time: 2, usedHint: true, type: 'typed' }), 4);
 
   // Section 1 & 5: Worked examples from QUIZ_SCORE.md using custom tFast=5, tSlow=20
   // 1. Rated Good (4), typed correct in 8s -> q_quiz = 4.6, q_final = 4

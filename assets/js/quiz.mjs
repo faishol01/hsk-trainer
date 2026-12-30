@@ -31,7 +31,11 @@ import {
   isDirectWordConnectionNeighbor,
 } from "./relationships.mjs";
 import { renderWordConnectionsReview } from "./word-connections-ui.mjs";
-import { renderWordExamplesReview } from "./word-examples-ui.mjs";
+import {
+  lookupWordExamples,
+  maskWordInSentence,
+  renderWordExamplesReview,
+} from "./word-examples-ui.mjs";
 import { attachPinyinPicker } from "./pinyin-picker.mjs";
 import {
   BASE_CORRECT_GAP,
@@ -973,6 +977,16 @@ export function initQuiz({
     return wordExamplesPromise;
   }
 
+  function getMaskedExampleHint(byKey, entry) {
+    const rows = lookupWordExamples(byKey, entry);
+    for (const row of rows) {
+      const [hanzi, , , , segmentedWords = ""] = row;
+      const masked = maskWordInSentence(hanzi, entry[0], segmentedWords, " ____ ");
+      if (masked) return masked.trim();
+    }
+    return "";
+  }
+
   async function renderQuizWordExamples(question) {
     const exEl = quizBody?.querySelector?.("#quiz-word-examples");
     if (!exEl || !question) return;
@@ -1460,10 +1474,19 @@ export function initQuiz({
             : isTextMode
               ? "Type the pinyin with tones (e.g. xue2xi2 or xuéxí)"
               : "Choose the pinyin with the correct tones";
+    const cachedExampleHint =
+      question.mode !== "sentence" && wordExamplesByKey
+        ? getMaskedExampleHint(wordExamplesByKey, question.entry)
+        : "";
+    const showExampleHintBtn =
+      question.mode !== "sentence" &&
+      (!wordExamplesByKey || Boolean(cachedExampleHint));
     let hints =
       question.mode === "sentence"
         ? `<div class="quiz-hints">${question.pinyinHint ? `<button type="button" data-hint="pinyin">Show pinyin</button>` : ""}${question.sentence?.[2] ? `<button type="button" data-hint="translation">Show translation</button>` : ""}</div>${question.pinyinHint ? `<p id="quiz-hint-pinyin" class="quiz-meta" hidden>${esc(question.pinyinHint)}</p>` : ""}${question.sentence?.[2] ? `<p id="quiz-hint-translation" class="quiz-meta" hidden>${esc(question.sentence[2])}</p>` : ""}`
-        : "";
+        : showExampleHintBtn
+          ? `<div class="quiz-hints"><button type="button" data-hint="example">Show hint sentence</button></div><p id="quiz-hint-example" class="quiz-meta" lang="zh-Hans" hidden></p>`
+          : "";
     const isMultiBlankChoice =
       !isTextMode &&
       question.mode === "sentence" &&
@@ -3840,12 +3863,42 @@ export function initQuiz({
     }
     let hint = e.target.closest("[data-hint]");
     if (hint) {
-      let el = quizBody.querySelector("#quiz-hint-" + hint.dataset.hint);
+      const hintKind = hint.dataset.hint;
+      let el = quizBody.querySelector("#quiz-hint-" + hintKind);
+      if (!el) return;
+      if (hintKind === "example" && el.hidden && !el.dataset.loaded) {
+        const question = quizCurrent;
+        if (!question) return;
+        const loadAndShow = async () => {
+          hint.disabled = true;
+          const byKey = await ensureWordExamplesMap();
+          if (quizCurrent !== question) return;
+          const masked = getMaskedExampleHint(byKey, question.entry);
+          el.dataset.loaded = "1";
+          if (!masked) {
+            el.textContent = "No hint sentence available for this word.";
+            el.hidden = false;
+            hint.textContent = "No hint sentence";
+            return;
+          }
+          el.textContent = masked;
+          el.hidden = false;
+          hintUsed = true;
+          hint.disabled = false;
+          hint.textContent = "Hide hint sentence";
+        };
+        loadAndShow();
+        return;
+      }
       el.hidden = !el.hidden;
       if (!el.hidden) hintUsed = true;
-      hint.textContent =
-        (el.hidden ? "Show " : "Hide ") +
-        (hint.dataset.hint === "pinyin" ? "pinyin" : "translation");
+      const hintLabel =
+        hintKind === "pinyin"
+          ? "pinyin"
+          : hintKind === "example"
+            ? "hint sentence"
+            : "translation";
+      hint.textContent = (el.hidden ? "Show " : "Hide ") + hintLabel;
       return;
     }
     let blankBtn = e.target.closest?.("[data-blank-idx]");

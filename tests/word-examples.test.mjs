@@ -7,6 +7,7 @@ import {
   expandWordMatchVariants,
   highlightWordInSentence,
   lookupWordExamples,
+  maskWordInSentence,
   renderWordExamplesReview,
 } from "../assets/js/word-examples-ui.mjs";
 import { initFlashcards } from "../assets/js/flashcards.mjs";
@@ -73,6 +74,35 @@ test("highlightWordInSentence marks standard, repeated, and parenthetical option
     highlightWordInSentence("谢谢！不客气。", "不客气", "谢谢 不 客气"),
     '谢谢！<mark class="example-target-highlight">不客气</mark>。',
   );
+});
+
+test("maskWordInSentence removes target word using exact/segmented boundaries", () => {
+  assert.equal(
+    maskWordInSentence("我每天学习中文。", "学习"),
+    "我每天____中文。",
+  );
+  assert.equal(
+    maskWordInSentence("我每天学习中文。", "学习", "", " ____ "),
+    "我每天 ____ 中文。",
+  );
+  assert.equal(
+    maskWordInSentence("他看一看，我也看一看。", "看"),
+    "他____一____，我也____一____。",
+  );
+  assert.equal(
+    maskWordInSentence("有时候我去公园，有时在家。", "有时（候）"),
+    "____我去公园，____在家。",
+  );
+  assert.equal(
+    maskWordInSentence("他昨天晚上回家很晚。", "晚", "他 昨天 晚上 回 家 很 晚"),
+    "他昨天晚上回家很____。",
+  );
+  assert.equal(
+    maskWordInSentence("谢谢！不客气。", "不客气", "谢谢 不 客气"),
+    "谢谢！____。",
+  );
+  assert.equal(maskWordInSentence("今天天气很好。", "学习"), "");
+  assert.equal(maskWordInSentence("", "学习"), "");
 });
 
 test("renderWordExamplesReview renders highlighted sentences and hides when word has no examples", () => {

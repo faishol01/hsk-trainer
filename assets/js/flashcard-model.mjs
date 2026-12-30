@@ -76,9 +76,9 @@ export function quizToQ(
 ) {
   if (!correct) return nearMiss ? 2 : 1;
   const T = Math.min(1, Math.max(0, (tSlow - time) / (tSlow - tFast)));
-  let q = 3 + 2 * T - (usedHint ? 1 : 0);
   const cap = type === "trueFalse" ? 3 : type === "multipleChoice" ? 4 : 5;
-  return Math.max(0, Math.min(cap, Math.round(q * 10) / 10));
+  const q = Math.min(cap, 3 + 2 * T) - (usedHint ? 1 : 0);
+  return Math.max(0, Math.round(q * 10) / 10);
 }
 
 export function combineQ(qQuiz, qSelf, quizCorrect, w = 0.7) {
