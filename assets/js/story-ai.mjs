@@ -1,5 +1,5 @@
 // Firebase AI Logic and App Check (reCAPTCHA Enterprise) story generation service
-import { loadGrammarEntries } from "./grammar-model.mjs";
+import { loadGrammarEntries, splitGrammarExamples } from "./grammar-model.mjs";
 import {
   buildAllowedVocabularyList,
   formatSilentLexiconAudit,
@@ -234,9 +234,10 @@ export function buildStoryPrompt({
   // Extract representative grammar patterns from the dataset for this level
   const levelPatterns = grammarEntries.filter((g) => norm.levels.includes(g.level));
   // Sample up to 6 distinct patterns
-  const sampled = levelPatterns.slice(0, 8).map(
-    (g) => `- "${g.structure}" (${g.meaning}, e.g. ${g.example})`,
-  );
+  const sampled = levelPatterns.slice(0, 8).map((g) => {
+    const firstEx = splitGrammarExamples(g.example)[0] || g.example;
+    return `- "${g.structure}" (${g.meaning}, e.g. ${firstEx})`;
+  });
   const grammarReferenceText = sampled.length
     ? `\nReference grammar structures for ${norm.name} from curriculum:\n${sampled.join("\n")}\n`
     : "";

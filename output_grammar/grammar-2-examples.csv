@@ -1,0 +1,2263 @@
+﻿exam_level_id,grammar_code,grammar_type,category_type,grammar_detail,pattern,pattern_english,sub_pattern,examples_hanzi,examples_pinyin,examples_english,sentence_types,grammar_notes,segmented_words,validation_issues
+hsk-2,2.01,语素,后缀,,面,"Suffix: 面 (side / location, forming two-syllable position words)","面
+面
+面
+面
+面","我想坐在教室前面。
+你的书包里面有什么？
+学校后面有一家药店。
+外面正在下雪呢。
+床下面没有书包。","Wǒ xiǎng zuò zài jiàoshì qiánmian.
+Nǐ de shūbāo lǐmian yǒu shénme?
+Xuéxiào hòumian yǒu yì jiā yàodiàn.
+Wàimian zhèngzài xià xuě ne.
+Chuáng xiàmian méiyǒu shūbāo.","I want to sit at the front of the classroom.
+What is inside your schoolbag?
+There is a pharmacy behind the school.
+It is snowing outside right now.
+There is no schoolbag under the bed.","statement
+question
+statement
+statement
+negation","前 + 面 forms 前面 (in front).
+里 + 面 forms 里面 (inside).
+后 + 面 forms 后面 (behind).
+外 + 面 forms 外面 (outside).
+下 + 面 forms 下面 (underneath).","我 想 坐 在 教室 前面
+你 的 书包 里面 有 什么
+学校 后面 有 一 家 药店
+外面 正在 下 雪 呢
+床 下面 没有 书包",
+hsk-2,2.02,词类,名词,方位名词,左、右,Locative nouns: 左 (left) and 右 (right),"左
+右
+左
+右
+左","药店在超市左边。
+洗手间在教室右边吗？
+他的左眼睛有点儿疼。
+请往右边走。
+左边那件红色的很好看。","Yàodiàn zài chāoshì zuǒbian.
+Xǐshǒujiān zài jiàoshì yòubian ma?
+Tā de zuǒ yǎnjing yǒudiǎnr téng.
+Qǐng wǎng yòubian zǒu.
+Zuǒbian nà jiàn hóngsè de hěn hǎokàn.","The pharmacy is on the left side of the supermarket.
+Is the restroom on the right side of the classroom?
+His left eye hurts a little.
+Please walk to the right.
+The red one on the left looks very nice.","statement
+question
+statement
+suggestion
+statement","左 + 边 means 'left side'.
+右 + 边 means 'right side'.
+左 directly modifies a noun.
+往 + 右边 indicates rightward direction.
+左边 specifies which item is meant.","药店 在 超市 左边
+洗手间 在 教室 右边 吗
+他 的 左 眼睛 有点儿 疼
+请 往 右边 走
+左边 那 件 红色 的 很 好看",
+hsk-2,2.03,词类,动词,动词重叠,AA、A一A、A了A、ABAB,"Verb reduplication (AA, A一A, A了A, ABAB): brief, casual, or polite actions","AA
+A一A
+A了A
+ABAB
+AA","那件裤子能给我看看吗？
+请大家说一说自己的爱好。
+我找了找，没找到手表。
+喝一点儿茶，休息休息吧。
+爸爸晚上吃完饭经常走走。","Nà jiàn kùzi néng gěi wǒ kànkan ma?
+Qǐng dàjiā shuō yi shuō zìjǐ de àihào.
+Wǒ zhǎo le zhǎo, méi zhǎo dào shǒubiǎo.
+Hē yìdiǎnr chá, xiūxi xiūxi ba.
+Bàba wǎnshang chī wán fàn jīngcháng zǒuzou.","Can you let me take a look at those pants?
+Everyone, please talk briefly about your hobbies.
+I looked around a bit, but didn't find my watch.
+Have a little tea and rest a bit.
+Dad often walks around after dinner at night.","question
+suggestion
+complex
+suggestion
+statement","Monosyllabic verb reduplicated as AA.
+A一A softens requests and makes them casual.
+A了A describes a brief completed action.
+Two-syllable verbs reduplicate as ABAB.
+AA adds a relaxed, casual tone.","那 件 裤子 能 给 我 看看 吗
+请 大家 说一说 自己 的 爱好
+我 找了找 没 找 到 手表
+喝 一点儿 茶 休息休息 吧
+爸爸 晚上 吃 完 饭 经常 走走",
+hsk-2,2.04,词类,动词,能愿动词,可能,Modal verb: 可能 (may / might / probably),"可能
+可能
+可能
+可能
+可能","明天可能要下雨。
+爷爷可能已经睡觉了。
+他们明天可能不去机场。
+你昨天可能太累了。
+她现在可能在教室里读书。","Míngtiān kěnéng yào xiàyǔ.
+Yéye kěnéng yǐjīng shuìjiào le.
+Tāmen míngtiān kěnéng bú qù jīchǎng.
+Nǐ zuótiān kěnéng tài lèi le.
+Tā xiànzài kěnéng zài jiàoshì lǐ dúshū.","It might rain tomorrow.
+Grandpa may already be asleep.
+They probably won't go to the airport tomorrow.
+You were probably too tired yesterday.
+She might be reading in the classroom right now.","statement
+statement
+negation
+statement
+statement","可能 before the verb expresses possibility.
+可能 works with past/completed guesses too.
+Negation follows 可能 (可能不).
+可能 can precede adjectives.
+可能 precedes 在 + place + verb.","明天 可能 要 下雨
+爷爷 可能 已经 睡觉 了
+他们 明天 可能 不 去 机场
+你 昨天 可能 太 累 了
+她 现在 可能 在 教室 里 读书",
+hsk-2,2.05,词类,动词,离合词,帮忙、游泳、跳舞、跑步,"Separable verbs (离合词): 帮忙, 游泳, 跳舞, 跑步 (intact or separated)","帮忙
+游泳
+跳舞
+跑步
+帮忙","谢谢你今天来帮忙！
+弟弟下午去游泳了。
+这个女孩儿非常喜欢跳舞。
+早上我跑了半个小时步。
+你能帮我一个忙吗？","Xièxie nǐ jīntiān lái bāngmáng!
+Dìdi xiàwǔ qù yóuyǒng le.
+Zhège nǚháir fēicháng xǐhuan tiàowǔ.
+Zǎoshang wǒ pǎo le bàn gè xiǎoshí bù.
+Nǐ néng bāng wǒ yí gè máng ma?","Thank you for coming to help today!
+My younger brother went swimming this afternoon.
+This girl really likes dancing.
+This morning I jogged for half an hour.
+Can you do me a favor?","exclamation
+statement
+statement
+statement
+question","帮忙 used intact as a verb.
+游泳 used intact after 去.
+跳舞 follows the mental verb 喜欢.
+Separated form: duration goes between 跑 and 步.
+Separated form: recipient + 一个 goes inside 帮忙.","谢谢 你 今天 来 帮忙
+弟弟 下午 去 游泳 了
+这个 女孩儿 非常 喜欢 跳舞
+早上 我 跑 了 半 个 小时 步
+你 能 帮 我 一 个 忙 吗",
+hsk-2,2.06,词类,代词,疑问代词,为什么,Interrogative pronoun: 为什么 (why),"为什么
+为什么
+为什么
+为什么
+为什么","你今天为什么不高兴？
+弟弟为什么没去上学？
+为什么这么晚还不睡觉？
+她为什么买这么多面包？
+你知道他为什么不来了吗？","Nǐ jīntiān wèishénme bù gāoxìng?
+Dìdi wèishénme méi qù shàngxué?
+Wèishénme zhème wǎn hái bú shuìjiào?
+Tā wèishénme mǎi zhème duō miànbāo?
+Nǐ zhīdào tā wèishénme bù lái le ma?","Why aren't you happy today?
+Why didn't your younger brother go to school?
+Why are you still not asleep so late?
+Why did she buy so much bread?
+Do you know why he isn't coming anymore?","question
+question
+question
+question
+question","为什么 goes before the predicate.
+Use 为什么 before 没 for past reasons.
+为什么 can also stand at the start of the sentence.
+Asks the reason for an action.
+Embedded 为什么 clause inside a question.","你 今天 为什么 不 高兴
+弟弟 为什么 没 去 上学
+为什么 这么 晚 还 不 睡觉
+她 为什么 买 这么 多 面包
+你 知道 他 为什么 不 来 了 吗",
+hsk-2,2.07,词类,代词,人称代词,自己,Personal pronoun: 自己 (oneself / one's own),"自己
+自己
+自己
+自己
+自己","这件事我自己做。
+你可以去问他自己。
+请大家介绍自己的爱好。
+妹妹自己穿衣服了。
+他经常自己去旅游。","Zhè jiàn shì wǒ zìjǐ zuò.
+Nǐ kěyǐ qù wèn tā zìjǐ.
+Qǐng dàjiā jièshào zìjǐ de àihào.
+Mèimei zìjǐ chuān yīfu le.
+Tā jīngcháng zìjǐ qù lǚyóu.","I'll do this thing myself.
+You can go ask him himself.
+Everyone, please introduce your own hobbies.
+My younger sister puts on clothes by herself now.
+He often travels by himself.","statement
+suggestion
+suggestion
+statement
+statement","Subject + 自己 emphasizes doing it alone.
+Pronoun + 自己 emphasizes the exact person.
+自己的 means 'one's own'.
+Shows independence.
+自己 before the verb means 'on one's own'.","这 件 事 我 自己 做
+你 可以 去 问 他 自己
+请 大家 介绍 自己 的 爱好
+妹妹 自己 穿 衣服 了
+他 经常 自己 去 旅游",
+hsk-2,2.08,词类,代词,指示代词,那么、那样、这么、这样、每,"Demonstrative pronouns: 那么, 那样, 这么, 这样, 每 (degree, manner, every)","那么
+那样
+这么
+这样
+每","那个酒店那么远，我们打车吧。
+别那样笑，她会不好意思。
+今天天气这么冷！
+这样做对不对？
+每个周我都去打篮球。","Nàge jiǔdiàn nàme yuǎn, wǒmen dǎchē ba.
+Bié nàyàng xiào, tā huì bù hǎoyìsi.
+Jīntiān tiānqì zhème lěng!
+Zhèyàng zuò duì bú duì?
+Měi gè zhōu wǒ dōu qù dǎ lánqiú.","That hotel is so far away; let's take a taxi.
+Don't laugh like that; she'll feel embarrassed.
+The weather is so cold today!
+Is doing it like this right or wrong?
+Every week I go play basketball.","complex
+complex
+exclamation
+question
+statement","那么 + adjective means 'that / so ...'.
+那样 + verb means 'in that way'.
+这么 + adjective means 'this / so ...'.
+这样 + verb means 'in this way'.
+每 + classifier + noun usually pairs with 都.","那个 酒店 那么 远 我们 打车 吧
+别 那样 笑 她 会 不好意思
+今天 天气 这么 冷
+这样 做 对 不 对
+每 个 周 我 都 去 打 篮球",
+hsk-2,2.09,词类,形容词,形容词重叠,AA、AABB,"Adjective reduplication (AA, AABB): vivid description or lively manner","AA
+AABB
+AA
+AABB
+AA","她高高的个子，非常漂亮。
+大家高高兴兴地回家了。
+女孩儿大大的眼睛真好看。
+小朋友快快乐乐地唱歌。
+这条裤子长长的，很舒服。","Tā gāogāo de gèzi, fēicháng piàoliang.
+Dàjiā gāogāo-xìngxìng de huí jiā le.
+Nǚháir dàdà de yǎnjing zhēn hǎokàn.
+Xiǎopéngyǒu kuàikuài-lèlè de chàng gē.
+Zhè tiáo kùzi chángcháng de, hěn shūfu.","She is tall and very pretty.
+Everyone went home happily.
+The girl's big eyes are really pretty.
+The little kids are singing happily.
+These pants are long and very comfortable.","statement
+statement
+statement
+statement
+statement","Monosyllabic adjective reduplicated as AA + 的.
+Two-syllable adjective reduplicates as AABB.
+AA + 的 makes descriptions warmer and more vivid.
+AABB + 地 modifies a verb.
+长长 adds vividness to the description.","她 高高 的 个子 非常 漂亮
+大家 高高兴兴 地 回 家 了
+女孩儿 大大 的 眼睛 真 好看
+小朋友 快快乐乐 地 唱 歌
+这 条 裤子 长长 的 很 舒服",
+hsk-2,2.10,词类,数词,,万、好多、多,"Numerals & large/approximate quantities: 万 (10,000), 好多 (many), 多 (more than / over)","万
+好多
+多
+万
+好多","这个手机一万块。
+商场里有好多人。
+班里有二十多个学生。
+今年有两万名外国学生来中国。
+妈妈在超市买了好多东西。","Zhège shǒujī yí wàn kuài.
+Shāngchǎng lǐ yǒu hǎoduō rén.
+Bān lǐ yǒu èrshí duō gè xuésheng.
+Jīnnián yǒu liǎng wàn míng wàiguó xuésheng lái Zhōngguó.
+Māma zài chāoshì mǎi le hǎoduō dōngxi.","This phone costs ten thousand yuan.
+There are so many people in the mall.
+There are over twenty students in the class.
+This year twenty thousand foreign students came to China.
+Mom bought lots of things at the supermarket.","statement
+statement
+statement
+statement
+statement","万 represents ten thousand (10,000).
+好多 is colloquial for 'a lot of'.
+Numeral (ending in 0) + 多 + classifier.
+Use 两万 (not 二万) for 20,000.
+好多 directly modifies plural nouns.","这个 手机 一 万 块
+商场 里 有 好多 人
+班 里 有 二十 多 个 学生
+今年 有 两 万 名 外国 学生 来 中国
+妈妈 在 超市 买 了 好多 东西",
+hsk-2,2.11,词类,量词,名量词,专用名量词：条、位、间、名,"Specific noun classifiers: 条 (long/thin), 位 (polite people), 间 (rooms), 名 (formal people/roles)","条
+位
+间
+名
+条","他买了一条新裤子。
+这位先生是我们的新老师。
+这个酒店有五十间房间。
+医院里有三名医生。
+饭馆的鱼很好吃，我要一条。","Tā mǎi le yì tiáo xīn kùzi.
+Zhè wèi xiānsheng shì wǒmen de xīn lǎoshī.
+Zhège jiǔdiàn yǒu wǔshí jiān fángjiān.
+Yīyuàn lǐ yǒu sān míng yīshēng.
+Fànguǎn de yú hěn hǎochī, wǒ yào yì tiáo.","He bought a new pair of pants.
+This gentleman is our new teacher.
+This hotel has fifty rooms.
+There are three doctors in the hospital.
+The restaurant's fish is delicious; I want one.","statement
+statement
+statement
+statement
+complex","条 is used for long items, pants, and fish.
+位 is the polite classifier for people.
+间 counts rooms and enclosed spaces.
+名 counts people by status or profession.
+条 also counts fish.","他 买 了 一 条 新 裤子
+这 位 先生 是 我们 的 新 老师
+这个 酒店 有 五十 间 房间
+医院 里 有 三 名 医生
+饭馆 的 鱼 很 好吃 我 要 一 条",
+hsk-2,2.12,词类,量词,名量词,借用名量词：包,Borrowed noun classifier: 包 (a bag / pack of),"包
+包
+包
+包
+包","我买了一包绿茶。
+桌子上有一包面包。
+你想买几包药？
+这包红茶多少钱？
+爸爸给我送了两包水果。","Wǒ mǎi le yì bāo lǜchá.
+Zhuōzi shàng yǒu yì bāo miànbāo.
+Nǐ xiǎng mǎi jǐ bāo yào?
+Zhè bāo hóngchá duōshao qián?
+Bàba gěi wǒ sòng le liǎng bāo shuǐguǒ.","I bought a pack of green tea.
+There is a bag of bread on the table.
+How many packs of medicine do you want to buy?
+How much is this pack of black tea?
+Dad gave me two bags of fruit.","statement
+statement
+question
+question
+statement","包 measures packed/bagged items.
+Number + 包 + food noun.
+几 + 包 asks how many packs.
+Demonstrative + 包 + noun.
+两包 is used for two bags.","我 买 了 一 包 绿茶
+桌子 上 有 一 包 面包
+你 想 买 几 包 药
+这 包 红茶 多少 钱
+爸爸 给 我 送 了 两 包 水果",
+hsk-2,2.13,词类,量词,动量词,次,Verbal measure word: 次 (time / occasion — counting occurrences),"次
+次
+次
+次
+次","我去过一次外国。
+这个电影我看了两次。
+你今年去了几次医院？
+我这次没忘买门票。
+爷爷每个周去一次医院。","Wǒ qù guo yí cì wàiguó.
+Zhège diànyǐng wǒ kàn le liǎng cì.
+Nǐ jīnnián qù le jǐ cì yīyuàn?
+Wǒ zhè cì méi wàng mǎi ménpiào.
+Yéye měi gè zhōu qù yí cì yīyuàn.","I have been abroad once.
+I watched this movie twice.
+How many times did you go to the hospital this year?
+I didn't forget to buy tickets this time.
+Grandpa goes to the hospital once a week.","statement
+statement
+question
+negation
+statement","Verb + 过 + number + 次 counts experiences.
+Verb + 了 + number + 次 counts completed times.
+Verb + 了 + 几次 + place counts times.
+这次 means 'this time'.
+次 follows frequency expression 每个周.","我 去 过 一 次 外国
+这个 电影 我 看 了 两 次
+你 今年 去 了 几 次 医院
+我 这 次 没 忘 买 门票
+爷爷 每 个 周 去 一 次 医院",
+hsk-2,2.14,词类,副词,程度副词,多、好、最,"Degree adverbs: 多 (how...!), 好 (so/very), 最 (most/-est)","多
+好
+最
+最
+好","她女儿多高啊！
+今天天气好冷啊！
+我最喜欢吃中国菜。
+这个房间最大，也最舒服。
+这个花好漂亮啊！","Tā nǚ'ér duō gāo a!
+Jīntiān tiānqì hǎo lěng a!
+Wǒ zuì xǐhuan chī Zhōngguó cài.
+Zhège fángjiān zuì dà, yě zuì shūfu.
+Zhège huā hǎo piàoliang a!","How tall her daughter is!
+Today's weather is so cold!
+I like eating Chinese food the most.
+This room is the biggest and also the most comfortable.
+This flower is so pretty!","exclamation
+exclamation
+statement
+complex
+exclamation","多 + adjective expresses exclamation ('how...!').
+好 + adjective is colloquial for 'so...'.
+最 forms the superlative before adjectives/mental verbs.
+最 marks the top degree among three or more.
+好 adds warm emphasis in spoken exclamations.","她 女儿 多 高 啊
+今天 天气 好 冷 啊
+我 最 喜欢 吃 中国 菜
+这个 房间 最 大 也 最 舒服
+这个 花 好 漂亮 啊",
+hsk-2,2.15,词类,副词,范围副词,一起,Scope adverb: 一起 (together — placed before the verb),"一起
+一起
+一起
+一起
+一起","我们一起去饭馆吃饭吧。
+你想和我一起打球吗？
+爸爸妈妈经常一起走路。
+同学们一起唱中文歌。
+我们不一起坐地铁去学校。","Wǒmen yìqǐ qù fànguǎn chī fàn ba.
+Nǐ xiǎng hé wǒ yìqǐ dǎ qiú ma?
+Bàba māma jīngcháng yìqǐ zǒulù.
+Tóngxuémen yìqǐ chàng Zhōngwén gē.
+Wǒmen bù yìqǐ zuò dìtiě qù xuéxiào.","Let's go eat at a restaurant together.
+Do you want to play ball together with me?
+Mom and Dad often take walks together.
+The classmates sing Chinese songs together.
+We don't take the subway to school together.","suggestion
+question
+statement
+statement
+negation","一起 goes right before the action verb.
+和 + person + 一起 + verb.
+Frequency adverb 经常 precedes 一起.
+Requires a plural subject or 跟/和 phrase.
+不 goes before 一起.","我们 一起 去 饭馆 吃 饭 吧
+你 想 和 我 一起 打 球 吗
+爸爸 妈妈 经常 一起 走路
+同学 们 一起 唱 中文 歌
+我们 不 一起 坐 地铁 去 学校",
+hsk-2,2.16,词类,副词,时间副词,还2、已经、有时（候）、快、快要、正,"Time adverbs: 还2 (still), 已经 (already), 有时（候） (sometimes), 快/快要 (soon), 正 (right now)","还2
+已经
+有时（候）
+快要
+正","他八点了还没有起床呢。
+张老师已经下班回家了。
+我有时候去商场买衣服。
+我们快要开学了。
+我进来的时候，她正睡觉呢。","Tā bā diǎn le hái méiyǒu qǐchuáng ne.
+Zhāng lǎoshī yǐjīng xiàbān huí jiā le.
+Wǒ yǒushíhou qù shāngchǎng mǎi yīfu.
+Wǒmen kuàiyào kāixué le.
+Wǒ jìnlai de shíhou, tā zhèng shuìjiào ne.","It's eight o'clock and he still hasn't gotten up.
+Teacher Zhang has already gotten off work and gone home.
+I sometimes go to the mall to buy clothes.
+School is about to start for us soon.
+When I came in, she was sleeping.","statement
+statement
+statement
+statement
+complex","还2 + 没 + 呢 means 'still not / not yet'.
+已经 pairs with 了 to show completion.
+有时候 marks occasional habits.
+快要 + verb + 了 expresses imminent events.
+正…呢 marks an action happening at that moment.","他 八 点 了 还 没有 起床 呢
+张老师 已经 下班 回 家 了
+我 有时候 去 商场 买 衣服
+我们 快要 开学 了
+我 进来 的 时候 她 正 睡觉 呢",
+hsk-2,2.17,词类,副词,频率副词,常、经常,Frequency adverbs: 常 and 经常 (often / frequently),"常
+经常
+常
+经常
+经常","我不常坐地铁上班。
+你经常上网买东西吗？
+哥哥常去这家饭馆吃鱼。
+妹妹经常在家画画。
+他不经常喝咖啡。","Wǒ bù cháng zuò dìtiě shàngbān.
+Nǐ jīngcháng shàngwǎng mǎi dōngxi ma?
+Gēge cháng qù zhè jiā fànguǎn chī yú.
+Mèimei jīngcháng zài jiā huà huà.
+Tā bù jīngcháng hē kāfēi.","I don't often take the subway to work.
+Do you often shop online?
+My older brother often goes to this restaurant to eat fish.
+My younger sister often draws at home.
+He doesn't drink coffee very often.","negation
+question
+statement
+statement
+negation","常 is commonly negated as 不常.
+经常 describes a regular habit.
+常 precedes the main verb.
+经常 precedes 在 + place + verb.
+Negated as 不经常.","我 不 常 坐 地铁 上班
+你 经常 上网 买 东西 吗
+哥哥 常 去 这 家 饭馆 吃 鱼
+妹妹 经常 在 家 画 画
+他 不 经常 喝 咖啡",
+hsk-2,2.18,词类,副词,否定副词,别,Negative adverb: 别 (don't — used in imperatives and advice),"别
+别
+别
+别
+别","下雨了，别出去玩了。
+上课时别看手机！
+你明天别忘了来考试。
+别跑那么快！
+天气冷了，别喝冷奶茶了。","Xiàyǔ le, bié chūqù wán le.
+Shàngkè shí bié kàn shǒujī!
+Nǐ míngtiān bié wàng le lái kǎoshì.
+Bié pǎo nàme kuài!
+Tiānqì lěng le, bié hē lěng nǎichá le.","It's raining; don't go out to play.
+Don't look at your phone during class!
+Don't forget to come take the exam tomorrow.
+Don't run so fast!
+The weather has turned cold; stop drinking iced milk tea.","suggestion
+suggestion
+suggestion
+exclamation
+suggestion","别 + verb + 了 stops an ongoing or planned action.
+别 gives a direct, natural warning.
+别忘了 means 'don't forget'.
+别 negates actions in imperatives.
+Friendly reminder not to drink iced milk tea.","下雨 了 别 出去 玩 了
+上课 时 别 看 手机
+你 明天 别 忘 了 来 考试
+别 跑 那么 快
+天气 冷 了 别 喝 冷 奶茶 了",
+hsk-2,2.19,词类,副词,关联副词,再2、就1,Correlative adverbs: 再2 (then / sequence) and 就1 (then / right away / consequently),"再2
+就1
+再2
+就1
+就1","你洗完手再吃水果。
+因为身体不舒服，我就没去上课。
+我休息一会儿再开始工作。
+他一下课就去踢足球了。
+你明天起床就给我打电话。","Nǐ xǐ wán shǒu zài chī shuǐguǒ.
+Yīnwèi shēntǐ bù shūfu, wǒ jiù méi qù shàngkè.
+Wǒ xiūxi yíhuìr zài kāishǐ gōngzuò.
+Tā yí xiàkè jiù qù tī zúqiú le.
+Nǐ míngtiān qǐchuáng jiù gěi wǒ dǎdiànhuà.","Finish washing your hands, then eat fruit.
+Because I wasn't feeling well, I didn't go to class.
+I'll rest for a while and then start working.
+As soon as class ended, he went to play soccer.
+Call me as soon as you get up tomorrow.","suggestion
+complex
+statement
+complex
+suggestion","再2 sequences the second action after the first.
+就 introduces the resulting action.
+再2 links a later action after the first finishes.
+一…就… links immediate consequence.
+就 emphasizes acting right after.","你 洗 完 手 再 吃 水果
+因为 身体 不 舒服 我 就 没 去 上课
+我 休息 一会儿 再 开始 工作
+他 一 下课 就 去 踢 足球 了
+你 明天 起床 就 给 我 打电话",
+hsk-2,2.20,词类,副词,语气副词,都2、就2、还是1,"Modal adverbs: 都2 (already!), 就2 (emphasis/right at), 还是1 (had better)","都2
+就2
+还是1
+就2
+都2","都十二点了，快睡觉吧。
+车站就在那个饭馆旁边。
+外面很冷，还是多穿一点儿吧。
+就买这件白色的吧。
+姐姐都二十五岁了，还没工作吗？","Dōu shí'èr diǎn le, kuài shuìjiào ba.
+Chēzhàn jiù zài nàge fànguǎn pángbiān.
+Wàimian hěn lěng, háishi duō chuān yìdiǎnr ba.
+Jiù mǎi zhè jiàn báisè de ba.
+Jiějie dōu èrshíwǔ suì le, hái méi gōngzuò ma?","It's already twelve o'clock; go to bed quickly.
+The station is right next to that restaurant.
+It's very cold outside; you'd better wear a bit more.
+Let's just buy this white one.
+Older sister is already 25 and still not working?","complex
+statement
+complex
+suggestion
+question","都…了 expresses surprise that it's already so late.
+就 emphasizes exactness ('right at').
+还是…吧 makes a preferred recommendation.
+就 shows deciding on this exact choice.
+都…了 highlights a notable degree or time.","都 十二 点 了 快 睡觉 吧
+车站 就 在 那个 饭馆 旁边
+外面 很 冷 还是 多 穿 一点儿 吧
+就 买 这 件 白色 的 吧
+姐姐 都 二十五 岁 了 还 没 工作 吗",
+hsk-2,2.21,词类,介词,引出时间、处所,从1,Preposition: 从1 (from — starting point in time or place),"从1
+从1
+从1
+从1
+从1","我们从八点到十二点上课。
+你从哪儿来？
+从我家到机场很远。
+他们从外国回来了。
+从星期一到星期五我都在公司。","Wǒmen cóng bā diǎn dào shí'èr diǎn shàngkè.
+Nǐ cóng nǎr lái?
+Cóng wǒ jiā dào jīchǎng hěn yuǎn.
+Tāmen cóng wàiguó huílai le.
+Cóng xīngqīyī dào xīngqīwǔ wǒ dōu zài gōngsī.","We have class from eight to twelve o'clock.
+Where are you coming from?
+It is very far from my home to the airport.
+They came back from abroad.
+I'm at the company from Monday to Friday.","statement
+question
+statement
+statement
+statement","从…到… marks a time range.
+从 + place marks the origin.
+从…到… marks a distance between two places.
+从 + place precedes the motion verb.
+Works with days of the week.","我们 从 八 点 到 十二 点 上课
+你 从 哪儿 来
+从 我 家 到 机场 很 远
+他们 从 外国 回来 了
+从 星期一 到 星期五 我 都 在 公司",
+hsk-2,2.22,词类,介词,引出方向、路径,往,Preposition: 往 (toward — direction of movement),"往
+往
+往
+往
+往","请往前面走。
+车站就在那儿，往右边看。
+别往外面跑。
+小朋友往家里走去了。
+这个公交车往机场去吗？","Qǐng wǎng qiánmian zǒu.
+Chēzhàn jiù zài nàr, wǎng yòubian kàn.
+Bié wǎng wàimian pǎo.
+Xiǎopéngyǒu wǎng jiā lǐ zǒu qù le.
+Zhège gōngjiāochē wǎng jīchǎng qù ma?","Please walk straight ahead.
+The station is right there; look to the right.
+Don't run outside.
+The little kids walked toward home.
+Does this bus go toward the airport?","suggestion
+complex
+suggestion
+statement
+question","往 + direction + verb.
+往 pairs with visual verbs like 看 too.
+别 precedes 往 + direction.
+往 + place + motion verb.
+Asks the destination direction.","请 往 前面 走
+车站 就 在 那儿 往 右边 看
+别 往 外面 跑
+小朋友 往 家 里 走 去 了
+这个 公交车 往 机场 去 吗",
+hsk-2,2.23,词类,介词,引出方向、路径,从2,Preposition: 从2 (through / via — indicating a path or route),"从2
+从2
+从2
+从2
+从2","这个公交车不从学校门口过。
+前门没开，我们从后面进去吧。
+你可以从洗手间旁边出去。
+我们从这条路走到车站吧。
+小猫从门外面进来了。","Zhège gōngjiāochē bù cóng xuéxiào ménkǒu guò.
+Qián mén méi kāi, wǒmen cóng hòumian jìnqù ba.
+Nǐ kěyǐ cóng xǐshǒujiān pángbiān chūqù.
+Wǒmen cóng zhè tiáo lù zǒu dào chēzhàn ba.
+Xiǎo māo cóng mén wàimian jìnlai le.","This bus doesn't pass by the school gate.
+The front door isn't open; let's go in from the back.
+You can exit past the restroom.
+Let's walk along this road to the station.
+The kitten came in from outside the door.","negation
+complex
+suggestion
+suggestion
+statement","从 + place + 过 means 'pass through/by'.
+从 indicates the route/entrance used.
+从 introduces the path of exiting.
+从 + road marks the route.
+Path from outside to inside.","这个 公交车 不 从 学校 门口 过
+前 门 没 开 我们 从 后面 进去 吧
+你 可以 从 洗手间 旁边 出去
+我们 从 这 条 路 走 到 车站 吧
+小 猫 从 门 外面 进来 了",
+hsk-2,2.24,词类,介词,引出对象,给,Preposition: 给 (for / to — introducing the beneficiary or recipient),"给
+给
+给
+给
+给","我给妈妈买了一件衣服。
+晚上你给我打电话吧。
+你能给我介绍一下这家饭馆吗？
+爷爷给小朋友们画画。
+他没给我做晚饭。","Wǒ gěi māma mǎi le yí jiàn yīfu.
+Wǎnshang nǐ gěi wǒ dǎdiànhuà ba.
+Nǐ néng gěi wǒ jièshào yíxià zhè jiā fànguǎn ma?
+Yéye gěi xiǎopéngyǒumen huà huà.
+Tā méi gěi wǒ zuò wǎnfàn.","I bought a piece of clothing for Mom.
+Call me tonight.
+Can you introduce this restaurant to me?
+Grandpa draws pictures for the children.
+He didn't cook dinner for me.","statement
+suggestion
+question
+statement
+negation","给 + recipient + verb + object.
+给我 + 打电话 is a fixed collocation.
+给 introduces who receives the explanation.
+给 precedes the action done for someone.
+没 goes before 给.","我 给 妈妈 买 了 一 件 衣服
+晚上 你 给 我 打电话 吧
+你 能 给 我 介绍 一下 这 家 饭馆 吗
+爷爷 给 小朋友 们 画 画
+他 没 给 我 做 晚饭",
+hsk-2,2.25,词类,介词,引出对象,比,Preposition: 比 (than — introducing the standard of comparison),"比
+比
+比
+比
+比","今天比昨天冷。
+哥哥比我高。
+红茶比绿茶贵吗？
+坐飞机比坐火车快。
+这条裤子不比那条便宜。","Jīntiān bǐ zuótiān lěng.
+Gēge bǐ wǒ gāo.
+Hóngchá bǐ lǜchá guì ma?
+Zuò fēijī bǐ zuò huǒchē kuài.
+Zhè tiáo kùzi bù bǐ nà tiáo piányi.","Today is colder than yesterday.
+My older brother is taller than me.
+Is black tea more expensive than green tea?
+Taking a plane is faster than taking a train.
+These pants are not cheaper than those.","statement
+statement
+question
+statement
+negation","A + 比 + B + adjective.
+Do NOT put 很 before the adjective after 比.
+Simple comparison question with 吗.
+Verb phrases can be compared with 比.
+不比 negates the comparison.","今天 比 昨天 冷
+哥哥 比 我 高
+红茶 比 绿茶 贵 吗
+坐 飞机 比 坐 火车 快
+这 条 裤子 不 比 那 条 便宜",
+hsk-2,2.26,词类,介词,引出对象,跟1,Preposition: 跟1 (with — introducing the companion of an action),"跟1
+跟1
+跟1
+跟1
+跟1","我明天跟朋友去旅游。
+你跟谁一起住？
+妹妹不跟我们去看电影。
+他想跟老师说一说这件事。
+我跟奶奶学做中国菜。","Wǒ míngtiān gēn péngyou qù lǚyóu.
+Nǐ gēn shéi yìqǐ zhù?
+Mèimei bù gēn wǒmen qù kàn diànyǐng.
+Tā xiǎng gēn lǎoshī shuō yi shuō zhè jiàn shì.
+Wǒ gēn nǎinai xué zuò Zhōngguó cài.","I'm going traveling with my friend tomorrow.
+Who do you live with?
+My younger sister isn't going to watch the movie with us.
+He wants to talk briefly with the teacher about this matter.
+I'm learning to cook Chinese food from Grandma.","statement
+question
+negation
+statement
+statement","跟 + person before the verb means 'with'.
+跟谁一起 is very common in speech.
+不 goes before 跟.
+跟 introduces the conversation partner.
+跟…学 means 'learn from someone'.","我 明天 跟 朋友 去 旅游
+你 跟 谁 一起 住
+妹妹 不 跟 我们 去 看 电影
+他 想 跟 老师 说一说 这 件 事
+我 跟 奶奶 学 做 中国 菜",
+hsk-2,2.27,词类,介词,引出原因,因为1,Preposition: 因为1 (because of — introducing a noun phrase or clause reason),"因为1
+因为1
+因为1
+因为1
+因为1","因为下雨，我们没去打篮球。
+她因为生病不能来考试。
+我喜欢这里，因为人很好。
+因为天气太热，小狗不想走路。
+因为没有机票，他明天不去了。","Yīnwèi xiàyǔ, wǒmen méi qù dǎ lánqiú.
+Tā yīnwèi shēngbìng bù néng lái kǎoshì.
+Wǒ xǐhuan zhèlǐ, yīnwèi rén hěn hǎo.
+Yīnwèi tiānqì tài rè, xiǎo gǒu bù xiǎng zǒulù.
+Yīnwèi méiyǒu jīpiào, tā míngtiān bú qù le.","Because of the rain, we didn't go play basketball.
+She can't come take the exam because she's sick.
+I like it here because the people are very nice.
+Because the weather is too hot, the puppy doesn't want to walk.
+Because there were no plane tickets, he's not going tomorrow.","complex
+statement
+complex
+complex
+complex","因为 introduces the reason clause.
+因为 + reason can sit right after the subject.
+因为 can also follow the main clause.
+Reason precedes result.
+Explains a change of plans.","因为 下雨 我们 没 去 打 篮球
+她 因为 生病 不 能 来 考试
+我 喜欢 这里 因为 人 很 好
+因为 天气 太 热 小 狗 不 想 走路
+因为 没有 机票 他 明天 不 去 了",
+hsk-2,2.28,词类,连词,连接词或短语,跟2,"Conjunction: 跟2 (and — joining nouns or noun phrases, like 和)","跟2
+跟2
+跟2
+跟2
+跟2","我跟妻子都喜欢喝绿茶。
+桌子上有笔跟本子。
+哥哥跟弟弟都在高中学习。
+你喜欢足球跟篮球吗？
+商店里卖红色跟黑色的衣服。","Wǒ gēn qīzi dōu xǐhuan hē lǜchá.
+Zhuōzi shàng yǒu bǐ gēn běnzi.
+Gēge gēn dìdi dōu zài gāozhōng xuéxí.
+Nǐ xǐhuan zúqiú gēn lánqiú ma?
+Shāngdiàn lǐ mài hóngsè gēn hēisè de yīfu.","My wife and I both like drinking green tea.
+There are pens and notebooks on the table.
+Both my older and younger brothers study in high school.
+Do you like soccer and basketball?
+The store sells red and black clothes.","statement
+statement
+statement
+question
+statement","跟2 connects two parallel nouns/pronouns.
+跟2 is the spoken equivalent of 和.
+Links two subjects sharing a predicate.
+Links two noun objects.
+Connects two modifiers before 的.","我 跟 妻子 都 喜欢 喝 绿茶
+桌子 上 有 笔 跟 本子
+哥哥 跟 弟弟 都 在 高中 学习
+你 喜欢 足球 跟 篮球 吗
+商店 里 卖 红色 跟 黑色 的 衣服",
+hsk-2,2.29,词类,连词,连接分句或者句子,但、但是、那、虽然、还是2、因为2、所以,"Conjunctions linking clauses: 但/但是 (but), 那 (then), 虽然 (although), 还是2 (or), 因为2/所以 (because/so)","但是
+那
+虽然
+还是2
+因为2","这个菜很好吃，但是有点儿贵。
+你不舒服，那就别去了。
+手机虽然不大，但是很有意思。
+你想喝奶茶还是喝咖啡？
+因为明天要考试，所以我在学习。","Zhège cài hěn hǎochī, dànshì yǒudiǎnr guì.
+Nǐ bù shūfu, nà jiù bié qù le.
+Shǒujī suīrán bú dà, dànshì hěn yǒuyìsi.
+Nǐ xiǎng hē nǎichá háishi hē kāfēi?
+Yīnwèi míngtiān yào kǎoshì, suǒyǐ wǒ zài xuéxí.","This dish is very delicious, but a little expensive.
+If you're not feeling well, then don't go.
+Although the phone isn't big, it's very interesting.
+Would you like to drink milk tea or coffee?
+Because there's an exam tomorrow, I'm studying.","complex
+complex
+complex
+question
+complex","但是 introduces a contrast clause.
+那 means 'in that case / then'.
+虽然 introduces a concession (pairs with 但是).
+还是 connects options in an alternative question.
+因为…所以… links cause and effect.","这个 菜 很 好吃 但是 有点儿 贵
+你 不 舒服 那 就 别 去 了
+手机 虽然 不 大 但是 很 有意思
+你 想 喝 奶茶 还是 喝 咖啡
+因为 明天 要 考试 所以 我 在 学习",
+hsk-2,2.30,词类,助词,结构助词,得、地,Structural particles: 得 (complement marker after verbs) and 地 (adverbial marker before verbs),"得
+地
+得
+地
+得","她汉语说得很好。
+孩子们高高兴兴地去学校。
+你走得太快了！
+弟弟慢慢地吃饭。
+他昨天睡得怎么样？","Tā Hànyǔ shuō de hěn hǎo.
+Háizimen gāogāo-xìngxìng de qù xuéxiào.
+Nǐ zǒu de tài kuài le!
+Dìdi mànmàn de chī fàn.
+Tā zuótiān shuì de zěnmeyàng?","She speaks Chinese very well.
+The children happily go to school.
+You're walking too fast!
+My younger brother eats slowly.
+How did he sleep yesterday?","statement
+statement
+exclamation
+statement
+question","Verb + 得 + degree/state complement.
+Adjective + 地 + verb describes manner.
+得 evaluates how an action is performed.
+Reduplicated adjective + 地 + verb.
+Verb + 得 + 怎么样 asks how well.","她 汉语 说 得 很 好
+孩子 们 高高兴兴 地 去 学校
+你 走 得 太 快 了
+弟弟 慢慢 地 吃 饭
+他 昨天 睡 得 怎么样",
+hsk-2,2.31,词类,助词,动态助词,过,Aspect particle: 过 (experiential — having done something before),"过
+过
+过
+过
+过","我去过中国。
+你吃过这家饭馆的鱼吗？
+我没看过那个电影。
+他们一起去旅游过。
+奶奶没喝过奶茶。","Wǒ qù guo Zhōngguó.
+Nǐ chī guo zhè jiā fànguǎn de yú ma?
+Wǒ méi kàn guo nàge diànyǐng.
+Tāmen yìqǐ qù lǚyóu guo.
+Nǎinai méi hē guo nǎichá.","I have been to China before.
+Have you ever eaten the fish at this restaurant?
+I have never seen that movie.
+They have traveled together before.
+Grandma has never tried milk tea.","statement
+question
+negation
+statement
+negation","Verb + 过 expresses past life experience.
+Ask about experience with 过…吗.
+Negate with 没 + verb + 过 (keep 过!).
+过 attaches to the main action verb.
+没…过 means 'have never done'.","我 去 过 中国
+你 吃 过 这 家 饭馆 的 鱼 吗
+我 没 看 过 那个 电影
+他们 一起 去 旅游 过
+奶奶 没 喝 过 奶茶",
+hsk-2,2.32,词类,助词,动态助词,着,Aspect particle: 着 (continuous/durative state or accompanying action),"着
+着
+着
+着
+着","门开着呢。
+她穿着一件白色的衣服。
+哥哥笑着说“没关系”。
+爸爸在床上坐着看书。
+你手里拿着什么？","Mén kāi zhe ne.
+Tā chuān zhe yí jiàn báisè de yīfu.
+Gēge xiào zhe shuō “méi guānxi”.
+Bàba zài chuáng shàng zuò zhe kàn shū.
+Nǐ shǒu lǐ ná zhe shénme?","The door is open.
+She is wearing a white piece of clothing.
+My older brother said smiling, 'No problem.'
+Dad is sitting on the bed reading a book.
+What are you holding in your hand?","statement
+statement
+statement
+statement
+question","Verb + 着 expresses a resulting state that continues.
+穿着 describes the ongoing state of being dressed in.
+Verb1 + 着 + Verb2 = doing V2 while V1.
+坐着 describes posture accompanying the action.
+拿着 asks about a continuous holding state.","门 开 着 呢
+她 穿 着 一 件 白色 的 衣服
+哥哥 笑 着 说 没关系
+爸爸 在 床 上 坐 着 看 书
+你 手 里 拿 着 什么",
+hsk-2,2.33,词类,助词,语气助词,呢4、吧2、的2、啊1,"Modal particles: 呢4 (softens questions), 吧2 (assumption/guess), 的2 (assertion), 啊1 (exclamation/warmth)","呢4
+吧2
+的2
+啊1
+吧2","明天你想去哪儿呢？
+这是你的本子吧？
+今天的晚饭是爸爸做的。
+你汉语说得真好啊！
+这么晚了，商店可能下班了吧？","Míngtiān nǐ xiǎng qù nǎr ne?
+Zhè shì nǐ de běnzi ba?
+Jīntiān de wǎnfàn shì bàba zuò de.
+Nǐ Hànyǔ shuō de zhēn hǎo a!
+Zhème wǎn le, shāngdiàn kěnéng xiàbān le ba?","Where do you want to go tomorrow?
+This is your notebook, right?
+Today's dinner was made by Dad.
+Your Chinese is really good!
+It's so late; the store has probably closed, right?","question
+question
+statement
+exclamation
+question","呢4 softens wh-questions.
+吧2 asks for confirmation of a guess.
+是…的2 emphasizes who/when/where/how.
+啊1 adds warmth and emotion to exclamations.
+吧2 softens a supposition.","明天 你 想 去 哪儿 呢
+这 是 你 的 本子 吧
+今天 的 晚饭 是 爸爸 做 的
+你 汉语 说 得 真 好 啊
+这么 晚 了 商店 可能 下班 了 吧",
+hsk-2,2.34,短语,结构类型,基本结构类型,动补短语1,Verb-complement phrase (动补短语1): verb + result/direction/degree/duration complement,"动补短语
+动补短语
+动补短语
+动补短语
+动补短语","这个题你听懂了吗？
+弟弟跑得很快。
+请等一下。
+我们五点回去。
+我写完了这本书的名字。","Zhège tí nǐ tīng dǒng le ma?
+Dìdi pǎo de hěn kuài.
+Qǐng děng yíxià.
+Wǒmen wǔ diǎn huíqù.
+Wǒ xiě wán le zhè běn shū de míngzi.","Did you understand this question by listening?
+My younger brother runs very fast.
+Please wait a moment.
+We'll go back at five o'clock.
+I finished writing the name of this book.","question
+statement
+suggestion
+statement
+statement","听懂 is a verb-result complement phrase.
+跑得很快 is a verb-state complement phrase.
+等一下 is a verb-quantity complement phrase.
+回去 combines verb + directional complement.
+写完 expresses completion as result.","这个 题 你 听 懂 了 吗
+弟弟 跑 得 很 快
+请 等 一下
+我们 五 点 回去
+我 写 完 了 这 本 书 的 名字",
+hsk-2,2.35,短语,结构类型,其他结构类型,“的”字短语,“的” phrase (“的”字短语): modifier + 的 standing alone as a noun phrase,"“的”字短语
+“的”字短语
+“的”字短语
+“的”字短语
+“的”字短语","这本是老师的。
+我想买白色的。
+妈妈做的最好吃。
+便宜的不好吗？
+桌子上的手机是哥哥的。","Zhè běn shì lǎoshī de.
+Wǒ xiǎng mǎi báisè de.
+Māma zuò de zuì hǎochī.
+Piányi de bù hǎo ma?
+Zhuōzi shàng de shǒujī shì gēge de.","This one is the teacher's.
+I want to buy the white one.
+The ones Mom makes are the most delicious.
+Aren't the cheap ones good?
+The phone on the table is my older brother's.","statement
+statement
+statement
+question
+statement","老师的 omits the understood noun 书.
+白色的 stands for 'the white one'.
+Clause + 的 acts as a noun phrase.
+Adjective + 的 acts as subject.
+Possessive 的 phrase stands alone.","这 本 是 老师 的
+我 想 买 白色 的
+妈妈 做 的 最 好吃
+便宜 的 不 好 吗
+桌子 上 的 手机 是 哥哥 的",
+hsk-2,2.36,短语,结构类型,其他结构类型,连谓短语,Serial-verb phrase (连谓短语): two or more consecutive VPs sharing one subject,"连谓短语
+连谓短语
+连谓短语
+连谓短语
+连谓短语","他们坐地铁去机场。
+姐姐去外国旅游。
+爸爸走路去公司。
+我进房间拿书包。
+孩子们来教室上课了。","Tāmen zuò dìtiě qù jīchǎng.
+Jiějie qù wàiguó lǚyóu.
+Bàba zǒulù qù gōngsī.
+Wǒ jìn fángjiān ná shūbāo.
+Háizimen lái jiàoshì shàngkè le.","They take the subway to the airport.
+My older sister is going abroad to travel.
+Dad walks to the company.
+I go into the room to get my schoolbag.
+The children came to the classroom to attend class.","statement
+statement
+statement
+statement
+statement","Means (坐地铁) + destination (去机场).
+Movement + purpose verb phrase.
+走路 expresses manner of going.
+Two sequential actions by the same subject.
+来教室 + 上课.","他们 坐 地铁 去 机场
+姐姐 去 外国 旅游
+爸爸 走路 去 公司
+我 进 房间 拿 书包
+孩子 们 来 教室 上课 了",
+hsk-2,2.37,短语,结构类型,其他结构类型,兼语短语,Pivotal phrase (兼语短语): Verb1 + pivot (obj1/subj2) + Verb2,"兼语短语
+兼语短语
+兼语短语
+兼语短语
+兼语短语","妈妈叫朋友来家里吃饭。
+老师让我们写汉字。
+他请我帮忙洗衣服。
+我想请医生看看。
+爸爸叫弟弟起床了。","Māma jiào péngyou lái jiā lǐ chī fàn.
+Lǎoshī ràng wǒmen xiě Hànzì.
+Tā qǐng wǒ bāngmáng xǐ yīfu.
+Wǒ xiǎng qǐng yīshēng kànkan.
+Bàba jiào dìdi qǐchuáng le.","Mom invited friends to come eat at home.
+The teacher asked us to write Chinese characters.
+He asked me to help wash clothes.
+I want to ask the doctor to take a look.
+Dad told my younger brother to get up.","statement
+statement
+statement
+statement
+statement","朋友 is both object of 叫 and subject of 来.
+我们 serves as the pivot between 让 and 写.
+请 + pivot + action verb.
+医生 is the pivot of 请…看看.
+弟弟 is object of 叫 and subject of 起床.","妈妈 叫 朋友 来 家 里 吃 饭
+老师 让 我们 写 汉字
+他 请 我 帮忙 洗 衣服
+我 想 请 医生 看看
+爸爸 叫 弟弟 起床 了",
+hsk-2,2.38,短语,功能类型,名词性短语,名词性短语,Noun phrase (名词性短语): phrases functioning syntactically like nouns,"名词性短语
+名词性短语
+名词性短语
+名词性短语
+名词性短语","这个男孩儿是我弟弟。
+我买了火车票。
+这两条裤子都很贵。
+老师的新电脑很好。
+这间房间非常大。","Zhège nánháir shì wǒ dìdi.
+Wǒ mǎi le huǒchē piào.
+Zhè liǎng tiáo kùzi dōu hěn guì.
+Lǎoshī de xīn diànnǎo hěn hǎo.
+Zhè jiān fángjiān fēicháng dà.","This boy is my younger brother.
+I bought a train ticket.
+Both pairs of pants are very expensive.
+The teacher's new computer is very good.
+This room is very big.","statement
+statement
+statement
+statement
+statement","这个男孩儿 serves as a noun phrase subject.
+火车票 is a compound noun phrase.
+Demonstrative + quantity + noun.
+Stacked nominal modifiers form a noun phrase.
+这间房间 functions as subject.","这个 男孩儿 是 我 弟弟
+我 买 了 火车 票
+这 两 条 裤子 都 很 贵
+老师 的 新 电脑 很 好
+这 间 房间 非常 大",
+hsk-2,2.39,短语,功能类型,动词性短语,动词性短语,Verb phrase (动词性短语): phrases headed by a verb,"动词性短语
+动词性短语
+动词性短语
+动词性短语
+动词性短语","我经常上网看电影。
+你可以进去休息。
+她正在教室里写汉字。
+爷爷已经听懂了。
+我想出去走一走。","Wǒ jīngcháng shàngwǎng kàn diànyǐng.
+Nǐ kěyǐ jìnqù xiūxi.
+Tā zhèngzài jiàoshì lǐ xiě Hànzì.
+Yéye yǐjīng tīng dǒng le.
+Wǒ xiǎng chūqù zǒu yi zǒu.","I often go online to watch movies.
+You can go inside to rest.
+She is writing Chinese characters in the classroom.
+Grandpa has already understood.
+I want to go out and take a walk.","statement
+suggestion
+statement
+statement
+statement","经常上网看电影 is a verb phrase predicate.
+可以进去 is a modal + verb phrase.
+写汉字 is a verb phrase object/predicate.
+听懂 functions as a verb phrase.
+出去走一走 is a verb phrase.","我 经常 上网 看 电影
+你 可以 进去 休息
+她 正在 教室 里 写 汉字
+爷爷 已经 听 懂 了
+我 想 出去 走一走",
+hsk-2,2.40,短语,功能类型,形容词性短语,形容词性短语,Adjective phrase (形容词性短语): phrases headed by an adjective,"形容词性短语
+形容词性短语
+形容词性短语
+形容词性短语
+形容词性短语","我今天非常累。
+爸爸这个周很忙。
+你走路慢一点儿。
+这个酒店很近，也很便宜。
+那个歌非常好听。","Wǒ jīntiān fēicháng lèi.
+Bàba zhège zhōu hěn máng.
+Nǐ zǒulù màn yìdiǎnr.
+Zhège jiǔdiàn hěn jìn, yě hěn piányi.
+Nàge gē fēicháng hǎotīng.","I am very tired today.
+Dad is very busy this week.
+Walk a little slower.
+This hotel is very close and also very cheap.
+That song sounds very nice.","statement
+statement
+suggestion
+statement
+statement","非常累 is an adverb + adjective phrase.
+很忙 is the standard adjective phrase predicate.
+慢一点儿 modifies an imperative.
+很近 and 很便宜 are adjective phrases.
+非常好听 is an adjective phrase.","我 今天 非常 累
+爸爸 这个 周 很 忙
+你 走路 慢 一点儿
+这个 酒店 很 近 也 很 便宜
+那个 歌 非常 好听",
+hsk-2,2.41,短语,固定短语,其他,什么的,Fixed phrase: 什么的 (and so on / stuff like that),"什么的
+什么的
+什么的
+什么的
+什么的","她喜欢跳舞、唱歌什么的。
+足球、篮球什么的，我都喜欢。
+妈妈买了苹果、面包什么的。
+我经常喝红茶、绿茶什么的。
+你爱看电影什么的吗？","Tā xǐhuan tiàowǔ, chàng gē shénme de.
+Zúqiú, lánqiú shénme de, wǒ dōu xǐhuan.
+Māma mǎi le píngguǒ, miànbāo shénme de.
+Wǒ jīngcháng hē hóngchá, lǜchá shénme de.
+Nǐ ài kàn diànyǐng shénme de ma?","She likes dancing, singing, and stuff like that.
+Soccer, basketball, and the like — I like them all.
+Mom bought apples, bread, and things like that.
+I often drink black tea, green tea, and so on.
+Do you like watching movies and stuff like that?","statement
+statement
+statement
+statement
+question","什么的 follows examples to mean 'etc.'.
+Can also summarize items in the topic slot.
+Casual spoken alternative to formal 等.
+Lists 1–2 examples followed by 什么的.
+Works after even a single example.","她 喜欢 跳舞 唱 歌 什么 的
+足球 篮球 什么 的 我 都 喜欢
+妈妈 买 了 苹果 面包 什么 的
+我 经常 喝 红茶 绿茶 什么 的
+你 爱 看 电影 什么 的 吗",
+hsk-2,2.42,固定格式,,,还是……吧,Fixed pattern: 还是……吧 (it's better to… / let's just…),"还是……吧
+还是……吧
+还是……吧
+还是……吧
+还是……吧","这些菜我都没吃过，还是你点吧。
+你还是去医院看看吧。
+外面下雨了，我们还是打车吧。
+太晚了，我还是明天再去吧。
+这个太贵了，我们还是别买了。","Zhèxiē cài wǒ dōu méi chī guo, háishi nǐ diǎn ba.
+Nǐ háishi qù yīyuàn kànkan ba.
+Wàimian xiàyǔ le, wǒmen háishi dǎchē ba.
+Tài wǎn le, wǒ háishi míngtiān zài qù ba.
+Zhège tài guì le, wǒmen háishi bié mǎi le.","I haven't tried any of these dishes; you'd better order.
+You'd better go to the hospital to get checked.
+It's raining outside; let's just take a taxi.
+It's too late; I'd better go tomorrow instead.
+This is too expensive; we'd better not buy it.","complex
+suggestion
+complex
+complex
+complex","还是…吧 proposes the best option.
+Offers warm, practical advice.
+Decides the preferred plan given the situation.
+Expresses switching to a safer option.
+Can pair with 别 for negative advice.","这些 菜 我 都 没 吃 过 还是 你 点 吧
+你 还是 去 医院 看看 吧
+外面 下雨 了 我们 还是 打车 吧
+太 晚 了 我 还是 明天 再 去 吧
+这个 太 贵 了 我们 还是 别 买 了",
+hsk-2,2.43,固定格式,,,要/快要/就要……了,Fixed pattern: 要/快要/就要……了 (be about to happen soon),"要/快要/就要……了
+要/快要/就要……了
+要/快要/就要……了
+要/快要/就要……了
+要/快要/就要……了","电影要开始了。
+我们快要开学了。
+下星期就要考试了。
+快要下雨了，回家吧。
+明天就要过年了！","Diànyǐng yào kāishǐ le.
+Wǒmen kuàiyào kāixué le.
+Xià xīngqī jiùyào kǎoshì le.
+Kuàiyào xiàyǔ le, huí jiā ba.
+Míngtiān jiùyào guònián le!","The movie is about to start.
+Our school is about to start soon.
+The exam is coming up next week.
+It's about to rain; let's go home.
+Chinese New Year is tomorrow!","statement
+statement
+statement
+complex
+exclamation","要 + verb + 了 marks an upcoming event.
+快要…了 emphasizes immediacy (no specific time word).
+Use 就要…了 when a specific time word is stated.
+Natural weather warning.
+Specific time 明天 pairs with 就要…了.","电影 要 开始 了
+我们 快要 开学 了
+下 星期 就 要 考试 了
+快要 下雨 了 回 家 吧
+明天 就 要 过年 了",
+hsk-2,2.44,固定格式,,,都……了,"Fixed pattern: 都……了 (already — emphasizing earliness, lateness, or excess)","都……了
+都……了
+都……了
+都……了
+都……了","都这么晚了，你怎么还不睡觉？
+都十一点了，别看电视了。
+我等了都半个小时了。
+都下雨了，你别出去了。
+你都吃了四个包子了！","Dōu zhème wǎn le, nǐ zěnme hái bú shuìjiào?
+Dōu shíyī diǎn le, bié kàn diànshì le.
+Wǒ děng le dōu bàn gè xiǎoshí le.
+Dōu xiàyǔ le, nǐ bié chūqù le.
+Nǐ dōu chī le sì gè bāozi le!","It's already so late; why aren't you sleeping yet?
+It's already eleven o'clock; stop watching TV.
+I've already waited for half an hour.
+It's already raining; don't go out.
+You've already eaten four steamed buns!","question
+complex
+statement
+complex
+exclamation","都…了 expresses surprise or impatience.
+Highlights that the time is already late.
+Emphasizes that the duration feels long.
+States an obvious condition already in effect.
+Emphasizes a surprisingly large count.","都 这么 晚 了 你 怎么 还 不 睡觉
+都 十一 点 了 别 看 电视 了
+我 等 了 都 半 个 小时 了
+都 下雨 了 你 别 出去 了
+你 都 吃 了 四 个 包子 了",
+hsk-2,2.45,句子成分,主语,,受事主语,Patient subject (受事主语): the object/receiver of the action comes first as topic,"受事主语
+受事主语
+受事主语
+受事主语
+受事主语","水果都吃完了。
+那本书我看过了。
+早饭做好了吗？
+衣服已经洗完了。
+机票你买好了吗？","Shuǐguǒ dōu chī wán le.
+Nà běn shū wǒ kàn guo le.
+Zǎofàn zuò hǎo le ma?
+Yīfu yǐjīng xǐ wán le.
+Jīpiào nǐ mǎi hǎo le ma?","The fruit has all been eaten up.
+I've already read that book.
+Is breakfast ready?
+The clothes have already been washed.
+Have you bought the plane ticket?","statement
+statement
+question
+statement
+question","水果 receives the action 吃.
+Object fronted before the subject 我.
+早饭 is the patient undergoing 做.
+Passive meaning without needing 被.
+Topic 机票 receives the action 买好.","水果 都 吃 完 了
+那 本 书 我 看 过 了
+早饭 做 好 了 吗
+衣服 已经 洗 完 了
+机票 你 买 好 了 吗",
+hsk-2,2.46,句子成分,谓语,,名词性短语作谓语,"Noun-phrase predicate (名词性短语作谓语): describing appearance, origin, or attributes without 是","名词性短语作谓语
+名词性短语作谓语
+名词性短语作谓语
+名词性短语作谓语
+名词性短语作谓语","她高个子、大眼睛，很漂亮。
+王老师中国人，四十多岁。
+那件衣服绿色，这件黑色。
+今天晴天，明天阴天。
+小李男孩儿，小美女孩儿。","Tā gāo gèzi, dà yǎnjing, hěn piàoliang.
+Wáng lǎoshī Zhōngguó rén, sìshí duō suì.
+Nà jiàn yīfu lǜsè, zhè jiàn hēisè.
+Jīntiān qíng tiān, míngtiān yīn tiān.
+Xiǎo Lǐ nánháir, Xiǎo Měi nǚháir.","She is tall with big eyes and very pretty.
+Teacher Wang is Chinese and over forty.
+That one is green, and this one is black.
+Today is sunny, and tomorrow is cloudy.
+Xiao Li is a boy, and Xiao Mei is a girl.","statement
+statement
+complex
+complex
+complex","高个子/大眼睛 describe features directly.
+Nationality/age phrase acts as predicate.
+Color noun phrases act as predicates.
+Short weather descriptions drop 是.
+Noun phrases directly identify subjects.","她 高 个子 大 眼睛 很 漂亮
+王老师 中国 人 四十 多 岁
+那 件 衣服 绿色 这 件 黑色
+今天 晴 天 明天 阴 天
+小李 男孩儿 小美 女孩儿",
+hsk-2,2.47,句子成分,定语,,动词或动词性短语、主谓短语作定语,Verb phrase or clause as attributive (动词性短语/主谓短语作定语): modifier + 的 + noun,"动词性短语/主谓短语作定语
+动词性短语/主谓短语作定语
+动词性短语/主谓短语作定语
+动词性短语/主谓短语作定语
+动词性短语/主谓短语作定语","这是我买的书。
+妈妈做的菜很好吃。
+你认识跳舞的那个女孩儿吗？
+昨天来的老师是李老师。
+这是去机场的路。","Zhè shì wǒ mǎi de shū.
+Māma zuò de cài hěn hǎochī.
+Nǐ rènshi tiàowǔ de nàge nǚháir ma?
+Zuótiān lái de lǎoshī shì Lǐ lǎoshī.
+Zhè shì qù jīchǎng de lù.","This is the book I bought.
+The food Mom cooks is very delicious.
+Do you know that girl who is dancing?
+The teacher who came yesterday is Teacher Li.
+This is the road to the airport.","statement
+statement
+question
+statement
+statement","Subject-verb clause 我买 + 的 modifies 书.
+妈妈做的 acts as a relative clause.
+跳舞的 modifies 那个女孩儿.
+Verb phrase 昨天来 + 的 identifies 老师.
+去机场的 modifies 路.","这 是 我 买 的 书
+妈妈 做 的 菜 很 好吃
+你 认识 跳舞 的 那个 女孩儿 吗
+昨天 来 的 老师 是 李老师
+这 是 去 机场 的 路",
+hsk-2,2.48,句子成分,补语,结果补语1,动词+错/懂/好/会/完,Resultative complement (结果补语1): verb + 错/懂/好/会/完,"动词+错/懂/好/会/完
+动词+错/懂/好/会/完
+动词+错/懂/好/会/完
+动词+错/懂/好/会/完
+动词+错/懂/好/会/完","你写错这个字了。
+我听懂这个问题了。
+晚饭做好了，快来吃！
+弟弟学会游泳了。
+这本书我还没看完。","Nǐ xiě cuò zhège zì le.
+Wǒ tīng dǒng zhège wèntí le.
+Wǎnfàn zuò hǎo le, kuài lái chī!
+Dìdi xué huì yóuyǒng le.
+Zhè běn shū wǒ hái méi kàn wán.","You wrote this character wrong.
+I understood this question.
+Dinner is ready; come eat!
+My younger brother learned how to swim.
+I haven't finished reading this book yet.","statement
+statement
+exclamation
+statement
+negation","错 means done incorrectly.
+懂 means understood.
+好 means satisfactorily finished/ready.
+会 as result means 'mastered/learned how'.
+完 means finished completely.","你 写 错 这个 字 了
+我 听 懂 这个 问题 了
+晚饭 做 好 了 快 来 吃
+弟弟 学 会 游泳 了
+这 本 书 我 还 没 看 完",
+hsk-2,2.49,句子成分,补语,趋向补语1,简单趋向补语的趋向意义用法：动词+来/去,Simple directional complement (简单趋向补语): verb + 来 (toward speaker) / 去 (away),"动词+来/去
+动词+来/去
+动词+来/去
+动词+来/去
+动词+来/去","妈妈买来了一些水果。
+请你进来吧。
+他已经出去了。
+哥哥昨天回来了。
+快下来，吃饭了！","Māma mǎi lái le yìxiē shuǐguǒ.
+Qǐng nǐ jìnlai ba.
+Tā yǐjīng chūqù le.
+Gēge zuótiān huílai le.
+Kuài xiàlai, chī fàn le!","Mom bought some fruit and brought it here.
+Please come inside.
+He has already gone out.
+My older brother came back yesterday.
+Come down quickly, it's time to eat!","statement
+suggestion
+statement
+statement
+exclamation","来 shows motion toward the speaker.
+进 + 来 means entering toward the speaker.
+出 + 去 means exiting away from the speaker.
+回来 indicates returning here.
+下来 means coming down toward the speaker.","妈妈 买 来 了 一些 水果
+请 你 进来 吧
+他 已经 出去 了
+哥哥 昨天 回来 了
+快 下来 吃 饭 了",
+hsk-2,2.50,句子成分,补语,趋向补语1,简单趋向补语的趋向意义用法：动词+上/下/进/出/过/回,Simple directional complement (简单趋向补语): verb + 上/下/进/出/过/回,"动词+上/下/进/出/过/回
+动词+上/下/进/出/过/回
+动词+上/下/进/出/过/回
+动词+上/下/进/出/过/回
+动词+上/下/进/出/过/回","他走进教室了。
+大家快上楼吧。
+小狗跑出房间了。
+公交车开过车站了。
+我坐下休息一下。","Tā zǒu jìn jiàoshì le.
+Dàjiā kuài shàng lóu ba.
+Xiǎo gǒu pǎo chū fángjiān le.
+Gōngjiāochē kāi guo chēzhàn le.
+Wǒ zuò xià xiūxi yíxià.","He walked into the classroom.
+Everyone, go upstairs quickly.
+The puppy ran out of the room.
+The bus drove past the station.
+I'll sit down and rest for a bit.","statement
+suggestion
+statement
+statement
+statement","进 indicates moving inside a place.
+上 indicates moving upward.
+出 indicates moving outward.
+过 indicates crossing or passing by.
+下 indicates downward movement.","他 走 进 教室 了
+大家 快 上 楼 吧
+小 狗 跑 出 房间 了
+公交车 开 过 车站 了
+我 坐 下 休息 一下",
+hsk-2,2.51,句子成分,补语,趋向补语1,复合趋向补语的趋向意义用法：动词+出来/出去/过来/过去/回来/回去/进来/进去/起来/上来/上去/下来/下去,Compound directional complement (复合趋向补语): verb + 出来/出去/回来/回去/进来/进去/起来/etc.,"复合趋向补语
+复合趋向补语
+复合趋向补语
+复合趋向补语
+复合趋向补语","老师走进教室来了。
+孩子跑回房间去了。
+她从超市走出来了。
+他笑着从椅子上起来了。
+爷爷走上楼去了。","Lǎoshī zǒu jìn jiàoshì lái le.
+Háizi pǎo huí fángjiān qù le.
+Tā cóng chāoshì zǒu chūlái le.
+Tā xiào zhe cóng yǐzi shàng qǐlái le.
+Yéye zǒu shàng lóu qù le.","The teacher walked into the classroom (toward us).
+The child ran back into the room.
+She walked out of the supermarket.
+He got up from the chair smiling.
+Grandpa walked upstairs.","statement
+statement
+statement
+statement
+statement","进 + place + 来 splits around the place object.
+回 + place + 去 shows moving away.
+出来 shows emerging toward the speaker.
+起来 indicates upward movement to standing.
+上 + 楼 + 去 expresses going up away from speaker.","老师 走 进 教室 来 了
+孩子 跑 回 房间 去 了
+她 从 超市 走 出来 了
+他 笑 着 从 椅子 上 起来 了
+爷爷 走 上 楼 去 了",
+hsk-2,2.52,句子成分,补语,状态补语1,动词+得+形容词性短语,State/degree complement (状态补语1): verb + 得 + adjective phrase,"动词+得+形容词性短语
+动词+得+形容词性短语
+动词+得+形容词性短语
+动词+得+形容词性短语
+动词+得+形容词性短语","他跑得非常快。
+你今天来得很早。
+姐姐画画画得不错。
+奶奶昨天睡得不好。
+你做菜做得怎么样？","Tā pǎo de fēicháng kuài.
+Nǐ jīntiān lái de hěn zǎo.
+Jiějie huà huà huà de búcuò.
+Nǎinai zuótiān shuì de bù hǎo.
+Nǐ zuò cài zuò de zěnmeyàng?","He runs very fast.
+You came very early today.
+My older sister paints pretty well.
+Grandma didn't sleep well last night.
+How well do you cook?","statement
+statement
+statement
+negation
+question","Verb + 得 + adverb + adjective.
+Describes the manner/result of 来.
+With a VO verb, repeat the verb before 得.
+Negation goes after 得 (睡得不好).
+Repeat verb + 得 + 怎么样.","他 跑 得 非常 快
+你 今天 来 得 很 早
+姐姐 画 画 画 得 不错
+奶奶 昨天 睡 得 不 好
+你 做 菜 做 得 怎么样",
+hsk-2,2.53,句子成分,补语,数量补语2,表示动作持续的时间,Duration complement (数量补语2): expressing how long an action lasts,"表示动作持续的时间
+表示动作持续的时间
+表示动作持续的时间
+表示动作持续的时间
+表示动作持续的时间","我学了两年中文了。
+我等了她一个多小时。
+他们昨天看了一晚上的电视。
+妹妹睡了十个小时。
+你在饭馆坐了几个小时？","Wǒ xué le liǎng nián Zhōngwén le.
+Wǒ děng le tā yí gè duō xiǎoshí.
+Tāmen zuótiān kàn le yì wǎnshang de diànshì.
+Mèimei shuì le shí gè xiǎoshí.
+Nǐ zài fànguǎn zuò le jǐ gè xiǎoshí?","I have been studying Chinese for two years.
+I waited for her for over an hour.
+They watched TV all evening yesterday.
+My younger sister slept for ten hours.
+How many hours did you sit at the restaurant?","statement
+statement
+statement
+statement
+question","Verb + 了 + duration + object (+ 了).
+Pronoun object precedes duration.
+Duration + 的 + noun object.
+Duration follows 睡了 directly.
+Asks duration with 几个小时.","我 学 了 两 年 中文 了
+我 等 了 她 一 个 多 小时
+他们 昨天 看 了 一 晚上 的 电视
+妹妹 睡 了 十 个 小时
+你 在 饭馆 坐 了 几 个 小时",
+hsk-2,2.54,句子成分,补语,数量补语2,形容词+数量补语,Adjective + quantity complement (形容词+数量补语): quantifying differences,"形容词+数量补语
+形容词+数量补语
+形容词+数量补语
+形容词+数量补语
+形容词+数量补语","坐地铁比坐公交车快一些。
+我哥哥比我大两岁。
+这件衣服比那件贵五十块。
+今天的菜比昨天好吃一点儿。
+这个苹果比那个大一点儿。","Zuò dìtiě bǐ zuò gōngjiāochē kuài yìxiē.
+Wǒ gēge bǐ wǒ dà liǎng suì.
+Zhè jiàn yīfu bǐ nà jiàn guì wǔshí kuài.
+Jīntiān de cài bǐ zuótiān hǎochī yìdiǎnr.
+Zhège píngguǒ bǐ nàge dà yìdiǎnr.","Taking the subway is somewhat faster than the bus.
+My older brother is two years older than me.
+This piece of clothing is fifty yuan more expensive than that one.
+Today's food is a little more delicious than yesterday's.
+This apple is a little bigger than that one.","statement
+statement
+statement
+statement
+statement","一些 shows a small/unspecified difference.
+Exact difference follows the adjective.
+Price difference follows 贵.
+一点儿 shows a slight degree difference.
+一点儿 shows a small degree difference.","坐 地铁 比 坐 公交车 快 一些
+我 哥哥 比 我 大 两 岁
+这 件 衣服 比 那 件 贵 五十 块
+今天 的 菜 比 昨天 好吃 一点儿
+这个 苹果 比 那个 大 一点儿",
+hsk-2,2.55,句子的类型,句型,单句,主谓句4：主谓谓语句,Subject-predicate predicate sentence (主谓谓语句): topic + (subject + predicate),"主谓谓语句
+主谓谓语句
+主谓谓语句
+主谓谓语句
+主谓谓语句","她个子很高。
+这件事我知道。
+爸爸身体很好。
+这个电影我没看过。
+这个酒店房间很大。","Tā gèzi hěn gāo.
+Zhè jiàn shì wǒ zhīdào.
+Bàba shēntǐ hěn hǎo.
+Zhège diànyǐng wǒ méi kàn guo.
+Zhège jiǔdiàn fángjiān hěn dà.","She is very tall.
+I know about this matter.
+Dad is in very good health.
+I haven't watched this movie.
+The rooms in this hotel are very big.","statement
+statement
+statement
+negation
+statement","Topic 她; comment clause 个子很高.
+Topic 这件事 fronted for focus.
+Body/health topic pattern.
+Topic-comment negation.
+Hotel is topic; 房间很大 is the predicate.","她 个子 很 高
+这 件 事 我 知道
+爸爸 身体 很 好
+这个 电影 我 没 看 过
+这个 酒店 房间 很 大",
+hsk-2,2.56,句子的类型,句类,疑问句,用“还是”连接的选择问句,Alternative question (用“还是”连接的选择问句): Option A 还是 Option B？,"用“还是”的选择问句
+用“还是”的选择问句
+用“还是”的选择问句
+用“还是”的选择问句
+用“还是”的选择问句","你喝红茶还是喝绿茶？
+我们坐地铁还是打车？
+今天晴天还是阴天？
+那个老师是男的还是女的？
+你明天去还是星期天去？","Nǐ hē hóngchá háishi hē lǜchá?
+Wǒmen zuò dìtiě háishi dǎchē?
+Jīntiān qíng tiān háishi yīn tiān?
+Nàge lǎoshī shì nán de háishi nǚ de?
+Nǐ míngtiān qù háishi xīngqītiān qù?","Do you drink black tea or green tea?
+Shall we take the subway or a taxi?
+Is today sunny or cloudy?
+Is that teacher male or female?
+Are you going tomorrow or on Sunday?","question
+question
+question
+question
+question","Do NOT add 吗 to a 还是 question.
+Connects two verb-phrase options.
+Connects two weather options.
+还是 separates two mutually exclusive choices.
+Offers two time choices.","你 喝 红茶 还是 喝 绿茶
+我们 坐 地铁 还是 打车
+今天 晴 天 还是 阴 天
+那个 老师 是 男 的 还是 女 的
+你 明天 去 还是 星期天 去",
+hsk-2,2.57,句子的类型,句类,祈使句,用“别”的祈使句,Imperative with 别 (用“别”的祈使句): direct prohibitions and warnings,"用“别”的祈使句
+用“别”的祈使句
+用“别”的祈使句
+用“别”的祈使句
+用“别”的祈使句","别说话，老师上课了！
+你别太累了。
+别在门口坐着！
+明天别去学校了，你在家休息。
+大家别忘了！","Bié shuōhuà, lǎoshī shàngkè le!
+Nǐ bié tài lèi le.
+Bié zài ménkǒu zuò zhe!
+Míngtiān bié qù xuéxiào le, nǐ zài jiā xiūxi.
+Dàjiā bié wàng le!","Don't talk; the teacher is starting class!
+Don't get too tired.
+Don't sit in the doorway!
+Don't go to school tomorrow; rest at home.
+Everyone, don't forget!","exclamation
+suggestion
+suggestion
+complex
+exclamation","别 + verb issues an immediate prohibition.
+别 + 太 + adjective + 了 expresses caring advice.
+别 precedes 在 + place + verb.
+别…了 cancels a planned action.
+Plural subject + 别.","别 说话 老师 上课 了
+你 别 太 累 了
+别 在 门口 坐 着
+明天 别 去 学校 了 你 在 家 休息
+大家 别 忘 了",
+hsk-2,2.58,句子的类型,特殊句式,“是”字句2,表示说明或特征,“是” sentence (“是”字句2): describing characteristics or category with 是……的,"表示说明或特征
+表示说明或特征
+表示说明或特征
+表示说明或特征
+表示说明或特征","那件衣服是新的。
+这个手机是坏的。
+他的手表是白色的。
+这些苹果不是大的。
+你的书包是红色的吗？","Nà jiàn yīfu shì xīn de.
+Zhège shǒujī shì huài de.
+Tā de shǒubiǎo shì báisè de.
+Zhèxiē píngguǒ bú shì dà de.
+Nǐ de shūbāo shì hóngsè de ma?","That piece of clothing is new.
+This phone is broken.
+His watch is white.
+These apples aren't the big ones.
+Is your schoolbag red?","statement
+statement
+statement
+negation
+question","是 + adjective + 的 highlights a trait.
+Identifies the phone as belonging to the 'broken' type.
+Color + 的 after 是 states color attribute.
+Negated with 不是.
+Asks about an item's characteristic.","那 件 衣服 是 新 的
+这个 手机 是 坏 的
+他 的 手表 是 白色 的
+这些 苹果 不 是 大 的
+你 的 书包 是 红色 的 吗",
+hsk-2,2.59,句子的类型,特殊句式,“有”字句2,表示达到,"“有” sentence (“有”字句2): expressing reaching an amount, age, or degree","表示达到
+表示达到
+表示达到
+表示达到
+表示达到","王老师有三十岁吗？
+这些水果有一百块钱吗？
+这本书有两百多块。
+学校里有一千名学生。
+这个电影没有两个小时。","Wáng lǎoshī yǒu sānshí suì ma?
+Zhèxiē shuǐguǒ yǒu yìbǎi kuài qián ma?
+Zhè běn shū yǒu liǎngbǎi duō kuài.
+Xuéxiào lǐ yǒu yìqiān míng xuésheng.
+Zhège diànyǐng méiyǒu liǎng gè xiǎoshí.","Is Teacher Wang thirty years old?
+Does this fruit come to one hundred yuan?
+This book costs over two hundred yuan.
+There are as many as one thousand students in the school.
+This movie isn't even two hours long.","question
+question
+statement
+statement
+negation","有 + age asks/states reaching that age.
+有 + price estimates/asks if it reaches that value.
+有 signals 'as much as / reaches'.
+Marks an estimated high number.
+没有 means 'does not reach / less than'.","王老师 有 三十 岁 吗
+这些 水果 有 一 百 块 钱 吗
+这 本 书 有 两 百 多 块
+学校 里 有 一 千 名 学生
+这个 电影 没有 两 个 小时",
+hsk-2,2.60,句子的类型,特殊句式,存现句2,处所+动词+着(+数量短语)+名词,Existential sentence with 着 (存现句2): location + verb + 着 (+ quantity) + noun,"处所+动词+着+名词
+处所+动词+着+名词
+处所+动词+着+名词
+处所+动词+着+名词
+处所+动词+着+名词","门上写着一个名字。
+床上坐着一个小女孩儿。
+教室里坐着很多学生。
+饭馆门口等着几个人。
+房间里画着很多花。","Mén shàng xiě zhe yí gè míngzi.
+Chuáng shàng zuò zhe yí gè xiǎo nǚháir.
+Jiàoshì lǐ zuò zhe hěn duō xuésheng.
+Fànguǎn ménkǒu děng zhe jǐ gè rén.
+Fángjiān lǐ huà zhe hěn duō huā.","There is a name written on the door.
+A little girl is sitting on the bed.
+Many students are sitting in the classroom.
+A few people are waiting at the restaurant entrance.
+There are many flowers painted in the room.","statement
+statement
+statement
+statement
+statement","Describes something statically present at a location.
+Location + posture verb + 着 + person.
+Classic existential scene description.
+People statically waiting at a spot.
+Shows a lasting visual result.","门 上 写 着 一 个 名字
+床 上 坐 着 一 个 小 女孩儿
+教室 里 坐 着 很 多 学生
+饭馆 门口 等 着 几 个 人
+房间 里 画 着 很 多 花",
+hsk-2,2.61,句子的类型,特殊句式,比较句1,A比B+形容词,Comparative sentence (比较句1): A + 比 + B + adjective,"A比B+形容词
+A比B+形容词
+A比B+形容词
+A比B+形容词
+A比B+形容词","妹妹比姐姐高。
+昨天比今天热。
+这个机场比那个远。
+这条鱼比那条好吃吗？
+打车不比坐地铁慢。","Mèimei bǐ jiějie gāo.
+Zuótiān bǐ jīntiān rè.
+Zhège jīchǎng bǐ nàge yuǎn.
+Zhè tiáo yú bǐ nà tiáo hǎochī ma?
+Dǎchē bù bǐ zuò dìtiě màn.","My younger sister is taller than my older sister.
+Yesterday was hotter than today.
+This airport is farther than that one.
+Is this fish tastier than that one?
+Taking a taxi isn't slower than taking the subway.","statement
+statement
+statement
+question
+negation","Simple comparison without 很.
+Compares weather across two days.
+Compares distance.
+Adds 吗 for a yes/no comparison.
+Negate 比 sentences with 不比.","妹妹 比 姐姐 高
+昨天 比 今天 热
+这个 机场 比 那个 远
+这 条 鱼 比 那 条 好吃 吗
+打车 不 比 坐 地铁 慢",
+hsk-2,2.62,句子的类型,特殊句式,比较句1,A比B+形容词+数量补语/程度补语,Comparative sentence with complement (比较句1): A + 比 + B + adjective + quantity/degree,"A比B+形容词+补语
+A比B+形容词+补语
+A比B+形容词+补语
+A比B+形容词+补语
+A比B+形容词+补语","爸爸比妈妈大三岁。
+今天比昨天冷一点儿。
+坐飞机比坐火车快得多。
+这件衣服比那件贵二十块。
+他的电脑比我的新一些。","Bàba bǐ māma dà sān suì.
+Jīntiān bǐ zuótiān lěng yìdiǎnr.
+Zuò fēijī bǐ zuò huǒchē kuài de duō.
+Zhè jiàn yīfu bǐ nà jiàn guì èrshí kuài.
+Tā de diànnǎo bǐ wǒ de xīn yìxiē.","Dad is three years older than Mom.
+Today is a little colder than yesterday.
+Taking a plane is much faster than taking a train.
+This piece of clothing is twenty yuan pricier than that one.
+His computer is somewhat newer than mine.","statement
+statement
+statement
+statement
+statement","Quantity complement quantifies the gap.
+一点儿 shows a slight difference.
+得多 indicates a large difference.
+Exact price gap after 贵.
+一些 shows a modest gap.","爸爸 比 妈妈 大 三 岁
+今天 比 昨天 冷 一点儿
+坐 飞机 比 坐 火车 快 得 多
+这 件 衣服 比 那 件 贵 二十 块
+他 的 电脑 比 我 的 新 一些",
+hsk-2,2.63,句子的类型,特殊句式,比较句1,A有/没有B（+这么/那么）+形容词,Equative/negative comparison (比较句1): A + 有/没有 + B (+ 这么/那么) + adjective,"A有/没有B+形容词
+A有/没有B+形容词
+A有/没有B+形容词
+A有/没有B+形容词
+A有/没有B+形容词","我没有哥哥那么高。
+今天的菜没有昨天好吃。
+你弟弟有你这么忙吗？
+这家商店没有那家大。
+红茶没有绿茶便宜。","Wǒ méiyǒu gēge nàme gāo.
+Jīntiān de cài méiyǒu zuótiān hǎochī.
+Nǐ dìdi yǒu nǐ zhème máng ma?
+Zhè jiā shāngdiàn méiyǒu nà jiā dà.
+Hóngchá méiyǒu lǜchá piányi.","I am not as tall as my older brother.
+Today's food isn't as delicious as yesterday's.
+Is your younger brother as busy as you?
+This store is not as big as that one.
+Black tea isn't as cheap as green tea.","negation
+negation
+question
+negation
+negation","没有 = 'not as ... as'.
+那么/这么 is optional in negative comparisons.
+有...吗 asks 'is A as ... as B?'.
+Compares size negatively.
+Simple 没有 comparison.","我 没有 哥哥 那么 高
+今天 的 菜 没有 昨天 好吃
+你 弟弟 有 你 这么 忙 吗
+这 家 商店 没有 那 家 大
+红茶 没有 绿茶 便宜",
+hsk-2,2.64,句子的类型,特殊句式,比较句1,A比B+动词+得+形容词/A+动词+得+比+B+形容词,Verb comparison with 得 (比较句1): A比B + V得 + adj / A + V得 + 比B + adj,"A比B+动词+得+形容词
+A+动词+得+比+B+形容词
+A比B+动词+得+形容词
+A+动词+得+比+B+形容词
+A+动词+得+比+B+形容词","她比我说得好。
+我跑得比弟弟快。
+哥哥比我写字写得快。
+妈妈做饭做得比爸爸好吃。
+姐姐唱得比妹妹好听吗？","Tā bǐ wǒ shuō de hǎo.
+Wǒ pǎo de bǐ dìdi kuài.
+Gēge bǐ wǒ xiě zì xiě de kuài.
+Māma zuòfàn zuò de bǐ bàba hǎochī.
+Jiějie chàng de bǐ mèimei hǎotīng ma?","She speaks better than me.
+I run faster than my younger brother.
+My older brother writes characters faster than me.
+Mom cooks better than Dad.
+Does older sister sing better than younger sister?","statement
+statement
+statement
+statement
+question","比B can precede the verb + 得.
+比B can also sit right after 得.
+Repeat the verb part before 得.
+Evaluates how well the action is done.
+Question comparing singing ability.","她 比 我 说 得 好
+我 跑 得 比 弟弟 快
+哥哥 比 我 写 字 写 得 快
+妈妈 做饭 做 得 比 爸爸 好吃
+姐姐 唱 得 比 妹妹 好听 吗",
+hsk-2,2.65,句子的类型,特殊句式,“是……的”句1,强调时间、地点、方式、动作者,"“是……的” sentence (“是……的”句1): emphasizing time, place, manner, or agent of a past event","强调时间
+强调地点
+强调方式
+强调动作者
+强调时间","我是去年九月来中国的。
+我们是在学校认识的。
+他们是坐飞机去外国的。
+今天的晚饭是妈妈做的。
+你是什么时候到的？","Wǒ shì qùnián jiǔ yuè lái Zhōngguó de.
+Wǒmen shì zài xuéxiào rènshi de.
+Tāmen shì zuò fēijī qù wàiguó de.
+Jīntiān de wǎnfàn shì māma zuò de.
+Nǐ shì shénme shíhou dào de?","It was last September that I came to China.
+It was at school that we met.
+It was by plane that they went abroad.
+It was Mom who cooked tonight's dinner.
+When was it that you arrived?","statement
+statement
+statement
+statement
+question","Focuses on the time 去年九月.
+Focuses on the location 在学校.
+Focuses on the manner 坐飞机.
+Focuses on the agent 妈妈.
+Asking about past time with 是…的.","我 是 去年 九 月 来 中国 的
+我们 是 在 学校 认识 的
+他们 是 坐 飞机 去 外国 的
+今天 的 晚饭 是 妈妈 做 的
+你 是 什么 时候 到 的",
+hsk-2,2.66,句子的类型,特殊句式,兼语句1,表使令：主语+请/叫/让……+宾语1+动词+宾语2,Causative pivotal sentence (兼语句1): Subject + 请/叫/让 + Person + Verb (+ Object),"表使令
+表使令
+表使令
+表使令
+表使令","老师让我读一下这个词。
+爸爸叫弟弟去买药。
+我们请王先生坐吧。
+妈妈不让我晚上喝咖啡。
+谁叫你明天去机场？","Lǎoshī ràng wǒ dú yíxià zhège cí.
+Bàba jiào dìdi qù mǎi yào.
+Wǒmen qǐng Wáng xiānsheng zuò ba.
+Māma bú ràng wǒ wǎnshang hē kāfēi.
+Shéi jiào nǐ míngtiān qù jīchǎng?","The teacher asked me to read this word.
+Dad told my younger brother to go buy medicine.
+Let's invite Mr. Wang to sit down.
+Mom doesn't let me drink coffee at night.
+Who told you to go to the airport tomorrow?","statement
+statement
+suggestion
+negation
+question","让 is neutral 'have/let someone do'.
+叫 means 'tell/ask someone to'.
+请 politely invites someone to act.
+Negation 不 goes before 让.
+谁 asks who gave the instruction.","老师 让 我 读 一下 这个 词
+爸爸 叫 弟弟 去 买 药
+我们 请 王先生 坐 吧
+妈妈 不 让 我 晚上 喝 咖啡
+谁 叫 你 明天 去 机场",
+hsk-2,2.67,句子的类型,特殊句式,双宾语句2,主语+动词+给+宾语1+宾语2,Double-object sentence with 给 (双宾语句2): Subject + Verb + 给 + Recipient + Thing,"主语+动词+给+宾语1+宾语2
+主语+动词+给+宾语1+宾语2
+主语+动词+给+宾语1+宾语2
+主语+动词+给+宾语1+宾语2
+主语+动词+给+宾语1+宾语2","朋友送给我一块手表。
+老师教给我很多汉字。
+妹妹卖给同学一本书。
+奶奶包给我一些饺子。
+他送给你什么花？","Péngyou sòng gěi wǒ yí kuài shǒubiǎo.
+Lǎoshī jiāo gěi wǒ hěn duō Hànzì.
+Mèimei mài gěi tóngxué yì běn shū.
+Nǎinai bāo gěi wǒ yìxiē jiǎozi.
+Tā sòng gěi nǐ shénme huā?","A friend gave me a watch as a gift.
+The teacher taught me many Chinese characters.
+My younger sister sold a book to a classmate.
+Grandma wrapped some dumplings for me.
+What flowers did he give you?","statement
+statement
+statement
+statement
+question","送给 + recipient + object.
+教给 + indirect obj + direct obj.
+卖给 marks transfer to recipient.
+包给 expresses making and giving to someone.
+给 attaches right after the transfer verb.","朋友 送 给 我 一 块 手表
+老师 教 给 我 很 多 汉字
+妹妹 卖 给 同学 一 本 书
+奶奶 包 给 我 一些 饺子
+他 送 给 你 什么 花",
+hsk-2,2.68,句子的类型,复句,选择复句,（是）……，还是……,Alternative compound sentence (选择复句): （是）……，还是……,"（是）……，还是……
+（是）……，还是……
+（是）……，还是……
+（是）……，还是……
+（是）……，还是……","你是今天去，还是明天去？
+是他病了，还是他妹妹病了？
+我们去饭馆吃，还是在家里做饭？
+他想买裤子，还是想买衣服？
+你喜欢游泳，还是喜欢跑步？","Nǐ shì jīntiān qù, háishi míngtiān qù?
+Shì tā bìng le, háishi tā mèimei bìng le?
+Wǒmen qù fànguǎn chī, háishi zài jiā lǐ zuòfàn?
+Tā xiǎng mǎi kùzi, háishi xiǎng mǎi yīfu?
+Nǐ xǐhuan yóuyǒng, háishi xǐhuan pǎobù?","Are you going today, or tomorrow?
+Is it him who is sick, or his younger sister?
+Shall we eat at a restaurant, or cook at home?
+Does he want to buy pants, or clothes?
+Do you like swimming, or jogging?","question
+question
+question
+question
+question","Links two clauses as choices.
+是…，还是… contrasts two subjects.
+Offers two full clause plans.
+是 is optional before the first clause.
+Asks preference between two activities.","你 是 今天 去 还是 明天 去
+是 他 病 了 还是 他 妹妹 病 了
+我们 去 饭馆 吃 还是 在 家 里 做饭
+他 想 买 裤子 还是 想 买 衣服
+你 喜欢 游泳 还是 喜欢 跑步",
+hsk-2,2.69,句子的类型,复句,转折复句,虽然……，但是……,"Concessive compound sentence (转折复句): 虽然……，但是…… (although…, but…)","虽然……，但是……
+虽然……，但是……
+虽然……，但是……
+虽然……，但是……
+虽然……，但是……","虽然下雨了，但是我们还是去了。
+虽然今天很冷，但是天气很好。
+这个酒店虽然远，但是很便宜。
+虽然我很累，但是非常快乐。
+汉字虽然多，但是很有意思。","Suīrán xiàyǔ le, dànshì wǒmen háishi qù le.
+Suīrán jīntiān hěn lěng, dànshì tiānqì hěn hǎo.
+Zhège jiǔdiàn suīrán yuǎn, dànshì hěn piányi.
+Suīrán wǒ hěn lèi, dànshì fēicháng kuàilè.
+Hànzì suīrán duō, dànshì hěn yǒuyìsi.","Although it rained, we still went.
+Although it's very cold today, the weather is nice.
+Although this hotel is far, it's very cheap.
+Although I'm very tired, I'm very happy.
+Although there are many Chinese characters, they are very interesting.","complex
+complex
+complex
+complex
+complex","In Chinese, 虽然 and 但是 are used together.
+Contrasts two weather descriptions.
+When both clauses share a subject, 虽然 follows it.
+Contrasts physical state and mood.
+Classic learner example.","虽然 下雨 了 但是 我们 还是 去 了
+虽然 今天 很 冷 但是 天气 很 好
+这个 酒店 虽然 远 但是 很 便宜
+虽然 我 很 累 但是 非常 快乐
+汉字 虽然 多 但是 很 有意思",
+hsk-2,2.70,句子的类型,复句,因果复句,因为……，所以……,"Causal compound sentence (因果复句): 因为……，所以…… (because…, so…)","因为……，所以……
+因为……，所以……
+因为……，所以……
+因为……，所以……
+因为……，所以……","因为下雨，所以路上人很少。
+因为他生病了，所以没来上班。
+因为这个菜太贵，所以我没买。
+因为明天是生日，所以她很高兴。
+因为我起床晚了，所以打车去学校。","Yīnwèi xiàyǔ, suǒyǐ lùshàng rén hěn shǎo.
+Yīnwèi tā shēngbìng le, suǒyǐ méi lái shàngbān.
+Yīnwèi zhège cài tài guì, suǒyǐ wǒ méi mǎi.
+Yīnwèi míngtiān shì shēngrì, suǒyǐ tā hěn gāoxìng.
+Yīnwèi wǒ qǐchuáng wǎn le, suǒyǐ dǎchē qù xuéxiào.","Because it's raining, there are few people on the road.
+Because he got sick, he didn't come to work.
+Because this dish was too expensive, I didn't buy it.
+Because tomorrow is her birthday, she is very happy.
+Because I got up late, I took a taxi to school.","complex
+complex
+complex
+complex
+complex","因为 gives the cause; 所以 gives the result.
+Pairs smoothly with negation in the result.
+Reason explains a decision.
+Cause explains an emotion.
+Cause explains the transport choice.","因为 下雨 所以 路上 人 很 少
+因为 他 生病 了 所以 没 来 上班
+因为 这个 菜 太 贵 所以 我 没 买
+因为 明天 是 生日 所以 她 很 高兴
+因为 我 起床 晚 了 所以 打车 去 学校",
+hsk-2,2.71,句子的类型,复句,紧缩复句,一……就……,Contracted compound sentence (紧缩复句): 一……就…… (as soon as / whenever),"一……就……
+一……就……
+一……就……
+一……就……
+一……就……","他一下课就去打篮球了。
+我一到商场就想买东西。
+妈妈一回家就开始做饭。
+我一看手机就很高兴。
+天气一冷他就穿大衣服。","Tā yí xiàkè jiù qù dǎ lánqiú le.
+Wǒ yí dào shāngchǎng jiù xiǎng mǎi dōngxi.
+Māma yì huí jiā jiù kāishǐ zuòfàn.
+Wǒ yí kàn shǒujī jiù hěn gāoxìng.
+Tiānqì yì lěng tā jiù chuān dà yīfu.","As soon as class ended, he went to play basketball.
+As soon as I get to the mall, I want to buy things.
+As soon as Mom gets home, she starts cooking.
+Whenever I look at my phone, I get happy.
+As soon as it gets cold, he wears a big coat.","complex
+complex
+complex
+complex
+complex","一 marks action 1; 就 marks immediate action 2.
+Expresses a recurring trigger/habit.
+Immediate sequence with the same subject.
+Simple habitual reaction.
+Different subjects: 一 follows subj 1; 就 follows subj 2.","他 一 下课 就 去 打 篮球 了
+我 一 到 商场 就 想 买 东西
+妈妈 一 回 家 就 开始 做饭
+我 一 看 手机 就 很 高兴
+天气 一 冷 他 就 穿 大 衣服",
+hsk-2,2.72,动作的态,,持续态,动词+着：表示状态的持续,Durative aspect — state (持续态): verb + 着 describing an ongoing static state,"动词+着（状态持续）
+动词+着（状态持续）
+动词+着（状态持续）
+动词+着（状态持续）
+动词+着（状态持续）","教室的门开着呢。
+他今天穿着一条新裤子。
+爸爸在床上坐着。
+他手里拿着一本书。
+门口写着“休息”。","Jiàoshì de mén kāi zhe ne.
+Tā jīntiān chuān zhe yì tiáo xīn kùzi.
+Bàba zài chuáng shàng zuò zhe.
+Tā shǒu lǐ ná zhe yì běn shū.
+Ménkǒu xiě zhe “xiūxi”.","The classroom door is open.
+He is wearing a new pair of pants today.
+Dad is sitting on the bed.
+He is holding a book in his hand.
+It says 'Rest/Closed' at the entrance.","statement
+statement
+statement
+statement
+statement","The state of being open persists.
+State resulting from putting clothes on.
+Posture continues unchanged.
+Holding state continues.
+Written text stays visible.","教室 的 门 开 着 呢
+他 今天 穿 着 一 条 新 裤子
+爸爸 在 床 上 坐 着
+他 手 里 拿 着 一 本 书
+门口 写 着 休息",
+hsk-2,2.73,动作的态,,持续态,动词+着：表示动作的持续,Durative aspect — action (持续态): verb1 + 着 (+ verb2) showing ongoing/accompanying action,"动词+着（动作持续）
+动词+着（动作持续）
+动词+着（动作持续）
+动词+着（动作持续）
+动词+着（动作持续）","他们笑着走出了教室。
+孩子吃着早饭看电视。
+妈妈唱着歌做饭。
+你在外面等着我吧。
+姐姐走着路听歌。","Tāmen xiào zhe zǒu chū le jiàoshì.
+Háizi chī zhe zǎofàn kàn diànshì.
+Māma chàng zhe gē zuòfàn.
+Nǐ zài wàimian děng zhe wǒ ba.
+Jiějie zǒu zhe lù tīng gē.","They walked out of the classroom smiling.
+The child eats breakfast while watching TV.
+Mom cooks while singing.
+Wait for me outside.
+My older sister listens to music while walking.","statement
+statement
+statement
+suggestion
+statement","笑着 accompanies 走出.
+Two simultaneous actions.
+Verb1 + 着 describes the manner of Verb2.
+等着 emphasizes continuing to wait.
+着 inserts between 走 and 路.","他们 笑 着 走 出 了 教室
+孩子 吃 着 早饭 看 电视
+妈妈 唱 着 歌 做饭
+你 在 外面 等 着 我 吧
+姐姐 走 着 路 听 歌",
+hsk-2,2.74,动作的态,,经历态,用动态助词“过”表示,Experiential aspect (经历态): verb + 过 indicating prior experience,"用“过”表示经历
+用“过”表示经历
+用“过”表示经历
+用“过”表示经历
+用“过”表示经历","你去过外国旅游吗？
+我吃过这家店的包子。
+弟弟没坐过飞机。
+我们一起踢过足球。
+她学过跳舞吗？","Nǐ qù guo wàiguó lǚyóu ma?
+Wǒ chī guo zhè jiā diàn de bāozi.
+Dìdi méi zuò guo fēijī.
+Wǒmen yìqǐ tī guo zúqiú.
+Tā xué guo tiàowǔ ma?","Have you ever traveled abroad?
+I have eaten this shop's steamed buns before.
+My younger brother has never been on a plane.
+We have played soccer together before.
+Has she ever studied dancing?","question
+statement
+negation
+statement
+question","过 marks whether an experience has occurred.
+Affirms a past experience.
+Use 没…过 (do NOT drop 过).
+Shared past experience.
+Asks about past learning experience.","你 去 过 外国 旅游 吗
+我 吃 过 这 家 店 的 包子
+弟弟 没 坐 过 飞机
+我们 一起 踢 过 足球
+她 学 过 跳舞 吗",
+hsk-2,2.75,特殊表达法,数的表达法,,序数表示法2：数词+量词,Ordinal expression 2 (序数表示法2): number + classifier (without 第),"数词+量词
+数词+量词
+数词+量词
+数词+量词
+数词+量词","我的房间在三楼。
+妹妹在二班学习。
+你可以坐五路公交车。
+我们在四楼教室上课。
+哥哥的公司在八楼吗？","Wǒ de fángjiān zài sān lóu.
+Mèimei zài èr bān xuéxí.
+Nǐ kěyǐ zuò wǔ lù gōngjiāochē.
+Wǒmen zài sì lóu jiàoshì shàngkè.
+Gēge de gōngsī zài bā lóu ma?","My room is on the third floor.
+My younger sister studies in Class 2.
+You can take the Route 5 bus.
+We have class in the classroom on the 4th floor.
+Is my older brother's company on the 8th floor?","statement
+statement
+suggestion
+statement
+question","三楼 means '3rd floor' without 第.
+二班 means 'Class 2'.
+Number + 路 names bus routes.
+Floor number precedes 教室.
+Question asking the floor number.","我 的 房间 在 三 楼
+妹妹 在 二 班 学习
+你 可以 坐 五 路 公交车
+我们 在 四 楼 教室 上课
+哥哥 的 公司 在 八 楼 吗",
+hsk-2,2.76,特殊表达法,数的表达法,,概数表达法1：用“几”表示概数,Approximate number with 几 (概数表达法1): indicating 'a few / several',"用“几”表示概数
+用“几”表示概数
+用“几”表示概数
+用“几”表示概数
+用“几”表示概数","这几件衣服你帮我洗一下。
+我们学校有几百名外国学生。
+他买了几包绿茶。
+我等了十几分钟。
+酒店里有几十间房间。","Zhè jǐ jiàn yīfu nǐ bāng wǒ xǐ yíxià.
+Wǒmen xuéxiào yǒu jǐ bǎi míng wàiguó xuésheng.
+Tā mǎi le jǐ bāo lǜchá.
+Wǒ děng le shí jǐ fēnzhōng.
+Jiǔdiàn lǐ yǒu jǐ shí jiān fángjiān.","Help me wash these few pieces of clothing.
+Our school has several hundred foreign students.
+He bought a few packs of green tea.
+I waited for ten-odd minutes.
+There are dozens of rooms in the hotel.","suggestion
+statement
+statement
+statement
+statement","几 in a statement means 'several/a few'.
+几百 means 'a few hundred'.
+几 + classifier for small indefinite count.
+十几 means roughly 11–19.
+几十 means 'several dozen'.","这 几 件 衣服 你 帮 我 洗 一下
+我们 学校 有 几 百 名 外国 学生
+他 买 了 几 包 绿茶
+我 等 了 十 几 分钟
+酒店 里 有 几 十 间 房间",
+hsk-2,2.77,特殊表达法,数的表达法,,概数表达法1：数词+多+量词,Approximate number (概数表达法1): numeral (ending in 0) + 多 + classifier,"数词+多+量词
+数词+多+量词
+数词+多+量词
+数词+多+量词
+数词+多+量词","教室里有二十多个学生。
+那个手机五千多块钱。
+爷爷今年七十多岁了。
+我们班有三十多名学生。
+这件衣服两百多元。","Jiàoshì lǐ yǒu èrshí duō gè xuésheng.
+Nàge shǒujī wǔqiān duō kuài qián.
+Yéye jīnnián qīshí duō suì le.
+Wǒmen bān yǒu sānshí duō míng xuésheng.
+Zhè jiàn yīfu liǎngbǎi duō yuán.","There are more than twenty students in the classroom.
+That phone costs over five thousand yuan.
+Grandpa is over seventy years old this year.
+Our class has over thirty students.
+This piece of clothing is over two hundred yuan.","statement
+statement
+statement
+statement
+statement","Put 多 BEFORE the classifier for tens/hundreds.
+五千多块 = between 5,000 and 6,000.
+多 precedes 岁 after tens.
+Formal classifier 名 after 多.
+多 precedes 元 after hundreds.","教室 里 有 二十 多 个 学生
+那个 手机 五千 多 块 钱
+爷爷 今年 七十 多 岁 了
+我们 班 有 三十 多 名 学生
+这 件 衣服 两 百 多 元",
+hsk-2,2.78,特殊表达法,数的表达法,,概数表达法1：数词+量词+多,Approximate number (概数表达法1): numeral (1–9 / single unit) + classifier + 多,"数词+量词+多
+数词+量词+多
+数词+量词+多
+数词+量词+多
+数词+量词+多","我来中国已经三年多了。
+王老师的儿子今年六岁多了。
+我们等了一个多小时。
+她买了两块多钱的面包。
+我在机场休息了两天多。","Wǒ lái Zhōngguó yǐjīng sān nián duō le.
+Wáng lǎoshī de érzi jīnnián liù suì duō le.
+Wǒmen děng le yí gè duō xiǎoshí.
+Tā mǎi le liǎng kuài duō qián de miànbāo.
+Wǒ zài jīchǎng xiūxi le liǎng tiān duō.","I have been in China for over three years.
+Teacher Wang's son is over six years old this year.
+We waited for more than an hour.
+She bought bread for a bit over two yuan.
+I rested at the airport for over two days.","statement
+statement
+statement
+statement
+statement","Put 多 AFTER the classifier for single units (1–9).
+六岁多 = between 6 and 7.
+一个多小时 = over 1 hour (under 2).
+两块多 = over 2 yuan (under 3).
+两天多 = over 2 days (under 3).","我 来 中国 已经 三 年 多 了
+王老师 的 儿子 今年 六 岁 多 了
+我们 等 了 一 个 多 小时
+她 买 了 两 块 多 钱 的 面包
+我 在 机场 休息 了 两 天 多",

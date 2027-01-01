@@ -67,6 +67,10 @@ test("makeGrammarQuizEngine generates valid 4-option questions across all 4 mode
       assert.equal(new Set(q.options.map((o) => o.text.toLowerCase())).size, 4);
       if (mode === "grammar-blank") {
         assert.match(q.prompt, /____/);
+        assert.ok(!q.prompt.includes("\n"), "grammar-blank prompt should be a single sentence");
+        assert.ok(q.exampleLine && !q.exampleLine.includes("\n"));
+        assert.ok(q.hintPinyin && !q.hintPinyin.includes("\n"));
+        assert.ok(q.hintTranslation && !q.hintTranslation.includes("\n"));
       }
       for (const opt of q.options) {
         assert.ok(grammarOptionDetailHTML(opt, mode).length > 0);
@@ -138,5 +142,38 @@ test("HTML exposes Grammar quiz tab with only grammar-blank and grammar-pattern 
   assert.doesNotMatch(html, /class="grammar-mode-option"\s+value="grammar-example"/);
   for (const [mode] of GRAMMAR_QUIZ_MODES) {
     assert.match(html, new RegExp(`class="grammar-mode-option"\\s+value="${mode}"`));
+  }
+});
+
+test("highlightGrammarInExample highlights the exact CSV sub_pattern (bundled, split, affix, template, numeric)", () => {
+  const cases = [
+    // Bundled pronouns & demonstratives (must NOT match shorter prefix 我/这/那/多/哪/在/不/常/北)
+    [{ structure: "多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么、怎么样", subPattern: "多少", example: "这件衣服多少钱？" }, ["多少"]],
+    [{ structure: "我、你、您、他、她、我们、你们、他们、她们、它、它们、大家", subPattern: "她们", example: "她们都是我的好朋友。" }, ["她们"]],
+    [{ structure: "这、那、这儿、那儿、这里、那里、这些、那些、有的、这个、那个、有些", subPattern: "这些", example: "这些包子真好吃！" }, ["这些"]],
+    [{ structure: "一、二/两、三、四、五、六、七、八、九、零、十、百、半、千", subPattern: "零", example: "现在是七点零五分。" }, ["零"]],
+    [{ structure: "在、正在", subPattern: "正在", example: "王老师正在上课。" }, ["正在"]],
+    [{ structure: "不、没（有）、不要", subPattern: "不要", example: "请大家不要在这儿睡觉。" }, ["不要"]],
+    [{ structure: "常、经常", subPattern: "经常", example: "你经常上网买东西吗？" }, ["经常"]],
+    [{ structure: "但、但是、那、虽然、还是2、因为2、所以", subPattern: "虽然", example: "手机虽然不大，但是很有意思。" }, ["虽然"]],
+    // Separated separable verbs (离合词)
+    [{ structure: "看病、睡觉、说话、上课、下课、上班、下班、生病", meaning: "动词 · 离合词", subPattern: "上课", example: "今天上午我上汉语课。" }, ["上", "课"]],
+    [{ structure: "看病、睡觉、说话、上课、下课、上班、下班、生病", meaning: "动词 · 离合词", subPattern: "下班", example: "下了班，妈妈要去超市买菜。" }, ["下", "班"]],
+    // Reduplication & frame templates
+    [{ structure: "AA、A一A、A了A、ABAB", subPattern: "ABAB", example: "喝一点儿茶，休息休息吧。" }, ["休息休息"]],
+    [{ structure: "AA、AABB", subPattern: "AABB", example: "大家高高兴兴地回家了。" }, ["高高兴兴"]],
+    // Split compound directional complement & existential 着
+    [{ structure: "复合趋向补语的趋向意义用法：动词+出来/出去/过来/过去/回来/回去/进来/进去/起来/上来/上去/下来/下去", subPattern: "复合趋向补语", example: "老师走进教室来了。" }, ["进", "来"]],
+    [{ structure: "处所+动词+着(+数量短语)+名词", subPattern: "处所+动词+着+名词", example: "门上写着一个名字。" }, ["着"]],
+    // Numeric formats
+    [{ structure: "小数、分数、百分数、倍数的表示法", subPattern: "分数", example: "我们班有三分之一的同学去过中国。" }, ["三分之一"]],
+    [{ structure: "小数、分数、百分数、倍数的表示法", subPattern: "百分数", example: "今年游客数量提高了百分之二十。" }, ["百分之二十"]],
+  ];
+  for (const [entry, expected] of cases) {
+    assert.deepEqual(
+      extractGrammarAnchors(entry).map((s) => s.text),
+      expected,
+      `Failed for subPattern=${entry.subPattern} in "${entry.example}"`,
+    );
   }
 });

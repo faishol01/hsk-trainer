@@ -136,8 +136,32 @@ export function buildGrammarLearnGenerationPrompt({
     targetAllowance: `plus the target grammar pattern "${grammar.structure || grammar.meaning}"`,
   });
   const lexiconAudit = formatSilentLexiconAudit(levelLabel);
-  const exampleLine = grammar?.example
-    ? `\n- Reference pattern example(s) (do NOT copy verbatim):\n${grammar.example}`
+  const exampleLines = String(grammar?.example || "")
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter(Boolean);
+  const pinyinLines = String(grammar?.examplePinyin || "")
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter(Boolean);
+  const translationLines = String(grammar?.translation || "")
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter(Boolean);
+  const exampleLine = exampleLines.length
+    ? `\n- Reference pattern example(s) (do NOT copy verbatim):\n${exampleLines
+        .map((line, idx) => {
+          const py = pinyinLines.length === exampleLines.length ? ` [${pinyinLines[idx]}]` : "";
+          const en =
+            translationLines.length === exampleLines.length
+              ? ` — ${translationLines[idx]}`
+              : "";
+          return `  - ${line}${py}${en}`;
+        })
+        .join("\n")}`
+    : "";
+  const patternEnglishLine = grammar?.patternEnglish
+    ? `\n- Pattern explanation: ${grammar.patternEnglish}`
     : "";
   const meaningLine = grammar?.meaning
     ? `\n- Category / note: ${grammar.meaning}`
@@ -150,7 +174,7 @@ Generate exactly ${count} original, natural everyday sentences for a learner pra
 ## Target Grammar Pattern
 - Level: ${levelLabel}
 - Structure: ${grammar.structure || grammar.meaning}
-- Type: ${grammar.lesson || "Grammar"}${meaningLine}${exampleLine}
+- Type: ${grammar.lesson || "Grammar"}${patternEnglishLine}${meaningLine}${exampleLine}
 
 ${vocabLockSection}
 

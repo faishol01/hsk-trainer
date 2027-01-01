@@ -257,11 +257,14 @@ export function filterGrammar(entries, { query = "", level = "all" } = {}) {
             entry.code,
             entry.structure,
             entry.structureEnglish,
+            entry.patternEnglish,
             entry.pinyin,
             entry.meaning,
             entry.example,
             entry.examplePinyin,
             entry.translation,
+            ...(Array.isArray(entry.subPatterns) ? entry.subPatterns : []),
+            ...(Array.isArray(entry.grammarNotes) ? entry.grammarNotes : []),
           ].join(" "),
         ).includes(search)),
   );
@@ -278,6 +281,8 @@ export function grammarCounts(entries) {
 
 let cachedGrammarPromise = null;
 let cachedGrammarFetcher = null;
+let cachedGrammarMetaPromise = null;
+let cachedGrammarMetaFetcher = null;
 
 /**
  * Shared loader that fetches and parses `data/hsk-1-6-grammar.tsv` at most once
@@ -305,4 +310,40 @@ export function loadGrammarEntries(fetcher = fetch) {
   cachedGrammarFetcher = fetcher;
   cachedGrammarPromise = promise;
   return promise;
+}
+
+/**
+ * Loads optional rich metadata generated from `output_grammar/grammar-{1..6}-examples.csv`
+ * (`patternEnglish`, `subPatterns`, `sentenceTypes`, `grammarNotes`). Returns `{}` gracefully
+ * if unavailable so core TSV usage stays self-contained.
+ */
+export function loadGrammarMeta(fetcher = fetch) {
+  if (cachedGrammarMetaPromise && cachedGrammarMetaFetcher === fetcher) {
+    return cachedGrammarMetaPromise;
+  }
+  const url = new URL("../../data/grammar-examples-meta.json", import.meta.url);
+  const promise = Promise.resolve()
+    .then(() => fetcher(url))
+    .then((res) => (res?.ok ? res.json() : {}))
+    .then((json) => (json && typeof json === "object" ? json : {}))
+    .catch(() => ({}));
+  cachedGrammarMetaFetcher = fetcher;
+  cachedGrammarMetaPromise = promise;
+  return promise;
+}
+
+/** Returns entries enriched with matching metadata from `data/grammar-examples-meta.json`. */
+export function attachGrammarMeta(entries = [], meta = {}) {
+  if (!meta || typeof meta !== "object") return entries;
+  return entries.map((entry) => {
+    const extra = meta[entry.code];
+    if (!extra) return entry;
+    return {
+      ...entry,
+      patternEnglish: extra.patternEnglish || entry.patternEnglish || "",
+      subPatterns: Array.isArray(extra.subPatterns) ? extra.subPatterns : [],
+      sentenceTypes: Array.isArray(extra.sentenceTypes) ? extra.sentenceTypes : [],
+      grammarNotes: Array.isArray(extra.grammarNotes) ? extra.grammarNotes : [],
+    };
+  });
 }

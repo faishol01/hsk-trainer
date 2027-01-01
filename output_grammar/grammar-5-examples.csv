@@ -1,0 +1,2031 @@
+﻿exam_level_id,grammar_code,grammar_type,category_type,grammar_detail,pattern,pattern_english,sub_pattern,examples_hanzi,examples_pinyin,examples_english,sentence_types,grammar_notes,segmented_words,validation_issues
+hsk-5,5.01,语素,后缀,,—头,"Suffix: —头 (forms nouns/location words such as 石头, 里头, 外头)","—头
+—头
+—头
+—头
+—头","那块石头上刻着一些汉字。
+那本书里头是不是有一封信？
+外头刮风了，把窗户关上吧。
+他从前头走过来了。
+后头还有两个空座位。","Nà kuài shítou shàng kè zhe yìxiē Hànzì.
+Nà běn shū lǐtou shì bú shì yǒu yì fēng xìn?
+Wàitou guā fēng le, bǎ chuānghu guān shàng ba.
+Tā cóng qiántou zǒu guòlái le.
+Hòutou hái yǒu liǎng gè kōng zuòwèi.","Some Chinese characters are carved on that stone.
+Is there a letter inside that book?
+It's windy outside; close the window.
+He walked over from up ahead.
+There are two empty seats in the back.","statement
+question
+complex
+statement
+statement","—头 forms concrete nouns like 石头.
+里头 is a colloquial form of 里面.
+外头 is colloquial for 外面.
+前头 means 'in front'.
+后头 means 'in the back'.","那 块 石头 上 刻 着 一些 汉字
+那 本 书 里头 是 不 是 有 一 封 信
+外 头 刮 风 了 把 窗户 关 上 吧
+他 从 前 头 走 过来 了
+后 头 还 有 两 个 空 座位",
+hsk-5,5.02,词类,代词,指示代词,彼此、如此、本,"Demonstrative pronouns: 彼此 (each other), 如此 (so/such — formal), 本 (this/current)","彼此
+如此
+本
+彼此
+如此","好朋友之间应该彼此信任。
+没想到事情变化得如此之快。
+本公司下个月将举行会议。
+我们彼此非常了解。
+如此好的机会可不要错过。","Hǎo péngyou zhījiān yīnggāi bǐcǐ xìnrèn.
+Méi xiǎngdào shìqing biànhuà de rúcǐ zhī kuài.
+Běn gōngsī xià gè yuè jiāng jǔxíng huìyì.
+Wǒmen bǐcǐ fēicháng liǎojiě.
+Rúcǐ hǎo de jīhuì kě bú yào cuòguò.","Good friends should trust each other.
+I didn't expect things to change so fast.
+This company will hold a meeting next month.
+We know each other very well.
+Don't miss such a good opportunity.","suggestion
+statement
+statement
+statement
+suggestion","彼此 means 'each other / one another'.
+如此 is the formal equivalent of 这么/那么.
+本 refers to 'this / our own' formally.
+Modifies mental verbs smoothly.
+如此 + adj + 的 + noun.","好 朋友 之 间 应该 彼此 信任
+没 想 到 事情 变化 得 如此 之 快
+本 公司 下 个 月 将 举行 会议
+我们 彼此 非常 了解
+如此 好 的 机会 可 不要 错过",
+hsk-5,5.03,词类,量词,名量词,册、朵、届、颗、匹、行、架、群、支、根、批、束、副、集、周,"Specific noun classifiers: 册, 朵, 届, 颗, 匹, 行, 架, 群, 支, 根, 批, 束, 副, 集, 周","册
+朵
+架
+群
+束","这套词典一共有五册。
+花园里开了一朵红花。
+一架飞机从天空飞过。
+操场上有一群孩子在玩。
+他送给妻子一束鲜花。","Zhè tào cídiǎn yígòng yǒu wǔ cè.
+Huāyuán lǐ kāi le yì duǒ hóng huā.
+Yí jià fēijī cóng tiānkōng fēi guo.
+Cāochǎng shàng yǒu yì qún háizi zài wán.
+Tā sòng gěi qīzi yí shù xiānhuā.","This dictionary set has five volumes in total.
+A red flower bloomed in the garden.
+A plane flew across the sky.
+A group of children are playing on the playground.
+He gave his wife a bouquet of fresh flowers.","statement
+statement
+statement
+statement
+statement","册 counts volumes of books.
+朵 counts flowers and clouds.
+架 counts aircraft and large framed machines.
+群 counts crowds/groups of people or animals.
+束 counts bunches/bouquets.","这 套 词典 一共 有 五 册
+花园 里 开 了 一 朵 红 花
+一 架 飞机 从 天空 飞 过
+操场 上 有 一 群 孩子 在 玩
+他 送 给 妻子 一 束 鲜花",
+hsk-5,5.04,词类,量词,动量词,眼,Verbal measure word: 眼 (a glance / look),"眼
+眼
+眼
+眼
+眼","她看了我一眼，没说话。
+请帮我看一眼行李。
+她又看了我一眼。
+你快看一眼手机消息。
+他一眼就认出了老朋友。","Tā kàn le wǒ yì yǎn, méi shuōhuà.
+Qǐng bāng wǒ kàn yì yǎn xíngli.
+Tā yòu kàn le wǒ yì yǎn.
+Nǐ kuài kàn yì yǎn shǒujī xiāoxi.
+Tā yì yǎn jiù rèn chū le lǎo péngyou.","She glanced at me and said nothing.
+Please keep an eye on my luggage for a second.
+She looked at me one more time.
+Take a quick look at your phone message.
+He recognized his old friend at a glance.","complex
+suggestion
+statement
+suggestion
+statement","看一眼 = take a quick glance.
+Casual polite request.
+Brief visual contact.
+Common everyday phrasing.
+一眼就 = instantly upon seeing.","她 看 了 我 一 眼 没 说话
+请 帮 我 看 一 眼 行李
+她 又 看 了 我 一 眼
+你 快 看 一 眼 手机 消息
+他 一 眼 就 认 出 了 老 朋友",
+hsk-5,5.05,词类,副词,程度副词,过于、相当、较1、可2、格外、极其,"Degree adverbs: 过于 (excessively), 相当 (quite), 较1 (relatively), 可2 (really/so), 格外 (especially), 极其 (extremely)","过于
+相当
+较1
+格外
+极其","这篇文章的内容过于复杂。
+这家酒店的服务相当不错。
+今年气温较去年低一些。
+下过雨后，空气格外新鲜。
+这次机会极其难得。","Zhè piān wénzhāng de nèiróng guòyú fùzá.
+Zhè jiā jiǔdiàn de fúwù xiāngdāng búcuò.
+Jīnnián qìwēn jiào qùnián dī yìxiē.
+Xià guo yǔ hòu, kōngqì géwài xīnxiān.
+Zhè cì jīhuì jíqí nándé.","The content of this article is overly complex.
+The service at this hotel is quite good.
+This year's temperature is slightly lower than last year's.
+After the rain, the air is especially fresh.
+This opportunity is extremely rare.","statement
+statement
+statement
+statement
+statement","过于 implies 'excessively' (mildly negative).
+相当 = 'fairly / considerably'.
+较 is the concise written form of 比较.
+格外 stresses noticeably higher degree than usual.
+极其 is stronger and more formal than 非常.","这 篇 文章 的 内容 过于 复杂
+这 家 酒店 的 服务 相当 不错
+今年 气温 较 去年 低 一些
+下 过 雨 后 空气 格外 新鲜
+这 次 机会 极其 难得",
+hsk-5,5.06,词类,副词,时间副词,时刻、曾经、立刻、连忙、始终、早已、即将、急忙、渐渐、尽快、早晚,"Time adverbs: 时刻, 曾经, 立刻, 连忙, 始终, 早已, 即将, 急忙, 渐渐, 尽快, 早晚","曾经
+立刻
+始终
+渐渐
+尽快","我曾经在这个城市生活过三年。
+收到消息后，他立刻出发了。
+她始终没有放弃自己的梦想。
+天气渐渐变得凉快起来。
+请您尽快回复这封邮件。","Wǒ céngjīng zài zhège chéngshì shēnghuó guo sān nián.
+Shōudào xiāoxi hòu, tā lìkè chūfā le.
+Tā shǐzhōng méiyǒu fàngqì zìjǐ de mèngxiǎng.
+Tiānqì jiànjiàn biàn de liángkuai qǐlái.
+Qǐng nín jǐnkuài huífù zhè fēng yóujiàn.","I once lived in this city for three years.
+After receiving the news, he left immediately.
+From start to finish, she never gave up her dream.
+The weather gradually became cool.
+Please reply to this email as soon as possible.","statement
+statement
+negation
+statement
+suggestion","曾经 pairs with 过 for past experience.
+立刻 means 'right away / immediately'.
+始终 emphasizes consistency throughout.
+渐渐 describes smooth, gradual change.
+Common polite workplace phrase.","我 曾经 在 这个 城市 生活 过 三 年
+收到 消息 后 他 立刻 出发 了
+她 始终 没有 放弃 自己 的 梦想
+天气 渐渐 变 得 凉快 起来
+请 您 尽快 回复 这 封 邮件",
+hsk-5,5.07,词类,副词,频率副词,老是、通常、时常,"Frequency adverbs: 老是 (always — colloquial), 通常 (usually), 时常 (frequently)","老是
+通常
+时常
+老是
+通常","电脑老是出问题，得换一台了。
+我通常七点半吃早饭。
+周末他时常去海边散步。
+你别老是看手机了。
+冬天这里通常下很多雪。","Diànnǎo lǎoshì chū wèntí, děi huàn yì tái le.
+Wǒ tōngcháng qī diǎn bàn chī zǎofàn.
+Zhōumò tā shícháng qù hǎi biān sànbù.
+Nǐ bié lǎoshì kàn shǒujī le.
+Dōngtiān zhèlǐ tōngcháng xià hěn duō xuě.","The computer keeps having problems; I need a new one.
+I usually eat breakfast at 7:30.
+He frequently goes for walks by the sea on weekends.
+Stop constantly looking at your phone.
+It usually snows a lot here in winter.","complex
+statement
+statement
+suggestion
+statement","老是 often conveys slight annoyance.
+通常 means 'normally / generally'.
+时常 is slightly more literary than 经常.
+Often pairs with 别.
+Describes regular seasonal patterns.","电脑 老是 出 问题 得 换 一 台 了
+我 通常 七 点 半 吃 早饭
+周末 他 时常 去 海 边 散步
+你 别 老是 看 手机 了
+冬天 这里 通常 下 很 多 雪",
+hsk-5,5.08,词类,副词,方式副词,尽量、亲自,Manner adverbs: 尽量 (try one's best to) and 亲自 (personally / in person),"尽量
+亲自
+尽量
+亲自
+尽量","我会尽量按时完成任务。
+经理亲自去机场迎接客人。
+大家尽量少吃太甜的东西。
+这道菜是爸爸亲自做的。
+有困难尽量早一点儿告诉我。","Wǒ huì jǐnliàng ànshí wánchéng rènwu.
+Jīnglǐ qīnzì qù jīchǎng yíngjiē kèrén.
+Dàjiā jǐnliàng shǎo chī tài tián de dōngxi.
+Zhè dào cài shì bàba qīnzì zuò de.
+Yǒu kùnnan jǐnliàng zǎo yìdiǎnr gàosu wǒ.","I will try my best to finish the task on time.
+The manager went to the airport in person to greet the guest.
+Try to eat less overly sweet food.
+This dish was personally cooked by Dad.
+If there's a difficulty, tell me as early as you can.","statement
+statement
+suggestion
+statement
+suggestion","尽量 means 'to the greatest extent possible'.
+亲自 stresses doing it oneself rather than delegating.
+Practical health advice.
+Warm emphasis on personal effort.
+Encouraging workplace request.","我 会 尽量 按时 完成 任务
+经理 亲自 去 机场 迎接 客人
+大家 尽量 少 吃 太 甜 的 东西
+这 道 菜 是 爸爸 亲自 做 的
+有 困难 尽量 早 一点儿 告诉 我",
+hsk-5,5.09,词类,副词,关联副词,便、一旦,Correlative adverbs: 便 (then — formal 就) and 一旦 (once / as soon as),"便
+一旦
+便
+一旦
+一旦","天亮以后，大家便出发了。
+一旦下定决心，就不要轻易放弃。
+她刚进门，便闻到了香味。
+一旦发生危险，必须立刻离开。
+一旦机会来了，就要抓住。","Tiān liàng yǐhòu, dàjiā biàn chūfā le.
+Yídàn xià dìng juéxīn, jiù bú yào qīngyì fàngqì.
+Tā gāng jìn mén, biàn wén dào le xiāngwèi.
+Yídàn fāshēng wēixiǎn, bìxū lìkè líkāi.
+Yídàn jīhuì lái le, jiù yào zhuāzhù.","After daybreak, everyone set off.
+Once you make up your mind, don't give up easily.
+As soon as she entered, she smelled the aroma.
+Once danger occurs, you must leave immediately.
+Once an opportunity arrives, you must seize it.","statement
+complex
+complex
+complex
+complex","便 is the formal written counterpart of 就.
+一旦 sets a strong conditional premise.
+Links immediate actions smoothly.
+Safety rule wording.
+Pairs cleanly with 就.","天 亮 以后 大家 便 出发 了
+一旦 下 定 决心 就 不要 轻易 放弃
+她 刚 进 门 便 闻 到 了 香 味
+一旦 发生 危险 必须 立刻 离开
+一旦 机会 来 了 就 要 抓 住",
+hsk-5,5.10,词类,副词,情态副词,似乎、仿佛,Modal adverbs: 似乎 (seemingly / appears) and 仿佛 (as if / as though),"似乎
+仿佛
+似乎
+仿佛
+似乎","天气似乎要变冷了。
+那朵云仿佛一只白色的小羊。
+他似乎对这个结果不太满意。
+听着这首歌，仿佛回到了童年。
+他们似乎早就认识了。","Tiānqì sìhū yào biàn lěng le.
+Nà duǒ yún fǎngfú yì zhī báisè de xiǎo yáng.
+Tā sìhū duì zhège jiéguǒ bú tài mǎnyì.
+Tīng zhe zhè shǒu gē, fǎngfú huí dào le tóngnián.
+Tāmen sìhū zǎo jiù rènshi le.","The weather seems to be turning colder.
+That cloud looks as if it were a white lamb.
+He seems not very satisfied with this result.
+Listening to this song feels like returning to childhood.
+They seem to have known each other for a long time.","statement
+statement
+statement
+statement
+statement","似乎 is more formal than 好像.
+仿佛 introduces vivid imagery or likeness.
+Tactful observation.
+Evocative literary tone.
+Objective guess.","天气 似乎 要 变 冷 了
+那 朵 云 仿佛 一 只 白色 的 小 羊
+他 似乎 对 这个 结果 不 太 满意
+听 着 这 首 歌 仿佛 回 到 了 童年
+他们 似乎 早 就 认识 了",
+hsk-5,5.11,词类,副词,语气副词,毕竟、居然、反正、根本、果然、简直、绝对、的确、反而、白、刚好、可3,"Mood/tone adverbs: 毕竟, 居然, 反正, 根本, 果然, 简直, 绝对, 的确, 反而, 白, 刚好, 可3","毕竟
+居然
+果然
+简直
+反而","别太严格了，毕竟他还是个孩子。
+这么简单的题，他居然做错了。
+天气预报说会下雨，果然下了。
+这里热得简直让人受不了。
+我劝了他半天，他反而更生气了。","Bié tài yángé le, bìjìng tā háishi gè háizi.
+Zhème jiǎndān de tí, tā jūrán zuò cuò le.
+Tiānqì yùbào shuō huì xiàyǔ, guǒrán xià le.
+Zhèlǐ rè de jiǎnzhí ràng rén shòu bù liǎo.
+Wǒ quàn le tā bàntiān, tā fǎn'ér gèng shēngqì le.","Don't be too strict; after all, he's still a child.
+Such an easy question — surprisingly he got it wrong.
+The forecast said it'd rain, and sure enough it did.
+It's so hot here it's practically unbearable.
+I reasoned with him for ages, yet he got even angrier.","complex
+complex
+complex
+statement
+complex","毕竟 cites an undeniable bottom-line fact.
+居然 expresses shock/disbelief.
+果然 confirms an expectation.
+简直 intensifies with exaggeration.
+反而 marks the opposite of what was expected.","别 太 严格 了 毕竟 他 还是 个 孩子
+这么 简单 的 题 他 居然 做 错 了
+天气 预报 说 会 下雨 果然 下 了
+这里 热 得 简直 让 人 受 不 了
+我 劝 了 他 半天 他 反而 更 生气 了",
+hsk-5,5.12,词类,介词,引出时间、处所,自从,Preposition: 自从 (ever since — past time point up to now),"自从
+自从
+自从
+自从
+自从","自从搬家以后，她上班方便多了。
+自从认识你，我变得更开心了。
+自从去年冬天以来，我一直坚持跑步。
+自从有了手机，生活方便了很多。
+自从他出国以后，我们很少见面。","Zìcóng bānjiā yǐhòu, tā shàngbān fāngbiàn duō le.
+Zìcóng rènshi nǐ, wǒ biàn de gèng kāixīn le.
+Zìcóng qùnián dōngtiān yǐlái, wǒ yìzhí jiānchí pǎobù.
+Zìcóng yǒu le shǒujī, shēnghuó fāngbiàn le hěn duō.
+Zìcóng tā chūguó yǐhòu, wǒmen hěn shǎo jiànmiàn.","Ever since moving, her commute is much more convenient.
+Since meeting you, I've become happier.
+Since last winter, I've kept up jogging.
+Since having smartphones, life got much easier.
+Ever since he went abroad, we rarely meet.","complex
+complex
+complex
+complex
+complex","自从 introduces a past starting point (often + 以后).
+Connects a past milestone to present state.
+Pairs smoothly with 以来.
+Describes broad change.
+Narrative shift over time.","自从 搬家 以后 她 上班 方便 多 了
+自从 认识 你 我 变 得 更 开心 了
+自从 去年 冬天 以来 我 一直 坚持 跑步
+自从 有 了 手机 生活 方便 了 很 多
+自从 他 出国 以后 我们 很 少 见面",
+hsk-5,5.13,词类,介词,引出方向、路径,朝、沿（着）,Prepositions: 朝 (facing/toward) and 沿（着） (along),"朝
+沿（着）
+朝
+沿（着）
+朝","她笑着朝我挥了挥手。
+沿着这条路一直往前走。
+房间的大门朝南开。
+我们沿着河边散步。
+小狗高兴地朝主人跑过去。","Tā xiào zhe cháo wǒ huī le huī shǒu.
+Yánzhe zhè tiáo lù yìzhí wǎng qián zǒu.
+Fángjiān de dà mén cháo nán kāi.
+Wǒmen yánzhe hé biān sànbù.
+Xiǎo gǒu gāoxìng de cháo zhǔrén pǎo guòqù.","She smiled and waved at me.
+Walk straight ahead along this road.
+The main door of the room faces south.
+We stroll along the riverbank.
+The puppy ran happily toward its owner.","statement
+suggestion
+statement
+statement
+statement","朝 indicates facing/directed toward.
+沿着 follows a line/road/river.
+朝 + compass direction.
+Natural scenic phrasing.
+Motion aimed toward a target.","她 笑 着 朝 我 挥 了 挥 手
+沿着 这 条 路 一直 往 前 走
+房间 的 大 门 朝 南 开
+我们 沿着 河 边 散步
+小 狗 高兴 地 朝 主人 跑 过去",
+hsk-5,5.14,词类,介词,引出对象,替、同1、较2,"Prepositions: 替 (on behalf of / for), 同1 (with — formal), 较2 (compared to)","替
+同1
+较2
+替
+同1","我今天生病了，你能替我去开会吗？
+经理正在同客户讨论合同。
+今年成绩较去年有很大提高。
+大家都替你感到高兴。
+我同父母一起生活。","Wǒ jīntiān shēngbìng le, nǐ néng tì wǒ qù kāihuì ma?
+Jīnglǐ zhèngzài tóng kèhù tǎolùn hétong.
+Jīnnián chéngjì jiào qùnián yǒu hěn dà tígāo.
+Dàjiā dōu tì nǐ gǎndào gāoxìng.
+Wǒ tóng fùmǔ yìqǐ shēnghuó.","I'm sick today; could you attend the meeting for me?
+The manager is discussing the contract with the client.
+Grades this year improved greatly compared to last year.
+Everyone feels happy for you.
+I live together with my parents.","question
+statement
+statement
+statement
+statement","替 means 'in place of / for someone'.
+同 is the formal equivalent of 跟/和.
+较2 introduces the benchmark of comparison.
+替 + person + emotion.
+Clean formal companion preposition.","我 今天 生病 了 你 能 替 我 去 开会 吗
+经理 正在 同 客户 讨论 合同
+今年 成绩 较 去年 有 很 大 提高
+大家 都 替 你 感到 高兴
+我 同 父母 一起 生活",
+hsk-5,5.15,词类,介词,引出凭借、依据,凭,Preposition: 凭 (relying on / by means of / based on),"凭
+凭
+凭
+凭
+凭","他凭自己的努力获得了成功。
+请凭门票进入体育馆。
+不要仅凭印象判断一个人。
+凭他的经验，完全能解决这个问题。
+我们凭护照办理手续。","Tā píng zìjǐ de nǔlì huòdé le chénggōng.
+Qǐng píng ménpiào jìnrù tǐyùguǎn.
+Bú yào jǐn píng yìnxiàng pànduàn yí gè rén.
+Píng tā de jīngyàn, wánquán néng jiějué zhège wèntí.
+Wǒmen píng hùzhào bànlǐ shǒuxù.","He achieved success through his own hard work.
+Please enter the stadium with your ticket.
+Don't judge someone solely by first impressions.
+With his experience, he can completely solve this problem.
+We complete the procedures using our passport.","statement
+suggestion
+suggestion
+statement
+statement","凭 introduces the basis/strength relied on.
+Common official sign phrasing.
+凭印象 = based on impression.
+Can open the sentence before a comma.
+Official/travel context.","他 凭 自己 的 努力 获得 了 成功
+请 凭 门票 进入 体育馆
+不要 仅 凭 印象 判断 一 个 人
+凭 他 的 经验 完全 能 解决 这个 问题
+我们 凭 护照 办理 手续",
+hsk-5,5.16,词类,介词,引出凭借、依据,据,"Preposition: 据 (according to — formal/concise, often news or reports)","据
+据
+据
+据
+据","据报道，明年交通会更加方便。
+据我了解，他已经辞职了。
+据说那家饭店的菜特别好吃。
+据统计，游客数量增长了百分之十。
+据医生说，他很快就能出院。","Jù bàodào, míngnián jiāotōng huì gèngjiā fāngbiàn.
+Jù wǒ liǎojiě, tā yǐjīng cízhí le.
+Jùshuō nà jiā fàndiàn de cài tèbié hǎochī.
+Jù tǒngjì, yóukè shùliàng zēngzhǎng le bǎi fēn zhī shí.
+Jù yīshēng shuō, tā hěn kuài jiù néng chūyuàn.","According to reports, transport will be even more convenient next year.
+From what I understand, he has already resigned.
+It's said that restaurant's food is especially good.
+According to statistics, tourist numbers grew by 10%.
+According to the doctor, he can be discharged soon.","statement
+statement
+statement
+statement
+statement","据报道 is a core news expression.
+据我了解 = as far as I know.
+据说 = reportedly / people say.
+Formal data citation.
+据 + source + 说.","据 报道 明年 交通 会 更加 方便
+据 我 了解 他 已经 辞职 了
+据说 那 家 饭店 的 菜 特别 好吃
+据 统计 游客 数量 增长 了 百 分 之 十
+据 医生 说 他 很 快 就 能 出院",
+hsk-5,5.17,词类,介词,引出凭借、依据,依据,Preposition: 依据 (according to / in accordance with — formal),"依据
+依据
+依据
+依据
+依据","我们依据规定处理这件事。
+请依据事实发表意见。
+依据合同，双方都有责任。
+他们依据经验制定了方案。
+你的结论是依据什么得出的？","Wǒmen yījù guīdìng chǔlǐ zhè jiàn shì.
+Qǐng yījù shìshí fābiǎo yìjiàn.
+Yījù hétong, shuāngfāng dōu yǒu zérèn.
+Tāmen yījù jīngyàn zhìdìng le fāng'àn.
+Nǐ de jiélùn shì yījù shénme dé chū de?","We handle this matter in accordance with the rules.
+Please express your opinion based on facts.
+According to the contract, both parties have responsibilities.
+They formulated a plan based on experience.
+What basis did you draw your conclusion from?","statement
+suggestion
+statement
+statement
+question","More formal than 按照/根据.
+Objective argument phrasing.
+Legal/business register.
+Formal workplace usage.
+Formal inquiry.","我们 依据 规定 处理 这 件 事
+请 依据 事实 发表 意见
+依据 合同 双方 都 有 责任
+他们 依据 经验 制定 了 方案
+你 的 结论 是 依据 什么 得 出 的",
+hsk-5,5.18,词类,连词,连接词或词组,以及、同2,Conjunctions linking words/phrases: 以及 (as well as) and 同2 (and — formal),"以及
+同2
+以及
+以及
+同2","我喜欢阅读、旅游以及听音乐。
+教师同学生都参加了活动。
+这关系到环境以及人类的未来。
+我们需要资金以及专业人才。
+中国同世界各国加强了交流。","Wǒ xǐhuan yuèdú, lǚyóu yǐjí tīng yīnyuè.
+Jiàoshī tóng xuésheng dōu cānjiā le huódòng.
+Zhè guānxì dào huánjìng yǐjí rénlèi de wèilái.
+Wǒmen xūyào zījīn yǐjí zhuānyè réncái.
+Zhōngguó tóng shìjiè gè guó jiāqiáng le jiāoliú.","I like reading, traveling, as well as listening to music.
+Both teachers and students joined the activity.
+This affects the environment as well as humanity's future.
+We need funding as well as professional talent.
+China has strengthened exchanges with countries worldwide.","statement
+statement
+statement
+statement
+statement","以及 links the final item in a formal list.
+同2 links parallel nouns formally.
+Connects phrases or nouns smoothly.
+Written business register.
+Formal diplomatic/news register.","我 喜欢 阅读 旅游 以及 听 音乐
+教师 同 学生 都 参加 了 活动
+这 关系 到 环境 以及 人类 的 未来
+我们 需要 资金 以及 专业 人才
+中国 同 世界 各 国 加强 了 交流",
+hsk-5,5.19,词类,连词,连接分句或句子,从而、可见、假如、总之,"Conjunctions linking clauses: 从而 (thus/thereby), 可见 (it can be seen), 假如 (if), 总之 (in short)","从而
+可见
+假如
+总之
+从而","他改变了方法，从而提高了效率。
+他连续工作十小时，可见多辛苦。
+假如明天下雨，运动会就推迟。
+总之，健康比什么都重要。
+大家共同努力，从而完成了目标。","Tā gǎibiàn le fāngfǎ, cóng'ér tígāo le xiàolǜ.
+Tā liánxù gōngzuò shí xiǎoshí, kějiàn duō xīnkǔ.
+Jiǎrú míngtiān xiàyǔ, yùndònghuì jiù tuīchí.
+Zǒngzhī, jiànkāng bǐ shénme dōu zhòngyào.
+Dàjiā gòngtóng nǔlì, cóng'ér wánchéng le mùbiāo.","He changed his method, thereby improving efficiency.
+He worked ten hours straight; clearly how exhausting it is.
+If it rains tomorrow, the sports meet will be postponed.
+In short, health is more important than anything.
+Everyone worked together, thus achieving the goal.","complex
+complex
+complex
+statement
+complex","从而 links means to resulting outcome.
+可见 draws an obvious inference.
+假如 is slightly more formal than 如果.
+总之 summarizes a preceding discussion.
+Formal written conclusion.","他 改变 了 方法 从而 提高 了 效率
+他 连续 工作 十 小时 可见 多 辛苦
+假如 明天 下雨 运动会 就 推迟
+总之 健康 比 什么 都 重要
+大家 共同 努力 从而 完成 了 目标",
+hsk-5,5.20,词类,助词,其他助词,似的,Particle: 似的 (as if / like — attached to the end of a simile phrase),"似的
+似的
+似的
+似的
+似的","天气冷得像冬天似的。
+他高兴得像个孩子似的。
+她跑得跟风似的。
+这里安静得仿佛没人住似的。
+外面亮得像白天似的。","Tiānqì lěng de xiàng dōngtiān shìde.
+Tā gāoxìng de xiàng gè háizi shìde.
+Tā pǎo de gēn fēng shìde.
+Zhèlǐ ānjìng de fǎngfú méi rén zhù shìde.
+Wàimian liàng de xiàng báitiān shìde.","The weather is so cold it feels like winter.
+He's as happy as a child.
+She runs like the wind.
+It's so quiet here as if nobody lives here.
+It's as bright outside as daytime.","statement
+statement
+statement
+statement
+statement","像…似的 forms a vivid simile.
+Note pronunciation shìde (never sìde here).
+跟…似的 is also very common.
+Pairs smoothly with 仿佛.
+Expressive everyday simile.","天气 冷 得 像 冬天 似的
+他 高兴 得 像 个 孩子 似的
+她 跑 得 跟 风 似的
+这里 安静 得 仿佛 没 人 住 似的
+外面 亮 得 像 白天 似的",
+hsk-5,5.21,短语,固定短语,四字格,A来A去,Four-character frame: A来A去 (repeated back-and-forth action),"A来A去
+A来A去
+A来A去
+A来A去
+A来A去","我想来想去，决定还是不去。
+他经常在国内外飞来飞去。
+我们商量来商量去，没达成一致。
+小鸟在树林里飞来飞去。
+他走来走去，显得很紧张。","Wǒ xiǎng lái xiǎng qù, juédìng háishi bú qù.
+Tā jīngcháng zài guónèiwài fēi lái fēi qù.
+Wǒmen shāngliang lái shāngliang qù, méi dáchéng yízhì.
+Xiǎo niǎo zài shùlín lǐ fēi lái fēi qù.
+Tā zǒu lái zǒu qù, xiǎnde hěn jǐnzhāng.","I thought it over and over, and decided not to go.
+He often flies back and forth domestically and abroad.
+We discussed back and forth without reaching agreement.
+Little birds fly back and forth in the woods.
+He paced back and forth, looking nervous.","complex
+statement
+complex
+statement
+statement","Conveys mulling or repeating repeatedly.
+Physical back-and-forth movement.
+Works with two-syllable verbs too.
+Vivid scene description.
+Shows restless repetition.","我 想 来 想 去 决定 还是 不 去
+他 经常 在 国 内 外 飞 来 飞 去
+我们 商量 来 商量 去 没 达成 一致
+小 鸟 在 树林 里 飞 来 飞 去
+他 走 来 走 去 显得 很 紧张",
+hsk-5,5.22,短语,固定短语,四字格,A着A着,"Four-character frame: A着A着 (while doing A continuously, something suddenly happens)","A着A着
+A着A着
+A着A着
+A着A着
+A着A着","他写着写着作业就睡着了。
+走着走着，他发现自己迷路了。
+她说着说着就哭了起来。
+孩子们玩着玩着忘了时间。
+雨下着下着就停了。","Tā xiě zhe xiě zhe zuòyè jiù shuìzháo le.
+Zǒu zhe zǒu zhe, tā fāxiàn zìjǐ mílù le.
+Tā shuō zhe shuō zhe jiù kū le qǐlái.
+Háizimen wán zhe wán zhe wàng le shíjiān.
+Yǔ xià zhe xià zhe jiù tíng le.","While doing his homework, he fell asleep.
+As he walked along, he realized he was lost.
+As she was talking, she burst into tears.
+While playing, the kids lost track of time.
+After raining for a while, it stopped.","complex
+complex
+complex
+statement
+statement","Always followed by a sudden shift/result.
+Natural storytelling transition.
+Emotion builds gradually then triggers.
+Unintended shift during activity.
+Natural process shift.","他 写 着 写 着 作业 就 睡 着 了
+走 着 走 着 他 发现 自己 迷路 了
+她 说 着 说 着 就 哭 了 起来
+孩子 们 玩 着 玩 着 忘 了 时间
+雨 下 着 下 着 就 停 了",
+hsk-5,5.23,短语,固定短语,四字格,没A没B,Four-character frame: 没A没B (without A or B — colloquial emphatic lack),"没A没B
+没A没B
+没A没B
+没A没B
+没A没B","你这样没日没夜地工作，身体受不了。
+这个孩子说话没大没小。
+这几天他忙得没吃没睡。
+他笑得没大没小。
+他整天没说没笑，似乎不开心。","Nǐ zhèyàng méi rì méi yè de gōngzuò, shēntǐ shòu bù liǎo.
+Zhège háizi shuōhuà méi dà méi xiǎo.
+Zhè jǐ tiān tā máng de méi chī méi shuì.
+Tā xiào de méi dà méi xiǎo.
+Tā zhěngtiān méi shuō méi xiào, sìhū bù kāixīn.","Working day and night like this, your body can't take it.
+This child speaks without respecting elders.
+He's been so busy these days he barely ate or slept.
+He laughed without respecting elders.
+He didn't talk or smile all day; seems unhappy.","complex
+statement
+statement
+statement
+complex","没日没夜 = ceaselessly day and night.
+没大没小 = impolite to elders.
+Vivid colloquial exaggeration.
+Colloquial idiom-like frame.
+Contrasts with 有说有笑.","你 这样 没 日 没 夜 地 工作 身体 受 不 了
+这个 孩子 说话 没 大 没 小
+这 几 天 他 忙 得 没 吃 没 睡
+他 笑 得 没 大 没 小
+他 整 天 没 说 没 笑 似乎 不 开心",
+hsk-5,5.24,短语,固定短语,四字格,说A就A,Four-character frame: 说A就A (do A instantly / decisively the moment it's mentioned),"说A就A
+说A就A
+说A就A
+说A就A
+说A就A","年轻人喜欢说走就走的旅行。
+他总是说干就干，从不浪费时间。
+夏天天气说变就变。
+她决定买房子，说买就买了。
+他性格很直，说哭就哭，说笑就笑。","Niánqīng rén xǐhuan shuō zǒu jiù zǒu de lǚxíng.
+Tā zǒngshì shuō gàn jiù gàn, cóng bù làngfèi shíjiān.
+Xiàtiān tiānqì shuō biàn jiù biàn.
+Tā juédìng mǎi fángzi, shuō mǎi jiù mǎi le.
+Tā xìnggé hěn zhí, shuō kū jiù kū, shuō xiào jiù xiào.","Young people like spontaneous 'leave-right-now' trips.
+He always acts immediately without wasting time.
+Summer weather changes in an instant.
+She decided to buy a house and bought it right away.
+He's very expressive — crying or laughing in a flash.","statement
+statement
+statement
+complex
+complex","说走就走 = spontaneous departure.
+Praises decisiveness.
+Highlights sudden change.
+Action executed instantly.
+Pairs two 说A就A frames.","年轻 人 喜欢 说 走 就 走 的 旅行
+他 总是 说 干 就 干 从 不 浪费 时间
+夏天 天气 说 变 就 变
+她 决定 买 房子 说 买 就 买 了
+他 性格 很 直 说 哭 就 哭 说 笑 就 笑",
+hsk-5,5.25,短语,固定短语,其他,不得了,Fixed phrase: 不得了 (extremely / terrible / exceedingly),"不得了
+不得了
+不得了
+不得了
+不得了","今天外面冷得不得了。
+这下可不得了了！
+他高兴得不得了。
+那个孩子聪明得不得了。
+我牙疼得不得了。","Jīntiān wàimian lěng de bùdéliǎo.
+Zhè xià kě bùdéliǎo le!
+Tā gāoxìng de bùdéliǎo.
+Nàge háizi cōngming de bùdéliǎo.
+Wǒ yá téng de bùdéliǎo.","It is terribly cold outside today.
+Now we're in big trouble!
+He is thrilled beyond words.
+That child is extraordinarily smart.
+My tooth aches terribly.","statement
+exclamation
+statement
+statement
+statement","得不得了 emphasizes an extreme degree.
+Used standalone to mean 'serious/awful'.
+Works for positive extremes too.
+Strong praise.
+Common physical complaint.","今天 外面 冷 得 不得了
+这 下 可 不得了 了
+他 高兴 得 不得了
+那个 孩子 聪明 得 不得了
+我 牙 疼 得 不得了",
+hsk-5,5.26,短语,固定短语,其他,用不着,Fixed phrase: 用不着 (there is no need to — colloquial),"用不着
+用不着
+用不着
+用不着
+用不着","这一点儿小事用不着麻烦你。
+你用不着这么紧张。
+这么近，用不着打车。
+他已经到了，用不着等了。
+这件事用不着担心。","Zhè yìdiǎnr xiǎo shì yòngbuzháo máfan nǐ.
+Nǐ yòngbuzháo zhème jǐnzhāng.
+Zhème jìn, yòngbuzháo dǎchē.
+Tā yǐjīng dào le, yòngbuzháo děng le.
+Zhè jiàn shì yòngbuzháo dānxīn.","No need to bother you over such a small thing.
+You don't need to be so nervous.
+It's so close; no need to take a taxi.
+He's already here; no need to wait anymore.
+There's no need to worry about this.","statement
+suggestion
+complex
+complex
+statement","用不着 = 不用 (slightly more emphatic).
+Reassuring spoken phrase.
+Practical everyday advice.
+Pairs smoothly with 了.
+Comforts the listener.","这 一点儿 小 事 用 不 着 麻烦 你
+你 用 不 着 这么 紧张
+这么 近 用 不 着 打车
+他 已经 到 了 用 不 着 等 了
+这 件 事 用 不 着 担心",
+hsk-5,5.27,固定格式,,,从……来看,Fixed pattern: 从……来看 (judging from / looking at it from…),"从……来看
+从……来看
+从……来看
+从……来看
+从……来看","从目前的情况来看，计划很顺利。
+从他的表情来看，似乎不太高兴。
+从长远来看，这个决定是对的。
+从成绩来看，你进步很大。
+从历史来看，文化交流一直很重要。","Cóng mùqián de qíngkuàng lái kàn, jìhuà hěn shùnlì.
+Cóng tā de biǎoqíng lái kàn, sìhū bú tài gāoxìng.
+Cóng chángyuǎn lái kàn, zhège juédìng shì duì de.
+Cóng chéngjì lái kàn, nǐ jìnbù hěn dà.
+Cóng lìshǐ lái kàn, wénhuà jiāoliú yìzhí hěn zhòngyào.","Judging from the current situation, the plan is going smoothly.
+Judging from his expression, he seems unhappy.
+In the long run, this decision is right.
+Judging from your grades, you improved a lot.
+Looking at history, cultural exchange has always been important.","statement
+statement
+statement
+statement
+statement","Frames an analytical conclusion.
+Draws inference from visible clues.
+Classic essay perspective phrase.
+Academic feedback.
+Formal historical perspective.","从 目前 的 情况 来 看 计划 很 顺利
+从 他 的 表情 来 看 似乎 不 太 高兴
+从 长远 来 看 这个 决定 是 对 的
+从 成绩 来 看 你 进步 很 大
+从 历史 来 看 文化 交流 一直 很 重要",
+hsk-5,5.28,固定格式,,,A的A，B的B,"Fixed pattern: A的A，B的B (some do A, some do B — describing varied chaos or diversity)","A的A，B的B
+A的A，B的B
+A的A，B的B
+A的A，B的B
+A的A，B的B","下课了，同学们走的走，聊的聊。
+休息时间大家睡的睡，玩的玩。
+这些苹果大的大，小的小。
+到了公园，人们跑的跑，跳的跳。
+会议室里读的读，写的写，很安静。","Xiàkè le, tóngxuémen zǒu de zǒu, liáo de liáo.
+Xiūxi shíjiān dàjiā shuì de shuì, wán de wán.
+Zhèxiē píngguǒ dà de dà, xiǎo de xiǎo.
+Dào le gōngyuán, rénmen pǎo de pǎo, tiào de tiào.
+Huìyìshì lǐ dú de dú, xiě de xiě, hěn ānjìng.","Class ended; some students left, some chatted.
+During break, some slept and some played.
+These apples vary wildly — some big, some small.
+At the park, some people ran and some jumped.
+In the meeting room, some read and some wrote, very quietly.","complex
+statement
+complex
+complex
+complex","Depicts multiple simultaneous actions.
+Natural plural description.
+Works with adjectives too.
+Lively crowd scene.
+Calm busy atmosphere.","下课 了 同学 们 走 的 走 聊 的 聊
+休息 时间 大家 睡 的 睡 玩 的 玩
+这些 苹果 大 的 大 小 的 小
+到 了 公园 人 们 跑 的 跑 跳 的 跳
+会议 室 里 读 的 读 写 的 写 很 安静",
+hsk-5,5.29,固定格式,,,（自）……以来,Fixed pattern: （自）……以来 (ever since … up to now),"（自）……以来
+（自）……以来
+（自）……以来
+（自）……以来
+（自）……以来","自去年以来，游客数量明显增加。
+开学以来，她一直在努力复习。
+长期以来，这里一直保持安静。
+自搬家以来，我的生活方便多了。
+今年以来，经济形势逐步好转。","Zì qùnián yǐlái, yóukè shùliàng míngxiǎn zēngjiā.
+Kāixué yǐlái, tā yìzhí zài nǔlì fùxí.
+Chángqī yǐlái, zhèlǐ yìzhí bǎochí ānjìng.
+Zì bānjiā yǐlái, wǒ de shēnghuó fāngbiàn duō le.
+Jīnnián yǐlái, jīngjì xíngshì zhúbù hǎozhuǎn.","Since last year, tourist numbers have clearly risen.
+Since school started, she's been reviewing hard.
+For a long time, this place has stayed quiet.
+Since moving, my life is much more convenient.
+Since the start of this year, the economy has gradually improved.","statement
+statement
+statement
+statement
+statement","Covers the span from a past time to present.
+自 is optional.
+长期以来 is a high-frequency written phrase.
+Summarizes change over a period.
+Formal news register.","自 去年 以来 游客 数量 明显 增加
+开学 以来 她 一直 在 努力 复习
+长期 以来 这里 一直 保持 安静
+自 搬家 以来 我 的 生活 方便 多 了
+今年 以来 经济 形势 逐步 好转",
+hsk-5,5.30,固定格式,,,由……组成,Fixed pattern: 由……组成 (be composed/made up of…),"由……组成
+由……组成
+由……组成
+由……组成
+由……组成","这个小组由五名成员组成。
+考试由阅读和写作两部分组成。
+这个队伍由年轻人组成。
+这个节目由音乐和舞蹈组成。
+家庭由父母和孩子组成。","Zhège xiǎozǔ yóu wǔ míng chéngyuán zǔchéng.
+Kǎoshì yóu yuèdú hé xiězuò liǎng bùfen zǔchéng.
+Zhège duìwu yóu niánqīng rén zǔchéng.
+Zhège jiémù yóu yīnyuè hé wǔdǎo zǔchéng.
+Jiātíng yóu fùmǔ hé háizi zǔchéng.","This group consists of five members.
+The exam consists of two parts: reading and writing.
+This team is made up of young people.
+This show is composed of music and dance.
+A family is made up of parents and children.","statement
+statement
+statement
+statement
+statement","Formal structure stating component parts.
+Common academic phrasing.
+States team composition.
+Describes artistic components.
+Simple clear definition.","这个 小组 由 五 名 成员 组成
+考试 由 阅读 和 写作 两 部分 组成
+这个 队伍 由 年轻 人 组成
+这个 节目 由 音乐 和 舞蹈 组成
+家庭 由 父母 和 孩子 组成",
+hsk-5,5.31,固定格式,,,X也不是，Y也不是,Fixed pattern: X也不是，Y也不是 (neither doing X nor Y feels right — in a dilemma),"X也不是，Y也不是
+X也不是，Y也不是
+X也不是，Y也不是
+X也不是，Y也不是
+X也不是，Y也不是","他紧张得坐也不是，站也不是。
+他走也不是，留也不是，很犹豫。
+我答应也不是，拒绝也不是。
+说也不是，不说也不是。
+买也不是，不买也不是，真犹豫。","Tā jǐnzhāng de zuò yě bú shì, zhàn yě bú shì.
+Tā zǒu yě bú shì, liú yě bú shì, hěn yóuyù.
+Wǒ dāying yě bú shì, jùjué yě bú shì.
+Shuō yě bú shì, bù shuō yě bú shì.
+Mǎi yě bú shì, bù mǎi yě bú shì, zhēn yóuyù.","He's so nervous he doesn't know whether to sit or stand.
+He can't decide whether to leave or stay; very hesitant.
+Neither agreeing nor refusing feels right.
+Neither speaking up nor staying silent feels right.
+Can't decide whether to buy it or not; so hesitant.","complex
+complex
+complex
+complex
+complex","Expresses awkward hesitation.
+Classic dilemma framing.
+Between two hard choices.
+Concise interpersonal dilemma.
+Everyday shopping hesitation.","他 紧张 得 坐 也 不 是 站 也 不 是
+他 走 也 不 是 留 也 不 是 很 犹豫
+我 答应 也 不 是 拒绝 也 不 是
+说 也 不 是 不 说 也 不 是
+买 也 不 是 不 买 也 不 是 真 犹豫",
+hsk-5,5.32,固定格式,,,X也X不得，Y也Y不得,Fixed pattern: X也X不得，Y也Y不得 (can neither X nor Y),"X也X不得，Y也Y不得
+X也X不得，Y也Y不得
+X也X不得，Y也Y不得
+X也X不得，Y也Y不得
+X也X不得，Y也Y不得","听到消息，她哭也哭不得，笑也笑不得。
+对这孩子，打也打不得，说也说不得。
+这东西丢也丢不得，留也留不得。
+这件事问也问不得，说也说不得。
+真让我进也进不得，退也退不得。","Tīng dào xiāoxi, tā kū yě kū bude, xiào yě xiào bude.
+Duì zhè háizi, dǎ yě dǎ bude, shuō yě shuō bude.
+Zhè dōngxi diū yě diū bude, liú yě liú bude.
+Zhè jiàn shì wèn yě wèn bude, shuō yě shuō bude.
+Zhēn ràng wǒ jìn yě jìn bude, tuì yě tuì bude.","Hearing the news, she could neither cry nor laugh.
+With this child, you can neither hit nor scold him.
+You can neither throw this away nor keep it.
+I can neither ask about nor mention this matter.
+I really can neither advance nor retreat.","complex
+complex
+complex
+complex
+complex","Vivid helpless reaction.
+Expresses helplessness.
+Everyday dilemma.
+Awkward social spot.
+Classic idiom-like spoken frame.","听 到 消息 她 哭 也 哭 不 得 笑 也 笑 不 得
+对 这 孩子 打 也 打 不 得 说 也 说 不 得
+这 东西 丢 也 丢 不 得 留 也 留 不 得
+这 件 事 问 也 问 不 得 说 也 说 不 得
+真 让 我 进 也 进 不 得 退 也 退 不 得",
+hsk-5,5.33,固定格式,,,X是它，Y也是它,Fixed pattern: X是它，Y也是它 (it's all up to this one thing / no other choice),"X是它，Y也是它
+X是它，Y也是它
+X是它，Y也是它
+X是它，Y也是它
+X是它，Y也是它","好是它，坏也是它，你没别的选择。
+成功是它，失败也是它，我不后悔。
+贵是它，便宜也是它，就买这个。
+赢是它，输也是它，我们坚持下去。
+快是它，慢也是它，只能走这条路。","Hǎo shì tā, huài yě shì tā, nǐ méi biéde xuǎnzé.
+Chénggōng shì tā, shībài yě shì tā, wǒ bù hòuhuǐ.
+Guì shì tā, piányi yě shì tā, jiù mǎi zhège.
+Yíng shì tā, shū yě shì tā, wǒmen jiānchí xiàqù.
+Kuài shì tā, màn yě shì tā, zhǐnéng zǒu zhè tiáo lù.","Good or bad, this is it; you have no other choice.
+Success or failure, I stick with it and have no regrets.
+Expensive or cheap, this is the one I'm buying.
+Win or lose, we stick with it and keep going.
+Fast or slow, this is the only road we can take.","complex
+complex
+complex
+complex
+complex","Accepts both sides of one sole option.
+Resolute commitment.
+Fixed decision.
+Resolute spirit.
+Only option available.","好 是 它 坏 也 是 它 你 没 别的 选择
+成功 是 它 失败 也 是 它 我 不 后悔
+贵 是 它 便宜 也 是 它 就 买 这个
+赢 是 它 输 也 是 它 我们 坚持 下去
+快 是 它 慢 也 是 它 只能 走 这 条 路",
+hsk-5,5.34,固定格式,,,X着也是X着,"Fixed pattern: X着也是X着 (since it's just sitting/doing X anyway, might as well…)","X着也是X着
+X着也是X着
+X着也是X着
+X着也是X着
+X着也是X着","闲着也是闲着，把房间打扫一下吧。
+那辆旧车放着也是放着，卖了吧。
+等着也是等着，咱们聊聊天儿吧。
+留着也是留着，不如送给朋友。
+坐着也是坐着，去外面走走吧。","Xián zhe yě shì xián zhe, bǎ fángjiān dǎsǎo yíxià ba.
+Nà liàng jiù chē fàng zhe yě shì fàng zhe, mài le ba.
+Děng zhe yě shì děng zhe, zánmen liáoliáotiānr ba.
+Liú zhe yě shì liú zhe, bùrú sòng gěi péngyou.
+Zuò zhe yě shì zuò zhe, qù wàimian zǒuzou ba.","Since we're idle anyway, let's clean the room.
+That old car is just sitting there anyway; sell it.
+Since we're waiting anyway, let's chat.
+Since it's just sitting here, might as well gift it to a friend.
+Since you're just sitting here, go walk outside.","suggestion
+complex
+suggestion
+complex
+suggestion","Practical casual nudge.
+Suggests putting an unused item to use.
+Natural way to pass time.
+Practical recommendation.
+Friendly nudge.","闲 着 也 是 闲 着 把 房间 打扫 一下 吧
+那 辆 旧 车 放 着 也 是 放 着 卖 了 吧
+等 着 也 是 等 着 咱们 聊 聊天儿 吧
+留 着 也 是 留 着 不如 送 给 朋友
+坐 着 也 是 坐 着 去 外面 走走 吧",
+hsk-5,5.35,固定格式,,,不管怎样说,Fixed pattern: 不管怎样说 (no matter how you put it / in any case),"不管怎样说
+不管怎样说
+不管怎样说
+不管怎样说
+不管怎样说","不管怎样说，健康才是最重要的。
+不管怎样说，打骂孩子都是不对的。
+不管怎样说，我们都应该遵守规定。
+不管怎样说，谢谢你的帮助。
+不管怎样说，我都支持你的决定。","Bùguǎn zěnyàng shuō, jiànkāng cái shì zuì zhòngyào de.
+Bùguǎn zěnyàng shuō, dǎmà háizi dōu shì bú duì de.
+Bùguǎn zěnyàng shuō, wǒmen dōu yīnggāi zūnshǒu guīdìng.
+Bùguǎn zěnyàng shuō, xièxie nǐ de bāngzhù.
+Bùguǎn zěnyàng shuō, wǒ dōu zhīchí nǐ de juédìng.","In any case, health is the most important thing.
+No matter what, hitting and scolding kids is wrong.
+Either way, we should follow the rules.
+Regardless, thank you for your help.
+No matter what, I support your decision.","complex
+complex
+complex
+complex
+complex","Summarizes a core takeaway regardless of debate.
+Firm moral statement.
+Clear formal principle.
+Gracious wrap-up.
+Strong reassurance.","不管 怎样 说 健康 才 是 最 重要 的
+不管 怎样 说 打 骂 孩子 都 是 不 对 的
+不管 怎样 说 我们 都 应该 遵守 规定
+不管 怎样 说 谢谢 你 的 帮助
+不管 怎样 说 我 都 支持 你 的 决定",
+hsk-5,5.36,固定格式,,,真有你/他/她的,"Fixed expression: 真有你/他/她的 (wow, impressive / good for you/him/her)","真有你/他/她的
+真有你/他/她的
+真有你/他/她的
+真有你/他/她的
+真有你/他/她的","真有你的，这么难的题都做对了！
+真有他的，一个人爬上了这么高的山！
+真有她的，那么吵也能睡着！
+真有你的，这么快就解决了难题！
+真有他的，竟然说服了经理！","Zhēn yǒu nǐ de, zhème nán de tí dōu zuò duì le!
+Zhēn yǒu tā de, yí gè rén pá shàng le zhème gāo de shān!
+Zhēn yǒu tā de, nàme chǎo yě néng shuìzháo!
+Zhēn yǒu nǐ de, zhème kuài jiù jiějué le nántí!
+Zhēn yǒu tā de, jìngrán shuōfú le jīnglǐ!","Impressive — you even got such a hard question right!
+Good for him — climbed such a tall mountain alone!
+Good grief, she can sleep even when it's so noisy!
+Way to go — you solved the tough problem so fast!
+Bravo — he actually convinced the manager!","exclamation
+exclamation
+exclamation
+exclamation
+exclamation","Warm/playful praise of skill.
+Expresses admiration or surprise.
+Can be lighthearted teasing.
+Colloquial compliment.
+Highlights an impressive feat.","真 有 你 的 这么 难 的 题 都 做 对 了
+真 有 他 的 一 个 人 爬 上 了 这么 高 的 山
+真 有 她 的 那么 吵 也 能 睡 着
+真 有 你 的 这么 快 就 解决 了 难题
+真 有 他 的 竟然 说服 了 经理",
+hsk-5,5.37,固定格式,,,X什么X,Fixed pattern: X什么X (annoyed rebuke: 'stop X-ing!'),"X什么X
+X什么X
+X什么X
+X什么X
+X什么X","吵什么吵，公共场所禁止大声说话！
+玩什么玩，作业还没写完呢！
+急什么急，还有半个小时呢。
+笑什么笑，我认真说呢。
+买什么买，家里已经有很多了。","Chǎo shénme chǎo, gōnggòng chǎngsuǒ jìnzhǐ dàshēng shuōhuà!
+Wán shénme wán, zuòyè hái méi xiě wán ne!
+Jí shénme jí, hái yǒu bàn gè xiǎoshí ne.
+Xiào shénme xiào, wǒ rènzhēn shuō ne.
+Mǎi shénme mǎi, jiā lǐ yǐjīng yǒu hěn duō le.","Stop making noise; loud talking is forbidden in public!
+Stop playing; your homework isn't done yet!
+Why rush? We still have half an hour.
+Stop laughing; I'm being serious.
+Don't buy it; we already have plenty at home.","exclamation
+exclamation
+complex
+complex
+complex","Sharp colloquial scolding.
+Parent-to-child rebuke.
+Tells someone to calm down.
+Expresses mild irritation.
+Discourages spending.","吵 什么 吵 公共 场所 禁止 大 声 说话
+玩 什么 玩 作业 还 没 写 完 呢
+急 什么 急 还 有 半 个 小时 呢
+笑 什么 笑 我 认真 说 呢
+买 什么 买 家 里 已经 有 很 多 了",
+hsk-5,5.38,固定格式,,,什么X不X（的）,Fixed pattern: 什么X不X（的） (dismissive: 'why talk about X / no need to be X'),"什么X不X（的）
+什么X不X（的）
+什么X不X（的）
+什么X不X（的）
+什么X不X（的）","什么谢谢不谢谢的，朋友之间不用客气。
+什么麻烦不麻烦的，互相帮忙是应该的。
+什么贵不贵的，喜欢就买吧。
+什么累不累的，能帮上忙就好。
+什么客气不客气的，快进来坐吧。","Shénme xièxie bù xièxie de, péngyou zhījiān búyòng kèqi.
+Shénme máfan bù máfan de, hùxiāng bāngmáng shì yīnggāi de.
+Shénme guì bú guì de, xǐhuan jiù mǎi ba.
+Shénme lèi bú lèi de, néng bāng shàng máng jiù hǎo.
+Shénme kèqi bú kèqi de, kuài jìnlai zuò ba.","Don't mention thanks; no need for formality among friends.
+What trouble? Helping each other is only right.
+Forget whether it's pricey; buy it if you like it.
+Tired or not doesn't matter; glad I could help.
+Don't stand on ceremony; come on in and sit!","complex
+complex
+complex
+complex
+complex","Warmly waves off a polite concern.
+Reassures someone apologizing for imposing.
+Dismisses hesitation.
+Modest reassurance.
+Hospitable phrase.","什么 谢谢 不 谢谢 的 朋友 之 间 不用 客气
+什么 麻烦 不 麻烦 的 互相 帮忙 是 应该 的
+什么 贵 不 贵 的 喜欢 就 买 吧
+什么 累 不 累 的 能 帮 上 忙 就 好
+什么 客气 不 客气 的 快 进来 坐 吧",
+hsk-5,5.39,固定格式,,,不X白不X,"Fixed pattern: 不X白不X (if you don't X, it's a waste!)","不X白不X
+不X白不X
+不X白不X
+不X白不X
+不X白不X","门票是免费的，不听白不听。
+这件衣服难得打折，不买白不买。
+机会就在眼前，不试白不试。
+这么多好吃的，不吃白不吃。
+既然免费送，不要白不要。","Ménpiào shì miǎnfèi de, bù tīng bái bù tīng.
+Zhè jiàn yīfu nándé dǎzhé, bù mǎi bái bù mǎi.
+Jīhuì jiù zài yǎnqián, bú shì bái bú shì.
+Zhème duō hǎochī de, bù chī bái bù chī.
+Jìrán miǎnfèi sòng, bú yào bái bú yào.","The tickets are free — would be a waste not to go listen.
+This shirt is rarely on sale — might as well buy it.
+The chance is right here — nothing to lose by trying.
+So much good food — waste not to eat!
+Since it's given away free, might as well take it.","complex
+complex
+complex
+complex
+complex","白 here means 'in vain / wasted opportunity'.
+Everyday shopping phrase.
+Encouraging attitude.
+Lighthearted dining remark.
+Pragmatic colloquial humor.","门票 是 免费 的 不 听 白 不 听
+这 件 衣服 难得 打折 不 买 白 不 买
+机会 就 在 眼前 不 试 白 不 试
+这么 多 好吃 的 不 吃 白 不 吃
+既然 免费 送 不要 白 不要",
+hsk-5,5.40,固定格式,,,X来X去，都是/就是……,"Fixed pattern: X来X去，都是/就是…… (after doing X repeatedly, the result is still…)","X来X去，都是/就是……
+X来X去，都是/就是……
+X来X去，都是/就是……
+X来X去，都是/就是……
+X来X去，都是/就是……","听来听去，都是一些差不多的意见。
+商量来商量去，就是想不出好办法。
+挑来挑去，还是这件最合适。
+看来看去，都是那几本旧书。
+找来找去，就是找不到钥匙。","Tīng lái tīng qù, dōu shì yìxiē chàbuduō de yìjiàn.
+Shāngliang lái shāngliang qù, jiùshì xiǎng bù chū hǎo bànfǎ.
+Tiāo lái tiāo qù, háishi zhè jiàn zuì héshì.
+Kàn lái kàn qù, dōu shì nà jǐ běn jiù shū.
+Zhǎo lái zhǎo qù, jiùshì zhǎo bú dào yàoshi.","Listening over and over, it's all similar opinions.
+We discussed back and forth, yet still couldn't think of a good plan.
+After picking and choosing, this one still fits best.
+Looking around repeatedly, it's all those same old books.
+I searched all over, and still can't find the keys.","complex
+complex
+complex
+complex
+complex","Expresses weariness at lack of new ideas.
+就是 highlights the stubborn impasse.
+Natural shopping summary.
+Notes lack of variety.
+Frustrated repeated search.","听 来 听 去 都 是 一些 差不多 的 意见
+商量 来 商量 去 就是 想 不 出 好 办法
+挑 来 挑 去 还是 这 件 最 合适
+看 来 看 去 都 是 那 几 本 旧 书
+找 来 找 去 就是 找 不 到 钥匙",
+hsk-5,5.41,固定格式,,,动词+什么（就）是什么,"Fixed pattern: 动词+什么（就）是什么 (whatever you X, that's what it is)","动词+什么就是什么
+动词+什么就是什么
+动词+什么就是什么
+动词+什么就是什么
+动词+什么就是什么","工作按规定做，不能你想什么就是什么。
+现在不像以前，父母说什么就是什么。
+你不用问我，你点什么就是什么。
+办法不是你说什么就是什么。
+经理说了，今天干什么就是什么。","Gōngzuò àn guīdìng zuò, bù néng nǐ xiǎng shénme jiùshì shénme.
+Xiànzài bú xiàng yǐqián, fùmǔ shuō shénme jiùshì shénme.
+Nǐ búyòng wèn wǒ, nǐ diǎn shénme jiùshì shénme.
+Bànfǎ bú shì nǐ shuō shénme jiùshì shénme.
+Jīnglǐ shuō le, jīntiān gàn shénme jiùshì shénme.","Work follows rules; it can't be whatever you want.
+Nowadays isn't like before when whatever parents said went.
+No need to ask me; whatever you order is fine.
+The plan isn't just whatever you say it is.
+The manager said whatever we're told to do today is final.","complex
+complex
+complex
+statement
+complex","Rejects arbitrary unilateral control.
+Notes shifting attitudes.
+Easygoing agreement.
+Rejects arbitrary decision-making.
+Accepts assigned work.","工作 按 规定 做 不 能 你 想 什么 就是 什么
+现在 不 像 以前 父母 说 什么 就是 什么
+你 不用 问 我 你 点 什么 就是 什么
+办法 不 是 你 说 什么 就是 什么
+经理 说 了 今天 干 什么 就是 什么",
+hsk-5,5.42,句子成分,状语,,多项状语,"Multiple adverbials (多项状语): ordering time, place, scope, manner, and object before the verb","多项状语
+多项状语
+多项状语
+多项状语
+多项状语","他昨天在办公室认真地写了报告。
+大家明天早上都按时来学校。
+妈妈刚才在厨房高兴地做饭。
+他们上周在体育馆激动地比赛。
+我们以后一定会努力学习。","Tā zuótiān zài bàngōngshì rènzhēn de xiě le bàogào.
+Dàjiā míngtiān zǎoshang dōu ànshí lái xuéxiào.
+Māma gāngcái zài chúfáng gāoxìng de zuòfàn.
+Tāmen shàng zhōu zài tǐyùguǎn jīdòng de bǐsài.
+Wǒmen yǐhòu yídìng huì nǔlì xuéxí.","He wrote the report carefully in the office yesterday.
+Everyone come to school on time tomorrow morning.
+Mom was happily cooking in the kitchen just now.
+They competed excitedly at the gym last week.
+From now on we will definitely study hard.","statement
+suggestion
+statement
+statement
+statement","Order: time → place → manner → verb.
+Time → scope (都) → manner (按时) → V.
+Smoothly layers time, place, and mood.
+Clear adverbial sequence.
+Time → modal → manner → verb.","他 昨天 在 办公室 认真 地 写 了 报告
+大家 明天 早上 都 按时 来 学校
+妈妈 刚才 在 厨房 高兴 地 做饭
+他们 上 周 在 体育馆 激动 地 比赛
+我们 以后 一定 会 努力 学习",
+hsk-5,5.43,句子成分,补语,可能补语2,动词+得/不得,Potential complement 2: verb + 得/不得 (permissible/acceptable vs. must not),"动词+得/不得
+动词+得/不得
+动词+得/不得
+动词+得/不得
+动词+得/不得","这件事急不得，需要慢慢来。
+这种药乱吃不得。
+那份资料扔不得，还有用。
+大热天喝冰水喝不得。
+老朋友来了，忘记不得。","Zhè jiàn shì jí bude, xūyào mànmàn lái.
+Zhè zhǒng yào luàn chī bude.
+Nà fèn zīliào rēng bude, hái yǒuyòng.
+Dà rè tiān hē bīng shuǐ hē bude.
+Lǎo péngyou lái le, wàngjì bude.","This matter can't be rushed; take it slowly.
+This kind of medicine must not be taken carelessly.
+That document cannot be thrown away; it's still useful.
+You shouldn't drink ice water on a scorching day.
+When an old friend visits, you mustn't forget them.","complex
+negation
+complex
+negation
+complex","不得 means 'should not / cannot be'.
+Strong cautionary tone.
+Emphasizes value/caution.
+Colloquial health warning.
+Warm tone.","这 件 事 急 不 得 需要 慢慢 来
+这 种 药 乱 吃 不 得
+那 份 资料 扔 不 得 还 有用
+大 热 天 喝 冰 水 喝 不 得
+老 朋友 来 了 忘记 不 得",
+hsk-5,5.44,句子成分,补语,程度补语2,形容词/心理动词+得+不得了,Degree complement 2: adj/mental verb + 得 + 不得了 (unbearably / extraordinarily),"形容词/心理动词+得+不得了
+形容词/心理动词+得+不得了
+形容词/心理动词+得+不得了
+形容词/心理动词+得+不得了
+形容词/心理动词+得+不得了","考试得了第一，她开心得不得了。
+他最近工作忙得不得了。
+妈妈着急得不得了。
+房间里吵得不得了。
+我羡慕他羡慕得不得了。","Kǎoshì dé le dì-yī, tā kāixīn de bùdéliǎo.
+Tā zuìjìn gōngzuò máng de bùdéliǎo.
+Māma zháojí de bùdéliǎo.
+Fángjiān lǐ chǎo de bùdéliǎo.
+Wǒ xiànmù tā xiànmù de bùdéliǎo.","Scoring first on the exam, she was thrilled beyond words.
+He's been insanely busy with work lately.
+Mom is worried sick.
+It's terribly noisy in the room.
+I envy him immensely.","complex
+statement
+statement
+statement
+statement","Vivid high-degree complement.
+Colloquial exaggeration.
+Works with mental/emotion verbs.
+Complaint about environment.
+Verb-copying + 得不得了.","考试 得 了 第 一 她 开心 得 不得了
+他 最近 工作 忙 得 不得了
+妈妈 着急 得 不得了
+房间 里 吵 得 不得了
+我 羡慕 他 羡慕 得 不得了",
+hsk-5,5.45,句子成分,补语,趋向补语3,趋向补语的引申用法：表示状态意义：动词/形容词+下来/下去/起来/过来/过去,Extended directional complement (state): verb/adj + 下来/下去/起来/过来/过去,"表示状态意义
+表示状态意义
+表示状态意义
+表示状态意义
+表示状态意义","听到这个消息，她冷静下来了。
+天气一天一天暖和起来了。
+病人终于醒过来了。
+外面慢慢暗了下来。
+她太激动，差一点儿倒下去了。","Tīng dào zhège xiāoxi, tā lěngjìng xiàlái le.
+Tiānqì yì tiān yì tiān nuǎnhuo qǐlái le.
+Bìngrén zhōngyú xǐng guòlái le.
+Wàimian mànmàn àn le xiàlái.
+Tā tài jīdòng, chà yìdiǎnr dǎo xiàqù le.","Hearing this news, she calmed down.
+The weather warmed up day by day.
+The patient finally woke up / came to.
+Outside gradually grew dark.
+She was so excited she nearly collapsed.","complex
+statement
+statement
+statement
+complex","下来 marks settling into a calm/stable state.
+起来 marks emerging into a new state.
+过来 signals returning to normal/conscious state.
+Downward shift in light/sound.
+下去 signals dropping down/losing balance.","听 到 这个 消息 她 冷静 下来 了
+天气 一 天 一 天 暖和 起来 了
+病人 终于 醒 过来 了
+外面 慢慢 暗 了 下来
+她 太 激动 差一点儿 倒 下去 了",
+hsk-5,5.46,句子成分,补语,状态补语2,动词/形容词+得+动词短语,State complement 2: verb/adj + 得 + verb phrase,"动词/形容词+得+动词短语
+动词/形容词+得+动词短语
+动词/形容词+得+动词短语
+动词/形容词+得+动词短语
+动词/形容词+得+动词短语","他高兴得跳了起来。
+她累得不想说话了。
+我忙得忘了吃午饭。
+他急得睡不好。
+房间干净得像新的一样。","Tā gāoxìng de tiào le qǐlái.
+Tā lèi de bù xiǎng shuōhuà le.
+Wǒ máng de wàng le chī wǔfàn.
+Tā jí de shuì bù hǎo.
+Fángjiān gānjìng de xiàng xīn de yíyàng.","He was so happy he jumped up.
+She was so tired she didn't want to talk.
+I was so busy I forgot to eat lunch.
+He was so anxious he couldn't sleep well.
+The room is as clean as new.","statement
+statement
+statement
+statement
+statement","VP after 得 describes the resulting action.
+Negative VP result.
+Consequence of extreme busyness.
+Result VP describes impact on sleep.
+Comparison VP after 得.","他 高兴 得 跳 了 起来
+她 累 得 不 想 说话 了
+我 忙 得 忘 了 吃 午饭
+他 急 得 睡 不 好
+房间 干净 得 像 新 的 一样",
+hsk-5,5.47,句子成分,补语,状态补语2,动词/形容词+得+主谓短语,State complement 2: verb/adj + 得 + subject-predicate clause,"动词/形容词+得+主谓短语
+动词/形容词+得+主谓短语
+动词/形容词+得+主谓短语
+动词/形容词+得+主谓短语
+动词/形容词+得+主谓短语","他气得脸都红了。
+你走得我追不上了。
+这件衣服大得弟弟也能穿。
+她唱得大家都笑了。
+天气冷得手都疼了。","Tā qì de liǎn dōu hóng le.
+Nǐ zǒu de wǒ zhuī bù shàng le.
+Zhè jiàn yīfu dà de dìdi yě néng chuān.
+Tā chàng de dàjiā dōu xiào le.
+Tiānqì lěng de shǒu dōu téng le.","He was so angry his face turned red.
+You're walking so fast I can't catch up.
+This coat is so big even younger brother can wear it.
+She sang so well everyone laughed with joy.
+It was so cold my hands hurt.","statement
+statement
+statement
+statement
+statement","Clause 脸都红了 is the result.
+Result affects a different subject (我).
+Clause describes scale.
+Audience reaction clause.
+Physical reaction clause.","他 气 得 脸 都 红 了
+你 走 得 我 追 不 上 了
+这 件 衣服 大 得 弟弟 也 能 穿
+她 唱 得 大家 都 笑 了
+天气 冷 得 手 都 疼 了",
+hsk-5,5.48,句子成分,补语,状态补语2,动词/形容词+得+固定短语,State complement 2: verb/adj + 得 + fixed phrase / idiom-like expression,"动词/形容词+得+固定短语
+动词/形容词+得+固定短语
+动词/形容词+得+固定短语
+动词/形容词+得+固定短语
+动词/形容词+得+固定短语","他跑得上气不接下气。
+她累得满头大汗。
+他忙得没日没夜。
+她急得坐也不是站也不是。
+他们聊得忘了时间。","Tā pǎo de shàngqì bù jiē xiàqì.
+Tā lèi de mǎn tóu dà hàn.
+Tā máng de méi rì méi yè.
+Tā jí de zuò yě bú shì zhàn yě bú shì.
+Tāmen liáo de wàng le shíjiān.","He ran until he was out of breath.
+She was so tired her forehead was covered in sweat.
+He was busy day and night.
+She was so anxious she couldn't sit or stand still.
+They chatted so much they lost track of time.","statement
+statement
+statement
+statement
+statement","Fixed four-to-six syllable vivid complement.
+满头大汗 = drenched in sweat.
+Fixed 没A没B complement.
+Fixed dilemma phrase as complement.
+Natural state complement.","他 跑 得 上 气 不 接 下 气
+她 累 得 满 头 大 汗
+他 忙 得 没 日 没 夜
+她 急 得 坐 也 不 是 站 也 不 是
+他们 聊 得 忘 了 时间",
+hsk-5,5.49,句子的类型,特殊句型,“有”字句3,表示存在、具有：主语+有+着+宾语,“有” sentence 3 (存在/具有): Subject + 有 + 着 + Object (possessing abstract qualities/ties),"主语+有+着+宾语
+主语+有+着+宾语
+主语+有+着+宾语
+主语+有+着+宾语
+主语+有+着+宾语","两国之间有着长期友好的关系。
+这座城市有着悠久的历史。
+他们心里有着共同的目标。
+他有着丰富的教学经验。
+这两件事有着密切的联系。","Liǎng guó zhījiān yǒu zhe chángqī yǒuhǎo de guānxì.
+Zhè zuò chéngshì yǒu zhe yōujiǔ de lìshǐ.
+Tāmen xīnlǐ yǒu zhe gòngtóng de mùbiāo.
+Tā yǒu zhe fēngfù de jiàoxué jīngyàn.
+Zhè liǎng jiàn shì yǒu zhe mìqiè de liánxì.","The two countries have a long-standing friendly relationship.
+This city possesses a long history.
+They hold a shared goal in their hearts.
+He possesses rich teaching experience.
+These two matters have a close connection.","statement
+statement
+statement
+statement
+statement","有着 emphasizes enduring possession of abstract traits.
+Formal descriptive style.
+Abstract internal possession.
+Formal CV/profile phrasing.
+Analytical formal tone.","两 国 之 间 有 着 长期 友好 的 关系
+这 座 城市 有 着 悠久 的 历史
+他们 心里 有 着 共同 的 目标
+他 有 着 丰富 的 教学 经验
+这 两 件 事 有 着 密切 的 联系",
+hsk-5,5.50,句子的类型,特殊句型,“有”字句3,表示附着：主语+动词+有+宾语,“有” sentence 3 (附着): Place + Verb + 有 + Object (something is attached/written/hung there),"主语+动词+有+宾语
+主语+动词+有+宾语
+主语+动词+有+宾语
+主语+动词+有+宾语
+主语+动词+有+宾语","墙上挂有“禁止拍照”的牌子。
+这本书的第一页写有作者的名字。
+门口停有一辆黑色的汽车。
+信封上贴有一张邮票。
+菜单上写有每道菜的价格。","Qiáng shàng guà yǒu “jìnzhǐ pāizhào” de páizi.
+Zhè běn shū de dì-yī yè xiě yǒu zuòzhě de míngzi.
+Ménkǒu tíng yǒu yí liàng hēisè de qìchē.
+Xìnfēng shàng tiē yǒu yì zhāng yóupiào.
+Càidān shàng xiě yǒu měi dào cài de jiàgé.","A 'No Photography' sign hangs on the wall.
+The first page of this book bears the author's name.
+A black car is parked at the entrance.
+A stamp is stuck on the envelope.
+Each dish's price is written on the menu.","statement
+statement
+statement
+statement
+statement","Verb + 有 is formal alternative to Verb + 着.
+Formal printed/written description.
+Objective static scene.
+Attachment description.
+Informative written style.","墙 上 挂 有 禁止 拍照 的 牌子
+这 本 书 的 第 一 页 写 有 作者 的 名字
+门口 停 有 一 辆 黑色 的 汽车
+信封 上 贴 有 一 张 邮票
+菜单 上 写 有 每 道 菜 的 价格",
+hsk-5,5.51,句子的类型,特殊句型,“把”字句3,主语+把+宾语+一+动词,把 sentence 3: Subject + 把 + Object + 一 + Verb (sudden/swift disposal action),"主语+把+宾语+一+动词
+主语+把+宾语+一+动词
+主语+把+宾语+一+动词
+主语+把+宾语+一+动词
+主语+把+宾语+一+动词","孩子把书包一扔，哭了起来。
+经理把任务一说，大家就开始工作。
+她把门一关，出去了。
+爸爸把灯一开，屋子里亮了起来。
+他把衣服一脱，躺下睡了。","Háizi bǎ shūbāo yì rēng, kū le qǐlái.
+Jīnglǐ bǎ rènwu yì shuō, dàjiā jiù kāishǐ gōngzuò.
+Tā bǎ mén yì guān, chūqù le.
+Bàba bǎ dēng yì kāi, wūzi lǐ liàng le qǐlái.
+Tā bǎ yīfu yì tuō, tǎng xià shuì le.","The child tossed the schoolbag down and started crying.
+The moment the manager explained the task, everyone started working.
+She shut the door swiftly and went out.
+Dad flicked the light on, and the room brightened.
+He pulled his clothes off, lay down, and slept.","complex
+complex
+complex
+complex
+complex","一 + V highlights abruptness and triggers the next action.
+Swift sequential reaction.
+Crisp narrative pacing.
+Immediate visual result.
+Quick everyday sequence.","孩子 把 书包 一 扔 哭 了 起来
+经理 把 任务 一 说 大家 就 开始 工作
+她 把 门 一 关 出去 了
+爸爸 把 灯 一 开 屋子 里 亮 了 起来
+他 把 衣服 一 脱 躺 下 睡 了",
+hsk-5,5.52,句子的类型,特殊句型,“把”字句3,主语+把+宾语1+动词+宾语2,把 sentence 3: Subject + 把 + Object 1 + Verb + Object 2 (converting/spending/directing),"主语+把+宾语1+动词+宾语2
+主语+把+宾语1+动词+宾语2
+主语+把+宾语1+动词+宾语2
+主语+把+宾语1+动词+宾语2
+主语+把+宾语1+动词+宾语2","他把存款都买车了。
+我把这笔钱借朋友了。
+妈妈把水果分大家了。
+她把旧手机卖同事了。
+我们把大房间改教室了。","Tā bǎ cúnkuǎn dōu mǎi chē le.
+Wǒ bǎ zhè bǐ qián jiè péngyou le.
+Māma bǎ shuǐguǒ fēn dàjiā le.
+Tā bǎ jiù shǒujī mài tóngshì le.
+Wǒmen bǎ dà fángjiān gǎi jiàoshì le.","He spent all his savings buying a car.
+I lent this sum of money to a friend.
+Mom divided the fruit among everyone.
+She sold her old phone to a colleague.
+We turned the big room into a classroom.","statement
+statement
+statement
+statement
+statement","Object 1 is converted/used up via Verb + Object 2.
+Double-object 把 pattern (给 omitted).
+Distributing Object 1 to Object 2.
+Transfer to recipient.
+Conversion 把 pattern.","他 把 存款 都 买 车 了
+我 把 这 笔 钱 借 朋友 了
+妈妈 把 水果 分 大家 了
+她 把 旧 手机 卖 同事 了
+我们 把 大 房间 改 教室 了",
+hsk-5,5.53,句子的类型,特殊句型,连动句3,前后两个动词性词语具有因果、转折、条件关系,"Serial-verb sentence 3 (连动句3): cause, contrast, or condition between two VPs","因果/转折/条件连动句
+因果/转折/条件连动句
+因果/转折/条件连动句
+因果/转折/条件连动句
+因果/转折/条件连动句","她丈夫生病住院了。
+经理开会忘了带资料。
+我们应该制定方案应对风险。
+他不小心骑车受伤了。
+弟弟发烧请假在家休息。","Tā zhàngfu shēngbìng zhùyuàn le.
+Jīnglǐ kāihuì wàng le dài zīliào.
+Wǒmen yīnggāi zhìdìng fāng'àn yìngduì fēngxiǎn.
+Tā bù xiǎoxīn qíchē shòushāng le.
+Dìdi fāshāo qǐngjià zài jiā xiūxi.","Her husband fell ill and was hospitalized.
+The manager forgot to bring materials to the meeting.
+We should formulate a plan to address risks.
+He accidentally got hurt while riding a bike.
+Younger brother got a fever, took leave, and rested at home.","statement
+statement
+suggestion
+statement
+statement","Causal link: 生病 caused 住院.
+Contrastive relation between attending and forgetting.
+Conditional/purpose link.
+Cause-effect serial verb.
+Natural causal chain.","她 丈夫 生病 住院 了
+经理 开会 忘 了 带 资料
+我们 应该 制定 方案 应对 风险
+他 不 小心 骑 车 受伤 了
+弟弟 发烧 请假 在 家 休息",
+hsk-5,5.54,句子的类型,特殊句型,比较句4,A+形容词+B+数量补语,Comparative sentence 4 (比较句4): A + adj + B + quantity complement (omitting 比),"A+形容词+B+数量补语
+A+形容词+B+数量补语
+A+形容词+B+数量补语
+A+形容词+B+数量补语
+A+形容词+B+数量补语","他高我一头。
+姐姐重我两公斤。
+哥哥早我两年上学。
+我大他三岁。
+这条路长那条一公里。","Tā gāo wǒ yì tóu.
+Jiějie zhòng wǒ liǎng gōngjīn.
+Gēge zǎo wǒ liǎng nián shàngxué.
+Wǒ dà tā sān suì.
+Zhè tiáo lù cháng nà tiáo yì gōnglǐ.","He is a head taller than me.
+My older sister is two kilograms heavier than me.
+My older brother started school two years earlier than me.
+I am three years older than him.
+This road is one kilometer longer than that one.","statement
+statement
+statement
+statement
+statement","Concise spoken comparison without 比.
+A + adj + B + exact difference.
+Works before verbs too.
+Very frequent for age comparisons.
+Clean distance comparison.","他 高 我 一 头
+姐姐 重 我 两 公斤
+哥哥 早 我 两 年 上学
+我 大 他 三 岁
+这 条 路 长 那 条 一 公里",
+hsk-5,5.55,句子的类型,特殊句型,被动句3,主语+被/叫/让+宾语+给+动词+其他成分,Passive sentence 3 (被动句3): Subject + 被/叫/让 + Agent + 给 + Verb + other element,"被/叫/让+宾语+给+动词+其他
+被/叫/让+宾语+给+动词+其他
+被/叫/让+宾语+给+动词+其他
+被/叫/让+宾语+给+动词+其他
+被/叫/让+宾语+给+动词+其他","我的笔记本被弟弟给弄丢了。
+那碗面条儿叫猫给吃了。
+伞让风给刮跑了。
+重要的信被他给忘记了。
+好机会让别人给抢走了。","Wǒ de bǐjìběn bèi dìdi gěi nòng diū le.
+Nà wǎn miàntiáor jiào māo gěi chī le.
+Sǎn ràng fēng gěi guā pǎo le.
+Zhòngyào de xìn bèi tā gěi wàngjì le.
+Hǎo jīhuì ràng biérén gěi qiǎng zǒu le.","My notebook got lost by my younger brother.
+That bowl of noodles got eaten by the cat.
+The umbrella got blown away by the wind.
+The important letter was forgotten by him.
+The good opportunity was snatched away by someone else.","statement
+statement
+statement
+statement
+statement","给 adds colloquial emphasis to the passive.
+Very natural spoken phrasing.
+给 reinforces the unexpected outcome.
+Stresses frustration.
+Vivid colloquial complaint.","我 的 笔记本 被 弟弟 给 弄 丢 了
+那 碗 面条儿 叫 猫 给 吃 了
+伞 让 风 给 刮 跑 了
+重要 的 信 被 他 给 忘记 了
+好 机会 让 别人 给 抢 走 了",
+hsk-5,5.56,句子的类型,复句,承接复句,……，便……,Sequential compound sentence: ……，便…… (formal equivalent of 就),"……，便……
+……，便……
+……，便……
+……，便……
+……，便……","他一进门，便把灯打开了。
+雨一停，孩子们便跑到操场上。
+天刚亮，农民们便开始工作。
+读完信，她便笑了。
+听到消息，经理便立刻出发。","Tā yí jìn mén, biàn bǎ dēng dǎkāi le.
+Yǔ yì tíng, háizimen biàn pǎo dào cāochǎng shàng.
+Tiān gāng liàng, nóngmínmen biàn kāishǐ gōngzuò.
+Dú wán xìn, tā biàn xiào le.
+Tīng dào xiāoxi, jīnglǐ biàn lìkè chūfā.","As soon as he entered, he turned on the light.
+As soon as the rain stopped, the kids ran to the playground.
+Just as day broke, the farmers started working.
+After finishing the letter, she smiled.
+Upon hearing the news, the manager departed immediately.","complex
+complex
+complex
+complex
+complex","便 gives a crisp narrative/written tone.
+Immediate sequence.
+Pairs with 刚.
+Elegant brevity.
+News/story style.","他 一 进 门 便 把 灯 打开 了
+雨 一 停 孩子 们 便 跑 到 操场 上
+天 刚 亮 农民 们 便 开始 工作
+读 完 信 她 便 笑 了
+听 到 消息 经理 便 立刻 出发",
+hsk-5,5.57,句子的类型,复句,选择复句,或是……，或是……,Alternative compound sentence: 或是……，或是…… (either… or… — formal),"或是……，或是……
+或是……，或是……
+或是……，或是……
+或是……，或是……
+或是……，或是……","周末他或是读书，或是去锻炼。
+问题或是出在设计上，或是出在质量上。
+你可以或是发邮件，或是打电话。
+人们或是步行，或是骑车上班。
+假期或是去海边，或是去爬山。","Zhōumò tā huòshì dúshū, huòshì qù duànliàn.
+Wèntí huòshì chū zài shèjì shàng, huòshì chū zài zhìliàng shàng.
+Nǐ kěyǐ huòshì fā yóujiàn, huòshì dǎdiànhuà.
+Rénmen huòshì bùxíng, huòshì qíchē shàngbān.
+Jiàqī huòshì qù hǎi biān, huòshì qù pá shān.","On weekends he either reads or works out.
+The problem lies either in design or in quality.
+You can either send an email or make a phone call.
+People either walk or cycle to work.
+For vacation, either go to the beach or go hiking.","complex
+complex
+suggestion
+complex
+complex","Slightly more literary than 或者…或者….
+Analytical alternative.
+Offers two polite channels.
+Clean balanced contrast.
+Two attractive plans.","周末 他 或是 读书 或是 去 锻炼
+问题 或是 出 在 设计 上 或是 出 在 质量 上
+你 可以 或是 发 邮件 或是 打电话
+人 们 或是 步行 或是 骑 车 上班
+假期 或是 去 海 边 或是 去 爬 山",
+hsk-5,5.58,句子的类型,复句,假设复句,一旦……，就……,"Hypothetical compound sentence: 一旦……，就…… (once…, then…)","一旦……，就……
+一旦……，就……
+一旦……，就……
+一旦……，就……
+一旦……，就……","一旦错过这次机会，就很难再有了。
+一旦开始，就一定要坚持下去。
+一旦发生危险，就立刻离开。
+一旦养成习惯，就很难改变。
+一旦下雨，温度就会下降。","Yídàn cuòguò zhè cì jīhuì, jiù hěn nán zài yǒu le.
+Yídàn kāishǐ, jiù yídìng yào jiānchí xiàqù.
+Yídàn fāshēng wēixiǎn, jiù lìkè líkāi.
+Yídàn yǎngchéng xíguàn, jiù hěn nán gǎibiàn.
+Yídàn xiàyǔ, wēndù jiù huì xiàjiàng.","Once you miss this chance, it'll be hard to get again.
+Once you begin, you must stick with it.
+Once danger arises, leave immediately.
+Once a habit forms, it's hard to change.
+Once it rains, the temperature will drop.","complex
+complex
+complex
+complex
+complex","Stresses irreversible or serious trigger.
+Motivational conditional.
+Emergency protocol.
+Common reflective statement.
+Weather rule.","一旦 错过 这 次 机会 就 很 难 再 有 了
+一旦 开始 就 一定 要 坚持 下去
+一旦 发生 危险 就 立刻 离开
+一旦 养成 习惯 就 很 难 改变
+一旦 下雨 温度 就 会 下降",
+hsk-5,5.59,句子的类型,复句,假设复句,假如……，（就）……,"Hypothetical compound sentence: 假如……，（就）…… (supposing / if…, then…)","假如……，（就）……
+假如……，（就）……
+假如……，（就）……
+假如……，（就）……
+假如……，（就）……","假如我有更多时间，就去外国旅游。
+假如你是他，你会怎么决定？
+假如遇到困难，请及时联系我们。
+假如没有他的帮助，我们就做不完了。
+假如明天晴天，我们就去公园散步。","Jiǎrú wǒ yǒu gèng duō shíjiān, jiù qù wàiguó lǚyóu.
+Jiǎrú nǐ shì tā, nǐ huì zěnme juédìng?
+Jiǎrú yùdào kùnnan, qǐng jíshí liánxì wǒmen.
+Jiǎrú méiyǒu tā de bāngzhù, wǒmen jiù zuò bù wán le.
+Jiǎrú míngtiān qíng tiān, wǒmen jiù qù gōngyuán sànbù.","If I had more time, I'd travel abroad.
+If you were him, how would you decide?
+If you encounter difficulties, please contact us promptly.
+If not for his help, we wouldn't have finished.
+If tomorrow is sunny, we'll stroll in the park.","complex
+question
+complex
+complex
+complex","Hypothetical wish.
+Hypothetical perspective question.
+Formal customer-service tone.
+Counterfactual past condition.
+Simple outdoor plan.","假如 我 有 更 多 时间 就 去 外国 旅游
+假如 你 是 他 你 会 怎么 决定
+假如 遇到 困难 请 及时 联系 我们
+假如 没有 他 的 帮助 我们 就 做 不 完 了
+假如 明天 晴 天 我们 就 去 公园 散步",
+hsk-5,5.60,句子的类型,复句,假设复句,万一……，（就）……,Hypothetical warning sentence: 万一……，（就）…… (just in case / in the unlikely event that…),"万一……，（就）……
+万一……，（就）……
+万一……，（就）……
+万一……，（就）……
+万一……，（就）……","带把伞吧，万一下雨了呢。
+万一赶不上飞机，我们就换票。
+早一点儿出发吧，万一路上堵车呢。
+万一他不答应，我们还有别的办法。
+把地址记下来，万一忘记就麻烦了。","Dài bǎ sǎn ba, wànyī xiàyǔ le ne.
+Wànyī gǎn bù shàng fēijī, wǒmen jiù huàn piào.
+Zǎo yìdiǎnr chūfā ba, wànyī lùshàng dǔchē ne.
+Wànyī tā bù dāying, wǒmen hái yǒu biéde bànfǎ.
+Bǎ dìzhǐ jì xiàlái, wànyī wàngjì jiù máfan le.","Bring an umbrella, just in case it rains.
+Just in case we miss the flight, we'll change tickets.
+Leave earlier, just in case there's traffic.
+Just in case he says no, we have other options.
+Write the address down; if you forget it'll be trouble.","complex
+complex
+complex
+complex
+complex","万一 marks a low-probability unwanted event.
+Contingency plan.
+Natural spoken warning.
+Backup planning.
+Practical reminder.","带 把 伞 吧 万一 下雨 了 呢
+万一 赶 不 上 飞机 我们 就 换 票
+早 一点儿 出发 吧 万一 路上 堵车 呢
+万一 他 不 答应 我们 还 有 别的 办法
+把 地址 记 下来 万一 忘记 就 麻烦 了",
+hsk-5,5.61,句子的类型,复句,假设复句,……，要不然/不然……,"Alternative warning sentence: ……，要不然/不然…… (…, otherwise …)","……，要不然/不然……
+……，要不然/不然……
+……，要不然/不然……
+……，要不然/不然……
+……，要不然/不然……","快走吧，要不然就要迟到了。
+你得按时吃药，不然好不了。
+把窗户关上吧，要不然风太大了。
+谢谢你提醒我，不然我真忘了。
+别熬夜了，要不然明天没精神。","Kuài zǒu ba, yàobùrán jiù yào chídào le.
+Nǐ děi ànshí chī yào, bùrán hǎo bù liǎo.
+Bǎ chuānghu guān shàng ba, yàobùrán fēng tài dà le.
+Xièxie nǐ tíxǐng wǒ, bùrán wǒ zhēn wàng le.
+Bié áoyè le, yàobùrán míngtiān méi jīngshén.","Hurry up, otherwise we'll be late.
+You must take medicine on time, or you won't recover.
+Close the window, otherwise the wind is too strong.
+Thanks for reminding me; otherwise I'd have forgotten.
+Don't stay up late, otherwise you'll have no energy tomorrow.","complex
+complex
+complex
+complex
+complex","Spoken counterpart of 否则.
+Shorter conversational 不然.
+Everyday household suggestion.
+Counterfactual relief.
+Health reminder.","快 走 吧 要不然 就 要 迟到 了
+你 得 按时 吃 药 不然 好 不 了
+把 窗户 关 上 吧 要不然 风 太 大 了
+谢谢 你 提醒 我 不然 我 真 忘 了
+别 熬夜 了 要不然 明天 没 精神",
+hsk-5,5.62,句子的类型,复句,因果复句,……，因而……,"Formal causal sentence: ……，因而…… (…, therefore / thus …)","……，因而……
+……，因而……
+……，因而……
+……，因而……
+……，因而……","他准备充分，因而取得了好成绩。
+这里气候温暖，因而鲜花四季不断。
+由于缺乏经验，因而出现了一些失误。
+产品价格合理，因而很受欢迎。
+他态度认真，因而大家都很信任他。","Tā zhǔnbèi chōngfèn, yīn'ér qǔdé le hǎo chéngjì.
+Zhèlǐ qìhòu wēnnuǎn, yīn'ér xiānhuā sìjì búduàn.
+Yóuyú quēfá jīngyàn, yīn'ér chūxiàn le yìxiē shīwù.
+Chǎnpǐn jiàgé hélǐ, yīn'ér hěn shòu huānyíng.
+Tā tàidu rènzhēn, yīn'ér dàjiā dōu hěn xìnrèn tā.","He prepared thoroughly, and therefore achieved good results.
+The climate here is warm, so flowers bloom year-round.
+Due to lacking experience, some mistakes occurred.
+The product is reasonably priced, hence very popular.
+His attitude is earnest, so everyone trusts him.","complex
+complex
+complex
+complex
+complex","Formal written counterpart of 所以.
+Formal geographic description.
+Pairs cleanly with 由于.
+Business report style.
+Formal character evaluation.","他 准备 充分 因而 取得 了 好 成绩
+这里 气候 温暖 因而 鲜花 四季 不断
+由于 缺乏 经验 因而 出现 了 一些 失误
+产品 价格 合理 因而 很 受 欢迎
+他 态度 认真 因而 大家 都 很 信任 他",
+hsk-5,5.63,句子的类型,复句,因果复句,……，可见……,"Inferential causal sentence: ……，可见…… (…, which shows / it is clear that…)","……，可见……
+……，可见……
+……，可见……
+……，可见……
+……，可见……","她每天练习到很晚，可见多努力。
+大家都选他当队长，可见他很优秀。
+这本书卖得特别好，可见很受欢迎。
+他连吃饭都忘了，可见有多认真。
+经过讨论方案很快确定了，可见效率很高。","Tā měitiān liànxí dào hěn wǎn, kějiàn duō nǔlì.
+Dàjiā dōu xuǎn tā dāng duìzhǎng, kějiàn tā hěn yōuxiù.
+Zhè běn shū mài de tèbié hǎo, kějiàn hěn shòu huānyíng.
+Tā lián chī fàn dōu wàng le, kějiàn yǒu duō rènzhēn.
+Jīngguò tǎolùn fāng'àn hěn kuài quèdìng le, kějiàn xiàolǜ hěn gāo.","She practices until very late every day; clearly how hardworking she is.
+Everyone chose him as captain; obviously he's outstanding.
+This book sells remarkably well; clearly it's popular.
+He even forgot to eat; shows how focused he was.
+After discussion the plan was quickly set; clearly efficiency is high.","complex
+complex
+complex
+complex
+complex","Draws an unmistakable conclusion.
+Evidence → obvious inference.
+Market evidence → conclusion.
+Highlight degree with 多.
+Formal meeting summary.","她 每 天 练习 到 很 晚 可见 多 努力
+大家 都 选 他 当 队长 可见 他 很 优秀
+这 本 书 卖 得 特别 好 可见 很 受 欢迎
+他 连 吃 饭 都 忘 了 可见 有 多 认真
+经过 讨论 方案 很 快 确定 了 可见 效率 很 高",
+hsk-5,5.64,句子的类型,复句,让步复句,哪怕……，也……,"Concessive hypothetical: 哪怕……，也…… (even if…, still…)","哪怕……，也……
+哪怕……，也……
+哪怕……，也……
+哪怕……，也……
+哪怕……，也……","哪怕只有一点儿希望，也要坚持。
+哪怕下再大的雨，他也会准时来。
+哪怕很难，我也要试一次。
+哪怕再忙，也要抽时间陪家人。
+哪怕失败了，也算是一次经验。","Nǎpà zhǐ yǒu yìdiǎnr xīwàng, yě yào jiānchí.
+Nǎpà xià zài dà de yǔ, tā yě huì zhǔnshí lái.
+Nǎpà hěn nán, wǒ yě yào shì yí cì.
+Nǎpà zài máng, yě yào chōu shíjiān péi jiārén.
+Nǎpà shībài le, yě suàn shì yí cì jīngyàn.","Even if there's only a tiny hope, keep going.
+No matter how heavy the rain, he'll arrive on time.
+Even if it's very hard, I'll still try once.
+Even if super busy, make time for family.
+Even if you fail, it still counts as experience.","complex
+complex
+complex
+complex
+complex","哪怕 emphasizes an extreme hypothetical concession.
+Highlights loyalty/reliability.
+Personal determination.
+Warm life reminder.
+Constructive mindset.","哪怕 只 有 一点儿 希望 也 要 坚持
+哪怕 下 再 大 的 雨 他 也 会 准时 来
+哪怕 很 难 我 也 要 试 一 次
+哪怕 再 忙 也 要 抽 时间 陪 家人
+哪怕 失败 了 也 算 是 一 次 经验",
+hsk-5,5.65,句子的类型,复句,递进复句,不但不/不但没有……，反而……,"Adversative progressive: 不但不/没有……，反而…… (not only didn't…, instead…)","不但不/没有……，反而……
+不但不/没有……，反而……
+不但不/没有……，反而……
+不但不/没有……，反而……
+不但不/没有……，反而……","他不但没有生气，反而笑着安慰我。
+价格不但没降低，反而涨了很多。
+他不但不休息，反而加班到很晚。
+天气不但没暖和，反而更冷了。
+批评不但没有帮助，反而让他紧张。","Tā búdàn méiyǒu shēngqì, fǎn'ér xiào zhe ānwèi wǒ.
+Jiàgé búdàn méi jiàngdī, fǎn'ér zhǎng le hěn duō.
+Tā búdàn bù xiūxi, fǎn'ér jiābān dào hěn wǎn.
+Tiānqì búdàn méi nuǎnhuo, fǎn'ér gèng lěng le.
+Pīpíng búdàn méiyǒu bāngzhù, fǎn'ér ràng tā jǐnzhāng.","Not only wasn't he angry, instead he smiled and comforted me.
+Prices not only didn't drop, they actually rose a lot.
+Not only didn't he rest, he worked overtime until late.
+The weather not only didn't warm up, it got colder.
+Criticism not only didn't help, it made him nervous.","complex
+complex
+complex
+complex
+complex","Shows the opposite of an expected negative reaction.
+Economic/shopping contrast.
+Contrasts expected action vs. reality.
+Weather reversal.
+Analytical cause-reversal.","他 不但 没有 生气 反而 笑 着 安慰 我
+价格 不但 没 降低 反而 涨 了 很 多
+他 不但 不 休息 反而 加班 到 很 晚
+天气 不但 没 暖和 反而 更 冷 了
+批评 不但 没有 帮助 反而 让 他 紧张",
+hsk-5,5.66,句子的类型,复句,递进复句,不是……，还/还是……,"Contrastive clarification: 不是……，还/还是…… (it's not just/only…, still need…)","不是……，还/还是……
+不是……，还/还是……
+不是……，还/还是……
+不是……，还/还是……
+不是……，还/还是……","不是光有目标就行，还要行动起来。
+这个问题不是一个人能解决的，还需要配合。
+不是我不愿意，还是时间安排不开。
+不是价格太贵，还是质量不够好。
+不是学得不够多，还是要多练习。","Bú shì guāng yǒu mùbiāo jiù xíng, hái yào xíngdòng qǐlái.
+Zhège wèntí bú shì yí gè rén néng jiějué de, hái xūyào pèihé.
+Bú shì wǒ bú yuànyi, háishi shíjiān ānpái bù kāi.
+Bú shì jiàgé tài guì, háishi zhìliàng bú gòu hǎo.
+Bú shì xué de bú gòu duō, háishi yào duō liànxí.","Having a goal alone isn't enough; you still must act.
+This isn't a one-person problem; it still needs cooperation.
+It's not that I'm unwilling; time just doesn't fit.
+It's not the high price; it's the quality not being good enough.
+It's not that you haven't studied enough; you need more practice.","complex
+complex
+complex
+complex
+complex","Clarifies what's truly needed.
+Teamwork framing.
+Polite excuse/explanation.
+Identifies the real deciding factor.
+Helpful learning insight.","不 是 光 有 目标 就 行 还 要 行动 起来
+这个 问题 不 是 一 个 人 能 解决 的 还 需要 配合
+不 是 我 不 愿意 还是 时间 安排 不 开
+不 是 价格 太 贵 还是 质量 不 够 好
+不 是 学 得 不 够 多 还是 要 多 练习",
+hsk-5,5.67,句子的类型,复句,目的复句,……，为的是……,"Purpose compound sentence: ……，为的是…… (…, the purpose being to / so as to…)","……，为的是……
+……，为的是……
+……，为的是……
+……，为的是……
+……，为的是……","他每天早起锻炼，为的是保持健康。
+我们提前出发，为的是避免堵车。
+他努力学习，为的是考上好大学。
+老师说话很慢，为的是让大家听懂。
+公司增加资金，为的是提高质量。","Tā měitiān zǎoqǐ duànliàn, wèideshì bǎochí jiànkāng.
+Wǒmen tíqián chūfā, wèideshì bìmiǎn dǔchē.
+Tā nǔlì xuéxí, wèideshì kǎo shàng hǎo dàxué.
+Lǎoshī shuōhuà hěn màn, wèideshì ràng dàjiā tīng dǒng.
+Gōngsī zēngjiā zījīn, wèideshì tígāo zhìliàng.","He exercises early every morning in order to stay healthy.
+We left ahead of time to avoid traffic.
+He studies hard so as to get into a good university.
+The teacher speaks slowly so everyone can understand.
+The company added funding in order to raise quality.","complex
+complex
+complex
+complex
+complex","为的是 introduces the explicit purpose clause.
+Practical purpose.
+Classic academic goal.
+Classroom consideration.
+Formal business tone.","他 每 天 早 起 锻炼 为 的 是 保持 健康
+我们 提前 出发 为 的 是 避免 堵车
+他 努力 学习 为 的 是 考 上 好 大学
+老师 说话 很 慢 为 的 是 让 大家 听 懂
+公司 增加 资金 为 的 是 提高 质量",
+hsk-5,5.68,句子的类型,复句,紧缩复句,没有……就没有……,"Contracted conditional: 没有……就没有…… (without…, there is no…)","没有……就没有……
+没有……就没有……
+没有……就没有……
+没有……就没有……
+没有……就没有……","没有努力就没有成功。
+没有准备就没有好成绩。
+没有大家的帮助就没有今天的结果。
+没有健康的身体就没有幸福的生活。
+没有坚持就没有进步。","Méiyǒu nǔlì jiù méiyǒu chénggōng.
+Méiyǒu zhǔnbèi jiù méiyǒu hǎo chéngjì.
+Méiyǒu dàjiā de bāngzhù jiù méiyǒu jīntiān de jiéguǒ.
+Méiyǒu jiànkāng de shēntǐ jiù méiyǒu xìngfú de shēnghuó.
+Méiyǒu jiānchí jiù méiyǒu jìnbù.","Without effort, there is no success.
+Without preparation, there are no good grades.
+Without everyone's help, there'd be no result today.
+Without a healthy body, there's no happy life.
+Without persistence, there is no progress.","complex
+complex
+complex
+complex
+complex","Classic emphatic principle.
+Academic principle.
+Grateful speech line.
+Life principle.
+Concise motivating statement.","没有 努力 就 没有 成功
+没有 准备 就 没有 好 成绩
+没有 大家 的 帮助 就 没有 今天 的 结果
+没有 健康 的 身体 就 没有 幸福 的 生活
+没有 坚持 就 没有 进步",
+hsk-5,5.69,句子的类型,复句,紧缩复句,不……不……,"Contracted sentence: 不……不…… (won't do B unless A happens / without A, no B)","不……不……
+不……不……
+不……不……
+不……不……
+不……不……","不看不知道，这里变化真大。
+不到最后不放弃。
+不吃早饭不行。
+不完成任务不回家。
+不见面不放心。","Bú kàn bù zhīdào, zhèlǐ biànhuà zhēn dà.
+Bú dào zuìhòu bú fàngqì.
+Bù chī zǎofàn bù xíng.
+Bù wánchéng rènwu bù huí jiā.
+Bú jiànmiàn bú fàngxīn.","You wouldn't know without seeing — this place changed so much.
+Never give up until the very end.
+Not eating breakfast won't do.
+Not going home until the task is finished.
+Won't feel at ease without seeing them in person.","complex
+statement
+negation
+statement
+statement","Tight double-negative pair.
+Concise motto.
+Everyday health reminder.
+Strong determination.
+Emotional tight phrasing.","不 看 不 知道 这 里 变化 真 大
+不 到 最后 不 放弃
+不 吃 早饭 不 行
+不 完成 任务 不 回 家
+不 见面 不 放心",
+hsk-5,5.70,句子的类型,复句,紧缩复句,再……也……,"Contracted concessive: 再……也…… (no matter how …, still …)","再……也……
+再……也……
+再……也……
+再……也……
+再……也……","困难再大，我们也要克服。
+路再远，我也要回家过年。
+他再忙，也按时给我打电话。
+这道题再难，我也得试一试。
+东西再便宜，不需要也别买。","Kùnnan zài dà, wǒmen yě yào kèfú.
+Lù zài yuǎn, wǒ yě yào huí jiā guònián.
+Tā zài máng, yě ànshí gěi wǒ dǎdiànhuà.
+Zhè dào tí zài nán, wǒ yě děi shì yi shì.
+Dōngxi zài piányi, bù xūyào yě bié mǎi.","No matter how big the difficulty, we'll overcome it.
+No matter how far, I'll go home for New Year.
+No matter how busy he is, he calls me on time.
+No matter how hard this problem is, I must try it.
+No matter how cheap, don't buy what you don't need.","complex
+complex
+complex
+complex
+complex","再 + adj + 也 emphasizes firm resolve.
+Warm cultural sentiment.
+Praises consistency.
+Academic perseverance.
+Smart practical advice.","困难 再 大 我们 也 要 克服
+路 再 远 我 也 要 回 家 过年
+他 再 忙 也 按时 给 我 打电话
+这 道 题 再 难 我 也 得 试一试
+东西 再 便宜 不 需要 也 别 买",

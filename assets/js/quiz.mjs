@@ -1612,7 +1612,11 @@ export function initQuiz({
         import("./grammar-model.mjs"),
       ])
         .then(async ([quizMod, modelMod]) => {
-          const entries = await modelMod.loadGrammarEntries();
+          const [rawEntries, meta] = await Promise.all([
+            modelMod.loadGrammarEntries(),
+            modelMod.loadGrammarMeta(),
+          ]);
+          const entries = modelMod.attachGrammarMeta(rawEntries, meta);
           grammarQuizMod = quizMod;
           grammarEngine = quizMod.makeGrammarQuizEngine(entries);
           grammarStore = quizMod.createGrammarProgressStore(window.indexedDB);
@@ -1672,10 +1676,12 @@ export function initQuiz({
             ? "Choose the Chinese grammar pattern for this meaning"
             : "Which grammar pattern is used in this sentence?";
     const e = q.entry;
+    const hintPinyin = q.hintPinyin || (q.mode === "grammar-meaning" ? e.pinyin : e.examplePinyin);
+    const hintTranslation = q.hintTranslation || e.translation;
     const hints = [];
     if (q.mode === "grammar-blank" || q.mode === "grammar-example") {
-      if (e.examplePinyin) hints.push(`<button type="button" data-g-hint="pinyin">Show pinyin</button>`);
-      if (e.translation) hints.push(`<button type="button" data-g-hint="translation">Show translation</button>`);
+      if (hintPinyin) hints.push(`<button type="button" data-g-hint="pinyin">Show pinyin</button>`);
+      if (hintTranslation) hints.push(`<button type="button" data-g-hint="translation">Show translation</button>`);
       if (q.mode === "grammar-example") {
         hints.push(`<button type="button" data-g-speak="example">🔊 Listen</button>`);
       }
@@ -1683,11 +1689,11 @@ export function initQuiz({
       if (e.pinyin) hints.push(`<button type="button" data-g-hint="pinyin">Show pinyin</button>`);
       if (e.example) hints.push(`<button type="button" data-g-hint="example">Show example</button>`);
     } else if (q.mode === "grammar-pattern") {
-      if (e.translation) hints.push(`<button type="button" data-g-hint="translation">Show example translation</button>`);
+      if (hintTranslation) hints.push(`<button type="button" data-g-hint="translation">Show example translation</button>`);
     }
     const hintPanels = `
-      ${e.examplePinyin || e.pinyin ? `<p id="g-hint-pinyin" class="quiz-meta" hidden>${esc(q.mode === "grammar-meaning" ? e.pinyin : e.examplePinyin)}</p>` : ""}
-      ${e.translation ? `<p id="g-hint-translation" class="quiz-meta" hidden>${esc(e.translation)}</p>` : ""}
+      ${hintPinyin ? `<p id="g-hint-pinyin" class="quiz-meta" lang="zh-Latn" hidden>${esc(hintPinyin)}</p>` : ""}
+      ${hintTranslation ? `<p id="g-hint-translation" class="quiz-meta" hidden>${esc(hintTranslation)}</p>` : ""}
       ${q.mode === "grammar-meaning" && e.example ? `<p id="g-hint-example" class="quiz-meta" lang="zh-Hans" hidden>${esc(e.example)}</p>` : ""}`;
 
     grammarBodyEl.innerHTML = `
@@ -1758,8 +1764,11 @@ export function initQuiz({
   });
   grammarBodyEl?.addEventListener("click", async (e) => {
     const speakBtn = e.target.closest?.("[data-g-speak]");
-    if (speakBtn && grammarCurrent?.entry?.example) {
-      grammarSpeech.playSpeech(grammarCurrent.entry.example, grammarSpeechEl);
+    if (speakBtn && (grammarCurrent?.exampleLine || grammarCurrent?.entry?.example)) {
+      grammarSpeech.playSpeech(
+        grammarCurrent.exampleLine || grammarCurrent.entry.example,
+        grammarSpeechEl,
+      );
       return;
     }
     const hint = e.target.closest?.("[data-g-hint]");
@@ -1803,16 +1812,28 @@ export function initQuiz({
     const explainEl = grammarBodyEl.querySelector("#grammar-quiz-explain");
     if (explainEl) {
       explainEl.hidden = false;
+      const shownExample = q.exampleLine || entry.example;
+      const shownPinyin = q.hintPinyin || entry.examplePinyin;
+      const shownTranslation = q.hintTranslation || entry.translation;
+      const shownNote =
+        q.exampleIndex >= 0 && Array.isArray(entry.grammarNotes)
+          ? entry.grammarNotes[q.exampleIndex] || ""
+          : "";
+      const shownSubPattern =
+        q.exampleIndex >= 0 && Array.isArray(entry.subPatterns)
+          ? entry.subPatterns[q.exampleIndex] || ""
+          : "";
       explainEl.innerHTML = `
         <div class="grammar-quiz-card-head">
           <span class="grammar-quiz-card-title" lang="zh-Hans">${esc(entry.structure)}</span>
           <span class="grammar-quiz-card-meta">HSK ${esc(entry.level)} · ${esc(entry.code)}</span>
         </div>
-        ${entry.pinyin ? `<p class="quiz-meta" lang="zh-Latn">${esc(entry.pinyin)}</p>` : ""}
+        ${entry.patternEnglish || entry.pinyin ? `<p class="quiz-meta">${esc(entry.patternEnglish || entry.pinyin)}</p>` : ""}
         <p><strong>Meaning:</strong> ${esc(entry.meaning)}</p>
-        <p class="grammar-quiz-example" lang="zh-Hans">${quizMod.highlightGrammarInExample(entry)}</p>
-        ${entry.examplePinyin ? `<p class="quiz-meta" lang="zh-Latn">${esc(entry.examplePinyin)}</p>` : ""}
-        ${entry.translation ? `<p class="quiz-meta">${esc(entry.translation)}</p>` : ""}
+        <p class="grammar-quiz-example" lang="zh-Hans">${quizMod.highlightGrammarInExample({ structure: entry.structure, example: shownExample, subPattern: shownSubPattern, meaning: entry.meaning })}</p>
+        ${shownPinyin ? `<p class="quiz-meta" lang="zh-Latn">${esc(shownPinyin)}</p>` : ""}
+        ${shownTranslation ? `<p class="quiz-meta">${esc(shownTranslation)}</p>` : ""}
+        ${shownNote ? `<p class="quiz-meta">${esc(shownNote)}</p>` : ""}
         <button type="button" class="grammar-speak-btn" data-g-speak="card">🔊 Listen to example</button>`;
     }
     if (grammarNextBtn) {
@@ -3186,9 +3207,14 @@ export function initQuiz({
       ...grammarLearnBody.querySelectorAll("[data-learn-input]"),
     ].map((ta) => ta.value);
 
-    const highlightGrammarText = (structure, line) =>
+    const highlightGrammarText = (structure, line, subPattern = "", meaning = "") =>
       grammarQuizMod?.highlightGrammarInExample
-        ? grammarQuizMod.highlightGrammarInExample({ structure, example: line })
+        ? grammarQuizMod.highlightGrammarInExample({
+            structure,
+            example: line,
+            subPattern,
+            meaning,
+          })
         : esc(line);
     const itemsHtml = items
       .map((item, idx) => {
@@ -3233,21 +3259,32 @@ export function initQuiz({
       .split(/\r?\n/)
       .map((line) => line.trim())
       .filter(Boolean);
+    const pinyinLines = String(grammar.examplePinyin || "")
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter(Boolean);
     const translationLines = String(grammar.translation || "")
       .split(/\r?\n/)
       .map((line) => line.trim())
       .filter(Boolean);
+    const subPatterns = Array.isArray(grammar.subPatterns) ? grammar.subPatterns : [];
+    const grammarNotes = Array.isArray(grammar.grammarNotes) ? grammar.grammarNotes : [];
+    const showSubBadge = new Set(subPatterns).size > 1;
     const exampleHtml = exampleLines.length
       ? `<div class="grammar-learn-example-wrap">
           <div class="grammar-learn-example-label">Implementation examples</div>
           <div class="grammar-learn-example" lang="zh-Hans">
             ${exampleLines
               .map((line, idx) => {
+                const py =
+                  pinyinLines.length === exampleLines.length ? pinyinLines[idx] : "";
                 const en =
                   translationLines.length === exampleLines.length
                     ? translationLines[idx]
                     : translationLines[idx] || "";
-                return `<div class="grammar-example-line"><span class="grammar-example-content"><span class="grammar-example-text">${highlightGrammarText(grammar.structure, line)}</span>${en ? `<span class="grammar-example-en" lang="en">${esc(en)}</span>` : ""}</span><button type="button" class="grammar-learn-audio-btn" data-learn-play-example-line="${idx}" aria-label="Play example ${idx + 1}">🔊</button></div>`;
+                const sub = showSubBadge && subPatterns[idx] ? subPatterns[idx] : "";
+                const note = grammarNotes[idx] || "";
+                return `<div class="grammar-example-line"><span class="grammar-example-content">${sub ? `<span class="grammar-sub-badge">${esc(sub)}</span>` : ""}<span class="grammar-example-text">${highlightGrammarText(grammar.structure, line, subPatterns[idx] || "", grammar.meaning)}</span>${py ? `<span class="grammar-example-py" lang="zh-Latn">${esc(py)}</span>` : ""}${en ? `<span class="grammar-example-en" lang="en">${esc(en)}</span>` : ""}${note ? `<span class="grammar-example-note" lang="en">${esc(note)}</span>` : ""}</span><button type="button" class="grammar-learn-audio-btn" data-learn-play-example-line="${idx}" aria-label="Play example ${idx + 1}">🔊</button></div>`;
               })
               .join("")}
           </div>
@@ -3260,7 +3297,7 @@ export function initQuiz({
           ${grammar.example ? `<button type="button" class="grammar-learn-audio-btn" data-learn-play-example="1">🔊 Play all examples</button>` : ""}
         </div>
         <h3 class="grammar-learn-pattern" lang="zh-Hans">${esc(grammar.structure || grammar.meaning)}</h3>
-        ${grammar.structureEnglish ? `<p class="grammar-learn-py">${esc(grammar.structureEnglish)}</p>` : ""}
+        ${grammar.patternEnglish || grammar.structureEnglish ? `<p class="grammar-learn-py">${esc(grammar.patternEnglish || grammar.structureEnglish)}</p>` : ""}
         ${grammar.meaning ? `<p class="grammar-learn-meaning">${esc(grammar.meaning)}</p>` : ""}
         ${exampleHtml}
       </div>

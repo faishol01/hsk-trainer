@@ -1,6 +1,8 @@
 import {
   parseGrammarTSV,
   loadGrammarEntries,
+  loadGrammarMeta,
+  attachGrammarMeta,
   filterGrammar,
   grammarCounts,
   splitGrammarExamples,
@@ -33,26 +35,38 @@ export function initGrammarExplorer() {
       entry.structure || entry.meaning || `Grammar ${entry.code}`;
     el("structure").lang = entry.structure ? "zh-Hans" : "en";
     el("meta").textContent = `HSK ${entry.level} | ${entry.code}`;
-    el("pinyin").textContent = entry.pinyin || entry.structureEnglish || "";
-    el("pinyin").hidden = !(entry.pinyin || entry.structureEnglish);
+    const subtitle = entry.patternEnglish || entry.pinyin || entry.structureEnglish || "";
+    el("pinyin").textContent = subtitle;
+    el("pinyin").hidden = !subtitle;
     el("meaning").textContent =
       entry.meaning || "No English equivalent supplied.";
     const exampleLines = splitGrammarExamples(entry.example);
+    const pinyinLines = splitGrammarExamples(entry.examplePinyin);
     const translationLines = splitGrammarExamples(entry.translation);
+    const subPatterns = Array.isArray(entry.subPatterns) ? entry.subPatterns : [];
+    const grammarNotes = Array.isArray(entry.grammarNotes) ? entry.grammarNotes : [];
+    const showSubBadge = new Set(subPatterns).size > 1;
     if (exampleLines.length) {
       el("example").innerHTML = exampleLines
         .map((line, idx) => {
+          const py =
+            pinyinLines.length === exampleLines.length ? pinyinLines[idx] : "";
           const en =
             translationLines.length === exampleLines.length
               ? translationLines[idx]
               : translationLines[idx] || "";
-          return `<span class="grammar-example-line"><span class="grammar-example-content"><span class="grammar-example-text" lang="zh-Hans">${highlightGrammarInExample({ structure: entry.structure, example: line })}</span>${en ? `<span class="grammar-example-en">${esc(en)}</span>` : ""}</span><button type="button" class="grammar-learn-audio-btn" data-grammar-play-line="${idx}" aria-label="Play example ${idx + 1}">🔊</button></span>`;
+          const sub = showSubBadge && subPatterns[idx] ? subPatterns[idx] : "";
+          const note = grammarNotes[idx] || "";
+          return `<span class="grammar-example-line"><span class="grammar-example-content">${sub ? `<span class="grammar-sub-badge" lang="zh-Hans">${esc(sub)}</span>` : ""}<span class="grammar-example-text" lang="zh-Hans">${highlightGrammarInExample({ structure: entry.structure, example: line, subPattern: subPatterns[idx] || "", meaning: entry.meaning })}</span>${py ? `<span class="grammar-example-py" lang="zh-Latn">${esc(py)}</span>` : ""}${en ? `<span class="grammar-example-en">${esc(en)}</span>` : ""}${note ? `<span class="grammar-example-note">${esc(note)}</span>` : ""}</span><button type="button" class="grammar-learn-audio-btn" data-grammar-play-line="${idx}" aria-label="Play example ${idx + 1}">🔊</button></span>`;
         })
         .join("");
     } else {
       el("example").textContent = "No example supplied.";
     }
-    el("example-pinyin").textContent = entry.examplePinyin;
+    el("example-pinyin").textContent =
+      pinyinLines.length && pinyinLines.length === exampleLines.length
+        ? ""
+        : entry.examplePinyin;
     el("translation").textContent =
       translationLines.length && translationLines.length === exampleLines.length
         ? ""
@@ -87,7 +101,7 @@ export function initGrammarExplorer() {
         .slice(page * pageSize, (page + 1) * pageSize)
         .map(
           (entry) =>
-            `<button class="grammar-item" type="button" data-grammar-id="${entry.id}" aria-current="${selected?.id === entry.id}"><span class="grammar-item-meta">HSK ${entry.level} | ${esc(entry.code)}</span><strong lang="zh-Hans">${esc(entry.structure || entry.meaning || `Grammar ${entry.code}`)}</strong><span>${esc(entry.pinyin || entry.structureEnglish || "")}</span><span class="grammar-item-meaning">${esc(entry.meaning)}</span></button>`,
+            `<button class="grammar-item" type="button" data-grammar-id="${entry.id}" aria-current="${selected?.id === entry.id}"><span class="grammar-item-meta">HSK ${entry.level} | ${esc(entry.code)}</span><strong lang="zh-Hans">${esc(entry.structure || entry.meaning || `Grammar ${entry.code}`)}</strong><span>${esc(entry.patternEnglish || entry.pinyin || entry.structureEnglish || "")}</span><span class="grammar-item-meaning">${esc(entry.meaning)}</span></button>`,
         )
         .join("") ||
       '<p class="grammar-empty">No grammar matches. Try another level or search term.</p>';
@@ -107,7 +121,11 @@ export function initGrammarExplorer() {
     el("retry").hidden = true;
     loading = (async () => {
       try {
-        entries = await loadGrammarEntries();
+        const [rawEntries, meta] = await Promise.all([
+          loadGrammarEntries(),
+          loadGrammarMeta(),
+        ]);
+        entries = attachGrammarMeta(rawEntries, meta);
         const counts = grammarCounts(entries);
         for (const option of el("level").options) {
           if (option.value !== "all")

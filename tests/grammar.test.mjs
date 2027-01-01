@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import {
   GRAMMAR_COLUMNS,
   parseGrammarTSV,
+  attachGrammarMeta,
   filterGrammar,
   grammarCounts,
   translateGrammarStructure,
@@ -30,11 +31,32 @@ test("the supplied grammar TSV loads all 459 entries and all six levels", () => 
   assert.equal(entries[0].code, "1.01");
   assert.equal(entries[0].structure, "小—、第—");
   assert.equal(entries[0].meaning, "前缀");
-  assert.ok(entries[0].translation.includes("Where did Xiao Gao go?"));
+  assert.ok(entries[0].translation.includes("Today we are studying Lesson 1."));
+  assert.ok(entries.every((entry) => entry.examplePinyin.trim().length > 0));
   assert.ok(entries.every((entry) => entry.translation.trim().length > 0));
+  assert.equal(
+    entries.every(
+      (entry) =>
+        entry.example.split("\n").length === 5 &&
+        entry.examplePinyin.split("\n").length === 5 &&
+        entry.translation.split("\n").length === 5,
+    ),
+    true,
+  );
   assert.equal(entries.at(-1).code, "6.50");
   assert.equal(entries.at(-1).structure, "……，以便……");
   assert.equal(entries.filter((entry) => entry.code === "1.01").length, 1);
+
+  const meta = JSON.parse(
+    readFileSync(
+      new URL("../data/grammar-examples-meta.json", import.meta.url),
+      "utf8",
+    ),
+  );
+  const enriched = attachGrammarMeta(entries, meta);
+  assert.ok(enriched.every((entry) => entry.patternEnglish.trim().length > 0));
+  assert.ok(enriched.every((entry) => entry.subPatterns.length === 5));
+  assert.ok(enriched.every((entry) => entry.grammarNotes.length === 5));
 });
 
 test("grammar search matches characters, category meaning, example and code", () => {
@@ -45,7 +67,7 @@ test("grammar search matches characters, category meaning, example and code", ()
     ),
   );
   assert.ok(
-    filterGrammar(entries, { query: "小高去哪儿了" }).some(
+    filterGrammar(entries, { query: "小李在家做饭呢" }).some(
       (entry) => entry.code === "1.01",
     ),
   );
