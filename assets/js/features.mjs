@@ -5,7 +5,7 @@ import { initWordStats } from "./stats.mjs";
 
 // Shared progress and interfaces initialize once; heavier features remain lazy.
 let features;
-export function ensureFeatures({ onHome, onStatistics, onExploreWord } = {}) {
+export function ensureFeatures({ onHome, onStatistics, onExploreWord, onTrainGrammar } = {}) {
   if (features) return features;
   const cloudReady = ensureCloudSync(data);
   const flashcards = initFlashcards(data, cloudReady, {
@@ -20,6 +20,7 @@ export function ensureFeatures({ onHome, onStatistics, onExploreWord } = {}) {
     cloudReady,
     bindLaunch: false,
     onNavigate: onStatistics,
+    onTrainGrammar,
     onClose: onHome,
   });
   let relationships,

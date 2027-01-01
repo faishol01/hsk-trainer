@@ -2,11 +2,15 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { IDBFactory, IDBKeyRange } from "fake-indexeddb";
 import {
+  GRAMMAR_MODES,
+  buildGrammarStats,
   buildWordStats,
+  filterGrammarStats,
   filterWordStats,
+  summarizeGrammarStats,
   summarizeStats,
 } from "../assets/js/stats-model.mjs";
-import { readProgressSnapshot } from "../assets/js/progress.mjs";
+import { readGrammarProgress, readProgressSnapshot } from "../assets/js/progress.mjs";
 import { flashcardKey } from "../assets/js/flashcard-model.mjs";
 import { readGuest } from "../assets/js/cloud-sync.mjs";
 
@@ -300,4 +304,66 @@ test("word stats compute separated EN->Hanzi, Hanzi->EN, and Pinyin scores with 
   assert.equal(rows[0].quiz.modes.find((m) => m.mode === "character").label, "English → Hanzi");
   assert.equal(rows[0].quiz.modes.find((m) => m.mode === "translation").label, "Hanzi → English");
   assert.equal(rows[0].quiz.modes.find((m) => m.mode === "pinyin").label, "Pinyin");
+});
+
+test("grammar stats aggregate accuracy, per-mode results, due state, filters, and missing DB safely", async () => {
+  const grammarEntries = [
+    { id: 1, level: 1, code: "1.01", lesson: "前缀", structure: "小—、第—", meaning: "Prefixes" },
+    { id: 2, level: 2, code: "2.70", lesson: "因果复句", structure: "因为……，所以……", meaning: "Because... therefore..." },
+    { id: 3, level: 3, code: "3.86", lesson: "并列复句", structure: "一边……，一边……", meaning: "At the same time" },
+  ];
+  const records = [
+    {
+      key: "2.70|因为……，所以……",
+      correct: 3,
+      incorrect: 1,
+      streak: 2,
+      dueAt: 1000,
+      lastAnswered: "2026-11-13T00:00:00Z",
+      lastResult: "correct",
+      byMode: {
+        "grammar-blank": { correct: 2, incorrect: 0 },
+        "ai-learn": { correct: 1, incorrect: 1 },
+      },
+    },
+    {
+      key: "3.86|一边……，一边……",
+      correct: 0,
+      incorrect: 2,
+      streak: 0,
+      dueAt: 5000,
+      lastResult: "incorrect",
+      byMode: {
+        "grammar-pattern": { correct: 0, incorrect: 2 },
+      },
+    },
+  ];
+  const rows = buildGrammarStats(grammarEntries, records, 2000);
+  assert.equal(rows.length, 3);
+  assert.equal(rows[0].practiced, false);
+  assert.equal(rows[1].accuracy, 75);
+  assert.equal(rows[1].due, true);
+  assert.equal(rows[1].modes.length, GRAMMAR_MODES.length);
+  assert.equal(rows[1].modes.find((m) => m.mode === "grammar-blank").accuracy, 100);
+  assert.equal(rows[1].modes.find((m) => m.mode === "ai-learn").accuracy, 50);
+  assert.equal(rows[2].due, false);
+
+  const summary = summarizeGrammarStats(rows);
+  assert.deepEqual(summary, {
+    patterns: 3,
+    practiced: 2,
+    correct: 3,
+    answers: 6,
+    due: 1,
+    accuracy: 50,
+  });
+
+  assert.deepEqual(filterGrammarStats(rows, { status: "new" }).map((r) => r.id), [1]);
+  assert.deepEqual(filterGrammarStats(rows, { status: "due" }).map((r) => r.id), [2]);
+  assert.deepEqual(filterGrammarStats(rows, { level: "3" }).map((r) => r.id), [3]);
+  assert.deepEqual(filterGrammarStats(rows, { sort: "accuracy" }).map((r) => r.id), [3, 2, 1]);
+  assert.deepEqual(filterGrammarStats(rows, { query: "2.70" }).map((r) => r.id), [2]);
+
+  const missingDb = new IDBFactory();
+  assert.deepEqual(await readGrammarProgress(missingDb), []);
 });

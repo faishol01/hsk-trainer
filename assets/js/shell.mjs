@@ -71,6 +71,7 @@ export function initFeatureShell() {
             onHome: () => navigate(),
             onStatistics: (entry) => navigate("statistics", entry),
             onExploreWord: (wordId) => navigate("explorer", wordId),
+            onTrainGrammar: (entry) => navigate("quiz", { trainGrammar: entry }),
           });
           return common;
         })

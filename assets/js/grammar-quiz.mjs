@@ -716,7 +716,12 @@ export function createGrammarProgressStore(indexedDBApi) {
         updated = old;
         store.put(old);
       };
-      tx.oncomplete = () => resolve(updated);
+      tx.oncomplete = () => {
+        if (typeof window !== "undefined" && typeof CustomEvent === "function") {
+          window.dispatchEvent(new CustomEvent("hsk-progress-saved"));
+        }
+        resolve(updated);
+      };
       tx.onerror = tx.onabort = () =>
         reject(tx.error || new Error("Could not save grammar progress"));
     });

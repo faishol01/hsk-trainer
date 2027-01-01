@@ -194,6 +194,10 @@ export async function readProgressSnapshot(
     throw new Error("Account changed while reading progress");
   return { account: null, quiz, flashcards };
 }
+
+export async function readGrammarProgress(indexedDBApi) {
+  return readGuest(indexedDBApi, "hsk-grammar-quiz", "grammarProgress");
+}
 function notifyStats() {
   if (typeof window !== "undefined" && typeof CustomEvent === "function") {
     window.dispatchEvent(new CustomEvent("hsk-progress-saved"));

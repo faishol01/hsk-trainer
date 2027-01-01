@@ -1,8 +1,16 @@
-import { readProgressSnapshot } from "./progress.mjs";
+import { readGrammarProgress, readProgressSnapshot } from "./progress.mjs";
 import { flashcardKey } from "./flashcard-model.mjs";
 import {
+  attachGrammarMeta,
+  loadGrammarEntries,
+  loadGrammarMeta,
+} from "./grammar-model.mjs";
+import {
+  buildGrammarStats,
   buildWordStats,
+  filterGrammarStats,
   filterWordStats,
+  summarizeGrammarStats,
   summarizeStats,
 } from "./stats-model.mjs";
 import { esc } from "./utils.mjs";
@@ -42,6 +50,7 @@ export function initWordStats({
   indexedDBApi = window.indexedDB,
   bindLaunch = true,
   onNavigate,
+  onTrainGrammar,
   onClose,
 }) {
   const el = (id) => document.getElementById("stats-" + id);
@@ -50,9 +59,14 @@ export function initWordStats({
     wordLaunch = document.getElementById("word-stats");
   const pageSize = 50;
   let rows = [],
+    grammarEntries = null,
+    grammarRows = [],
     selected = null,
     detailKey = null,
+    grammarDetailKey = null,
+    activeTab = "vocab",
     page = 0,
+    grammarPage = 0,
     generation = 0;
 
   function nextReview(row) {
@@ -61,6 +75,87 @@ export function initWordStats({
     return row.flashcards.dueAt === null
       ? "Not scheduled"
       : date(row.flashcards.dueAt);
+  }
+  function nextGrammarReview(row) {
+    if (!row.practiced) return "Not practiced";
+    if (row.due) return "Due now";
+    return row.dueAt === null ? "Not scheduled" : date(row.dueAt);
+  }
+  function setTab(tab) {
+    activeTab = tab === "grammar" ? "grammar" : "vocab";
+    const isGrammar = activeTab === "grammar";
+    if (el("tab-vocab")) el("tab-vocab").setAttribute("aria-selected", String(!isGrammar));
+    if (el("tab-grammar")) el("tab-grammar").setAttribute("aria-selected", String(isGrammar));
+    if (isGrammar) {
+      if (el("content")) el("content").hidden = true;
+      if (el("back")) el("back").hidden = true;
+    } else if (el("grammar-content")) {
+      el("grammar-content").hidden = true;
+      if (el("grammar-back")) el("grammar-back").hidden = true;
+    }
+    refresh();
+  }
+  function renderGrammarDetail(row) {
+    el("grammar-overview").hidden = true;
+    el("grammar-detail").hidden = false;
+    el("grammar-back").hidden = false;
+    el("grammar-structure").textContent =
+      row.entry.structure || row.entry.meaning || `Grammar ${row.entry.code}`;
+    el("grammar-meta").textContent = `HSK ${row.entry.level} | ${row.entry.code}${row.entry.lesson ? ` | ${row.entry.lesson}` : ""}`;
+    el("grammar-meaning").textContent =
+      row.entry.patternEnglish || row.entry.meaning || "";
+    el("grammar-metrics").innerHTML =
+      metric("Accuracy", percent(row.accuracy)) +
+      metric("Correct / answers", `${row.correct} / ${row.total}`) +
+      metric("Streak", row.streak) +
+      metric("Next review", nextGrammarReview(row));
+    el("grammar-last").textContent =
+      `Correct: ${row.correct} | Incorrect: ${row.incorrect} | Last answer: ${lastQuiz(row.lastResult)} | ${date(row.lastAnswered)}`;
+    el("grammar-modes").innerHTML = row.modes
+      .map(
+        (mode) =>
+          `<tr><th scope="row">${esc(mode.label)}</th><td>${mode.correct} / ${mode.total}</td><td>${esc(percent(mode.accuracy))}</td></tr>`,
+      )
+      .join("");
+    el("grammar-empty").hidden = row.practiced;
+    if (el("grammar-train")) el("grammar-train").disabled = false;
+  }
+  function renderGrammarOverview() {
+    el("grammar-overview").hidden = false;
+    el("grammar-detail").hidden = true;
+    el("grammar-back").hidden = true;
+    const filtered = filterGrammarStats(grammarRows, {
+      query: el("grammar-search").value,
+      level: el("grammar-level").value,
+      status: el("grammar-filter").value,
+      sort: el("grammar-sort").value,
+    });
+    const summary = summarizeGrammarStats(filtered);
+    el("grammar-summary").innerHTML =
+      metric("Patterns practiced", `${summary.practiced} / ${summary.patterns}`) +
+      metric("Overall accuracy", percent(summary.accuracy)) +
+      metric("Total answers", summary.answers) +
+      metric("Due for review", summary.due);
+    const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
+    grammarPage = Math.min(grammarPage, pages - 1);
+    const shown = filtered.slice(grammarPage * pageSize, (grammarPage + 1) * pageSize);
+    el("grammar-rows").innerHTML = shown.length
+      ? shown
+          .map(
+            (row) =>
+              `<tr><th scope="row"><button type="button" data-stats-grammar-id="${row.id}"><span lang="zh-Hans">${esc(row.entry.structure || row.entry.meaning)}</span><small>HSK ${esc(row.entry.level)} | ${esc(row.entry.code)}${row.entry.meaning ? ` · ${esc(row.entry.meaning)}` : ""}</small></button></th><td>${esc(percent(row.accuracy))}<small>${row.correct} correct / ${row.total} answers</small></td><td>${row.streak}</td><td>${esc(nextGrammarReview(row))}</td></tr>`,
+          )
+          .join("")
+      : '<tr><td colspan="4">No grammar patterns match these filters.</td></tr>';
+    el("grammar-page").textContent =
+      `${filtered.length} patterns | Page ${grammarPage + 1} of ${pages}`;
+    el("grammar-previous").disabled = grammarPage === 0;
+    el("grammar-next").disabled = grammarPage + 1 >= pages;
+  }
+  function renderGrammar() {
+    const row = grammarDetailKey && grammarRows.find((r) => r.key === grammarDetailKey);
+    if (row) renderGrammarDetail(row);
+    else renderGrammarOverview();
   }
   function renderDetail(row) {
     el("overview").hidden = true;
@@ -138,7 +233,47 @@ export function initWordStats({
   async function refresh() {
     if (view.hidden) return;
     const token = ++generation;
+    if (activeTab === "grammar") {
+      if (el("content")) el("content").hidden = true;
+      if (el("back")) el("back").hidden = true;
+      if (el("grammar-content")) el("grammar-content").hidden = true;
+      if (el("grammar-back")) el("grammar-back").hidden = true;
+      el("context").textContent = "Loading grammar progress...";
+      el("message").textContent = "Loading saved grammar practice history...";
+      el("message").dataset.error = "false";
+      el("refresh").disabled = true;
+      try {
+        const [loadedEntries, records] = await Promise.all([
+          grammarEntries
+            ? Promise.resolve(grammarEntries)
+            : Promise.all([loadGrammarEntries(), loadGrammarMeta()]).then(
+                ([raw, meta]) => attachGrammarMeta(raw, meta),
+              ),
+          readGrammarProgress(indexedDBApi),
+        ]);
+        if (token !== generation || view.hidden || activeTab !== "grammar") return;
+        grammarEntries = loadedEntries;
+        grammarRows = buildGrammarStats(grammarEntries, records);
+        el("context").textContent = "Local grammar progress on this browser";
+        el("message").textContent =
+          "Tracks HSK 1–6 grammar quiz and AI Grammar Learning answers saved on this device.";
+        if (el("grammar-content")) el("grammar-content").hidden = false;
+        renderGrammar();
+      } catch {
+        if (token !== generation || view.hidden || activeTab !== "grammar") return;
+        grammarRows = [];
+        el("context").textContent = "Grammar progress unavailable";
+        el("message").textContent =
+          "Could not load grammar progress. Select Refresh to try again.";
+        el("message").dataset.error = "true";
+      } finally {
+        if (token === generation) el("refresh").disabled = false;
+      }
+      return;
+    }
     // Hide previous account data while a new snapshot is loading.
+    if (el("grammar-content")) el("grammar-content").hidden = true;
+    if (el("grammar-back")) el("grammar-back").hidden = true;
     el("content").hidden = true;
     el("back").hidden = true;
     el("context").textContent = "Loading progress...";
@@ -147,7 +282,7 @@ export function initWordStats({
     el("refresh").disabled = true;
     try {
       const snapshot = await readProgressSnapshot(indexedDBApi, cloudReady);
-      if (token !== generation || view.hidden) return;
+      if (token !== generation || view.hidden || activeTab !== "vocab") return;
       rows = buildWordStats(entries, snapshot);
       el("context").textContent = snapshot.account
         ? `Progress for ${snapshot.account.email || "your signed-in account"}`
@@ -215,6 +350,44 @@ export function initWordStats({
   el("next").addEventListener("click", () => {
     page++;
     renderOverview();
+  });
+  el("tab-vocab")?.addEventListener("click", () => setTab("vocab"));
+  el("tab-grammar")?.addEventListener("click", () => setTab("grammar"));
+  el("grammar-back")?.addEventListener("click", () => {
+    grammarDetailKey = null;
+    renderGrammarOverview();
+  });
+  el("grammar-rows")?.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-stats-grammar-id]");
+    const row =
+      button &&
+      grammarRows.find((r) => r.id === Number(button.dataset.statsGrammarId));
+    if (row) {
+      grammarDetailKey = row.key;
+      renderGrammarDetail(row);
+      el("grammar-back").focus();
+    }
+  });
+  el("grammar-train")?.addEventListener("click", () => {
+    const row =
+      grammarDetailKey && grammarRows.find((r) => r.key === grammarDetailKey);
+    if (row && typeof onTrainGrammar === "function") {
+      onTrainGrammar(row.entry);
+    }
+  });
+  for (const id of ["grammar-search", "grammar-level", "grammar-filter", "grammar-sort"]) {
+    el(id)?.addEventListener(id === "grammar-search" ? "input" : "change", () => {
+      grammarPage = 0;
+      renderGrammarOverview();
+    });
+  }
+  el("grammar-previous")?.addEventListener("click", () => {
+    grammarPage--;
+    renderGrammarOverview();
+  });
+  el("grammar-next")?.addEventListener("click", () => {
+    grammarPage++;
+    renderGrammarOverview();
   });
   window.addEventListener("hsk-progress-changed", refresh);
   window.addEventListener("hsk-progress-saved", refresh);

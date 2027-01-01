@@ -1020,7 +1020,30 @@
           role="status"
           aria-live="polite"
         ></p>
+        <div class="stats-tabs" role="tablist" aria-label="Statistics category">
+          <button
+            id="stats-tab-vocab"
+            class="stats-tab"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="stats-content"
+          >
+            Vocabulary
+          </button>
+          <button
+            id="stats-tab-grammar"
+            class="stats-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="stats-grammar-content"
+          >
+            Grammar
+          </button>
+        </div>
         <button id="stats-back" type="button" hidden>All words</button>
+        <button id="stats-grammar-back" type="button" hidden>All grammar</button>
         <div id="stats-content" hidden>
           <section id="stats-overview" aria-label="Word progress overview">
             <div class="stats-filters">
@@ -1119,6 +1142,113 @@
               <dl id="stats-flash-metrics" class="stats-detail-metrics"></dl>
               <p id="stats-flash-last" class="stats-meta"></p>
               <p id="stats-schedule" class="stats-meta"></p>
+            </div>
+          </section>
+        </div>
+        <div id="stats-grammar-content" hidden>
+          <section
+            id="stats-grammar-overview"
+            aria-label="Grammar progress overview"
+          >
+            <div class="stats-filters">
+              <label class="stats-search-label"
+                >Search grammar<input
+                  id="stats-grammar-search"
+                  type="search"
+                  placeholder="Code, pattern, pinyin, or meaning"
+                  autocomplete="off"
+              /></label>
+              <label
+                >HSK level<select id="stats-grammar-level">
+                  <option value="all">All levels</option>
+                  <option value="1">HSK 1</option>
+                  <option value="2">HSK 2</option>
+                  <option value="3">HSK 3</option>
+                  <option value="4">HSK 4</option>
+                  <option value="5">HSK 5</option>
+                  <option value="6">HSK 6</option>
+                </select></label
+              >
+              <label
+                >Progress<select id="stats-grammar-filter">
+                  <option value="all">All patterns</option>
+                  <option value="practiced">Practiced</option>
+                  <option value="new">Not practiced</option>
+                  <option value="due">Due for review</option>
+                </select></label
+              >
+              <label
+                >Sort by<select id="stats-grammar-sort">
+                  <option value="reviewed">Most practiced</option>
+                  <option value="accuracy">Lowest accuracy</option>
+                  <option value="due">Due first</option>
+                  <option value="code">Code</option>
+                </select></label
+              >
+            </div>
+            <dl
+              id="stats-grammar-summary"
+              class="stats-summary"
+              aria-label="Summary for matching grammar patterns"
+            ></dl>
+            <div class="stats-table-wrap">
+              <table class="stats-table stats-grammar-table">
+                <caption class="stats-caption">
+                  Select a grammar pattern for detailed stats. Scroll sideways
+                  on narrow screens to see all columns.
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Pattern</th>
+                    <th scope="col">Accuracy</th>
+                    <th scope="col">Streak</th>
+                    <th scope="col">Next review</th>
+                  </tr>
+                </thead>
+                <tbody id="stats-grammar-rows"></tbody>
+              </table>
+            </div>
+            <div class="stats-pagination">
+              <button id="stats-grammar-previous" type="button">Previous</button
+              ><span id="stats-grammar-page" role="status"></span
+              ><button id="stats-grammar-next" type="button">Next</button>
+            </div>
+          </section>
+          <section
+            id="stats-grammar-detail"
+            hidden
+            aria-label="Selected grammar stats"
+          >
+            <h3 id="stats-grammar-structure" class="stats-word" lang="zh-Hans"></h3>
+            <p id="stats-grammar-meta" class="stats-meta"></p>
+            <p id="stats-grammar-meaning"></p>
+            <div class="stats-grammar-actions">
+              <button id="stats-grammar-train" type="button">
+                📝 Train this grammar
+              </button>
+            </div>
+            <p id="stats-grammar-empty" class="stats-meta">
+              You have not practiced this grammar pattern yet.
+            </p>
+            <div class="stats-detail-section">
+              <h4>Practice results</h4>
+              <dl id="stats-grammar-metrics" class="stats-detail-metrics"></dl>
+              <p id="stats-grammar-last" class="stats-meta"></p>
+              <div class="stats-table-wrap">
+                <table class="stats-table">
+                  <caption class="stats-caption">
+                    Results by practice mode
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Mode</th>
+                      <th scope="col">Correct / answers</th>
+                      <th scope="col">Accuracy</th>
+                    </tr>
+                  </thead>
+                  <tbody id="stats-grammar-modes"></tbody>
+                </table>
+              </div>
             </div>
           </section>
         </div>

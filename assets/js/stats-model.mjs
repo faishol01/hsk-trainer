@@ -13,6 +13,15 @@ export const QUIZ_MODES = [
   ["speak-hanzi", "Speak to hanzi"],
 ];
 
+export const GRAMMAR_MODES = [
+  ["grammar-blank", "Fill in the grammar blank"],
+  ["grammar-pattern", "Meaning → grammar"],
+  ["ai-learn", "AI Grammar Learning"],
+  ["sentence", "Sentence quiz"],
+];
+
+const grammarKeyFor = (entry) => `${entry.code}|${entry.structure}`;
+
 const count = (value) =>
   Number.isSafeInteger(value) && value >= 0 ? value : 0;
 const timestamp = (value) => {
@@ -139,6 +148,131 @@ export function filterWordStats(
       const delta = norm(a.entry[1]).localeCompare(norm(b.entry[1]));
       if (delta) return delta;
     } else if (reviews(a) !== reviews(b)) return reviews(b) - reviews(a);
+    return a.id - b.id;
+  });
+}
+
+export function buildGrammarStats(entries, records = [], now = Date.now()) {
+  const byKey = new Map(
+    (records || []).filter((r) => r && r.key).map((record) => [record.key, record]),
+  );
+  const knownModeLabels = new Map(GRAMMAR_MODES);
+  return (entries || []).map((entry) => {
+    const key = grammarKeyFor(entry);
+    const rec = byKey.get(key) || null;
+    const correct = count(rec?.correct);
+    const incorrect = count(rec?.incorrect);
+    const total = correct + incorrect;
+    const streak = count(rec?.streak);
+    const dueAt = rec ? timestamp(rec.dueAt) : null;
+    const due = total > 0 && dueAt !== null && dueAt <= now;
+    const rawByMode = rec?.byMode && typeof rec.byMode === "object" ? rec.byMode : {};
+    const modeKeys = [
+      ...GRAMMAR_MODES.map(([mode]) => mode),
+      ...Object.keys(rawByMode).filter((mode) => !knownModeLabels.has(mode)),
+    ];
+    return {
+      id: entry.id,
+      key,
+      entry,
+      practiced: total > 0,
+      due,
+      correct,
+      incorrect,
+      total,
+      accuracy: accuracy(correct, total),
+      streak,
+      dueAt,
+      lastAnswered: rec ? timestamp(rec.lastAnswered) : null,
+      lastResult: rec?.lastResult || null,
+      modes: modeKeys.map((mode) => {
+        const right = count(rawByMode[mode]?.correct);
+        const wrong = count(rawByMode[mode]?.incorrect);
+        const modeTotal = right + wrong;
+        return {
+          mode,
+          label: knownModeLabels.get(mode) || mode,
+          correct: right,
+          incorrect: wrong,
+          total: modeTotal,
+          accuracy: accuracy(right, modeTotal),
+        };
+      }),
+    };
+  });
+}
+
+export function summarizeGrammarStats(rows = []) {
+  const summary = rows.reduce(
+    (result, row) => {
+      result.practiced += row.practiced ? 1 : 0;
+      result.correct += row.correct;
+      result.answers += row.total;
+      result.due += row.due ? 1 : 0;
+      return result;
+    },
+    {
+      patterns: rows.length,
+      practiced: 0,
+      correct: 0,
+      answers: 0,
+      due: 0,
+    },
+  );
+  return { ...summary, accuracy: accuracy(summary.correct, summary.answers) };
+}
+
+export function filterGrammarStats(
+  rows = [],
+  { query = "", level = "all", status = "all", sort = "reviewed" } = {},
+) {
+  const search = norm(query.trim());
+  const result = rows.filter((row) => {
+    if (level !== "all" && String(row.entry.level) !== String(level)) return false;
+    if (
+      status === "new" && row.practiced ||
+      status === "practiced" && !row.practiced ||
+      status === "due" && !row.due
+    ) {
+      return false;
+    }
+    if (search) {
+      const hay = norm(
+        [
+          row.entry.code,
+          row.entry.structure,
+          row.entry.meaning,
+          row.entry.patternEnglish,
+          row.entry.pinyin,
+          row.entry.lesson,
+        ]
+          .filter(Boolean)
+          .join(" "),
+      );
+      if (!hay.includes(search)) return false;
+    }
+    return true;
+  });
+  return result.sort((a, b) => {
+    if (sort === "accuracy") {
+      const delta = (a.accuracy ?? Infinity) - (b.accuracy ?? Infinity);
+      if (Number.isFinite(delta) && delta) return delta;
+      if (a.accuracy === null && b.accuracy !== null) return 1;
+      if (b.accuracy === null && a.accuracy !== null) return -1;
+    } else if (sort === "due") {
+      const delta = Number(b.due) - Number(a.due);
+      if (delta) return delta;
+      const date = (a.dueAt ?? Infinity) - (b.dueAt ?? Infinity);
+      if (Number.isFinite(date) && date) return date;
+      if (a.dueAt === null && b.dueAt !== null) return 1;
+      if (b.dueAt === null && a.dueAt !== null) return -1;
+    } else if (sort === "code") {
+      return String(a.entry.code || "").localeCompare(String(b.entry.code || ""), undefined, {
+        numeric: true,
+      });
+    } else if (a.total !== b.total) {
+      return b.total - a.total;
+    }
     return a.id - b.id;
   });
 }

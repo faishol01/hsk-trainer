@@ -40,6 +40,42 @@
 .stats-head h2 {
   font-size: 24px;
 }
+.stats-tabs {
+  display: inline-flex;
+  gap: 6px;
+  margin: 12px 0 8px;
+  padding: 4px;
+  border: 1px solid #dce8dd;
+  border-radius: 10px;
+  background: #f5f9f4;
+}
+.stats-dialog .stats-tab {
+  min-height: 36px;
+  border: 0;
+  border-radius: 7px;
+  padding: 6px 14px;
+  background: transparent;
+  color: #506658;
+  font-weight: 600;
+}
+.stats-dialog .stats-tab[aria-selected="true"] {
+  background: #286d47;
+  color: #fff;
+}
+.stats-grammar-table {
+  min-width: 620px;
+}
+.stats-grammar-table button {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  width: 100%;
+  font-size: 16px;
+}
+.stats-grammar-actions {
+  margin: 12px 0;
+}
 .stats-context,
 .stats-message,
 .stats-meta {
