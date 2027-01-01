@@ -27,6 +27,12 @@
   font-style: italic;
   line-height: 1.45;
 }
+.grammar-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 14px;
+}
 .grammar-heading {
   flex: none;
 }

@@ -336,6 +336,7 @@ export function normalizeGrammarLearnGrades(json, expectedCount) {
 export async function generateGrammarLearnSession({
   level = 1,
   grammarEntries = [],
+  targetGrammar = null,
   words = [],
   grammarProgressMap = null,
   excludeKey = null,
@@ -349,16 +350,18 @@ export async function generateGrammarLearnSession({
   requestJson = requestAIJson,
   aiOptions = {},
 } = {}) {
-  const lvl = normalizeGrammarLevel(level);
-  const grammar = pickGrammarForLearning(grammarEntries, lvl, {
-    grammarProgressMap,
-    excludeKey,
-    wordSpacing,
-    questionIndex,
-    cycleState,
-    now,
-    rng,
-  });
+  const lvl = normalizeGrammarLevel(targetGrammar?.level || level);
+  const grammar = targetGrammar
+    ? targetGrammar
+    : pickGrammarForLearning(grammarEntries, lvl, {
+        grammarProgressMap,
+        excludeKey,
+        wordSpacing,
+        questionIndex,
+        cycleState,
+        now,
+        rng,
+      });
   const allowedWords = sampleAllowedWords(words, lvl, { rng });
   const prompt = buildGrammarLearnGenerationPrompt({
     grammar,

@@ -6,10 +6,12 @@ import {
   CORE_WORD_MODES,
   classifyWordPriority,
   classifyGrammarPriority,
+  computeModeProbabilities,
   computeWordModeScores,
   isLearnedWord,
   orderByPriority,
   orderVocabCandidates,
+  pickModeByWordAccuracy,
 } from "../assets/js/quiz-priority.mjs";
 import { flashcardKey } from "../assets/js/flashcard-model.mjs";
 import {
@@ -463,4 +465,57 @@ test("classifyWordPriority and orderVocabCandidates use the specific test mode s
     }).map((w) => w[0]),
     ["学习", "工作"],
   );
+});
+
+test("computeModeProbabilities and pickModeByWordAccuracy weight weaker and unpracticed modes higher", () => {
+  const wp = {
+    word: "学习",
+    correct: 17,
+    incorrect: 13,
+    byMode: {
+      translation: { correct: 9, incorrect: 1 }, // 90% -> weight 0.2
+      character: { correct: 3, incorrect: 7 },   // 30% -> weight 0.8
+      pinyin: { correct: 5, incorrect: 5 },      // 50% -> weight 0.6
+    },
+  };
+  const modes = ["translation", "character", "pinyin"];
+  const dist = computeModeProbabilities(wp, modes);
+  assert.equal(dist.length, 3);
+  assert.ok(Math.abs(dist.reduce((s, d) => s + d.probability, 0) - 1) < 1e-9);
+  assert.ok(Math.abs(dist[0].probability - 0.125) < 1e-9);
+  assert.ok(Math.abs(dist[1].probability - 0.5) < 1e-9);
+  assert.ok(Math.abs(dist[2].probability - 0.375) < 1e-9);
+
+  // Deterministic rolls map to the right cumulative buckets
+  assert.equal(pickModeByWordAccuracy(wp, modes, { rng: () => 0.05 }), "translation");
+  assert.equal(pickModeByWordAccuracy(wp, modes, { rng: () => 0.3 }), "character");
+  assert.equal(pickModeByWordAccuracy(wp, modes, { rng: () => 0.9 }), "pinyin");
+
+  // Single mode passes through directly
+  assert.equal(pickModeByWordAccuracy(wp, ["pinyin"], { rng: () => 0.99 }), "pinyin");
+
+  // Unpracticed mode gets weight 1.0 vs 100%-accurate mode floor 0.1
+  const wpOneDone = {
+    word: "朋友",
+    correct: 5,
+    incorrect: 0,
+    byMode: {
+      translation: { correct: 5, incorrect: 0 }, // 100% -> weight 0.1
+    },
+  };
+  const unpracticedDist = computeModeProbabilities(wpOneDone, ["translation", "character"]);
+  assert.ok(Math.abs(unpracticedDist[0].probability - 0.1 / 1.1) < 1e-9);
+  assert.ok(Math.abs(unpracticedDist[1].probability - 1.0 / 1.1) < 1e-9);
+
+  // makeQuizEngine respects preferredIds when multi-mode picks the word first
+  const words = [
+    ["苹果", "píngguǒ", "n", "apple", "hsk-1"],
+    ["香蕉", "xiāngjiāo", "n", "banana", "hsk-1"],
+    ["西瓜", "xīguā", "n", "watermelon", "hsk-1"],
+    ["草莓", "cǎoméi", "n", "strawberry", "hsk-1"],
+  ];
+  const engine = makeQuizEngine(words, {});
+  const q = engine.question("translation", [0, 1, 2, 3], -1, { preferredIds: [2] });
+  assert.equal(q.id, 2);
+  assert.equal(q.entry[0], "西瓜");
 });

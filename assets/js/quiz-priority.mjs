@@ -149,6 +149,60 @@ export function getWordModeStats(wordProgress = null, mode = null) {
 }
 
 /**
+ * Computes normalized selection probabilities for each quiz mode based on
+ * the word's per-mode accuracy. Unpracticed modes receive `unpracticedWeight`
+ * (default 1.0); practiced modes receive `(1 - accuracy) + floor` so weaker
+ * modes are sampled more frequently while mastered modes stay occasionally active.
+ */
+export function computeModeProbabilities(
+  wordProgress = null,
+  modes = [],
+  { floor = 0.1, unpracticedWeight = 1.0 } = {},
+) {
+  const unique = [...new Set((modes || []).filter(Boolean))];
+  if (!unique.length) return [];
+  const entries = unique.map((mode) => {
+    const stats = getWordModeStats(wordProgress, mode);
+    const weight = stats.hasModeData
+      ? 1 - stats.accuracy + floor
+      : unpracticedWeight;
+    return {
+      mode,
+      weight,
+      accuracy: stats.accuracy,
+      total: stats.total,
+    };
+  });
+  const totalWeight = entries.reduce((sum, e) => sum + e.weight, 0);
+  return entries.map((e) => ({
+    ...e,
+    probability: totalWeight > 0 ? e.weight / totalWeight : 1 / entries.length,
+  }));
+}
+
+/**
+ * Selects a quiz mode probabilistically based on a word's per-mode accuracy.
+ */
+export function pickModeByWordAccuracy(
+  wordProgress = null,
+  modes = [],
+  { rng = Math.random, floor = 0.1, unpracticedWeight = 1.0 } = {},
+) {
+  const dist = computeModeProbabilities(wordProgress, modes, {
+    floor,
+    unpracticedWeight,
+  });
+  if (!dist.length) return null;
+  if (dist.length === 1) return dist[0].mode;
+  let roll = rng();
+  for (const item of dist) {
+    roll -= item.probability;
+    if (roll <= 0) return item.mode;
+  }
+  return dist[dist.length - 1].mode;
+}
+
+/**
  * Classifies a vocabulary word entry `[hanzi, pinyin, pos, meaning, level]` into:
  * - `PRIORITY_TIER.DUE_HARD` (0): due for SM-2 review, or missed on the most recent attempt
  *   (when `mode` is given, evaluates quiz score and lastResult strictly for that mode)

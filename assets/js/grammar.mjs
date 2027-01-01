@@ -11,7 +11,7 @@ import { highlightGrammarInExample } from "./grammar-quiz.mjs";
 import { createSpeechPlayer } from "./audio.mjs";
 import { esc } from "./utils.mjs";
 
-export function initGrammarExplorer() {
+export function initGrammarExplorer({ onTrainGrammar } = {}) {
   const el = (id) => document.getElementById("grammar-" + id);
   const speech = createSpeechPlayer();
   let entries = null,
@@ -73,6 +73,7 @@ export function initGrammarExplorer() {
         : entry.translation;
     el("speech").textContent = "";
     el("speak").disabled = !entry.example;
+    if (el("train")) el("train").disabled = false;
     el("detail").hidden = false;
     el("placeholder").hidden = true;
     el("list")
@@ -171,6 +172,11 @@ export function initGrammarExplorer() {
   el("retry").addEventListener("click", activate);
   el("speak").addEventListener("click", () => {
     if (selected?.example) speech.playSpeech(selected.example, el("speech"));
+  });
+  el("train")?.addEventListener("click", () => {
+    if (selected && typeof onTrainGrammar === "function") {
+      onTrainGrammar(selected);
+    }
   });
   el("example")?.addEventListener("click", (event) => {
     const btn = event.target.closest("[data-grammar-play-line]");

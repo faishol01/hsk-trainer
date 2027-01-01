@@ -19,10 +19,12 @@ import {
 import {
   PRIORITY_TIER,
   classifyWordPriority,
+  computeModeProbabilities,
   computeWordModeScores,
   isLearnedWord,
   orderByPriority,
   orderVocabCandidates,
+  pickModeByWordAccuracy,
 } from "./quiz-priority.mjs";
 import {
   buildExplorerConnectionIndex,
@@ -69,12 +71,14 @@ export {
   WRONG_REQUEUE_GAPS,
   avoidRepeatedOrder,
   computeCorrectGap,
+  computeModeProbabilities,
   computeWrongGap,
   createCycleState,
   findNextFreeSlot,
   isWordDueInQueue,
   isWordQueuedForFuture,
   pairKey,
+  pickModeByWordAccuracy,
   recordWordOutcomeInCycle,
   recordWordShownInCycle,
   scheduleWordInQueue,
@@ -478,6 +482,7 @@ export function makeQuizEngine(
       wordSpacing = null,
       questionIndex = 0,
       cycleState = null,
+      preferredIds = null,
       now = Date.now(),
       rng = Math.random,
     } = {},
@@ -500,28 +505,30 @@ export function makeQuizEngine(
     );
     if (pool.length < 4) return null;
     const hasPriorityMaps = Boolean(flashcardMap || wordProgressMap);
-    const candidates = selectSessionCandidates(pool, {
-      previous,
-      recentIds,
-      maxWindow: RECENT_COOLDOWN_WINDOW,
-      wordSpacing,
-      questionIndex,
-      cycleState,
-      isLearnedFn: hasPriorityMaps
-        ? (id) => isLearnedWord(data[id], { flashcardMap, wordProgressMap })
-        : null,
-      rng,
-      orderFn: (arr) =>
-        hasPriorityMaps
-          ? orderVocabCandidates(arr, (i) => data[i], {
-              flashcardMap,
-              wordProgressMap,
-              mode,
-              now,
-              rng,
-            })
-          : shuffleWith(arr.slice(), rng),
-    });
+    const candidates = Array.isArray(preferredIds) && preferredIds.length
+      ? preferredIds.filter((id) => pool.includes(id))
+      : selectSessionCandidates(pool, {
+          previous,
+          recentIds,
+          maxWindow: RECENT_COOLDOWN_WINDOW,
+          wordSpacing,
+          questionIndex,
+          cycleState,
+          isLearnedFn: hasPriorityMaps
+            ? (id) => isLearnedWord(data[id], { flashcardMap, wordProgressMap })
+            : null,
+          rng,
+          orderFn: (arr) =>
+            hasPriorityMaps
+              ? orderVocabCandidates(arr, (i) => data[i], {
+                  flashcardMap,
+                  wordProgressMap,
+                  mode,
+                  now,
+                  rng,
+                })
+              : shuffleWith(arr.slice(), rng),
+        });
     for (const id of candidates) {
       let correct = answer(data[id], mode),
         seen = new Set([correct.toLocaleLowerCase()]);
@@ -689,6 +696,7 @@ export function makeSentenceQuiz(
       wordSpacing = null,
       questionIndex = 0,
       cycleState = null,
+      preferredIds = null,
       now = Date.now(),
       rng = Math.random,
     } = {},
@@ -711,28 +719,30 @@ export function makeSentenceQuiz(
       if (term && !poolByTerm.has(term)) poolByTerm.set(term, idx);
     }
     const hasPriorityMaps = Boolean(flashcardMap || wordProgressMap);
-    const all = selectSessionCandidates(pool, {
-      previous,
-      recentIds,
-      maxWindow: RECENT_COOLDOWN_WINDOW,
-      wordSpacing,
-      questionIndex,
-      cycleState,
-      isLearnedFn: hasPriorityMaps
-        ? (id) => isLearnedWord(data[id], { flashcardMap, wordProgressMap })
-        : null,
-      rng,
-      orderFn: (arr) =>
-        hasPriorityMaps
-          ? orderVocabCandidates(arr, (i) => data[i], {
-              flashcardMap,
-              wordProgressMap,
-              mode: "sentence",
-              now,
-              rng,
-            })
-          : shuffleWith(arr.slice(), rng),
-    });
+    const all = Array.isArray(preferredIds) && preferredIds.length
+      ? preferredIds.filter((id) => pool.includes(id))
+      : selectSessionCandidates(pool, {
+          previous,
+          recentIds,
+          maxWindow: RECENT_COOLDOWN_WINDOW,
+          wordSpacing,
+          questionIndex,
+          cycleState,
+          isLearnedFn: hasPriorityMaps
+            ? (id) => isLearnedWord(data[id], { flashcardMap, wordProgressMap })
+            : null,
+          rng,
+          orderFn: (arr) =>
+            hasPriorityMaps
+              ? orderVocabCandidates(arr, (i) => data[i], {
+                  flashcardMap,
+                  wordProgressMap,
+                  mode: "sentence",
+                  now,
+                  rng,
+                })
+              : shuffleWith(arr.slice(), rng),
+        });
     for (const id of all) {
       let target = data[id],
         targetTerm = cleanWords[id],
@@ -1178,7 +1188,7 @@ export function initQuiz({
     return typeof fallbackId === "number" ? fallbackId : -1;
   }
 
-  function dequeueAISentenceQuestion() {
+  function dequeueAISentenceQuestion({ targetId = -1 } = {}) {
     if (!sentenceAIQueue.length) return null;
     const recentSet = new Set(quizRecentIds);
     const seenPairs = quizCycleState?.seenPairs;
@@ -1196,6 +1206,12 @@ export function initQuiz({
       const ids = entries
         .map((e, idx) => resolveEntryId(e, idx === 0 ? cand?.id : -1))
         .filter((id) => id >= 0);
+
+      // When targeting a specific word (multi-mode word-first selection), only
+      // match queued AI sentences that actually include that word.
+      if (targetId >= 0 && !ids.includes(targetId)) {
+        continue;
+      }
 
       // Strictly block if ANY blank word is queued for a future turn.
       if (ids.some((id) => isWordQueuedForFuture(quizSpacing, id, quizQuestionIndex))) {
@@ -1358,6 +1374,58 @@ export function initQuiz({
     });
   }
 
+  const wordReadingCounts = new Map();
+  data.forEach((d) => {
+    if (!d?.[0]) return;
+    if (!wordReadingCounts.has(d[0])) wordReadingCounts.set(d[0], new Set());
+    wordReadingCounts.get(d[0]).add(String(d[1] || "").trim().normalize("NFC").toLowerCase());
+  });
+
+  async function tryBuildSentenceQuestion(eligible, targetId = -1) {
+    if (!sentenceAIQueue.length && targetId < 0) {
+      quizNext.disabled = true;
+      quizWordProgress.textContent = "Generating sentences with AI…";
+      try {
+        if (sentenceAIPrefetch) await sentenceAIPrefetch;
+        if (!sentenceAIQueue.length && sentenceAILevels.length) {
+          await fetchSentenceAIBatch(sentenceAILevels, sentenceAIGen);
+        }
+      } catch {
+        // fall through to local fallback
+      } finally {
+        quizNext.disabled = false;
+      }
+    }
+    let question = dequeueAISentenceQuestion({ targetId });
+    if (!question) {
+      if (
+        !localSentenceData?.sentences &&
+        typeof getSentenceCorpus === "function"
+      ) {
+        quizNext.disabled = true;
+        quizWordProgress.textContent = "Loading local sentence corpus…";
+        try {
+          await getSentenceCorpus();
+        } catch {
+          // handled below if question remains null
+        } finally {
+          quizNext.disabled = false;
+        }
+      }
+      question = sentenceQuiz.question(eligible, quizLast, {
+        flashcardMap,
+        wordProgressMap,
+        recentIds: quizRecentIds,
+        wordSpacing: quizSpacing,
+        questionIndex: quizQuestionIndex,
+        cycleState: quizCycleState,
+        preferredIds: targetId >= 0 ? [targetId] : null,
+      });
+    }
+    if (sentenceAILevels.length) maybePrefetchSentences();
+    return question;
+  }
+
   async function quizNextQuestion() {
     sentenceAISpeech.stopSpeech();
     let levels = new Set(
@@ -1372,59 +1440,77 @@ export function initQuiz({
         "Choose at least one quiz mode to continue.";
       return false;
     }
-    const mode = modes[Math.floor(Math.random() * modes.length)];
     let question = null;
-    if (mode === "sentence") {
-      if (!sentenceAIQueue.length) {
-        quizNext.disabled = true;
-        quizWordProgress.textContent = "Generating sentences with AI…";
-        try {
-          if (sentenceAIPrefetch) await sentenceAIPrefetch;
-          if (!sentenceAIQueue.length && sentenceAILevels.length) {
-            await fetchSentenceAIBatch(sentenceAILevels, sentenceAIGen);
+    if (modes.length > 1) {
+      // Multi-mode: choose the word FIRST using overall priority & session queue,
+      // then probabilistically pick the test mode from that word's per-mode accuracy.
+      const basePool = eligible.filter(
+        (i) => data[i][0] && data[i][1] && data[i][3],
+      );
+      const hasPriorityMaps = Boolean(flashcardMap || wordProgressMap);
+      const orderedWordIds = selectSessionCandidates(basePool, {
+        previous: quizLast,
+        recentIds: quizRecentIds,
+        maxWindow: RECENT_COOLDOWN_WINDOW,
+        wordSpacing: quizSpacing,
+        questionIndex: quizQuestionIndex,
+        cycleState: quizCycleState,
+        isLearnedFn: hasPriorityMaps
+          ? (id) => isLearnedWord(data[id], { flashcardMap, wordProgressMap })
+          : null,
+        orderFn: (arr) =>
+          hasPriorityMaps
+            ? orderVocabCandidates(arr, (i) => data[i], {
+                flashcardMap,
+                wordProgressMap,
+                mode: null,
+              })
+            : arr.slice(),
+      });
+      for (const wordId of orderedWordIds) {
+        const entry = data[wordId];
+        const multiReading = (wordReadingCounts.get(entry[0])?.size || 0) > 1;
+        let remainingModes = multiReading
+          ? modes.filter((m) => m === "character")
+          : modes.slice();
+        if (!remainingModes.length) continue;
+        const wp = wordProgressMap?.get(flashcardKey(entry)) || null;
+        while (remainingModes.length) {
+          const chosenMode = pickModeByWordAccuracy(wp, remainingModes);
+          remainingModes = remainingModes.filter((m) => m !== chosenMode);
+          if (chosenMode === "sentence") {
+            question = await tryBuildSentenceQuestion(eligible, wordId);
+          } else {
+            question = quizEngine.question(chosenMode, eligible, quizLast, {
+              flashcardMap,
+              wordProgressMap,
+              charShapeMap,
+              recentIds: quizRecentIds,
+              wordSpacing: quizSpacing,
+              questionIndex: quizQuestionIndex,
+              cycleState: quizCycleState,
+              preferredIds: [wordId],
+            });
           }
-        } catch {
-          // fall through to local fallback
-        } finally {
-          quizNext.disabled = false;
+          if (question) break;
         }
+        if (question) break;
       }
-      question = dequeueAISentenceQuestion();
-      if (!question) {
-        if (
-          !localSentenceData?.sentences &&
-          typeof getSentenceCorpus === "function"
-        ) {
-          quizNext.disabled = true;
-          quizWordProgress.textContent = "Loading local sentence corpus…";
-          try {
-            await getSentenceCorpus();
-          } catch {
-            // handled below if question remains null
-          } finally {
-            quizNext.disabled = false;
-          }
-        }
-        question = sentenceQuiz.question(eligible, quizLast, {
+    } else {
+      const mode = modes[0];
+      if (mode === "sentence") {
+        question = await tryBuildSentenceQuestion(eligible);
+      } else {
+        question = quizEngine.question(mode, eligible, quizLast, {
           flashcardMap,
           wordProgressMap,
+          charShapeMap,
           recentIds: quizRecentIds,
           wordSpacing: quizSpacing,
           questionIndex: quizQuestionIndex,
           cycleState: quizCycleState,
         });
       }
-      if (sentenceAILevels.length) maybePrefetchSentences();
-    } else {
-      question = quizEngine.question(mode, eligible, quizLast, {
-        flashcardMap,
-        wordProgressMap,
-        charShapeMap,
-        recentIds: quizRecentIds,
-        wordSpacing: quizSpacing,
-        questionIndex: quizQuestionIndex,
-        cycleState: quizCycleState,
-      });
     }
     quizNext.hidden = true;
     if (!question) {
@@ -3176,6 +3262,7 @@ export function initQuiz({
   let grammarLearnRun = 0,
     grammarLearnModule = null,
     grammarLearnSession = null,
+    grammarLearnPinnedGrammar = null,
     grammarLearnGrades = null,
     grammarLearnBusy = false,
     grammarLearnLastKey = null,
@@ -3306,15 +3393,21 @@ export function initQuiz({
         <div>${summaryHtml}</div>
         <div class="grammar-heading-actions">
           <button type="button" class="grammar-learn-primary" data-learn-action="grade" ${grammarLearnBusy ? "disabled" : ""}>${hasGrades ? "Re-mark with AI" : "Mark with AI"}</button>
-          <button type="button" class="grammar-learn-secondary" data-learn-action="next" ${grammarLearnBusy ? "disabled" : ""}>Next grammar →</button>
+          <button type="button" class="grammar-learn-secondary" data-learn-action="next" ${grammarLearnBusy ? "disabled" : ""}>${grammarLearnPinnedGrammar ? "Practice 5 more with this pattern →" : "Next grammar →"}</button>
+          ${grammarLearnPinnedGrammar ? `<button type="button" class="grammar-learn-secondary" data-learn-action="random" ${grammarLearnBusy ? "disabled" : ""}>Random pattern</button><button type="button" class="grammar-learn-secondary" data-learn-action="back-grammar">← Grammar explore</button>` : ""}
         </div>
       </div>`;
   }
 
-  async function runGrammarLearnSession(level) {
+  async function runGrammarLearnSession(level, { pinnedGrammar = null } = {}) {
     grammarSpeech.stopSpeech();
     const run = ++grammarLearnRun;
-    grammarLearnLevel = Math.max(1, Math.min(6, Number(level) || 1));
+    const activePinned = pinnedGrammar ?? grammarLearnPinnedGrammar;
+    grammarLearnPinnedGrammar = activePinned || null;
+    grammarLearnLevel = Math.max(
+      1,
+      Math.min(6, Number(activePinned?.level || level) || 1),
+    );
     grammarLearnBusy = true;
     grammarLearnGrades = null;
     grammarLearnSession = null;
@@ -3326,13 +3419,18 @@ export function initQuiz({
     if (quizComprehension) quizComprehension.hidden = true;
     if (quizGrammarLearn) quizGrammarLearn.hidden = false;
     if (grammarLearnProgress) {
-      grammarLearnProgress.textContent = `📝 Learn grammar · HSK ${grammarLearnLevel}`;
+      grammarLearnProgress.textContent = activePinned
+        ? `📝 Learn grammar · HSK ${grammarLearnLevel} · ${activePinned.code}`
+        : `📝 Learn grammar · HSK ${grammarLearnLevel}`;
     }
+    const targetLabel = activePinned
+      ? `“${activePinned.structure || activePinned.meaning}” (${activePinned.code})`
+      : `an HSK ${grammarLearnLevel} grammar pattern`;
     setGrammarLearnStatus(
-      `Choosing an HSK ${grammarLearnLevel} grammar pattern and generating 5 AI sentences…`,
+      `Generating 5 AI sentences for ${targetLabel}…`,
     );
     if (grammarLearnBody) {
-      grammarLearnBody.innerHTML = `<div class="translate-loading"><div class="translate-spinner" aria-hidden="true"></div><p>Generating 5 HSK ${esc(grammarLearnLevel)} practice sentences…</p></div>`;
+      grammarLearnBody.innerHTML = `<div class="translate-loading"><div class="translate-spinner" aria-hidden="true"></div><p>Generating 5 HSK ${esc(grammarLearnLevel)} practice sentences${activePinned ? ` for ${esc(activePinned.structure || activePinned.meaning)}` : ""}…</p></div>`;
     }
 
     try {
@@ -3356,9 +3454,10 @@ export function initQuiz({
       const session = await grammarLearnModule.generateGrammarLearnSession({
         level: grammarLearnLevel,
         grammarEntries: gEntries,
+        targetGrammar: activePinned || null,
         words: data,
         grammarProgressMap,
-        excludeKey: grammarLearnLastKey,
+        excludeKey: activePinned ? null : grammarLearnLastKey,
         wordSpacing: grammarLearnSpacing,
         questionIndex: grammarLearnQuestionIndex,
         cycleState: grammarLearnCycleState,
@@ -3387,12 +3486,28 @@ export function initQuiz({
   }
 
   function startGrammarLearnQuiz() {
+    grammarLearnPinnedGrammar = null;
     const level =
       Number(
         document.querySelector('input[name="grammar-learn-level"]:checked')
           ?.value,
       ) || 1;
     runGrammarLearnSession(level);
+  }
+
+  function trainGrammar(entry) {
+    if (!entry) return;
+    quizOverlay.hidden = false;
+    document.querySelector("#quiz-open")?.setAttribute("aria-expanded", "true");
+    const tab = document.querySelector('input[name="quiz-type"][value="grammar-learn"]');
+    if (tab) tab.checked = true;
+    const lvl = Math.max(1, Math.min(6, Number(entry.level) || 1));
+    const lvlRadio = document.querySelector(
+      `input[name="grammar-learn-level"][value="${lvl}"]`,
+    );
+    if (lvlRadio) lvlRadio.checked = true;
+    grammarLearnPinnedGrammar = entry;
+    runGrammarLearnSession(lvl, { pinnedGrammar: entry });
   }
 
   async function gradeGrammarLearnSession() {
@@ -3494,6 +3609,12 @@ export function initQuiz({
       gradeGrammarLearnSession();
     } else if (actionBtn.dataset.learnAction === "next") {
       runGrammarLearnSession(grammarLearnLevel);
+    } else if (actionBtn.dataset.learnAction === "random") {
+      grammarLearnPinnedGrammar = null;
+      runGrammarLearnSession(grammarLearnLevel);
+    } else if (actionBtn.dataset.learnAction === "back-grammar") {
+      grammarLearnPinnedGrammar = null;
+      window.location.hash = "#grammar";
     }
   });
 
@@ -4073,5 +4194,5 @@ export function initQuiz({
     });
     recordAndFormatQuizProgress(question, perEntry, { responseTime, hintUsed });
   });
-  return { open: openQuiz, close: closeQuiz };
+  return { open: openQuiz, close: closeQuiz, trainGrammar };
 }

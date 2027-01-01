@@ -162,3 +162,8 @@ test("translateGrammarStructure translates meta-components while keeping target 
     ),
   );
 });
+
+test("index.html includes the Train this grammar button inside Grammar Explore detail view", () => {
+  const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  assert.match(html, /id="grammar-train"/);
+});

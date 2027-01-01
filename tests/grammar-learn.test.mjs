@@ -239,3 +239,30 @@ test("grammar learn uses acceptable score 70 and 70/30 probabilistic queue (97% 
     sampleGrammar[2].id,
   );
 });
+
+test("generateGrammarLearnSession uses targetGrammar directly when pinned from Grammar Explore", async () => {
+  const pinned = sampleGrammar[2];
+  let capturedPrompt = "";
+  const session = await generateGrammarLearnSession({
+    level: 1, // deliberately different from pinned.level (2)
+    grammarEntries: sampleGrammar,
+    targetGrammar: pinned,
+    words: [["因为", "yīnwèi", "conj", "because", "hsk-2"]],
+    requestJson: async ({ prompt }) => {
+      capturedPrompt = prompt;
+      return {
+        items: [
+          {
+            english: "Example prompt",
+            hanzi: "例句",
+            pinyin: "lìjù",
+            grammarNote: "Uses pinned pattern.",
+          },
+        ],
+      };
+    },
+  });
+  assert.equal(session.grammar, pinned);
+  assert.equal(session.level, pinned.level);
+  assert.match(capturedPrompt, new RegExp(pinned.structure.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+});

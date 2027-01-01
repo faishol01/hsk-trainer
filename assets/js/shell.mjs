@@ -48,12 +48,17 @@ export function initFeatureShell() {
     explorerController,
     storyController,
     pendingStatsEntry = null,
-    pendingExplorerWordId = null;
+    pendingExplorerWordId = null,
+    pendingTrainGrammar = null;
   const cloudReady = ensureCloudSync();
   function navigate(feature = "home", entry = null) {
     pendingStatsEntry = feature === "statistics" ? entry : null;
     pendingExplorerWordId =
       feature === "explorer" && typeof entry === "number" ? entry : null;
+    pendingTrainGrammar =
+      feature === "quiz" && entry && typeof entry === "object"
+        ? entry.trainGrammar || null
+        : null;
     const hash = feature === "home" ? "#home" : "#" + feature;
     if (location.hash === hash) render();
     else location.hash = hash;
@@ -125,7 +130,9 @@ export function initFeatureShell() {
         if (!grammar) {
           const module = await import("./grammar.mjs");
           if (token !== generation) return;
-          grammar = module.initGrammarExplorer();
+          grammar = module.initGrammarExplorer({
+            onTrainGrammar: (entry) => navigate("quiz", { trainGrammar: entry }),
+          });
         }
         await grammar.activate();
         if (!ready()) return;
@@ -170,9 +177,15 @@ export function initFeatureShell() {
           if (!ready()) return;
           shared.flashcards.open();
         } else if (feature === "quiz") {
+          const targetGrammar = pendingTrainGrammar;
+          pendingTrainGrammar = null;
           quiz = await shared.ensureQuiz();
           if (!ready()) return;
-          quiz.open();
+          if (targetGrammar && typeof quiz.trainGrammar === "function") {
+            quiz.trainGrammar(targetGrammar);
+          } else {
+            quiz.open();
+          }
         }
       }
       if (token === generation) title.focus();
