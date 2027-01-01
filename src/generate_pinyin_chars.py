@@ -42,6 +42,43 @@ def is_cjk(ch: str) -> bool:
     return len(ch) == 1 and "\u4e00" <= ch <= "\u9fff"
 
 
+# Known pinyin typo in data/vocabulary.mjs ("线上" recorded as "xiàshàng" instead of "xiànshàng")
+VOCAB_TYPO_SKIP: set[tuple[str, str]] = {("线", "xia")}
+
+
+def split_word_pinyin(
+    py_str: str,
+    target_len: int,
+    valid_syllables: set[str],
+) -> list[str] | None:
+    """Split a word's pinyin into `target_len` toneless syllables when unambiguous."""
+    s = re.sub(r"\d+$", "", (py_str or "").strip())
+    parts = [p for p in re.split(r"[\s'’·\-/]+", s) if p]
+    if len(parts) == target_len:
+        return [normalize_toneless_pinyin(p) for p in parts]
+    clean = normalize_toneless_pinyin(s)
+    if not clean or target_len <= 0:
+        return None
+    results: list[list[str]] = []
+
+    def backtrack(pos: int, acc: list[str]) -> None:
+        if len(acc) == target_len:
+            if pos == len(clean):
+                results.append(acc.copy())
+            return
+        if len(acc) > target_len or pos >= len(clean) or len(results) > 1:
+            return
+        for length in range(min(6, len(clean) - pos), 0, -1):
+            cand = clean[pos : pos + length]
+            if cand in valid_syllables:
+                acc.append(cand)
+                backtrack(pos + length, acc)
+                acc.pop()
+
+    backtrack(0, [])
+    return results[0] if len(results) == 1 else None
+
+
 def build_pinyin_chars_map(
     dictionary_jsonl: Path,
     vocab_mjs: Path,
@@ -81,6 +118,27 @@ def build_pinyin_chars_map(
                 key = normalize_toneless_pinyin(p)
                 if key:
                     by_py[key].add(ch)
+
+    # Also align multi-character HSK vocabulary words so polyphonic readings missing
+    # from Make Me a Hanzi (e.g. 觉 -> jiao in 睡觉, 乐 -> yue in 音乐) are included.
+    valid_syllables = set(by_py.keys()) | {"er", "r", "lv", "nv", "nve", "lve", "yo", "ei", "o"}
+    for row in vocab:
+        word = re.sub(r"\d+$", "", (row[0] or "").strip())
+        pinyin = (row[1] or "").strip()
+        if "（" in word or "(" in word:
+            continue
+        chars = [ch for ch in word if is_cjk(ch)]
+        if len(chars) < 2:
+            continue
+        syls = split_word_pinyin(pinyin, len(chars), valid_syllables)
+        if not syls:
+            continue
+        for ch, key in zip(chars, syls):
+            if not key or key == "r":
+                continue
+            if (ch, key) in VOCAB_TYPO_SKIP:
+                continue
+            by_py[key].add(ch)
 
     result: dict[str, object] = {"version": 1}
     for key in sorted(by_py.keys()):

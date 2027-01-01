@@ -102,3 +102,44 @@ test("attachPinyinPicker shuffles exact character suggestions randomly", () => {
   assert.match(src, /function shuffleArray\(/);
   assert.match(src, /candidates = shuffleArray\(matches, rng\)/);
 });
+
+test("pinyin-chars.json includes polyphonic readings from multi-character HSK words", () => {
+  const expected = [
+    ["jiao", "觉"], // 睡觉
+    ["jue", "觉"],  // 觉得
+    ["yue", "乐"],  // 音乐
+    ["le", "乐"],   // 快乐
+    ["pian", "便"], // 便宜
+    ["bian", "便"], // 方便
+    ["du", "都"],   // 首都
+    ["dou", "都"],  // 都是
+    ["jue", "角"],  // 角色
+    ["jiao", "角"], // 角度
+    ["di", "的"],   // 目的
+    ["huo", "和"],  // 暖和
+    ["chai", "差"], // 出差
+    ["kuai", "会"], // 会计
+    ["dai", "大"],  // 大夫
+    ["mu", "模"],   // 模样
+    ["mo", "没"],   // 淹没
+    ["shuai", "率"], // 率领
+    ["chen", "称"], // 对称
+    ["ji", "给"],   // 供给
+    ["qie", "茄"],  // 番茄
+    ["zhu", "著"],  // 著名
+    ["bo", "薄"],   // 薄弱
+    ["si", "似"],   // 似乎
+    ["zai", "仔"],  // 牛仔裤
+    ["zhui", "椎"], // 颈椎
+  ];
+  for (const [py, ch] of expected) {
+    assert.ok(
+      lookupExactPinyinChars(pinyinMap, py).includes(ch),
+      `expected "${ch}" under "${py}"`,
+    );
+  }
+  assert.ok(
+    !lookupExactPinyinChars(pinyinMap, "xia").includes("线"),
+    "typo reading xia for 线 must be excluded",
+  );
+});
