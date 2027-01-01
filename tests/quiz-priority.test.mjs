@@ -4,11 +4,13 @@ import {
   PRIORITY_TIER,
   NEW_WORD_CHANCE,
   CORE_WORD_MODES,
+  UNFAMILIAR_DISTRACTOR_CHANCE,
   classifyWordPriority,
   classifyGrammarPriority,
   computeModeProbabilities,
   computeWordModeScores,
   isLearnedWord,
+  isUnfamiliarWord,
   orderByPriority,
   orderVocabCandidates,
   pickModeByWordAccuracy,
@@ -518,4 +520,82 @@ test("computeModeProbabilities and pickModeByWordAccuracy weight weaker and unpr
   const q = engine.question("translation", [0, 1, 2, 3], -1, { preferredIds: [2] });
   assert.equal(q.id, 2);
   assert.equal(q.entry[0], "西瓜");
+});
+
+test("isUnfamiliarWord covers expanded signals and makeQuizEngine injects unfamiliar distractors at low probability", () => {
+  const recent = new Date(NOW - 2 * DAY).toISOString();
+  const stale = new Date(NOW - 20 * DAY).toISOString();
+  const mastered = ["苹果", "píngguǒ", "n", "apple", "hsk-1"];
+  const unlearned = ["香蕉", "xiāngjiāo", "n", "banana", "hsk-1"];
+  const lowAcc = ["西瓜", "xīguā", "n", "watermelon", "hsk-1"];
+  const modeMissing = ["草莓", "cǎoméi", "n", "strawberry", "hsk-1"];
+  const lowEase = ["芒果", "mángguǒ", "n", "mango", "hsk-1"];
+  const dueWord = ["葡萄", "pútao", "n", "grape", "hsk-1"];
+  const lowExposure = ["梨子", "lízi", "n", "pear", "hsk-1"];
+  const staleWord = ["桃子", "táozi", "n", "peach", "hsk-1"];
+  const missedLast = ["橘子", "júzi", "n", "tangerine", "hsk-1"];
+
+  const flashcardMap = new Map([
+    [flashcardKey(mastered), { reviews: 4, remembered: 4, easeFactor: 2.5, dueAt: NOW + 10 * DAY, lastReviewedAt: NOW - 2 * DAY, lastResult: "good" }],
+    [flashcardKey(lowEase), { reviews: 4, remembered: 3, easeFactor: 1.8, dueAt: NOW + 10 * DAY, lastReviewedAt: NOW - 2 * DAY, lastResult: "good" }],
+    [flashcardKey(dueWord), { reviews: 4, remembered: 4, easeFactor: 2.5, dueAt: NOW - 1000, lastReviewedAt: NOW - 2 * DAY, lastResult: "good" }],
+    [flashcardKey(staleWord), { reviews: 4, remembered: 4, easeFactor: 2.5, dueAt: NOW + 10 * DAY, lastReviewedAt: NOW - 20 * DAY, lastResult: "good" }],
+  ]);
+  const wordProgressMap = new Map([
+    [flashcardKey(mastered), { correct: 5, incorrect: 0, lastResult: "correct", lastAnswered: recent, byMode: { translation: { correct: 5, incorrect: 0, lastResult: "correct" } } }],
+    [flashcardKey(lowAcc), { correct: 2, incorrect: 3, lastResult: "correct", lastAnswered: recent, byMode: { translation: { correct: 2, incorrect: 3, lastResult: "correct" } } }],
+    [flashcardKey(modeMissing), { correct: 4, incorrect: 0, lastResult: "correct", lastAnswered: recent, byMode: { character: { correct: 4, incorrect: 0, lastResult: "correct" } } }],
+    [flashcardKey(lowEase), { correct: 4, incorrect: 0, lastResult: "correct", lastAnswered: recent, byMode: { translation: { correct: 4, incorrect: 0, lastResult: "correct" } } }],
+    [flashcardKey(dueWord), { correct: 4, incorrect: 0, lastResult: "correct", lastAnswered: recent, byMode: { translation: { correct: 4, incorrect: 0, lastResult: "correct" } } }],
+    [flashcardKey(lowExposure), { correct: 1, incorrect: 0, lastResult: "correct", lastAnswered: recent, byMode: { translation: { correct: 1, incorrect: 0, lastResult: "correct" } } }],
+    [flashcardKey(staleWord), { correct: 4, incorrect: 0, lastResult: "correct", lastAnswered: stale, byMode: { translation: { correct: 4, incorrect: 0, lastResult: "correct" } } }],
+    [flashcardKey(missedLast), { correct: 9, incorrect: 1, lastResult: "incorrect", lastAnswered: recent, byMode: { translation: { correct: 9, incorrect: 1, lastResult: "incorrect" } } }],
+  ]);
+
+  const ctx = { flashcardMap, wordProgressMap, mode: "translation", now: NOW };
+  assert.equal(isUnfamiliarWord(mastered, ctx), false);
+  assert.equal(isUnfamiliarWord(unlearned, ctx), true);
+  assert.equal(isUnfamiliarWord(lowAcc, ctx), true);
+  assert.equal(isUnfamiliarWord(modeMissing, ctx), true);
+  assert.equal(isUnfamiliarWord(lowEase, ctx), true);
+  assert.equal(isUnfamiliarWord(dueWord, ctx), true);
+  assert.equal(isUnfamiliarWord(lowExposure, ctx), true);
+  assert.equal(isUnfamiliarWord(staleWord, ctx), true);
+  assert.equal(isUnfamiliarWord(missedLast, ctx), true);
+
+  // Verify low-probability distractor swap inside makeQuizEngine
+  assert.equal(UNFAMILIAR_DISTRACTOR_CHANCE, 0.2);
+  const words = [
+    ["苹果", "píngguǒ", "n", "apple", "hsk-1"],
+    ["香蕉", "xiāngjiāo", "n", "banana", "hsk-1"],
+    ["西瓜", "xīguā", "n", "watermelon", "hsk-1"],
+    ["草莓", "cǎoméi", "n", "strawberry", "hsk-1"],
+    ["电视", "diànshì", "v", "television", "hsk-5"], // unfamiliar & lower similarity
+  ];
+  const fcAll = new Map();
+  const wpAll = new Map();
+  for (const w of words.slice(0, 4)) {
+    fcAll.set(flashcardKey(w), { reviews: 5, remembered: 5, easeFactor: 2.6, dueAt: NOW + 30 * DAY, lastReviewedAt: NOW - DAY, lastResult: "good" });
+    wpAll.set(flashcardKey(w), { correct: 5, incorrect: 0, lastResult: "correct", lastAnswered: recent, byMode: { translation: { correct: 5, incorrect: 0, lastResult: "correct" } } });
+  }
+  const engine = makeQuizEngine(words, {});
+  const qAlways = engine.question("translation", [0, 1, 2, 3, 4], -1, {
+    flashcardMap: fcAll,
+    wordProgressMap: wpAll,
+    preferredIds: [0],
+    unfamiliarDistractorChance: 1,
+    now: NOW,
+    rng: () => 0.1,
+  });
+  assert.ok(qAlways.options.some((o) => o.id === 4), "chance=1 injects unfamiliar distractor");
+
+  const qNever = engine.question("translation", [0, 1, 2, 3, 4], -1, {
+    flashcardMap: fcAll,
+    wordProgressMap: wpAll,
+    preferredIds: [0],
+    unfamiliarDistractorChance: 0,
+    now: NOW,
+    rng: () => 0.1,
+  });
+  assert.ok(!qNever.options.some((o) => o.id === 4), "chance=0 keeps top-3 similar mastered distractors");
 });

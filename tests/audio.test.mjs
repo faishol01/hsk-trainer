@@ -5,6 +5,7 @@ import {
   pickChineseVoice,
   detectChineseVoiceGender,
   resolveGenderVoiceSettings,
+  waitForVoices,
   speakWithWebSpeech,
   fetchPiperOgg,
   createSpeechPlayer,
@@ -227,4 +228,80 @@ test("male and female dialogue voice selection picks Yunxi/Xiaoxiao voices (or p
   const delayedDone = await delayedPromise;
   assert.equal(delayedDone, false);
   assert.ok(Date.now() - startMs < 2000, "stopSpeech cancels 10s inter-question delay immediately");
+});
+
+test("Android Google TTS voice IDs, unnamed multi-voice pairing, cmn-CN lang matching, and async voiceschanged work correctly", async () => {
+  const androidGoogleVoices = [
+    { name: "cmn-cn-x-ccc-local", voiceURI: "cmn-cn-x-ccc-local", lang: "cmn-CN", localService: true },
+    { name: "cmn-cn-x-ccd-local", voiceURI: "cmn-cn-x-ccd-local", lang: "cmn-CN", localService: true },
+    { name: "cmn-cn-x-cce-network", voiceURI: "cmn-cn-x-cce-network", lang: "cmn-CN", localService: false },
+    { name: "cmn-cn-x-ssa-local", voiceURI: "cmn-cn-x-ssa-local", lang: "cmn-CN", localService: true },
+  ];
+  assert.equal(detectChineseVoiceGender(androidGoogleVoices[0]), "female");
+  assert.equal(detectChineseVoiceGender(androidGoogleVoices[1]), "male");
+  assert.equal(detectChineseVoiceGender(androidGoogleVoices[2]), "male");
+  assert.equal(detectChineseVoiceGender(androidGoogleVoices[3]), "female");
+
+  const femaleResolved = resolveGenderVoiceSettings(androidGoogleVoices, "女");
+  const maleResolved = resolveGenderVoiceSettings(androidGoogleVoices, "男");
+  assert.equal(femaleResolved.hasDistinctVoice, true);
+  assert.equal(maleResolved.hasDistinctVoice, true);
+  assert.notEqual(femaleResolved.voice.voiceURI, maleResolved.voice.voiceURI);
+  assert.equal(femaleResolved.pitch, 1.0);
+  assert.equal(maleResolved.pitch, 1.0);
+
+  // Unnamed multi-voice fallback assigns distinct voices + gentle pitch separation
+  const unnamedVoices = [
+    { name: "Chinese (China) 1", voiceURI: "zh-1", lang: "zh-CN", localService: true },
+    { name: "Chinese (China) 2", voiceURI: "zh-2", lang: "zh-CN", localService: true },
+  ];
+  const uf = resolveGenderVoiceSettings(unnamedVoices, "female");
+  const um = resolveGenderVoiceSettings(unnamedVoices, "male");
+  assert.equal(uf.voice.voiceURI, "zh-1");
+  assert.equal(um.voice.voiceURI, "zh-2");
+  assert.ok(um.pitch < 1.0 && uf.pitch > 1.0);
+
+  // Single-voice fallback uses wider pitch separation (0.68 vs 1.28)
+  const single = [{ name: "Chinese (China)", lang: "zh-CN", localService: true }];
+  assert.equal(resolveGenderVoiceSettings(single, "male").pitch, 0.68);
+  assert.equal(resolveGenderVoiceSettings(single, "female").pitch, 1.28);
+
+  // speakWithWebSpeech matches utterance.lang to selected cmn-CN voice
+  const spoken = [];
+  class MockUtterance {
+    constructor(text) {
+      this.text = text;
+    }
+  }
+  const mockSynth = {
+    getVoices: () => androidGoogleVoices,
+    cancel: () => {},
+    speak: (u) => {
+      spoken.push(u);
+      u.onstart?.();
+    },
+  };
+  speakWithWebSpeech("你好", {
+    gender: "male",
+    speechSynthesisApi: mockSynth,
+    UtteranceCtor: MockUtterance,
+  });
+  assert.equal(spoken[0].lang, "cmn-CN");
+  assert.equal(detectChineseVoiceGender(spoken[0].voice), "male");
+
+  // waitForVoices waits for async voiceschanged event
+  let loaded = false;
+  const listeners = new Set();
+  const asyncSynth = {
+    getVoices: () => (loaded ? androidGoogleVoices : []),
+    addEventListener: (ev, fn) => { if (ev === "voiceschanged") listeners.add(fn); },
+    removeEventListener: (ev, fn) => { if (ev === "voiceschanged") listeners.delete(fn); },
+  };
+  const promise = waitForVoices(asyncSynth, 500);
+  setTimeout(() => {
+    loaded = true;
+    for (const fn of listeners) fn();
+  }, 10);
+  const resVoices = await promise;
+  assert.equal(resVoices.length, 4);
 });

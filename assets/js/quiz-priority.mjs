@@ -100,6 +100,100 @@ export function isLearnedWord(
   return false;
 }
 
+export const UNFAMILIAR_DISTRACTOR_CHANCE = 0.2;
+export const UNFAMILIAR_ACCURACY_THRESHOLD = 0.7;
+export const UNFAMILIAR_MIN_EXPOSURE = 2;
+export const UNFAMILIAR_STALE_DAYS = 14;
+
+/**
+ * Returns true when a vocabulary entry is unfamiliar to the learner based on
+ * any of the following signals:
+ * - Never learned yet (no remembered flashcard and no correct quiz answer)
+ * - Low accuracy (< `accuracyThreshold`) in the active mode or overall
+ * - Never practiced in the active quiz `mode`
+ * - Missed/lapsed on the latest quiz or flashcard attempt (`incorrect`, `again`, `hard`, `lastQQuiz < 3`)
+ * - Low SM-2 ease factor (`< 2.1`)
+ * - Currently due for flashcard review (`dueAt <= now`)
+ * - Fragile / low exposure (total reviews + quiz answers < `minExposure`)
+ * - Stale (last review/answer older than `staleDays`)
+ */
+export function isUnfamiliarWord(
+  entry,
+  {
+    flashcardMap = null,
+    wordProgressMap = null,
+    mode = null,
+    now = Date.now(),
+    accuracyThreshold = UNFAMILIAR_ACCURACY_THRESHOLD,
+    minExposure = UNFAMILIAR_MIN_EXPOSURE,
+    staleDays = UNFAMILIAR_STALE_DAYS,
+  } = {},
+) {
+  if (!entry) return false;
+  if (!isLearnedWord(entry, { flashcardMap, wordProgressMap })) {
+    return true;
+  }
+  const key = flashcardKey(entry);
+  const fc = flashcardMap?.get(key) || null;
+  const wp = wordProgressMap?.get(key) || null;
+
+  // Flashcard lapse / low confidence / due / stale signals
+  if (fc) {
+    if (
+      fc.lastResult === "again" ||
+      fc.lastResult === "hard" ||
+      (typeof fc.lastQQuiz === "number" && fc.lastQQuiz < 3) ||
+      (typeof fc.easeFactor === "number" && fc.easeFactor < 2.1)
+    ) {
+      return true;
+    }
+    if (typeof fc.dueAt === "number" && fc.dueAt <= now) {
+      return true;
+    }
+  }
+
+  // Quiz accuracy / mode-coverage / latest-result signals
+  if (mode) {
+    const modeStats = getWordModeStats(wp, mode);
+    if (!modeStats.hasModeData) return true;
+    if (modeStats.lastResult === "incorrect") return true;
+    if (modeStats.accuracy < accuracyThreshold) return true;
+  } else if (wp) {
+    if (wp.lastResult === "incorrect") return true;
+    const scores = computeWordModeScores(wp);
+    if (scores.overallScore !== null && scores.overallScore / 100 < accuracyThreshold) {
+      return true;
+    }
+  }
+
+  // Low total exposure (fragile memory)
+  const fcReviews = safeCount(fc?.reviews);
+  const wpTotal = wp ? safeCount(wp.correct) + safeCount(wp.incorrect) : 0;
+  if (fcReviews + wpTotal < minExposure) {
+    return true;
+  }
+
+  // Stale memory: hasn't been reviewed or quizzed recently
+  const lastFcTs =
+    typeof fc?.lastReviewedAt === "number" && Number.isFinite(fc.lastReviewedAt)
+      ? fc.lastReviewedAt
+      : null;
+  const lastWpTs = wp?.lastAnswered ? Date.parse(wp.lastAnswered) : NaN;
+  const lastSeenTs = Math.max(
+    lastFcTs ?? -Infinity,
+    Number.isFinite(lastWpTs) ? lastWpTs : -Infinity,
+  );
+  if (
+    Number.isFinite(lastSeenTs) &&
+    staleDays > 0 &&
+    now - lastSeenTs >= staleDays * DAY_MS
+  ) {
+    return true;
+  }
+
+  return false;
+}
+
 const DAY_MS = 86400000;
 const GRAMMAR_LEGACY_DUE_DAYS = 7;
 

@@ -5,9 +5,9 @@ export const TTS_AI_PIPER_ENDPOINT = "https://tts.ai/text-to-speech/?model=piper
 export const TTS_AI_PIPER_VOICE = "zh_CN-huayan-medium";
 
 const FEMALE_VOICE_RE =
-  /\bfemale\b|woman|girl|女|xiaoxiao|xiaoyi|xiaohan|xiaomo|xiaoxuan|xiaorui|xiaoshuang|xiaochen|xiaomeng|xiaozhen|huihui|yaoyao|hanhan|ting-?ting|yu-?shu|sin-?ji|meijia|lili/i;
+  /\bfemale\b|woman|girl|女|xiaoxiao|xiaoyi|xiaohan|xiaomo|xiaoxuan|xiaorui|xiaoshuang|xiaochen|xiaomeng|xiaozhen|huihui|yaoyao|hanhan|ting-?ting|yu-?shu|sin-?ji|meijia|lili|cmn-cn-x-ccc|cmn-cn-x-ssa/i;
 const MALE_VOICE_NAME_RE =
-  /\bmale\b|man|boy|男|yunxi|yunjian|yunyang|yunze|yunfeng|yunhao|yunxia|yundeng|kangkang|zhiwei|danny|li-?mu|eddy|reed|rocko|grandpa/i;
+  /\bmale\b|man|boy|男|yunxi|yunjian|yunyang|yunze|yunfeng|yunhao|yunxia|yundeng|kangkang|zhiwei|danny|li-?mu|eddy|reed|rocko|grandpa|cmn-cn-x-ccd|cmn-cn-x-cce/i;
 
 export function normalizeVoiceGender(gender) {
   if (!gender) return null;
@@ -93,25 +93,98 @@ export function pickChineseVoice(voices = [], options = {}) {
   return pickBestFromPool(anyZh);
 }
 
+function uniqueChineseVoicePool(voices = []) {
+  const norm = (lang) => String(lang || "").toLowerCase().replace(/_/g, "-");
+  const isMainland = (v) => {
+    const l = norm(v?.lang);
+    return l === "zh-cn" || l === "cmn-cn" || l === "cmn-hans-cn" || l.startsWith("zh-hans");
+  };
+  const isChinese = (v) => {
+    const l = norm(v?.lang);
+    return l.startsWith("zh") || l.startsWith("cmn");
+  };
+  const mainland = voices.filter(isMainland);
+  const base = mainland.length ? mainland : voices.filter(isChinese);
+  const seen = new Set();
+  const unique = [];
+  for (const v of base) {
+    const key = `${v?.voiceURI || ""}::${v?.name || ""}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    unique.push(v);
+  }
+  return unique;
+}
+
 /**
- * Resolves `{ voice, pitch }` for a speaker gender so that even on browsers/OSes
- * exposing only a single shared Chinese voice, `男` (male) and `女` (female)
- * dialogue turns remain audibly distinct via natural pitch register.
+ * Resolves `{ voice, pitch, gender, hasDistinctVoice }` for a speaker gender.
+ * Handles Android Google TTS (`cmn-cn-x-ccc/ssa/ccd/cce`), pairs distinct unnamed
+ * Mandarin voices when available, and falls back to wider pitch separation when
+ * only a single shared Chinese voice is exposed.
  */
 export function resolveGenderVoiceSettings(voices = [], gender = null) {
   const normGender = normalizeVoiceGender(gender);
-  const voice = pickChineseVoice(voices, { gender: normGender });
+  let voice = pickChineseVoice(voices, { gender: normGender });
   if (!normGender) {
     return { voice, pitch: null, gender: null, hasDistinctVoice: false };
   }
   const detected = voice ? detectChineseVoiceGender(voice) : null;
   const maleVoice = pickChineseVoice(voices, { gender: "male" });
   const femaleVoice = pickChineseVoice(voices, { gender: "female" });
-  const hasDistinctVoice =
-    detected === normGender ||
-    Boolean(maleVoice && femaleVoice && maleVoice !== femaleVoice);
-  const pitch = hasDistinctVoice ? 1.0 : normGender === "male" ? 0.8 : 1.18;
-  return { voice, pitch, gender: normGender, hasDistinctVoice };
+
+  // Exact named gender match (including Android Google TTS voice IDs)
+  if (detected === normGender) {
+    return { voice, pitch: 1.0, gender: normGender, hasDistinctVoice: true };
+  }
+  if (maleVoice && femaleVoice && maleVoice !== femaleVoice) {
+    return { voice, pitch: 1.0, gender: normGender, hasDistinctVoice: true };
+  }
+
+  // Fallback: deterministically assign two distinct unnamed Chinese voices
+  // (common on Samsung/MIUI Android TTS) plus gentle pitch separation.
+  const uniquePool = uniqueChineseVoicePool(voices);
+  if (uniquePool.length >= 2) {
+    const assigned = normGender === "female" ? uniquePool[0] : uniquePool[1];
+    const gentlePitch = normGender === "male" ? 0.9 : 1.08;
+    return {
+      voice: assigned,
+      pitch: gentlePitch,
+      gender: normGender,
+      hasDistinctVoice: true,
+    };
+  }
+
+  // Single shared Chinese voice: use wider pitch separation so Android TTS
+  // pitch compression still leaves male and female turns clearly distinct.
+  const singlePitch = normGender === "male" ? 0.68 : 1.28;
+  return { voice, pitch: singlePitch, gender: normGender, hasDistinctVoice: false };
+}
+
+/**
+ * Waits briefly for `speechSynthesis.getVoices()` to populate asynchronously
+ * (common on Android Chrome before the first `voiceschanged` event fires).
+ */
+export function waitForVoices(speechSynthesisApi, timeoutMs = 400) {
+  if (!speechSynthesisApi || typeof speechSynthesisApi.getVoices !== "function") {
+    return Promise.resolve([]);
+  }
+  const initial = speechSynthesisApi.getVoices() || [];
+  if (initial.length > 0 || typeof speechSynthesisApi.addEventListener !== "function") {
+    return Promise.resolve(initial);
+  }
+  return new Promise((resolve) => {
+    let settled = false;
+    let timer = null;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      if (timer) clearTimeout(timer);
+      speechSynthesisApi.removeEventListener?.("voiceschanged", finish);
+      resolve(speechSynthesisApi.getVoices?.() || []);
+    };
+    speechSynthesisApi.addEventListener("voiceschanged", finish);
+    timer = setTimeout(finish, timeoutMs);
+  });
 }
 
 /** Speaks Chinese text using the browser Web Speech API (`window.speechSynthesis`). */
@@ -137,11 +210,17 @@ export function speakWithWebSpeech(
   try {
     if (cancelPrevious) speechSynthesisApi.cancel?.();
     const utterance = new UtteranceCtor(String(text || "").trim());
-    utterance.lang = "zh-CN";
     utterance.rate = playbackRate;
     const voices = speechSynthesisApi.getVoices?.() || [];
     const resolved = resolveGenderVoiceSettings(voices, gender);
-    if (resolved.voice) utterance.voice = resolved.voice;
+    if (resolved.voice) {
+      utterance.voice = resolved.voice;
+      // Match utterance.lang to the chosen voice (e.g. "cmn-CN" on Android Google TTS)
+      // so Android Chrome does not discard utterance.voice and revert to default.
+      utterance.lang = resolved.voice.lang || "zh-CN";
+    } else {
+      utterance.lang = "zh-CN";
+    }
     const effectivePitch =
       typeof pitch === "number" ? pitch : resolved.pitch;
     if (typeof effectivePitch === "number") {
@@ -347,6 +426,8 @@ export function createSpeechPlayer({
     if (!clean) return;
     stopSpeech();
     const request = speechRequest;
+    await waitForVoices(speechSynthesisApi);
+    if (request !== speechRequest) return;
 
     const started = speakWithWebSpeech(clean, {
       playbackRate,
@@ -489,6 +570,11 @@ export function createSpeechPlayer({
     if (!Array.isArray(turns) || !turns.length) return false;
     stopSpeech();
     const request = speechRequest;
+    await waitForVoices(speechSynthesisApi);
+    if (request !== speechRequest) {
+      onFinish?.({ completed: false, cancelled: true });
+      return false;
+    }
 
     for (let i = 0; i < turns.length; i++) {
       if (request !== speechRequest) {

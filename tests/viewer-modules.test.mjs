@@ -159,13 +159,13 @@ test('prioritizeFlashcards puts due cards first ordered by overdueness before ne
   assert.match(html, /<option value="due-only">Only due cards<\/option>/);
 });
 
-test('quiz setup provides 3-tab menu, vocabulary modes including AI sentence blanks, and text answer toggle', () => {
+test('quiz setup provides 3-tab menu, core vocabulary modes, and text answer toggle', () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
   assert.match(html, /class="quiz-modes"/);
   assert.match(html, /class="quiz-mode-option"\s+value="translation"/);
   assert.match(html, /class="quiz-mode-option"\s+value="character"/);
   assert.match(html, /class="quiz-mode-option"\s+value="pinyin"/);
-  assert.match(html, /class="quiz-mode-option"\s+value="sentence"/);
+  assert.doesNotMatch(html, /class="quiz-mode-option"\s+value="sentence"/);
   assert.match(html, /name="vocab-answer-format"\s+value="text"/);
   assert.doesNotMatch(html, /name="quiz-type"\s+value="sentence-ai"/);
   assert.match(html, /id="quiz-mode-all"/);

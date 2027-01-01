@@ -18,10 +18,15 @@ import {
 } from "./pinyin-utils.mjs";
 import {
   PRIORITY_TIER,
+  UNFAMILIAR_ACCURACY_THRESHOLD,
+  UNFAMILIAR_DISTRACTOR_CHANCE,
+  UNFAMILIAR_MIN_EXPOSURE,
+  UNFAMILIAR_STALE_DAYS,
   classifyWordPriority,
   computeModeProbabilities,
   computeWordModeScores,
   isLearnedWord,
+  isUnfamiliarWord,
   orderByPriority,
   orderVocabCandidates,
   pickModeByWordAccuracy,
@@ -65,6 +70,10 @@ export {
   BASE_CORRECT_GAP,
   LEARNED_IN_UNSHOWN_CHANCE,
   RECENT_COOLDOWN_WINDOW,
+  UNFAMILIAR_ACCURACY_THRESHOLD,
+  UNFAMILIAR_DISTRACTOR_CHANCE,
+  UNFAMILIAR_MIN_EXPOSURE,
+  UNFAMILIAR_STALE_DAYS,
   UNSHOWN_CHANCE,
   WRONG_IN_SHOWN_CHANCE,
   WRONG_REQUEUE_GAP,
@@ -75,6 +84,7 @@ export {
   computeWrongGap,
   createCycleState,
   findNextFreeSlot,
+  isUnfamiliarWord,
   isWordDueInQueue,
   isWordQueuedForFuture,
   pairKey,
@@ -483,6 +493,7 @@ export function makeQuizEngine(
       questionIndex = 0,
       cycleState = null,
       preferredIds = null,
+      unfamiliarDistractorChance = UNFAMILIAR_DISTRACTOR_CHANCE,
       now = Date.now(),
       rng = Math.random,
     } = {},
@@ -616,6 +627,41 @@ export function makeQuizEngine(
             if (options.length === 4) break;
           }
         }
+        // Low-probability passive exposure: occasionally swap the 3rd distractor
+        // for the highest-scoring unfamiliar word (if none are already unfamiliar).
+        if (
+          hasPriorityMaps &&
+          options.length === 4 &&
+          unfamiliarDistractorChance > 0 &&
+          rng() < unfamiliarDistractorChance
+        ) {
+          const isUnfam = (entry) =>
+            isUnfamiliarWord(entry, {
+              flashcardMap,
+              wordProgressMap,
+              mode,
+              now,
+            });
+          const alreadyHasUnfamiliar = options
+            .slice(1)
+            .some((opt) => isUnfam(opt.entry));
+          if (!alreadyHasUnfamiliar) {
+            for (const item of distractors) {
+              const candEntry = data[item.j];
+              if (!isUnfam(candEntry)) continue;
+              const value = answer(candEntry, mode);
+              const key = value.toLocaleLowerCase();
+              if (seen.has(key)) continue;
+              options[3] = {
+                id: item.j,
+                text: value,
+                correct: false,
+                entry: candEntry,
+              };
+              break;
+            }
+          }
+        }
       }
       if (options.length === 4)
         return {
@@ -697,6 +743,7 @@ export function makeSentenceQuiz(
       questionIndex = 0,
       cycleState = null,
       preferredIds = null,
+      unfamiliarDistractorChance = UNFAMILIAR_DISTRACTOR_CHANCE,
       now = Date.now(),
       rng = Math.random,
     } = {},
@@ -1345,7 +1392,7 @@ export function initQuiz({
     if (checked.length > 0) return checked;
     if (quizMode?.value) {
       return quizMode.value === "mix"
-        ? ["translation", "character", "pinyin", "sentence"]
+        ? ["translation", "character", "pinyin"]
         : [quizMode.value];
     }
     return ["translation"];
